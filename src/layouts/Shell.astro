@@ -1,5 +1,6 @@
 ---
 import JudeneLogo from '../assets/judene-logo.svg';
+import gulimCheUrl from '../assets/gulimche-regular.woff2?url';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
@@ -21,6 +22,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
 <html lang={language[lang].tag}>
   <head>
     <meta charset="utf-8" />
+    <link rel="preload" href={gulimCheUrl} as="font" type="font/woff2" crossorigin="anonymous" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <script is:inline>
