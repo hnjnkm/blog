@@ -11,6 +11,7 @@ const articles = defineCollection({
     locale: z.enum(locales).default("ko"),
     translationKey: z.string().optional(),
     description: z.string(),
+    cardSummary: z.string().trim().min(1).max(64),
     category: z.enum(['tech', 'living', 'appliance']),
     type: z.enum(['introduction', 'guide', 'how-to', 'deal']),
     publishedAt: z.coerce.date(),

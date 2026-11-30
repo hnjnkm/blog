@@ -3,6 +3,7 @@ locale: es
 translationKey: desk-lamp
 title: "Tres cosas que comprobar antes de comprar una lámpara de escritorio"
 description: "Revisa el alcance de la luz, el tipo de instalación y los reflejos para elegir una lámpara para un escritorio pequeño."
+cardSummary: "Alcance, montaje y reflejos de una lámpara de escritorio"
 category: living
 type: guide
 publishedAt: 2026-11-30

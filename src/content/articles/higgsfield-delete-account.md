@@ -1,6 +1,7 @@
 ---
 title: "힉스필드 탈퇴 방법: 계정 삭제와 구독 해지"
 description: 생성물을 백업하고 계정을 삭제하는 방법, 30일 복구 기간, 구독만 해지하는 경로를 정리했습니다.
+cardSummary: "계정 삭제와 구독 해지 절차, 30일 복구 기간"
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00

@@ -244,8 +244,16 @@ main {
 }
 .story img.cover-logo { aspect-ratio: 16 / 9; }
 .card a:hover img { opacity: .82; }
-.card-copy { padding: 14px 12px 15px; }
+.card-copy {
+  --card-title-lines: 2;
+  --card-summary-lines: 2;
+  display: grid;
+  gap: 8px;
+  padding: 14px 12px 15px;
+}
 .card-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.card .card-chips { flex-wrap: nowrap; margin-top: 4px; }
+.card .card-chip { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .card-chip {
   display: inline-block;
   --corner-radius: 7px;
@@ -279,9 +287,18 @@ main {
 .story-heading { margin-top: clamp(28px, 6vw, 56px); }
 .story-date { color: var(--muted); font-size: .9375rem; }
 
-.card h2 { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.35; letter-spacing: -.025em; margin: 8px 0 6px; }
+.card h2 { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.35; letter-spacing: -.025em; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-.card p { line-height: 1.5; }
+.card h2, .card p { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.card h2 {
+  block-size: calc(var(--card-title-lines) * 1.35em);
+  -webkit-line-clamp: var(--card-title-lines);
+}
+.card p {
+  line-height: 1.5;
+  block-size: calc(var(--card-summary-lines) * 1.5em);
+  -webkit-line-clamp: var(--card-summary-lines);
+}
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 34px 0; }
 .story figure { margin-inline: 0; }
@@ -306,6 +323,7 @@ main {
   .category-feed .card-copy { padding: 14px 12px 16px; }
   .category-feed .card h2 { font-size: 1.3rem; }
   .card-copy { padding: 10px 7px 12px; }
+  .home-feed .card-copy { --card-title-lines: 3; --card-summary-lines: 3; }
   .card-chip { padding-inline: 6px; }
   .story-copy > figure { margin-top: 26px; }
 }

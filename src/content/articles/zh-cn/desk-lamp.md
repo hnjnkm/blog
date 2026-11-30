@@ -3,6 +3,7 @@ locale: zh-cn
 translationKey: desk-lamp
 title: "选购台灯前要看哪三件事？"
 description: "从照明范围、安装方式和眩光三个方面选一盏适合小书桌的台灯。"
+cardSummary: "台灯的照明范围、安装方式与眩光检查"
 category: living
 type: guide
 publishedAt: 2026-11-30

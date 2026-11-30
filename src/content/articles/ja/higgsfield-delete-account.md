@@ -3,6 +3,7 @@ locale: ja
 translationKey: higgsfield-delete-account
 title: "Higgsfieldを退会する方法：アカウント削除と解約"
 description: "生成した作品のバックアップから、アカウントの削除、30日間の復元期間まで紹介します。"
+cardSummary: "アカウント削除・解約の手順と30日間の復元期間"
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00

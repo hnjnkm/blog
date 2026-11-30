@@ -1,6 +1,7 @@
 ---
 title: 책상 조명을 고를 때 보는 세 가지
 description: 빛이 닿는 범위, 설치 방식, 눈부심부터 확인하면 작은 책상에서도 선택이 쉬워진다.
+cardSummary: "책상 조명의 빛 범위, 설치 방식, 눈부심 점검"
 category: living
 type: guide
 publishedAt: 2026-11-30
