@@ -50,5 +50,3 @@ coverCredit: Higgsfield
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
 </div>
-
-[如何注销 Higgsfield 账户或取消订阅](../higgsfield-delete-account/)

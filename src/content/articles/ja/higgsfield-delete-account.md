@@ -46,5 +46,3 @@ Higgsfieldの利用をやめるときは、作品を残したいかどうかを�
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription">Cancel a subscription</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/privacy-policy">Privacy Policy</a>
 </div>
-
-[Higgsfieldの料金プラン比較](../higgsfield-pricing/)

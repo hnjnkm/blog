@@ -3,6 +3,7 @@ import { sitePath } from '../lib/site-path';
 import { render } from 'astro:content';
 import Shell from '../layouts/Shell.astro';
 import ArticleComments from './ArticleComments.astro';
+import RelatedArticles from './RelatedArticles.astro';
 import { articleAuthor, articleDate, articleKey } from '../lib/articles';
 import { copy, localePath } from '../lib/locales';
 const { article, paths } = Astro.props;
@@ -30,6 +31,7 @@ const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
       </figure>
       <div class="prose"><Content /></div>
       <ArticleComments locale={data.locale} slug={articleKey(article)} />
+      <RelatedArticles article={article} />
     </div>
   </article>
 </Shell>

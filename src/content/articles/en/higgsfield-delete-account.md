@@ -46,5 +46,3 @@ Official instructions checked November 30, 2026.
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription">Cancel a subscription</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/privacy-policy">Privacy Policy</a>
 </div>
-
-[Compare Higgsfield plans](../higgsfield-pricing/)

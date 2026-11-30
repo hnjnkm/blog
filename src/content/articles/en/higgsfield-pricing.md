@@ -50,5 +50,3 @@ Start with the model you need, estimate attempts per shot, then decide how many 
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
 </div>
-
-[How to delete a Higgsfield account or cancel a subscription](../higgsfield-delete-account/)

@@ -50,5 +50,3 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
 </div>
-
-[Higgsfieldを退会する方法とサブスクリプションの解約](../higgsfield-delete-account/)

@@ -46,5 +46,3 @@ coverCredit: Higgsfield
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription">Cancel a subscription</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/privacy-policy">Privacy Policy</a>
 </div>
-
-[比较 Higgsfield 套餐](../higgsfield-pricing/)

@@ -50,5 +50,3 @@ Para elegir un plan, empieza por el modelo que necesitas, estima cuántos intent
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
 </div>
-
-[Cómo eliminar tu cuenta de Higgsfield o cancelar la suscripción](../higgsfield-delete-account/)

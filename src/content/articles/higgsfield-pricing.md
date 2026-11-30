@@ -57,5 +57,3 @@ coverCredit: Higgsfield
   <a class="source-chip card-chip smoothed" href="https://geo.higgsfield.ai/higgsfield-ai-pricing-guide">미국 요금제 안내</a>
   <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">크레딧 도움말</a>
 </div>
-
-[힉스필드 탈퇴 방법과 구독 해지의 차이](../higgsfield-delete-account/)
