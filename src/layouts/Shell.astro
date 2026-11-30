@@ -88,8 +88,8 @@ const canonical = absolute(paths[lang]);
         ))}
       </nav>
     </aside>
-    <main id="main">
-      <div class="topbar">{label}<slot name="meta" /></div>
+    <main id="main" class:list={{ "article-main": article }}>
+      <div class="topbar"><span>{label}</span><slot name="meta" /></div>
       <slot />
     </main>
   </body>
