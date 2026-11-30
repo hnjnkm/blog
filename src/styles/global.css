@@ -253,7 +253,7 @@ main {
   padding: 12px;
 }
 .card-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; }
-.card .card-chips { flex-wrap: nowrap; margin-top: auto; }
+.card .card-chips { flex-wrap: nowrap; }
 .card .card-chip { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .card-chip {
   display: inline-block;
