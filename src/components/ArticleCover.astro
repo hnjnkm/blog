@@ -72,7 +72,8 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     padding: .08em .15em;
     color: #111;
     font-size: 11.5cqw;
-    font-weight: 700;
+    font-family: Gulim, Arial, sans-serif;
+    font-weight: 500;
     letter-spacing: -.095em;
     line-height: .84;
     text-align: center;
@@ -82,13 +83,14 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
   .color-cover-title span { grid-area: 1 / 1; }
   .cover-outline {
     color: #fff;
+    filter: url(#cover-outline-smooth);
     text-shadow:
       0 -.14em .035em #fff, 0 .14em .035em #fff,
       -.14em 0 .035em #fff, .14em 0 .035em #fff,
       -.1em -.1em .035em #fff, .1em -.1em .035em #fff,
       -.1em .1em .035em #fff, .1em .1em .035em #fff;
   }
-  .cover-ink { position: relative; -webkit-text-stroke: .026em currentColor; }
+  .cover-ink { position: relative; }
 
   .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
   .cloud-cover img { height: 100%; object-fit: contain; }

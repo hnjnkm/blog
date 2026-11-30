@@ -72,6 +72,14 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <title>{title}</title>
   </head>
   <body>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <filter id="cover-outline-smooth" x="-20%" y="-30%" width="140%" height="160%" primitiveUnits="objectBoundingBox">
+        <feGaussianBlur stdDeviation=".007 .018" />
+        <feComponentTransfer>
+          <feFuncA type="linear" slope="12" intercept="-3.5" />
+        </feComponentTransfer>
+      </filter>
+    </svg>
     <a class="skip" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class="header-inner">
