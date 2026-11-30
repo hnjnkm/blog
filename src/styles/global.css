@@ -181,14 +181,12 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .site-menu > summary::-webkit-details-marker { display: none; }
 .site-menu[open] > summary { color: var(--accent); }
 .menu-panel {
-  --menu-padding: 16px;
-  --corner-radius: 18px;
+  --corner-radius: 16px;
   margin-top: 8px;
   max-height: 75dvh;
   overflow: auto;
-  padding: var(--menu-padding);
-  border: 1px solid var(--line);
-  background: var(--surface);
+  padding: 10px 12px;
+  background: var(--card-surface);
 }
 .menu-panel > nav { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .menu-panel > nav a { padding: 8px 4px; text-align: center; color: var(--muted); font-size: 14px; }
@@ -197,11 +195,9 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr)) 44px;
   gap: 8px;
-  margin: 8px calc(-1 * var(--menu-padding)) 0;
-  padding: 12px var(--menu-padding) 0;
-  border-top: 1px solid var(--divider);
+  margin-top: 6px;
 }
-.menu-actions > button { width: 100%; min-height: 44px; white-space: normal; }
+.menu-actions > button { width: 100%; min-height: 40px; padding-block: 6px; white-space: normal; }
 .language-flag { --corner-radius: 2px; width: 24px; height: 16px; object-fit: contain; }
 main {
   max-width: calc(var(--content-width) + var(--gutter) * 2);
