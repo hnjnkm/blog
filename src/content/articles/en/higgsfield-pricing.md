@@ -45,6 +45,10 @@ Unused subscription credits do not roll over. They reset at renewal on monthly p
 
 Start with the model you need, estimate attempts per shot, then decide how many jobs you need to run at once.
 
-[Higgsfield Pricing](https://higgsfield.ai/pricing) · [Plan comparison](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [Credits](https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/pricing">Higgsfield Pricing</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
+</div>
 
 [How to delete a Higgsfield account or cancel a subscription](../higgsfield-delete-account/)

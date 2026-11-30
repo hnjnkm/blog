@@ -45,6 +45,10 @@ coverCredit: Higgsfield
 
 可以先选定模型，再估算每个镜头要尝试几次，最后确认需要同时跑多少个任务。
 
-[Higgsfield Pricing](https://higgsfield.ai/pricing) · [Plan comparison](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [Credits](https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/pricing">Higgsfield Pricing</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
+</div>
 
 [如何注销 Higgsfield 账户或取消订阅](../higgsfield-delete-account/)

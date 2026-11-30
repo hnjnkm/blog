@@ -44,6 +44,12 @@ coverCredit: Higgsfield
 
 **Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription** 순서로 이동해 해지를 확정합니다. 이후 자동 갱신은 중단되고 계정과 생성물은 유지됩니다. 남은 유료 기간이 언제 끝나는지는 구독 화면에서 확인할 수 있습니다. 이미 청구된 금액을 돌려받고 싶다면 [환불 도움말](https://higgsfield.ai/creator-hub/help-center/refunds)에서 조건을 따로 확인해 주세요.
 
-2026년 11월 30일 기준 공식 도움말을 바탕으로 정리했습니다. [계정 삭제 안내](https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account) · [구독 해지 안내](https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription) · [개인정보 처리방침](https://higgsfield.ai/privacy-policy)
+2026년 11월 30일 기준 공식 도움말을 바탕으로 정리했습니다.
+
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account">계정 삭제 안내</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription">구독 해지 안내</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/privacy-policy">개인정보 처리방침</a>
+</div>
 
 [힉스필드 요금제 비교](../higgsfield-pricing/)

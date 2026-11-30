@@ -41,6 +41,10 @@ Abre **Manage Account → Subscription → Plan Settings → Manage Subscription
 
 Instrucciones oficiales consultadas el 30 de noviembre de 2026.
 
-[Delete an account](https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account) · [Cancel a subscription](https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription) · [Privacy Policy](https://higgsfield.ai/privacy-policy)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account">Delete an account</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription">Cancel a subscription</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/privacy-policy">Privacy Policy</a>
+</div>
 
 [Comparar los planes de Higgsfield](../higgsfield-pricing/)

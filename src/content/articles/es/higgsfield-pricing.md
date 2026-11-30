@@ -45,6 +45,10 @@ Los créditos se reinician al renovar un plan mensual o cada 30 días desde la c
 
 Para elegir un plan, empieza por el modelo que necesitas, estima cuántos intentos te llevará cada toma y calcula cuántos trabajos necesitas ejecutar a la vez.
 
-[Higgsfield Pricing](https://higgsfield.ai/pricing) · [Plan comparison](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [Credits](https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/pricing">Higgsfield Pricing</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
+</div>
 
 [Cómo eliminar tu cuenta de Higgsfield o cancelar la suscripción](../higgsfield-delete-account/)

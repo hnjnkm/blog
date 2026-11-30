@@ -179,7 +179,7 @@ const nicknames = {
   .comment-input::placeholder { color: var(--muted); opacity: 1; }
   .comment-name-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-inline-end: 4px; }
   .comment-name-field .comment-input { background: transparent; }
-  .comment-name-field .comment-input:focus-visible { outline-offset: -3px; }
+  .comment-name-field:focus-within { background: var(--input-focus); }
   textarea { resize: vertical; }
   .actions { display: flex; gap: var(--form-gap); }
   .status, time { color: var(--muted); font-size: 13px; }

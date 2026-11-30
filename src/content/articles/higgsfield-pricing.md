@@ -52,6 +52,10 @@ coverCredit: Higgsfield
 
 **필요한 모델을 쓸 수 있는지**, **한 달에 몇 번 생성할지**, **몇 개를 동시에 돌려야 하는지**의 순서로 보면 플랜 선택이 조금 쉬워집니다. 아직 작업량이 정해지지 않았다면, 만들고 싶은 영상 한 편을 기준으로 생성 비용부터 계산해 보시면 좋겠습니다.
 
-[힉스필드 공식 요금제 해설](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [미국 요금제 안내](https://geo.higgsfield.ai/higgsfield-ai-pricing-guide) · [크레딧 도움말](https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">힉스필드 공식 요금제 해설</a>
+  <a class="source-chip card-chip smoothed" href="https://geo.higgsfield.ai/higgsfield-ai-pricing-guide">미국 요금제 안내</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">크레딧 도움말</a>
+</div>
 
 [힉스필드 탈퇴 방법과 구독 해지의 차이](../higgsfield-delete-account/)

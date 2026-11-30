@@ -45,6 +45,10 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 
 まず必要なモデルを決め、1カットあたりの生成回数を見積もってから、同時に何本作る必要があるかを考えると選びやすくなります。
 
-[Higgsfield Pricing](https://higgsfield.ai/pricing) · [Plan comparison](https://higgsfield.ai/blog/higgsfield-pricing-explained) · [Credits](https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work)
+<div class="article-sources">
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/pricing">Higgsfield Pricing</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/blog/higgsfield-pricing-explained">Plan comparison</a>
+  <a class="source-chip card-chip smoothed" href="https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work">Credits</a>
+</div>
 
 [Higgsfieldを退会する方法とサブスクリプションの解約](../higgsfield-delete-account/)
