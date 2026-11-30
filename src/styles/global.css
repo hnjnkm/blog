@@ -29,7 +29,6 @@
   --content-width: 1160px;
   --reading-width: 720px;
   --gutter: clamp(16px, 4vw, 44px);
-  --accent: #e9a891;
 }
 
 :root[data-theme="light"] {
@@ -47,7 +46,6 @@
   --input-focus: #ebebeb;
   --author-chip-surface: #e8e8e8;
   --muted: #575757;
-  --accent: #903f2c;
 }
 
 * { box-sizing: border-box; }
@@ -185,7 +183,6 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 
 .site-menu > summary { list-style: none; }
 .site-menu > summary::-webkit-details-marker { display: none; }
-.site-menu[open] > summary { color: var(--accent); }
 .menu-panel {
   --corner-radius: 16px;
   margin-top: 8px;
@@ -202,7 +199,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
-  margin-top: 6px;
+  margin-top: 20px;
 }
 .menu-actions > button { width: 100%; white-space: normal; }
 .language-flag { --corner-radius: 2px; width: 24px; height: 16px; object-fit: contain; }
@@ -269,8 +266,8 @@ main {
   line-height: 1.4;
 }
 .card-chip-category {
-  background: color-mix(in srgb, var(--accent) 15%, var(--card-surface));
-  color: var(--accent);
+  background: var(--author-chip-surface);
+  color: var(--text);
 }
 .card-chip-category[data-category="tech"] {
   background: #142d4a;
