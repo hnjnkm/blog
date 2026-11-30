@@ -49,6 +49,7 @@
 }
 
 * { box-sizing: border-box; }
+html, body, dialog, .menu-panel { touch-action: manipulation; }
 body { margin: 0; min-height: 100dvh; }
 a { color: inherit; text-decoration: none; }
 :is(a, button, input, textarea, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
@@ -120,9 +121,9 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .header-inner [data-search-open] { right: calc(var(--gutter) + var(--header-icon-size) + var(--header-icon-gap)); }
 .site-menu > summary { right: var(--gutter); }
 .header-button {
-  min-height: var(--control-height);
+  min-height: 36px;
   white-space: nowrap;
-  padding: 8px var(--control-padding);
+  padding: 6px 16px;
   border: 0;
   --corner-radius: var(--control-radius);
   background: var(--button-fill);
