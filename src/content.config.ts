@@ -7,6 +7,7 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
+    coverTitle: z.string().trim().min(1).optional(),
     author: z.string().trim().min(1).default("Jude"),
     locale: z.enum(locales).default("ko"),
     translationKey: z.string().optional(),

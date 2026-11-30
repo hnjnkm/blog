@@ -11,14 +11,14 @@ interface Props {
 
 const { entry, lazy = false } = Astro.props;
 const { data } = entry;
-const englishTitle = data.coverStyle === 'color-card'
-  ? (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === articleKey(entry))?.data.title
+const englishArticle = data.coverStyle === 'color-card'
+  ? (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === articleKey(entry))?.data
   : undefined;
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
   <div class="color-cover smoothed" data-category={data.category} data-type={data.type} aria-hidden="true">
-    <span lang="en">{englishTitle ?? data.title}</span>
+    <span lang="en">{englishArticle?.coverTitle ?? englishArticle?.title ?? data.title}</span>
   </div>
 ) : data.coverStyle === 'keyring' ? (
   <KeyringCover entry={entry} instance={lazy ? 'related' : 'cover'} />
