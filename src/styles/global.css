@@ -119,6 +119,12 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   cursor: pointer;
 }
 .header-button:hover { border-color: var(--muted); }
+.header-icon-button {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.header-icon-button:hover { color: var(--text); }
 .header-icon-button:not([hidden]) {
   display: grid;
   place-items: center;
