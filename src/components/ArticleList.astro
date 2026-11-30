@@ -4,10 +4,9 @@ import { sitePath } from '../lib/site-path';
 import { copy, type Locale } from '../lib/locales';
 import { articleDate, articlePath } from '../lib/articles';
 
-const { articles, heading, locale } = Astro.props as { articles: CollectionEntry<'articles'>[]; heading: string; locale: Locale };
+const { articles, locale } = Astro.props as { articles: CollectionEntry<'articles'>[]; locale: Locale };
 const t = copy[locale];
 ---
-<h1 class="sr-only">{heading}</h1>
 {articles.length ? (
   <div class="archive-grid">
     {articles.map((entry) => {

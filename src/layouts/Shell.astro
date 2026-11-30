@@ -1,4 +1,5 @@
 ---
+import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
 import { copy, language, localePath, type Locale } from '../lib/locales';
@@ -11,6 +12,7 @@ const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
 const absolute = (path: string) => new URL(sitePath(path), Astro.site ?? Astro.url.origin);
 const canonical = absolute(paths[lang]);
+const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', es: 'Menú' }[lang];
 ---
 <!doctype html>
 <html lang={language[lang].tag}>
@@ -68,28 +70,35 @@ const canonical = absolute(paths[lang]);
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
-    <aside class="sidebar">
-      <div class="sidebar-header">
+    <header class="site-header">
+      <div class="header-inner">
         <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
         <div class="header-actions">
-          <button type="button" class="header-button smoothed" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
-          <PartnershipInquiry locale={lang} />
+          <ArchiveSearch locale={lang} />
+          <details class="site-menu">
+            <summary class="header-button smoothed">{menu}</summary>
+            <div class="menu-panel smoothed">
+              <nav aria-label={t.nav}>
+                {Object.keys(sections).map((key, index) => (
+                  <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[index]}</a>
+                ))}
+              </nav>
+              <nav class="languages" aria-label={t.languages}>
+                {alternatives.map(([key, path]) => (
+                  <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-current={key === lang ? 'page' : undefined}>{language[key].name}</a>
+                ))}
+              </nav>
+              <div class="header-actions">
+                <button type="button" class="header-button smoothed" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
+                <PartnershipInquiry locale={lang} />
+              </div>
+            </div>
+          </details>
         </div>
       </div>
-      <p class="intro">{t.intro}</p>
-      <nav aria-label={t.nav}>
-        {Object.keys(sections).map((key, index) => (
-          <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[index]}</a>
-        ))}
-      </nav>
-      <nav class="languages" aria-label={t.languages}>
-        {alternatives.map(([key, path]) => (
-          <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-current={key === lang ? 'page' : undefined}>{language[key].name}</a>
-        ))}
-      </nav>
-    </aside>
+    </header>
     <main id="main" class:list={{ "article-main": article }}>
-      <div class="topbar"><span>{label}</span><slot name="meta" /></div>
+      {article && <div class="topbar"><span>{label}</span><slot name="meta" /></div>}
       <slot />
     </main>
   </body>
