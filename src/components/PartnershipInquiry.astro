@@ -13,19 +13,19 @@ const labels = {
 const [button, title, intro, placeholder, address, copy, copied, manual, close] = labels[locale];
 ---
 
-<button type="button" class="header-button" data-partnership-open aria-haspopup="dialog" aria-controls="partnership-inquiry" hidden>{button}</button>
-<dialog id="partnership-inquiry" aria-labelledby="partnership-title" aria-describedby="partnership-intro">
+<button type="button" class="header-button smoothed" data-partnership-open aria-haspopup="dialog" aria-controls="partnership-inquiry" hidden>{button}</button>
+<dialog class="smoothed" id="partnership-inquiry" aria-labelledby="partnership-title" aria-describedby="partnership-intro">
   <div class="inquiry-header">
     <h2 id="partnership-title">{title}</h2>
     <form method="dialog">
-      <button type="submit" class="header-button" autofocus>{close}</button>
+      <button type="submit" class="header-button smoothed" autofocus>{close}</button>
     </form>
   </div>
   <p id="partnership-intro">{intro}</p>
   <p class="placeholder">{placeholder}</p>
   <div class="address-row">
-    <input aria-label={address} type="text" value={email} readonly />
-    <button type="button" class="header-button" data-copy-email data-copied={copied} data-manual={manual}>{copy}</button>
+    <input class="smoothed" aria-label={address} type="text" value={email} readonly />
+    <button type="button" class="header-button smoothed" data-copy-email data-copied={copied} data-manual={manual}>{copy}</button>
   </div>
   <p class="copy-status" role="status"></p>
 </dialog>
@@ -62,7 +62,7 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
     width: min(480px, calc(100% - 32px));
     padding: 22px;
     border: 1px solid var(--line);
-    border-radius: 16px;
+    --corner-radius: 16px;
     background: var(--page);
     color: var(--text);
   }
@@ -78,7 +78,7 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
     min-width: 0;
     padding: 8px;
     border: 1px solid var(--line);
-    border-radius: 6px;
+    --corner-radius: 6px;
     background: var(--surface);
     color: var(--text);
     font: inherit;
