@@ -18,8 +18,8 @@ shareImage: /images/og/chatgpt-cancel-subscription.png
 ## 웹에서 결제한 챗GPT 구독은 어떻게 취소하나요?
 
 <figure>
-  <img src="../../images/chatgpt/cancel/ko/web-cancel-screen.png" width="760" height="278" alt="ChatGPT 웹 결제 화면의 플랜 취소 안내와 빨간색 취소 버튼" loading="lazy" decoding="async">
-  <figcaption>ChatGPT 웹 취소 화면 · <a href="https://blog.feedonlabs.com/chatgpt-cancel-refund/">FEEDON</a></figcaption>
+  <img src="../../images/chatgpt/cancel/ko/web.webp" width="1280" height="720" alt="ChatGPT 웹에서 설정, 결제, 플랜 취소 순서로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>웹에서 결제한 구독의 취소 경로</figcaption>
 </figure>
 
 결제에 사용한 계정으로 ChatGPT에 로그인한 뒤 **계정 메뉴 → 설정 → 결제(Billing)**로 들어갑니다. **플랜 취소(Cancel plan)** 항목에서 **취소(Cancel)**를 선택해 완료해 주세요. 결제 메뉴가 보이지 않는다면 영수증에 연결된 ChatGPT 계정으로 로그인했는지 확인하고, 같은 계정으로 다른 브라우저에서 다시 열어 보세요. [공식 구독 취소 안내](https://help.openai.com/en/articles/7232927)
