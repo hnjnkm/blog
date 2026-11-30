@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const section = Astro.params.section;
 const articles = await getArticles(section);
 ---
-<Shell title={`${sections[section]} / 리빙 아카이브`} description="리빙 아카이브의 카테고리별 기사." active={section} label={`archive / ${sections[section]}`}>
+<Shell title={`${sections[section]} / Living Archive`} description="Living Archive의 카테고리별 기사." active={section} label={`archive / ${sections[section]}`}>
   <span slot="meta">{articles.length} {articles.length === 1 ? 'article' : 'articles'}</span>
   <ArticleList articles={articles} heading={sections[section]} />
 </Shell>

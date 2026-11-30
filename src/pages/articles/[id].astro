@@ -12,7 +12,7 @@ const { Content } = await render(article);
 const typeLabels = { introduction: '신제품 소개', guide: '구매 가이드', deal: '특가' };
 const typeLink = { introduction: data.category, guide: 'guides', deal: 'deals' }[data.type];
 ---
-<Shell title={`${data.title} / 리빙 아카이브`} description={data.description} active={data.category} label={`archive / ${data.category}`} article>
+<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} label={`archive / ${data.category}`} article>
   <a slot="meta" href={sitePath(`/${data.category}/`)}>목록</a>
   <article class="story">
     <figure>
