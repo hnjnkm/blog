@@ -288,9 +288,9 @@ main {
 .story-heading { margin-top: clamp(28px, 6vw, 56px); }
 .story-date { color: var(--muted); font-size: .9375rem; }
 
-.card h2 { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.35; letter-spacing: -.025em; margin: 0; }
+.card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.35; letter-spacing: -.025em; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-.card h2, .card p { overflow-wrap: anywhere; }
+.card :is(h2, h3), .card p { overflow-wrap: anywhere; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 34px 0; }
@@ -315,8 +315,6 @@ main {
 }
 @media (max-width: 600px) {
   .archive-grid { gap: 16px 10px; }
-  .category-feed .archive-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .category-feed .card h2 { font-size: 1.3rem; }
   .card-copy { padding: 10px; }
   .story-copy > figure { margin-top: 26px; }
 }
