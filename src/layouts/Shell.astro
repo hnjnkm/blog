@@ -1,4 +1,5 @@
 ---
+import { sitePath } from '../lib/site-path';
 import { sections } from '../lib/sections';
 import '../styles/global.css';
 
@@ -19,11 +20,11 @@ const { title, description, active, label, article = false } = Astro.props;
   <body>
     <a class="skip" href="#main">본문 바로가기</a>
     <aside class="sidebar">
-      <a class="brand" href="/">field<br />notes<span>.</span></a>
+      <a class="brand" href={sitePath("/")}>field<br />notes<span>.</span></a>
       <p class="intro">테크와 리빙을 위한<br />독립 매거진.</p>
       <nav aria-label="카테고리">
         {Object.entries(sections).map(([key, name]) => (
-          <a href={`/${key}/`} aria-current={active === key ? 'page' : undefined}>{name}</a>
+          <a href={sitePath(`/${key}/`)} aria-current={active === key ? 'page' : undefined}>{name}</a>
         ))}
       </nav>
     </aside>

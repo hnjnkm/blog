@@ -20,3 +20,8 @@ npm run preview
 `src/content/articles/`에 Markdown 파일을 추가합니다. 파일명은 기사 주소가 됩니다. `category`는 주제, `type`은 기사 유형입니다. 최신 목록과 각 카테고리는 발행일 기준으로 정렬합니다. `draft: true`는 공개 빌드에서 제외합니다.
 
 샘플 기사에는 AI로 제작한 콘셉트 이미지를 사용합니다.
+
+## GitHub Pages
+
+저장소의 Settings → Pages에서 Source를 GitHub Actions로 선택합니다.
+`main`에 변경이 올라가면 배포 워크플로가 정적 사이트를 빌드합니다.

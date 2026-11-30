@@ -1,4 +1,5 @@
 ---
+import { sitePath } from '../../lib/site-path';
 import { render } from 'astro:content';
 import Shell from '../../layouts/Shell.astro';
 import { articleDate, getArticles } from '../../lib/articles';
@@ -12,15 +13,15 @@ const typeLabels = { introduction: '신제품 소개', guide: '구매 가이드'
 const typeLink = { introduction: data.category, guide: 'guides', deal: 'deals' }[data.type];
 ---
 <Shell title={`${data.title} / field notes`} description={data.description} active={data.category} label={`archive / ${data.category}`} article>
-  <a slot="meta" href={`/${data.category}/`}>목록</a>
+  <a slot="meta" href={sitePath(`/${data.category}/`)}>목록</a>
   <article class="story">
     <figure>
-      <img src={data.cover} alt={data.coverAlt} width="1200" height="800" />
+      <img src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
       {data.coverCredit && <figcaption>{data.coverCredit}</figcaption>}
     </figure>
     <div class="story-copy">
       <header>
-        <div class="metadata"><a href={`/${typeLink}/`}>{typeLabels[data.type]}</a><time datetime={articleDate(data.publishedAt)}>{articleDate(data.publishedAt)}</time></div>
+        <div class="metadata"><a href={sitePath(`/${typeLink}/`)}>{typeLabels[data.type]}</a><time datetime={articleDate(data.publishedAt)}>{articleDate(data.publishedAt)}</time></div>
         <h1>{data.title}</h1>
         <p class="dek">{data.description}</p>
       </header>
