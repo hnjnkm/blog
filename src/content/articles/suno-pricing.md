@@ -35,7 +35,7 @@ coverGlow: "#F5A66B"
 ## 무료로 만든 곡도 유튜브나 광고에 쓸 수 있나요?
 
 <figure>
-  <img src="../../images/suno/ko/commercial-use.webp" width="1280" height="720" alt="유료 구독 중 곡을 만들고, 구독 중 수노 공식 기능으로 내려받은 뒤 이용할 플랫폼의 조건을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/commercial-use.webp?v=text-only" width="1280" height="720" alt="유료 구독 중 곡을 만들고, 구독 중 수노 공식 기능으로 내려받은 뒤 이용할 플랫폼의 조건을 확인합니다." loading="lazy" decoding="async">
   <figcaption>상업용 음원 준비 순서</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ coverGlow: "#F5A66B"
 ## Pro와 Premier의 차이는 무엇인가요?
 
 <figure>
-  <img src="../../images/suno/ko/pro-vs-premier.webp" width="1280" height="720" alt="Pro는 월 20곡 다운로드, Premier는 월 60곡 다운로드와 Suno Studio를 제공합니다." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/pro-vs-premier.webp?v=text-only" width="1280" height="720" alt="Pro는 월 20곡 다운로드, Premier는 월 60곡 다운로드와 Suno Studio를 제공합니다." loading="lazy" decoding="async">
   <figcaption>Pro와 Premier의 차이</figcaption>
 </figure>
 
