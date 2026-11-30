@@ -18,14 +18,20 @@ const coverTitle = englishArticle?.coverTitle;
 if (data.coverStyle === 'color-card' && !coverTitle) {
   throw new Error(`Set coverTitle on the English edition of ${articleKey(entry)}.`);
 }
+const coverLines = coverTitle?.toLowerCase().split(/\r?\n/) ?? [];
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
   <div class="color-cover smoothed" data-category={data.category} data-type={data.type} aria-hidden="true">
-    <div class="color-cover-title" lang="en">
-      <span class="cover-outline">{coverTitle}</span>
-      <span class="cover-ink">{coverTitle}</span>
-    </div>
+    <svg class="color-cover-title" viewBox="0 0 640 360" lang="en" text-anchor="middle">
+      {['cover-outline', 'cover-ink'].map((layer) => (
+        <g class={layer}>
+          {coverLines.map((line, index) => (
+            <text x="320" y={202 + (index - (coverLines.length - 1) / 2) * 62}>{line}</text>
+          ))}
+        </g>
+      ))}
+    </svg>
   </div>
 ) : data.coverStyle === 'keyring' ? (
   <KeyringCover entry={entry} instance={lazy ? 'related' : 'cover'} />
@@ -66,32 +72,21 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     box-shadow: inset 0 0 8cqw 3cqw var(--cover-edge);
   }
   .color-cover-title {
-    display: grid;
     position: relative;
-    max-width: 84%;
-    padding: .08em .15em;
-    color: #111;
-    font-size: 11.5cqw;
-    font-family: Gulim, Arial, sans-serif;
+    width: 100%;
+    height: 100%;
+    font-family: var(--site-font);
+    font-size: 73.6px;
     font-weight: 500;
-    letter-spacing: -.065em;
-    text-transform: lowercase;
-    line-height: .84;
-    text-align: center;
-    white-space: pre;
   }
-
-  .color-cover-title span { grid-area: 1 / 1; }
+  .color-cover-title text { letter-spacing: -.065em; }
   .cover-outline {
-    color: #fff;
-    filter: url(#cover-outline-smooth);
-    text-shadow:
-      0 -.14em .035em #fff, 0 .14em .035em #fff,
-      -.14em 0 .035em #fff, .14em 0 .035em #fff,
-      -.1em -.1em .035em #fff, .1em -.1em .035em #fff,
-      -.1em .1em .035em #fff, .1em .1em .035em #fff;
+    fill: white;
+    stroke: white;
+    stroke-width: 23;
+    stroke-linejoin: round;
   }
-  .cover-ink { position: relative; }
+  .cover-ink { fill: #111; }
 
   .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
   .cloud-cover img { height: 100%; object-fit: contain; }
