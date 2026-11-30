@@ -120,9 +120,6 @@ main { min-width: 0; padding: 0 18px 32px; }
   .archive-grid { column-gap: 12px; }
   .story-copy { padding-inline: 4px; }
 }
-@media (max-width: 420px) {
-  .archive-grid { grid-template-columns: minmax(0, 1fr); }
-}
 @media (prefers-reduced-motion: reduce) {
   .card img { transition: none; }
 }
