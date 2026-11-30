@@ -9,7 +9,6 @@ cover: /images/og/site.png
 coverAlt: Suno pricing
 coverStyle: color-card
 coverTitle: "suno\npricing"
-shareImage: /images/og/suno-pricing.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 

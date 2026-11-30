@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Sunoの解約方法：ウェブ・iPhone・Androidの支払い別"
 coverStyle: "color-card"
 coverTitle: "cancel\nsuno"
-shareImage: /images/og/suno-cancel-subscription.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 

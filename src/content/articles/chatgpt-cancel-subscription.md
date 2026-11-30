@@ -10,7 +10,7 @@ coverAlt: ChatGPT 구독 취소
 coverStyle: color-card
 coverTitle: "cancel\nchatgpt"
 coverGlow: "#F3E656"
-shareImage: /images/og/chatgpt-cancel-subscription.png?v=pretendard
+shareImage: /images/og/chatgpt-cancel-subscription.png
 ---
 
 챗GPT를 아이폰에서 쓰고 있다고 해서 아이폰 설정에 구독이 뜨는 건 아닙니다. 처음에 웹에서 결제했다면 해지도 웹에서 해야 합니다. 메뉴를 찾기 전에 **결제 영수증을 열어 웹, Apple App Store, Google Play 중 어디에서 결제했는지** 먼저 확인해 보시면 좋겠습니다.

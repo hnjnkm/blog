@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
+shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ---
 
 Un límite de archivos puede interrumpir el resumen de un PDF. Un límite de investigación puede dejar un informe a medias. Si lo primero te ocurre a menudo, empieza por comparar Go. Si necesitas herramientas para investigar y razonar a fondo, vale la pena mirar Plus.

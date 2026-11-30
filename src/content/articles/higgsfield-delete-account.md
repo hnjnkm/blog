@@ -7,7 +7,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
+shareImage: /images/og/higgsfield-delete-account.png
 coverAlt: 힉스필드 로고
 ---
 

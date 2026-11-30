@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
+shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ---
 
 A file upload limit can interrupt a quick PDF summary. A research limit can stop a report halfway through. Both feel like hitting a ceiling, but they point to different upgrades. If you mainly need more uploads, start by comparing Go. If you routinely need more research and reasoning tools, take a look at Plus.

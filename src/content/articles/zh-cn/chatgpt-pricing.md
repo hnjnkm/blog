@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
+shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ---
 
 想让 ChatGPT 总结一份 PDF，却已经无法上传文件。有时则是研究报告写到一半才遇到额度限制。如果主要是文件和图片用得不够，先看看 Go。如果常做资料调查或复杂任务，再对比 Plus 的功能和额度。
