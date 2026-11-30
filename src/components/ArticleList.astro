@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { articleDate } from '../lib/articles';
+
+const { articles, heading } = Astro.props as { articles: CollectionEntry<'articles'>[]; heading: string };
+---
+<h1 class="sr-only">{heading}</h1>
+{articles.length ? (
+  <div class="archive-grid">
+    {articles.map(({ id, data }) => (
+      <article class="card">
+        <a href={`/articles/${id}/`}>
+          <img src={data.cover} alt={data.coverAlt} width="1200" height="800" />
+          <div class="card-copy">
+            <div class="metadata"><span>{data.category}</span><time datetime={articleDate(data.publishedAt)}>{articleDate(data.publishedAt)}</time></div>
+            <h2>{data.title}</h2>
+            <p>{data.description}</p>
+          </div>
+        </a>
+      </article>
+    ))}
+  </div>
+) : <p class="empty">아직 이 카테고리에 발행된 글이 없습니다.</p>}

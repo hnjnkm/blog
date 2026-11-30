@@ -1,0 +1,10 @@
+---
+import Shell from '../layouts/Shell.astro';
+import ArticleList from '../components/ArticleList.astro';
+import { getArticles } from '../lib/articles';
+const articles = await getArticles();
+---
+<Shell title="field notes" description="테크와 리빙을 위한 독립 매거진." label="archive / all">
+  <span slot="meta">{articles.length} {articles.length === 1 ? 'article' : 'articles'}</span>
+  <ArticleList articles={articles} heading="최신 기사" />
+</Shell>

@@ -1,0 +1,35 @@
+---
+import { sections } from '../lib/sections';
+import '../styles/global.css';
+
+const { title, description, active, label, article = false } = Astro.props;
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문 바로가기</a>
+    <aside class="sidebar">
+      <a class="brand" href="/">field<br />notes<span>.</span></a>
+      <p class="intro">테크와 리빙을 위한<br />독립 매거진.</p>
+      <nav aria-label="카테고리">
+        {Object.entries(sections).map(([key, name]) => (
+          <a href={`/${key}/`} aria-current={active === key ? 'page' : undefined}>{name}</a>
+        ))}
+      </nav>
+    </aside>
+    <main id="main">
+      <div class="topbar">{label}<slot name="meta" /></div>
+      <slot />
+    </main>
+  </body>
+</html>
