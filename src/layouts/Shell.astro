@@ -17,6 +17,44 @@ const canonical = absolute(paths[lang]);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
+    <script is:inline>
+      (() => {
+        const key = 'living-archive-theme';
+        const root = document.documentElement;
+        const themeColor = document.querySelector('meta[name="theme-color"]');
+
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          themeColor.content = theme === 'light' ? '#f7f7f7' : '#000000';
+        }
+
+        try {
+          if (localStorage.getItem(key) === 'light') applyTheme('light');
+        } catch {
+          // The toggle still works when the browser disables storage.
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+          const button = document.querySelector('[data-theme-toggle]');
+          function updateLabel() {
+            button.textContent = root.dataset.theme === 'light' ? button.dataset.dark : button.dataset.light;
+          }
+
+          updateLabel();
+          button.hidden = false;
+          button.addEventListener('click', () => {
+            const theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+            applyTheme(theme);
+            updateLabel();
+            try {
+              localStorage.setItem(key, theme);
+            } catch {
+              // Keep the selection for the current page.
+            }
+          });
+        });
+      })();
+    </script>
     <meta name="description" content={description} />
     <meta property="og:site_name" content="Living Archive" />
     <meta property="og:title" content={title} />
@@ -30,7 +68,10 @@ const canonical = absolute(paths[lang]);
   <body>
     <a class="skip" href="#main">{t.skip}</a>
     <aside class="sidebar">
-      <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
+      <div class="sidebar-header">
+        <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
+        <button type="button" class="theme-toggle" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
+      </div>
       <p class="intro">{t.intro}</p>
       <nav aria-label={t.nav}>
         {Object.keys(sections).map((key, index) => (
