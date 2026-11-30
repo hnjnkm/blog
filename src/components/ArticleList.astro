@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { sitePath } from '../lib/site-path';
 import { copy, type Locale } from '../lib/locales';
-import { articleAuthor, articleDate, articlePath } from '../lib/articles';
+import { articleAuthor, articlePath } from '../lib/articles';
 
 const { articles, locale } = Astro.props as { articles: CollectionEntry<'articles'>[]; locale: Locale };
 const t = copy[locale];
@@ -11,7 +11,6 @@ const t = copy[locale];
   <div class="archive-grid">
     {articles.map((entry) => {
       const { data } = entry;
-      const published = articleDate(data.publishedAt, locale);
       return (
       <article class="card">
         <a href={sitePath(articlePath(entry))}>
@@ -23,9 +22,6 @@ const t = copy[locale];
             </div>
             <h2>{data.title}</h2>
             <p>{data.description}</p>
-            <div class="article-byline">
-              <time datetime={published.datetime}>{published.label}</time>
-            </div>
           </div>
         </a>
       </article>

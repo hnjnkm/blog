@@ -10,15 +10,15 @@ const { data } = article;
 const { Content } = await render(article);
 const t = copy[data.locale];
 const published = articleDate(data.publishedAt, data.locale);
-const typeIndex = { introduction: 0, guide: 1, 'how-to': 2, deal: 3 }[data.type];
-const typeLink = { introduction: data.category, guide: 'guides', 'how-to': 'guides', deal: 'deals' }[data.type];
+const categoryLabel = t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]];
+const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
 ---
-<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} label={`archive / ${t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}`} locale={data.locale} paths={paths} article>
-  <a slot="meta" href={sitePath(localePath(data.locale, `/${data.category}/`))}>{t.back}</a>
+<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} label={`archive / ${categoryLabel}`} locale={data.locale} paths={paths} article>
+  <a slot="meta" href={categoryUrl}>{t.back}</a>
   <article class="story">
     <div class="story-copy">
       <header class="story-heading">
-        <a class="article-category" href={sitePath(localePath(data.locale, `/${typeLink}/`))}>{t.types[typeIndex]}</a>
+        <a class="card-chip card-chip-category smoothed" href={categoryUrl}>{categoryLabel}</a>
         <h1>{data.title}</h1>
         <div class="article-byline">
           <span>{articleAuthor(data.author, data.locale)}</span>
