@@ -19,7 +19,35 @@
 body { margin: 0; min-height: 100dvh; display: grid; grid-template-columns: var(--sidebar) minmax(0, 1fr); }
 a { color: inherit; text-decoration: none; }
 a:focus-visible { outline: 2px solid #eee; outline-offset: 3px; }
-img { display: block; width: 100%; height: auto; }
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+}
+
+@supports (clip-path: shape(from 0 0, line to 100% 100%, close)) {
+  img {
+    /* Two tangent Bézier curves per corner, using a 32px radius at 100% smoothing. */
+    border-radius: 0;
+    clip-path: shape(
+      from 64px 0,
+      line to calc(100% - 64px) 0,
+      curve to calc(100% - 9.37px) 9.37px with calc(100% - 40.08px) 0 / calc(100% - 18.75px) 0,
+      curve to 100% 64px with 100% 18.75px / 100% 40.08px,
+      line to 100% calc(100% - 64px),
+      curve to calc(100% - 9.37px) calc(100% - 9.37px) with 100% calc(100% - 40.08px) / 100% calc(100% - 18.75px),
+      curve to calc(100% - 64px) 100% with calc(100% - 18.75px) 100% / calc(100% - 40.08px) 100%,
+      line to 64px 100%,
+      curve to 9.37px calc(100% - 9.37px) with 40.08px 100% / 18.75px 100%,
+      curve to 0 calc(100% - 64px) with 0 calc(100% - 18.75px) / 0 calc(100% - 40.08px),
+      line to 0 64px,
+      curve to 9.37px 9.37px with 0 40.08px / 0 18.75px,
+      curve to 64px 0 with 18.75px 0 / 40.08px 0,
+      close
+    );
+  }
+}
 .skip, .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .skip:focus { width: auto; height: auto; clip-path: none; z-index: 3; padding: 12px; background: #171717; }
 
