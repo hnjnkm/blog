@@ -18,7 +18,7 @@ const Heading = nested ? 'h3' : 'h2';
 ---
 <article class="card">
   <a href={sitePath(articlePath(entry))}>
-    <ArticleCover data={data} lazy={nested} />
+    <ArticleCover entry={entry} lazy={nested} />
     <div class="card-copy">
       <div class="card-chips">
         <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>

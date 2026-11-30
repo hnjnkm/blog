@@ -1,0 +1,53 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { articleKey, getArticles } from '../lib/articles';
+
+const { entry, instance } = Astro.props as {
+  entry: CollectionEntry<'articles'>;
+  instance: string;
+};
+const key = articleKey(entry);
+const english = (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === key);
+const title = english?.data.title ?? entry.data.title;
+const lamp = entry.data.category === 'living';
+const track = `keyring-${instance}-${entry.id.replaceAll('/', '-')}`;
+---
+<svg class="keyring-cover smoothed" viewBox="0 0 640 360" aria-hidden="true" lang="en">
+  <defs>
+    <path id={track} d="M 205,120 C 240,135 267,70 294,91 C 326,118 233,155 246,189 C 263,233 305,182 337,149 C 365,121 397,149 395,192 C 394,232 373,279 348,264 C 320,245 369,206 417,207" />
+  </defs>
+  <path class="wire" d="M 214,117 C 172,113 133,60 145,42 C 157,25 197,76 214,117" />
+  {lamp ? (
+    <>
+      <path fill="#205940" d="M196 183C196 116 249 69 320 69S444 116 444 183Q444 191 435 191H337V278H392Q411 278 411 290T393 303H247Q229 303 229 290T248 278H303V191H205Q196 191 196 183Z" />
+      <circle cx="246" cy="102" r="7" fill="white" />
+      <path class="wire" d="M246 102C200 97 150 51 162 34C175 18 225 64 246 102" />
+      <foreignObject x="221" y="115" width="198" height="72">
+        <div class="lamp-title">{title}</div>
+      </foreignObject>
+    </>
+  ) : (
+    <>
+      <use href={`#${track}`} fill="none" stroke="#005abb" stroke-width="43" stroke-linejoin="round" />
+      <circle cx="214" cy="117" r="6" fill="white" />
+      <path class="wire" d="M214 117C183 113 153 83 146 57" />
+      <text class="logo-title"><textPath href={`#${track}`} startOffset="56" textLength="375" lengthAdjust="spacingAndGlyphs">{title}</textPath></text>
+    </>
+  )}
+</svg>
+
+<style>
+  .keyring-cover {
+    display: block;
+    width: 100%;
+    --corner-radius: var(--thumbnail-radius, 24px);
+    background: white;
+    font-family: var(--site-font);
+    font-weight: 700;
+    -webkit-text-stroke: .026em currentColor;
+  }
+  .wire { fill: none; stroke: #899197; stroke-width: 3; }
+  svg:has(.lamp-title) > .wire:first-of-type { display: none; }
+  .logo-title { fill: white; color: white; font-size: 14px; dominant-baseline: central; }
+  .lamp-title { color: white; text-align: center; font-size: 18px; line-height: 1.04; text-wrap: balance; }
+</style>

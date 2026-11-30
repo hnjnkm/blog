@@ -27,7 +27,7 @@ const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
         <time class="story-date" datetime={published.datetime}>{published.label}</time>
       </header>
       <figure>
-        <ArticleCover data={data} />
+        <ArticleCover entry={article} />
         {data.coverCredit && <figcaption>{data.coverCredit}</figcaption>}
       </figure>
       <div class="prose"><Content /></div>
