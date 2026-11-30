@@ -9,7 +9,7 @@ type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
 coverStyle: color-card
-coverTitle: "Desk Lamp Guide"
+coverTitle: "Desk\nLamp\nGuide"
 coverAlt: "A silver lamp lighting a dark desk"
 ---
 
