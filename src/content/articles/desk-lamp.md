@@ -38,8 +38,10 @@ coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
   <figcaption>제품 사진 · Artemide</figcaption>
 </figure>
 
+<p><strong>국내 구매</strong> · 자누비에서 톨로메오 마이크로 테이블의 알루미늄 옵션을 확인할 수 있어요. 받침대형을 고를 때는 베이스와 전구 포함 여부를 확인하고, 클램프가 필요하다면 해당 구성의 주문 가능 여부를 따로 문의하세요.</p>
+
 <div class="article-sources product-purchase">
-  <a class="source-chip card-chip smoothed" href="https://urbanspaceinteriors.com/collections/artemide/products/tolomeo-micro-table-lamp-by-artemide">톨로메오 마이크로 구매처 · 미국</a>
+  <a class="source-chip card-chip smoothed" href="https://www.janoubi.co.kr/product/detail.html?product_no=1072">자누비에서 제품 보기</a>
 </div>
 
 톨로메오 마이크로는 조명 헤드를 움직여 노트를 펼친 쪽으로 빛을 보낼 수 있습니다. 제조사 사양에는 받침대 외에 클램프와 책상 고정 옵션도 있어요. 조명은 옆에서 비추고 싶지만 받침대를 놓을 자리가 없다면 클램프 구성부터 살펴보세요. 책상을 벽에 붙여 쓴다면 상판 두께와 뒤쪽 프레임, 벽과 상판 사이 간격을 먼저 재는 편이 좋습니다.
@@ -51,8 +53,10 @@ coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
   <figcaption>제품 사진 · Anglepoise</figcaption>
 </figure>
 
+<p><strong>국내 구매</strong> · 루오보에 제트 블랙 기본형의 국내배송 상품 페이지가 있어요. 이름이 비슷한 타입 75 미니와 크기가 다르니 제품명에 미니가 붙어 있는지 확인하고, 재고와 출고일을 확인한 뒤 주문하세요.</p>
+
 <div class="article-sources product-purchase">
-  <a class="source-chip card-chip smoothed" href="https://www.anglepoise.com/usa/product/type-75-desk-lamp-jet-black/">타입 75 구매처 · 미국</a>
+  <a class="source-chip card-chip smoothed" href="https://luovo.co.kr/product/anglepoise-%EC%95%B5%EA%B8%80%ED%8F%AC%EC%9D%B4%EC%A6%88-type-75-desk-lamp-jet-black/695">루오보에서 제품 보기</a>
 </div>
 
 타입 75는 스프링 구조로 암의 위치를 잡는 모델입니다. 기본형은 받침대부터 갓까지 최대 71cm 뻗고, 받침대 지름은 19.5cm입니다. 모니터 한쪽에 조명을 두고 책상 가운데로 빛을 보내고 싶다면 살펴볼 만해요. 71cm는 제조사가 제시한 최대 도달 거리이므로, 모니터나 선반을 피해 실제로 어느 각도까지 움직일 수 있는지도 확인해 보세요.
@@ -64,8 +68,10 @@ coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
   <figcaption>제품 사진 · IKEA</figcaption>
 </figure>
 
+<p><strong>국내 구매</strong> · 이케아 코리아에서 니켈 도금 모델(502.839.16)의 배송 가능 여부와 매장 재고를 확인할 수 있어요. 국내형은 E14 전구가 별매라 조명과 함께 담아야 바로 쓸 수 있습니다.</p>
+
 <div class="article-sources product-purchase">
-  <a class="source-chip card-chip smoothed" href="https://www.ikea.com/kr/ko/p/forsa-work-lamp-nickel-plated-50283916/">포르소 구매처 · 이케아 코리아</a>
+  <a class="source-chip card-chip smoothed" href="https://www.ikea.com/kr/ko/p/forsa-work-lamp-nickel-plated-50283916/">이케아 코리아에서 제품 보기</a>
 </div>
 
 조명이 주로 책 한 권이나 노트 한 장을 비추면 된다면 포르소부터 비교해 보세요. 암과 헤드의 각도를 조절할 수 있고, 지름 15cm의 받침대는 타입 75보다 4.5cm 작습니다. 두 모델이 들어갈 자리를 가늠하려면 종이에 각각 지름 15cm와 19.5cm 원을 그려 책상에 놓아보세요. 키보드를 뒤로 밀고 노트를 펼쳤을 때 어느 쪽이 손에 걸리는지 볼 수 있습니다.
@@ -79,8 +85,10 @@ coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
   <figcaption>제품 사진 · Louis Poulsen</figcaption>
 </figure>
 
+<p><strong>국내 구매</strong> · 에이비타에 일렉트릭 오렌지 상품 페이지가 있어요. 비교표에 있는 모델은 AJ 테이블 기본형이니 AJ 미니와 구분하고, 주문 전에 국내 재고와 배송 예정일, 전구 포함 여부를 확인하세요.</p>
+
 <div class="article-sources product-purchase">
-  <a class="source-chip card-chip smoothed" href="https://www.louispoulsen.com/en-us/c/indoor-lighting/table-lamps/aj-table-lamp?v=90383-5744909718-03">AJ 테이블 구매처 · 미국</a>
+  <a class="source-chip card-chip smoothed" href="https://www.avita.co.kr/product/detail.html?product_no=4334">에이비타에서 제품 보기</a>
 </div>
 
 아르네 야콥센이 코펜하겐의 SAS 로열 호텔을 위해 디자인한 조명입니다. 비스듬한 갓은 각도를 조절해 빛을 아래로 보낼 수 있고, 기둥은 고정되어 있습니다. 책상 모서리나 사이드 테이블처럼 조명 자리를 정해두고 책이나 노트 한 곳을 비출 때 잘 맞아요.
