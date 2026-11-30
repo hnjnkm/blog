@@ -5,7 +5,8 @@ cardSummary: "개인 요금제의 월 결제액, 크레딧, 동시 생성 수를
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-afterimage.webp
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: 힉스필드 로고
 coverCredit: Higgsfield
 ---

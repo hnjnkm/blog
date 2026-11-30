@@ -7,8 +7,8 @@ cardSummary: "Check where the light falls, how the lamp mounts and whether it ca
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-afterimage.webp
-coverAlt: "A desk lamp with a soft green afterimage on a pale background"
+cover: /desk-lamp.webp
+coverAlt: "A silver lamp lighting a dark desk"
 coverCredit: "AI-generated concept image"
 ---
 

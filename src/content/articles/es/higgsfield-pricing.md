@@ -7,7 +7,8 @@ cardSummary: "Compara el precio mensual, los créditos y los vídeos simultáneo
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-afterimage.webp
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---

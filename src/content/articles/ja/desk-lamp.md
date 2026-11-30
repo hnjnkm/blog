@@ -7,8 +7,8 @@ cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認し
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-afterimage.webp
-coverAlt: "明るい背景に緑の残像がにじむデスクライト"
+cover: /desk-lamp.webp
+coverAlt: "黒い机を照らす銀色のデスクライト"
 coverCredit: "AIで作成したコンセプト画像"
 ---
 

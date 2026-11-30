@@ -7,8 +7,8 @@ cardSummary: "Revisa el alcance de la luz, el tipo de instalación y los reflejo
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-afterimage.webp
-coverAlt: "Una lámpara con un rastro verde sobre un fondo claro"
+cover: /desk-lamp.webp
+coverAlt: "Una lámpara plateada ilumina un escritorio oscuro"
 coverCredit: "Imagen conceptual generada con IA"
 ---
 
