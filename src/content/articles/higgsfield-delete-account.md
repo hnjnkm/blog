@@ -1,6 +1,6 @@
 ---
 title: "힉스필드 탈퇴 방법: 계정 삭제와 구독 해지"
-description: 생성물을 백업하고 계정을 삭제하는 방법, 30일 복구 기간, 구독만 해지하는 경로를 정리했다.
+description: 생성물을 백업하고 계정을 삭제하는 방법, 30일 복구 기간, 구독만 해지하는 경로를 정리했습니다.
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
@@ -10,25 +10,39 @@ coverAlt: 힉스필드 로고
 coverCredit: Higgsfield
 ---
 
-힉스필드에서 **다음 결제만 막고 싶다면 구독 해지**, 계정과 저장된 작업까지 정리하고 싶다면 **계정 삭제**를 선택하면 된다. 삭제 전에는 [Assets](https://higgsfield.ai/asset/all)에서 보관할 이미지와 영상을 먼저 다운로드하자.
+힉스필드를 그만 쓰려고 할 때, 구독을 해지해야 할까요? 계정을 삭제해야 할까요? 두 기능 모두 이후 자동 결제를 멈추지만, 저장해 둔 작업을 계속 볼 수 있는지가 다릅니다. 어디까지 정리하고 싶은지부터 생각해 보시면 좋겠습니다.
 
-## 계정을 삭제하는 방법
+<figure>
+  <img src="../../images/higgsfield/cancel-or-delete.webp" width="1280" height="720" alt="구독 해지는 계정과 생성물을 유지하고, 계정 삭제는 생성물 삭제 절차까지 시작합니다." loading="lazy" decoding="async">
+  <figcaption>다음 결제만 멈추고 싶다면 구독을 해지하시면 됩니다.</figcaption>
+</figure>
 
-1. 힉스필드 웹사이트에 로그인한 뒤 프로필 아이콘에서 **Manage Account**를 연다.
-2. **Personal Profile**을 선택하고 페이지 아래 **Manage Account Deletion**으로 이동한다.
-3. 화면에 표시되는 삭제 항목을 확인하고 각 항목에 체크한다.
-4. **Delete Account**를 눌러 확정한다.
+## 힉스필드 계정을 삭제하는 방법
 
-공식 도움말에 따르면 삭제를 확정하면 유료 구독도 자동 해지되고 이후 결제가 중단된다. 생성물과 프로젝트, 학습한 캐릭터, 저장 설정, 남은 크레딧도 영향을 받는다.
+계정을 삭제하기 전에 [Assets](https://higgsfield.ai/asset/all)에서 보관할 이미지와 영상을 내려받아 주세요. 계정 삭제는 생성물 외에도 프로젝트, 학습한 캐릭터, 저장 설정, 남은 크레딧에 영향을 줍니다.
 
-## 삭제 후 30일 동안은 복구할 수 있다
+<figure>
+  <img src="../../images/higgsfield/delete-menu-path.webp" width="1280" height="720" alt="Manage Account, Personal Profile, Manage Account Deletion, Delete Account 순서로 이동하는 경로" loading="lazy" decoding="async">
+  <figcaption>계정 삭제 메뉴는 Personal Profile 하단에서 찾을 수 있습니다.</figcaption>
+</figure>
 
-삭제 확정 후 30일 이내에는 다시 로그인해 계정을 복구할 수 있다. 이 기간이 지나면 활성 시스템에서 삭제된 콘텐츠를 복구할 수 없다. 법령상 보관이 필요한 정보, 익명화된 데이터, 이미 완료된 모델 학습에 반영된 데이터에는 공식 정책이 안내하는 예외가 있다. 로그인할 수 없다면 [support@higgsfield.ai](mailto:support@higgsfield.ai)로 연락해 본인 확인 후 삭제를 요청할 수 있다.
+1. 웹사이트에 로그인한 뒤 프로필 아이콘에서 **Manage Account**를 엽니다.
+2. **Personal Profile**을 선택한 다음 화면 아래쪽 **Manage Account Deletion**으로 이동합니다.
+3. 화면에 표시된 삭제 항목을 읽고 각 항목에 체크합니다.
+4. **Delete Account**를 눌러 계정 삭제를 확정합니다.
 
-## 구독만 해지하려면
+공식 도움말에 따르면 계정 삭제를 확정할 때 유료 구독도 함께 종료됩니다. 계정 자체를 삭제하려는 경우라면 구독 해지 메뉴를 따로 거칠 필요는 없습니다.
 
-**Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription**으로 이동해 안내를 따라 해지를 확정한다. 이후 자동 갱신은 중단되며, 계정과 생성물은 유지된다. 요금제에 따라 남은 유료 기간이 끝나는 날짜는 구독 화면에서 확인할 수 있다. 이미 청구된 금액의 환불이 목적이라면 해지와 별도로 [환불 도움말](https://higgsfield.ai/creator-hub/help-center/refunds)을 확인하자.
+## 삭제한 계정을 다시 쓸 수 있나요?
 
-2026년 11월 30일 기준 공식 도움말을 확인해 정리했다. [계정 삭제 안내](https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account) · [구독 해지 안내](https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription) · [개인정보 처리방침](https://higgsfield.ai/privacy-policy)
+삭제를 확정한 뒤 **30일 이내**에는 다시 로그인해 계정을 복구할 수 있습니다. 이 기간이 지나면 활성 시스템에서 삭제된 콘텐츠를 되돌릴 수 없습니다. 법령에 따라 보관해야 하는 정보, 익명화된 데이터, 이미 완료된 모델 학습에 반영된 데이터에는 공식 정책이 안내하는 예외가 있습니다.
 
-구독을 바꾸려는 경우에는 [힉스필드 요금제 비교](../higgsfield-pricing/)에서 플랜별 차이를 확인할 수 있다.
+로그인 자체가 어렵다면 [support@higgsfield.ai](mailto:support@higgsfield.ai)로 문의해 본인 확인 후 삭제를 요청할 수 있습니다.
+
+## 다음 결제만 멈추는 방법
+
+**Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription** 순서로 이동해 해지를 확정합니다. 이후 자동 갱신은 중단되고 계정과 생성물은 유지됩니다. 남은 유료 기간이 언제 끝나는지는 구독 화면에서 확인할 수 있습니다. 이미 청구된 금액을 돌려받고 싶다면 [환불 도움말](https://higgsfield.ai/creator-hub/help-center/refunds)에서 조건을 따로 확인해 주세요.
+
+2026년 11월 30일 기준 공식 도움말을 바탕으로 정리했습니다. [계정 삭제 안내](https://higgsfield.ai/creator-hub/help-center/account/how-do-i-permanently-delete-my-account) · [구독 해지 안내](https://higgsfield.ai/creator-hub/help-center/refunds/how-do-i-cancel-my-subscription) · [개인정보 처리방침](https://higgsfield.ai/privacy-policy)
+
+[힉스필드 요금제 비교](../higgsfield-pricing/)
