@@ -12,6 +12,7 @@
   --page: #000;
   --text: #e9e9e9;
   --surface: #080808;
+  --card-surface: #1a1a1a;
   --highlight: #fff;
   --focus: #eee;
   font-family: "Pretendard", sans-serif;
@@ -25,6 +26,7 @@
   --page: #f7f7f7;
   --text: #171717;
   --surface: #fff;
+  --card-surface: var(--surface);
   --highlight: #111;
   --focus: #333;
   --line: #dedede;
@@ -107,7 +109,7 @@ main { min-width: 0; padding: 0 18px 32px; }
   gap: 24px 16px;
 }
 .card {
-  --card-inset: 8px;
+  --card-inset: 4px;
   --thumbnail-radius: 12px;
   min-width: 0;
   position: relative;
@@ -121,7 +123,7 @@ main { min-width: 0; padding: 0 18px 32px; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: var(--surface);
+  background: var(--card-surface);
 }
 .card a { display: block; }
 .card img { --corner-radius: var(--thumbnail-radius); aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .15s; }
@@ -132,7 +134,7 @@ main { min-width: 0; padding: 0 18px 32px; }
 }
 .story img.cover-logo { aspect-ratio: 16 / 9; }
 .card a:hover img { opacity: .82; }
-.card-copy { padding: 13px 4px 8px; }
+.card-copy { padding: 13px 8px 12px; }
 .metadata { display: flex; gap: 12px; align-items: baseline; font-size: 13px; color: var(--muted); }
 .card h2 { font-size: 16px; line-height: 1.5; margin: 8px 0 4px; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
