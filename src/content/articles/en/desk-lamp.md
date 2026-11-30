@@ -5,6 +5,7 @@ title: "Three things to check before buying a desk lamp"
 description: "Check where the light falls, how the lamp mounts and whether it causes glare."
 cardSummary: "Check where the light falls, how the lamp mounts and whether it causes glare."
 category: living
+draft: true
 type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp

@@ -5,6 +5,7 @@ title: "デスクライトを選ぶ前に確認したい3つのこと"
 description: "光の届く範囲、取り付け方法、まぶしさを確認して、小さな机に合うライトを選びます。"
 cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認して、小さな机に合うライトを選びます。"
 category: living
+draft: true
 type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
