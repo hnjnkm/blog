@@ -7,8 +7,9 @@ cardSummary: "Revisa el alcance de la luz, el tipo de instalación y los reflejo
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /desk-lamp.webp
-coverAlt: "Una lámpara plateada ilumina un escritorio oscuro"
+cover: /images/covers/desk-lamp-cloud.webp
+coverStyle: cloud
+coverAlt: "Lámpara de escritorio azul con textura de nube"
 coverCredit: "Imagen conceptual generada con IA"
 ---
 

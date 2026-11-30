@@ -10,7 +10,7 @@ interface Props {
 const { data, lazy = false } = Astro.props;
 const blueprint = data.coverStyle === 'blueprint';
 ---
-<div class:list={{ 'blueprint-cover': blueprint }}>
+<div class:list={{ 'blueprint-cover': blueprint, 'cloud-cover smoothed': data.coverStyle === 'cloud' }}>
   <img class:list={{ 'cover-logo': data.coverStyle === 'logo' }} src={sitePath(data.cover)} alt={data.coverAlt} width="1280" height="720" loading={lazy ? 'lazy' : undefined} />
   {blueprint && <div class="blueprint-points" aria-hidden="true">
     {Array.from({ length: 6 }, () => <span></span>)}
@@ -18,6 +18,8 @@ const blueprint = data.coverStyle === 'blueprint';
 </div>
 
 <style>
+  .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
+  .cloud-cover img { height: 100%; object-fit: contain; }
   .blueprint-cover { position: relative; }
   .blueprint-points {
     position: absolute;

@@ -7,8 +7,9 @@ cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認し
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /desk-lamp.webp
-coverAlt: "黒い机を照らす銀色のデスクライト"
+cover: /images/covers/desk-lamp-cloud.webp
+coverStyle: cloud
+coverAlt: "雲のような質感の水色のデスクライト"
 coverCredit: "AIで作成したコンセプト画像"
 ---
 

@@ -16,7 +16,7 @@ const articles = defineCollection({
     type: z.enum(['introduction', 'guide', 'how-to', 'deal']),
     publishedAt: z.coerce.date(),
     cover: z.string(),
-    coverStyle: z.enum(['photo', 'logo', 'blueprint']).default('photo'),
+    coverStyle: z.enum(['photo', 'logo', 'blueprint', 'cloud']).default('photo'),
     coverAlt: z.string(),
     coverCredit: z.string().optional(),
     draft: z.boolean().default(false),

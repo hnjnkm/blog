@@ -7,8 +7,8 @@ cardSummary: "比较 Higgsfield 个人套餐的月费、每月点数和并行视
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: logo
+cover: /images/covers/higgsfield-cloud.webp
+coverStyle: cloud
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---
