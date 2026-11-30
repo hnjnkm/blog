@@ -7,8 +7,8 @@ cardSummary: "Revisa el alcance de la luz, el tipo de instalación y los reflejo
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-blueprint.webp
-coverAlt: "Plano de una lámpara de escritorio con líneas azules sobre fondo celeste"
+cover: /images/covers/desk-lamp-manual.webp
+coverAlt: "Ilustración técnica en blanco y negro de una lámpara de escritorio"
 coverCredit: "Imagen conceptual generada con IA"
 ---
 

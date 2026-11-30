@@ -7,8 +7,8 @@ cardSummary: "从照明范围、安装方式和眩光三个方面选一盏适合
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-blueprint.webp
-coverAlt: "浅蓝色背景上用蓝线绘制的台灯制图"
+cover: /images/covers/desk-lamp-manual.webp
+coverAlt: "黑白台灯技术插图"
 coverCredit: "AI 生成的概念图"
 ---
 

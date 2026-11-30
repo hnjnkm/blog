@@ -7,7 +7,7 @@ cardSummary: "Compare monthly prices, credits and concurrent video jobs, then es
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-blueprint.webp
+cover: /images/covers/higgsfield-manual.webp
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---
