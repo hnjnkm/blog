@@ -7,8 +7,8 @@ cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認し
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-doodle.webp
-coverAlt: "アプリコット色のグラデーションに黒いデスクライトのシルエット"
+cover: /images/covers/desk-lamp-blueprint.webp
+coverAlt: "淡い水色の背景に青い線で製図したデスクライト"
 coverCredit: "AIで作成したコンセプト画像"
 ---
 

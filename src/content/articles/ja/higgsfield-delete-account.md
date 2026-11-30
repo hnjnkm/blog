@@ -7,7 +7,7 @@ cardSummary: "生成した作品のバックアップから、アカウントの
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /images/covers/higgsfield-doodle.webp
+cover: /images/covers/higgsfield-blueprint.webp
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---

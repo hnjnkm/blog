@@ -7,8 +7,8 @@ cardSummary: "Revisa el alcance de la luz, el tipo de instalación y los reflejo
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-doodle.webp
-coverAlt: "Silueta negra de una lámpara sobre un degradado albaricoque"
+cover: /images/covers/desk-lamp-blueprint.webp
+coverAlt: "Plano de una lámpara de escritorio con líneas azules sobre fondo celeste"
 coverCredit: "Imagen conceptual generada con IA"
 ---
 
