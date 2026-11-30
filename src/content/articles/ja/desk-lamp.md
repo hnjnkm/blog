@@ -8,6 +8,7 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-blueprint.webp
+coverStyle: blueprint
 coverAlt: "淡い水色の背景に青い線で製図したデスクライト"
 coverCredit: "AIで作成したコンセプト画像"
 ---

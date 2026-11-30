@@ -6,6 +6,7 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-blueprint.webp
+coverStyle: blueprint
 coverAlt: "연한 하늘색 배경에 파란 선으로 작도한 책상 조명"
 coverCredit: AI로 제작한 콘셉트 이미지
 ---

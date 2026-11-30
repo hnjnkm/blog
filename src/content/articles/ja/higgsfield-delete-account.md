@@ -8,6 +8,7 @@ category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /images/covers/higgsfield-blueprint.webp
+coverStyle: blueprint
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---

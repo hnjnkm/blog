@@ -1,4 +1,5 @@
 ---
+import ArticleCover from './ArticleCover.astro';
 import type { CollectionEntry } from 'astro:content';
 import { sitePath } from '../lib/site-path';
 import { copy } from '../lib/locales';
@@ -17,7 +18,7 @@ const Heading = nested ? 'h3' : 'h2';
 ---
 <article class="card">
   <a href={sitePath(articlePath(entry))}>
-    <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1280" height="720" loading={nested ? "lazy" : undefined} />
+    <ArticleCover data={data} lazy={nested} />
     <div class="card-copy">
       <div class="card-chips">
         <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>

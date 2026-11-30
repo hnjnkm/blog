@@ -8,6 +8,7 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-blueprint.webp
+coverStyle: blueprint
 coverAlt: "浅蓝色背景上用蓝线绘制的台灯制图"
 coverCredit: "AI 生成的概念图"
 ---

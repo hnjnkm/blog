@@ -8,6 +8,7 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-blueprint.webp
+coverStyle: blueprint
 coverAlt: "Plano de una lámpara de escritorio con líneas azules sobre fondo celeste"
 coverCredit: "Imagen conceptual generada con IA"
 ---
