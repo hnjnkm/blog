@@ -17,7 +17,7 @@ const t = copy[locale];
           <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
           <div class="card-copy">
             <div class="card-chips">
-              <span class="card-chip card-chip-category smoothed">{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
+              <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
               <span class="card-chip smoothed">{articleAuthor(data.author, locale)}</span>
             </div>
             <h2>{data.title}</h2>

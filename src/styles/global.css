@@ -260,6 +260,22 @@ main {
   background: color-mix(in srgb, var(--accent) 15%, var(--card-surface));
   color: var(--accent);
 }
+.card-chip-category[data-category="tech"] {
+  background: #142d4a;
+  color: #a7cdff;
+}
+.card-chip-category[data-category="living"] {
+  background: #17392d;
+  color: #b4e3cb;
+}
+:root[data-theme="light"] .card-chip-category[data-category="tech"] {
+  background: #e3efff;
+  color: #154a92;
+}
+:root[data-theme="light"] .card-chip-category[data-category="living"] {
+  background: #e1eee6;
+  color: #174b36;
+}
 .story-heading { margin-top: clamp(28px, 6vw, 56px); }
 .story-date { color: var(--muted); font-size: .9375rem; }
 

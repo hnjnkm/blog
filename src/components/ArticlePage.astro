@@ -18,7 +18,7 @@ const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
     <div class="story-copy">
       <header class="story-heading">
         <div class="card-chips">
-          <a class="card-chip card-chip-category smoothed" href={categoryUrl}>{categoryLabel}</a>
+          <a class="card-chip card-chip-category smoothed" data-category={data.category} href={categoryUrl}>{categoryLabel}</a>
           <span class="card-chip smoothed">{articleAuthor(data.author, data.locale)}</span>
         </div>
         <h1>{data.title}</h1>
