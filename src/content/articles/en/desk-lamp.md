@@ -8,9 +8,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "Cloud-like powder-blue desk lamp"
-coverCredit: "AI-generated concept image"
 ---
 
 Before buying a lamp for a small desk, decide where you need light and what you’ll be doing there. The spot where you read a book may be different from where you take notes next to a keyboard.

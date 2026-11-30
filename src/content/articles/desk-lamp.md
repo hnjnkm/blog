@@ -6,9 +6,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "구름처럼 보송한 하늘색 책상 조명"
-coverCredit: AI로 제작한 콘셉트 이미지
 ---
 
 작은 책상에 조명을 들일 때는 하루 중 어느 시간에, 책상의 어느 부분을 밝히고 싶은지부터 생각해보자. 책 한 권을 읽는 자리와 키보드 옆에서 메모하는 자리는 필요한 빛의 위치가 다르다.

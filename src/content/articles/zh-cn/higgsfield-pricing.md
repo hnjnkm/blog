@@ -8,9 +8,8 @@ category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /images/covers/higgsfield-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "Higgsfield"
-coverCredit: Higgsfield
 ---
 
 用 Higgsfield 做视频，应该选哪个套餐？即使每月拿到相同的点数，选用的模型和每个镜头尝试的次数不同，最终能做出的成片数量也会不同。

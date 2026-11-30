@@ -8,9 +8,8 @@ category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /images/covers/higgsfield-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "Higgsfield"
-coverCredit: Higgsfield
 ---
 
 Higgsfieldで動画を作るなら、どのプランが合うのでしょうか。同じクレジット数でも、使うモデルや、1カットを仕上げるまでに何回生成するかで、作れる動画の本数は変わります。

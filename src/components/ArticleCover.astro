@@ -10,14 +10,73 @@ interface Props {
 const { data, lazy = false } = Astro.props;
 const blueprint = data.coverStyle === 'blueprint';
 ---
+{data.coverStyle === 'keyring' ? (
+  <div class="keyring-cover smoothed" aria-hidden="true" data-category={data.category}>
+    <div class="keyring-tag"><span>{data.title}</span></div>
+  </div>
+) : (
 <div class:list={{ 'blueprint-cover': blueprint, 'cloud-cover smoothed': data.coverStyle === 'cloud' }}>
   <img class:list={{ 'cover-logo': data.coverStyle === 'logo' }} src={sitePath(data.cover)} alt={data.coverAlt} width="1280" height="720" loading={lazy ? 'lazy' : undefined} />
   {blueprint && <div class="blueprint-points" aria-hidden="true">
     {Array.from({ length: 6 }, () => <span></span>)}
   </div>}
 </div>
+)}
 
 <style>
+  .keyring-cover {
+    --corner-radius: var(--thumbnail-radius, 24px);
+    aspect-ratio: 16 / 9;
+    container-type: inline-size;
+    display: grid;
+    place-items: center;
+    background: #fff;
+  }
+  .keyring-tag {
+    position: relative;
+    width: 76%;
+    min-height: 58%;
+    margin-block-start: 5%;
+    padding: 5% 5% 5% 12%;
+    display: grid;
+    align-items: center;
+    border-radius: 2cqw 5cqw 5cqw 2cqw;
+    background: #005abb;
+    color: #fff;
+  }
+  [data-category="living"] .keyring-tag { background: #205940; }
+  .keyring-tag::before {
+    content: "";
+    position: absolute;
+    left: 5%;
+    top: 20%;
+    width: 2.5cqw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: white;
+  }
+  .keyring-tag::after {
+    content: "";
+    position: absolute;
+    width: 13cqw;
+    height: 5cqw;
+    left: -10cqw;
+    top: calc(20% - 2cqw);
+    border: .65cqw solid #8a8e91;
+    border-radius: 50%;
+    transform: rotate(21deg);
+  }
+  .keyring-tag span {
+    font-family: var(--site-font);
+    font-size: 4.8cqw;
+    font-weight: 700;
+    -webkit-text-stroke: .026em currentColor;
+    line-height: 1.16;
+    letter-spacing: var(--letter-spacing);
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
   .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
   .cloud-cover img { height: 100%; object-fit: contain; }
   .blueprint-cover { position: relative; }

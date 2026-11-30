@@ -8,9 +8,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "Lámpara de escritorio azul con textura de nube"
-coverCredit: "Imagen conceptual generada con IA"
 ---
 
 Antes de poner una lámpara en un escritorio pequeño, piensa qué parte de la mesa quieres iluminar. El lugar donde lees un libro y el espacio donde tomas notas junto al teclado pueden necesitar la luz en posiciones distintas.

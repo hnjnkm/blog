@@ -8,9 +8,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: cloud
+coverStyle: keyring
 coverAlt: "雲のような質感の水色のデスクライト"
-coverCredit: "AIで作成したコンセプト画像"
 ---
 
 小さな机にライトを置くなら、まずどこを明るくしたいかを考えてみてください。本を読む場所と、キーボードの横でメモを書く場所では、必要な光の位置が違います。
