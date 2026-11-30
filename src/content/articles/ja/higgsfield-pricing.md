@@ -3,7 +3,7 @@ locale: ja
 translationKey: higgsfield-pricing
 title: "Higgsfieldの料金プラン比較：Free・Starter・Plus・Ultra"
 description: "個人向けプランの月額、クレジット数、同時に生成できる動画数を比較します。"
-cardSummary: "月額料金・クレジット・同時生成数の比較"
+cardSummary: "個人向けプランの月額、クレジット数、同時に生成できる動画数を比較します。"
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00

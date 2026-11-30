@@ -3,7 +3,7 @@ locale: zh-cn
 translationKey: higgsfield-delete-account
 title: "如何注销 Higgsfield 账户或取消订阅"
 description: "了解如何备份作品、找到注销入口，以及注销后 30 天内如何恢复账户。"
-cardSummary: "账户注销、订阅取消与三十天恢复期限"
+cardSummary: "了解如何备份作品、找到注销入口，以及注销后 30 天内如何恢复账户。"
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00

@@ -216,6 +216,7 @@ main {
 .archive-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 24px 20px;
 }
 .card {
@@ -235,7 +236,7 @@ main {
   z-index: -1;
   background: var(--card-surface);
 }
-.card a { display: block; }
+.card a { display: flex; flex-direction: column; height: 100%; }
 .card img { --corner-radius: var(--thumbnail-radius); aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .15s; }
 .card img.cover-logo, .story img.cover-logo {
   object-fit: contain;
@@ -245,19 +246,19 @@ main {
 .story img.cover-logo { aspect-ratio: 16 / 9; }
 .card a:hover img { opacity: .82; }
 .card-copy {
-  --card-title-lines: 2;
-  --card-summary-lines: 2;
-  display: grid;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
   gap: 8px;
-  padding: 14px 12px 15px;
+  padding: 12px;
 }
 .card-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; }
-.card .card-chips { flex-wrap: nowrap; margin-top: 4px; }
+.card .card-chips { flex-wrap: nowrap; margin-top: auto; }
 .card .card-chip { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .card-chip {
   display: inline-block;
   --corner-radius: 7px;
-  padding: 3px 8px;
+  padding: 5px;
   background: var(--author-chip-surface);
   color: var(--text);
   font-size: .8125rem;
@@ -289,16 +290,8 @@ main {
 
 .card h2 { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.35; letter-spacing: -.025em; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-.card h2, .card p { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
-.card h2 {
-  block-size: calc(var(--card-title-lines) * 1.35em);
-  -webkit-line-clamp: var(--card-title-lines);
-}
-.card p {
-  line-height: 1.5;
-  block-size: calc(var(--card-summary-lines) * 1.5em);
-  -webkit-line-clamp: var(--card-summary-lines);
-}
+.card h2, .card p { overflow-wrap: anywhere; }
+.card p { line-height: 1.5; }
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 34px 0; }
 .story figure { margin-inline: 0; }
@@ -320,11 +313,8 @@ main {
 @media (max-width: 600px) {
   .archive-grid { gap: 16px 10px; }
   .category-feed .archive-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .category-feed .card-copy { padding: 14px 12px 16px; }
   .category-feed .card h2 { font-size: 1.3rem; }
-  .card-copy { padding: 10px 7px 12px; }
-  .home-feed .card-copy { --card-title-lines: 3; --card-summary-lines: 3; }
-  .card-chip { padding-inline: 6px; }
+  .card-copy { padding: 10px; }
   .story-copy > figure { margin-top: 26px; }
 }
 @media (prefers-reduced-motion: reduce) {

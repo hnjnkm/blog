@@ -3,7 +3,7 @@ locale: ja
 translationKey: desk-lamp
 title: "デスクライトを選ぶ前に確認したい3つのこと"
 description: "光の届く範囲、取り付け方法、まぶしさを確認して、小さな机に合うライトを選びます。"
-cardSummary: "デスクライトの照射範囲・取付方法・まぶしさの確認"
+cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認して、小さな机に合うライトを選びます。"
 category: living
 type: guide
 publishedAt: 2026-11-30

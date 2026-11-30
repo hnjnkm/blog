@@ -3,7 +3,7 @@ locale: en
 translationKey: higgsfield-delete-account
 title: "How to delete a Higgsfield account or cancel a subscription"
 description: "Find the account deletion menu, back up your work, and understand the 30-day recovery window."
-cardSummary: "Account deletion, cancellation, and recovery"
+cardSummary: "Find the account deletion menu, back up your work, and understand the 30-day recovery window."
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
