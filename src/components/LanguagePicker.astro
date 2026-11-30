@@ -1,0 +1,71 @@
+---
+import { copy, language, locales, type Locale } from '../lib/locales';
+import { sitePath } from '../lib/site-path';
+
+const { locale, paths } = Astro.props as { locale: Locale; paths: Partial<Record<Locale, string>> };
+const [title, close] = {
+  ko: ['언어 설정', '닫기'],
+  en: ['Language settings', 'Close'],
+  'zh-cn': ['语言设置', '关闭'],
+  ja: ['言語設定', '閉じる'],
+  es: ['Idioma', 'Cerrar'],
+}[locale];
+const current = language[locale];
+---
+<button class="header-button smoothed language-trigger" type="button" data-language-open aria-label={`${title} · ${current.name}`} aria-haspopup="dialog" aria-controls="language-picker" hidden>
+  <img class="language-flag" src={sitePath(`/flags/${current.flag}.png`)} width="24" height="16" alt="" />
+</button>
+<dialog id="language-picker" class="smoothed" aria-labelledby="language-title">
+  <div class="language-heading">
+    <h2 id="language-title">{title}</h2>
+    <form method="dialog"><button class="header-button smoothed" autofocus>{close}</button></form>
+  </div>
+  <nav aria-label={copy[locale].languages}>
+    {locales.map((key) => {
+      const path = paths[key];
+      const { tag, flag, name } = language[key];
+      return path && (
+        <a class="smoothed" href={sitePath(path)} lang={tag} hreflang={tag} aria-current={key === locale ? 'page' : undefined}>
+          <img class="language-flag" src={sitePath(`/flags/${flag}.png`)} width="24" height="16" alt="" />
+          <span>{name}</span>
+        </a>
+      );
+    })}
+  </nav>
+</dialog>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-language-open]');
+  const dialog = document.querySelector<HTMLDialogElement>('#language-picker');
+
+  if (button && dialog && typeof dialog.showModal === 'function') {
+    button.hidden = false;
+    button.addEventListener('click', () => dialog.showModal());
+  }
+</script>
+
+<style>
+  .language-trigger:not([hidden]) { display: grid; place-items: center; padding: 0; }
+  dialog {
+    --corner-radius: 16px;
+    width: min(360px, calc(100% - 32px));
+    padding: 20px;
+    border: 1px solid var(--line);
+    background: var(--page);
+    color: var(--text);
+  }
+  dialog::backdrop { background: rgb(0 0 0 / 55%); }
+  .language-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  h2 { margin: 0; font-size: 1.125rem; }
+  nav { display: grid; gap: 4px; margin-top: 12px; }
+  nav a {
+    --corner-radius: var(--control-radius);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding-inline: 10px;
+  }
+  nav a:hover, nav a[aria-current] { background: var(--button-fill); }
+  nav a[aria-current] { color: var(--accent); font-weight: 650; }
+</style>

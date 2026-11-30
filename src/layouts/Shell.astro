@@ -1,4 +1,5 @@
 ---
+import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
@@ -84,16 +85,10 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
                   <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[Object.keys(sections).indexOf(key)]}</a>
                 ))}
               </nav>
-              <nav class="languages" aria-label={t.languages}>
-                {alternatives.map(([key, path]) => (
-                  <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-label={language[key].name} title={language[key].name} aria-current={key === lang ? 'page' : undefined}>
-                    <img class="language-flag" src={sitePath(`/flags/${language[key].flag}.png`)} width="24" height="16" alt="" />
-                  </a>
-                ))}
-              </nav>
               <div class="menu-actions">
                 <button type="button" class="header-button smoothed" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
                 <PartnershipInquiry locale={lang} />
+                <LanguagePicker locale={lang} paths={paths} />
               </div>
             </div>
           </details>
