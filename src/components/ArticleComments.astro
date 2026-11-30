@@ -166,38 +166,39 @@ const nicknames = {
 <style>
   .comments { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 24px; }
   h2 { margin: 0 0 20px; font-size: 1.25rem; }
+  .comments form { --form-gap: 8px; --control-height: 44px; }
   .identity {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px 12px;
+    gap: var(--form-gap);
     align-items: start;
-    margin-bottom: 12px;
+    margin-bottom: calc(var(--form-gap) * 2);
   }
-  label { display: grid; gap: 6px; margin-bottom: 12px; font-size: 14px; }
-  .identity-field { display: grid; align-content: start; min-width: 0; gap: 6px; }
+  label { display: grid; gap: var(--form-gap); margin-bottom: calc(var(--form-gap) * 2); font-size: 14px; }
+  .identity-field { display: grid; align-content: start; min-width: 0; gap: var(--form-gap); }
   .identity-field label { margin: 0; line-height: 1.3; }
   @supports (grid-template-rows: subgrid) {
     .identity-field { grid-row: span 2; grid-template-rows: subgrid; }
   }
-  .nickname-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px; }
-  .nickname-row button { padding-inline: 6px; white-space: normal; line-height: 1.12; }
-  .identity-field input { width: 100%; height: 42px; }
+  .nickname-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--form-gap); }
+  .nickname-row button { max-width: 8em; white-space: normal; line-height: 1.2; }
+  .identity-field input { width: 100%; height: var(--control-height); }
+  form button { height: var(--control-height); }
   @media (max-width: 440px) {
-    .identity { column-gap: 8px; }
     .identity-field label, .nickname-row button { font-size: 12px; }
-    .nickname-row button { max-width: 76px; }
+    .nickname-row button { max-width: 6em; padding-inline: 6px; }
   }
   input, textarea {
-    --corner-radius: 6px;
+    --corner-radius: var(--control-radius);
     min-width: 0;
-    padding: 8px;
+    padding: var(--control-padding);
     border: 1px solid var(--line);
     background: var(--surface);
     color: var(--text);
     font: inherit;
   }
   textarea { resize: vertical; }
-  .actions { display: flex; gap: 6px; }
+  .actions { display: flex; gap: var(--form-gap); }
   .status, time { color: var(--muted); font-size: 13px; }
   .entries { list-style: none; padding: 0; margin: 0; }
   .entries :global(li) { padding: 12px 0; border-top: 1px solid var(--line); }
