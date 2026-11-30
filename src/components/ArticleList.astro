@@ -11,7 +11,7 @@ const { articles, heading } = Astro.props as { articles: CollectionEntry<'articl
     {articles.map(({ id, data }) => (
       <article class="card">
         <a href={sitePath(`/articles/${id}/`)}>
-          <img src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
+          <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
           <div class="card-copy">
             <div class="metadata"><span>{data.category}</span><time datetime={articleDate(data.publishedAt)}>{articleDate(data.publishedAt)}</time></div>
             <h2>{data.title}</h2>

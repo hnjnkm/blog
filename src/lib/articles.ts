@@ -6,7 +6,7 @@ export async function getArticles(section: Section = 'latest') {
     if (data.draft) return false;
     switch (section) {
       case 'latest': return true;
-      case 'guides': return data.type === 'guide';
+      case 'guides': return data.type === 'guide' || data.type === 'how-to';
       case 'deals': return data.type === 'deal';
       default: return data.category === section;
     }
