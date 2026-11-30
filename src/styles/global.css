@@ -190,7 +190,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   border: 1px solid var(--line);
   background: var(--surface);
 }
-.menu-panel > nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.menu-panel > nav { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .menu-panel > nav a { padding: 8px 4px; text-align: center; color: var(--muted); font-size: 14px; }
 .menu-panel > nav a[aria-current], .menu-panel > nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .menu-actions {

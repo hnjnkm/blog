@@ -13,7 +13,7 @@ const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
 const absolute = (path: string) => new URL(sitePath(path), Astro.site ?? Astro.url.origin);
 const canonical = absolute(paths[lang]);
-const menuSections = ['latest', 'living', 'tech'] as const satisfies readonly Section[];
+const menuSections = ['living', 'tech'] as const satisfies readonly Section[];
 const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', es: 'Menú' }[lang];
 ---
 <!doctype html>
