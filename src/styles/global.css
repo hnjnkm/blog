@@ -23,31 +23,37 @@ img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 24px;
+  --image-radius: 24px;
+  border-radius: var(--image-radius);
 }
 
 @supports (clip-path: shape(from 0 0, arc to 100% 100% of 24px cw, close)) {
   img {
-    /* 24px corners at 70% smoothing, with a circular arc between tangent Bézier curves. */
+    /* At 70% smoothing, a circular arc joins the tangent Bézier curves. */
+    --corner-reach: calc(var(--image-radius) * 1.7);
+    --corner-arc-start: calc(var(--image-radius) * 0.4775);
+    --corner-arc-end: calc(var(--image-radius) * 0.1475);
+    --corner-handle-outer: calc(var(--image-radius) * 1.04541667);
+    --corner-handle-inner: calc(var(--image-radius) * 0.71791667);
     border-radius: 0;
     clip-path: shape(
-      from 40.8px 0,
-      line to calc(100% - 40.8px) 0,
-      curve to calc(100% - 11.46px) 3.54px with calc(100% - 25.09px) 0 / calc(100% - 17.23px) 0,
-      arc to calc(100% - 3.54px) 11.46px of 24px cw,
-      curve to 100% 40.8px with 100% 17.23px / 100% 25.09px,
-      line to 100% calc(100% - 40.8px),
-      curve to calc(100% - 3.54px) calc(100% - 11.46px) with 100% calc(100% - 25.09px) / 100% calc(100% - 17.23px),
-      arc to calc(100% - 11.46px) calc(100% - 3.54px) of 24px cw,
-      curve to calc(100% - 40.8px) 100% with calc(100% - 17.23px) 100% / calc(100% - 25.09px) 100%,
-      line to 40.8px 100%,
-      curve to 11.46px calc(100% - 3.54px) with 25.09px 100% / 17.23px 100%,
-      arc to 3.54px calc(100% - 11.46px) of 24px cw,
-      curve to 0 calc(100% - 40.8px) with 0 calc(100% - 17.23px) / 0 calc(100% - 25.09px),
-      line to 0 40.8px,
-      curve to 3.54px 11.46px with 0 25.09px / 0 17.23px,
-      arc to 11.46px 3.54px of 24px cw,
-      curve to 40.8px 0 with 17.23px 0 / 25.09px 0,
+      from var(--corner-reach) 0,
+      line to calc(100% - var(--corner-reach)) 0,
+      curve to calc(100% - var(--corner-arc-start)) var(--corner-arc-end) with calc(100% - var(--corner-handle-outer)) 0 / calc(100% - var(--corner-handle-inner)) 0,
+      arc to calc(100% - var(--corner-arc-end)) var(--corner-arc-start) of var(--image-radius) cw,
+      curve to 100% var(--corner-reach) with 100% var(--corner-handle-inner) / 100% var(--corner-handle-outer),
+      line to 100% calc(100% - var(--corner-reach)),
+      curve to calc(100% - var(--corner-arc-end)) calc(100% - var(--corner-arc-start)) with 100% calc(100% - var(--corner-handle-outer)) / 100% calc(100% - var(--corner-handle-inner)),
+      arc to calc(100% - var(--corner-arc-start)) calc(100% - var(--corner-arc-end)) of var(--image-radius) cw,
+      curve to calc(100% - var(--corner-reach)) 100% with calc(100% - var(--corner-handle-inner)) 100% / calc(100% - var(--corner-handle-outer)) 100%,
+      line to var(--corner-reach) 100%,
+      curve to var(--corner-arc-start) calc(100% - var(--corner-arc-end)) with var(--corner-handle-outer) 100% / var(--corner-handle-inner) 100%,
+      arc to var(--corner-arc-end) calc(100% - var(--corner-arc-start)) of var(--image-radius) cw,
+      curve to 0 calc(100% - var(--corner-reach)) with 0 calc(100% - var(--corner-handle-inner)) / 0 calc(100% - var(--corner-handle-outer)),
+      line to 0 var(--corner-reach),
+      curve to var(--corner-arc-end) var(--corner-arc-start) with 0 var(--corner-handle-outer) / 0 var(--corner-handle-inner),
+      arc to var(--corner-arc-start) var(--corner-arc-end) of var(--image-radius) cw,
+      curve to var(--corner-reach) 0 with var(--corner-handle-inner) 0 / var(--corner-handle-outer) 0,
       close
     );
   }
@@ -67,7 +73,7 @@ main { min-width: 0; padding: 0 18px 32px; }
 .archive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; }
 .card { min-width: 0; background: #080808; }
 .card a { display: block; }
-.card img { aspect-ratio: 1; object-fit: cover; transition: opacity .15s; }
+.card img { --image-radius: 12px; aspect-ratio: 1; object-fit: cover; transition: opacity .15s; }
 .card img.cover-logo, .story img.cover-logo {
   object-fit: contain;
   background: #fff;
