@@ -7,9 +7,10 @@ cardSummary: "了解如何备份作品、找到注销入口，以及注销后 30
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /images/covers/higgsfield-cloud.webp
-coverStyle: keyring
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: "Higgsfield"
+coverCredit: Higgsfield
 ---
 
 不再使用 Higgsfield 时，可以先想一想是否还需要保留作品。取消订阅会停止自动续费，账户和生成内容仍会保留。注销账户则会启动内容删除流程。

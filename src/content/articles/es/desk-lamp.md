@@ -7,9 +7,9 @@ cardSummary: "Revisa el alcance de la luz, el tipo de instalación y los reflejo
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: keyring
-coverAlt: "Lámpara de escritorio azul con textura de nube"
+cover: /desk-lamp.webp
+coverAlt: "Una lámpara plateada ilumina un escritorio oscuro"
+coverCredit: "Imagen conceptual generada con IA"
 ---
 
 Antes de poner una lámpara en un escritorio pequeño, piensa qué parte de la mesa quieres iluminar. El lugar donde lees un libro y el espacio donde tomas notas junto al teclado pueden necesitar la luz en posiciones distintas.

@@ -7,9 +7,10 @@ cardSummary: "生成した作品のバックアップから、アカウントの
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /images/covers/higgsfield-cloud.webp
-coverStyle: keyring
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: "Higgsfield"
+coverCredit: Higgsfield
 ---
 
 Higgsfieldの利用をやめるときは、作品を残したいかどうかを先に考えてみてください。サブスクリプションを解約すると自動更新が止まり、アカウントは残ります。アカウントを削除すると、保存した作品の削除手続きも始まります。

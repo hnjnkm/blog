@@ -7,9 +7,10 @@ cardSummary: "Compara el precio mensual, los créditos y los vídeos simultáneo
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-cloud.webp
-coverStyle: keyring
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: "Higgsfield"
+coverCredit: Higgsfield
 ---
 
 ¿Qué plan de Higgsfield encaja con el vídeo que quieres hacer? La misma cantidad de créditos puede dar para proyectos muy distintos. El modelo que elijas y los intentos que necesites para lograr cada toma cambian el cálculo.

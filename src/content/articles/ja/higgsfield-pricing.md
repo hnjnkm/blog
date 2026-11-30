@@ -7,9 +7,10 @@ cardSummary: "個人向けプランの月額、クレジット数、同時に生
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-cloud.webp
-coverStyle: keyring
+cover: /higgsfield-logo.png
+coverStyle: logo
 coverAlt: "Higgsfield"
+coverCredit: Higgsfield
 ---
 
 Higgsfieldで動画を作るなら、どのプランが合うのでしょうか。同じクレジット数でも、使うモデルや、1カットを仕上げるまでに何回生成するかで、作れる動画の本数は変わります。

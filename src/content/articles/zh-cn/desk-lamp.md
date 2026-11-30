@@ -7,9 +7,9 @@ cardSummary: "从照明范围、安装方式和眩光三个方面选一盏适合
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: keyring
-coverAlt: "云朵质感的浅蓝色台灯"
+cover: /desk-lamp.webp
+coverAlt: "银色台灯照亮深色桌面"
+coverCredit: "AI 生成的概念图"
 ---
 
 给小书桌添一盏灯时，可以先想想需要照亮哪里。看书的位置和键盘旁记笔记的位置，往往需要不同的光线。

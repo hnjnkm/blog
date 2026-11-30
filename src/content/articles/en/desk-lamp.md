@@ -7,9 +7,9 @@ cardSummary: "Check where the light falls, how the lamp mounts and whether it ca
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-cloud.webp
-coverStyle: keyring
-coverAlt: "Cloud-like powder-blue desk lamp"
+cover: /desk-lamp.webp
+coverAlt: "A silver lamp lighting a dark desk"
+coverCredit: "AI-generated concept image"
 ---
 
 Before buying a lamp for a small desk, decide where you need light and what you’ll be doing there. The spot where you read a book may be different from where you take notes next to a keyboard.
