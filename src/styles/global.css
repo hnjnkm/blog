@@ -22,6 +22,9 @@
   --button-hover: #333333;
   --input-focus: #2b2b2b;
   --control-radius: 8px;
+  --card-inset: 4px;
+  --thumbnail-radius: 12px;
+  --card-radius: calc(var(--thumbnail-radius) + var(--card-inset));
   --control-padding: 10px;
   --control-height: 40px;
   --author-chip-surface: #303030;
@@ -224,8 +227,6 @@ main {
   gap: 24px 20px;
 }
 .card {
-  --card-inset: 4px;
-  --thumbnail-radius: 12px;
   min-width: 0;
   position: relative;
   isolation: isolate;
@@ -233,7 +234,7 @@ main {
 }
 
 .card::before {
-  --corner-radius: calc(var(--thumbnail-radius) + var(--card-inset));
+  --corner-radius: var(--card-radius);
   content: "";
   position: absolute;
   inset: 0;
@@ -262,7 +263,7 @@ main {
 .card-chip {
   display: inline-block;
   --corner-radius: 7px;
-  padding: 5px;
+  padding: 4px 8px;
   background: var(--author-chip-surface);
   color: var(--text);
   font-size: .8125rem;
@@ -304,7 +305,7 @@ main {
 .prose figure { margin: 36px 0; }
 .prose a { text-decoration: underline; text-underline-offset: .2em; }
 .article-sources { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 0 17px; }
-.prose .source-chip { text-decoration: none; padding-inline: 9px; }
+.prose .source-chip { text-decoration: none; padding-inline: 12px; }
 .prose .source-chip:hover { background: var(--button-hover); }
 .prose table { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .prose :is(th, td) { padding: .55em .35em; text-align: left; border-bottom: 1px solid var(--divider); }
