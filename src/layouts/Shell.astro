@@ -7,6 +7,7 @@ import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
 import { siteName, copy, language, localePath, type Locale } from '../lib/locales';
 import { sections, type Section } from '../lib/sections';
+import { infoPageKeys, infoPages } from '../lib/info-pages';
 import '../styles/global.css';
 
 const { title, description, active, article = false, shareImage = "/images/og/site.png", locale, paths } = Astro.props;
@@ -115,5 +116,35 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <main id="main" class:list={{ "article-main": article }}>
       <slot />
     </main>
+    <footer class="site-footer">
+      <nav aria-label="주드네" lang="ko">
+        {infoPageKeys.map((key) => {
+          const path = `/info/${key}/`;
+          return <a href={sitePath(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{infoPages[key].title}</a>;
+        })}
+      </nav>
+    </footer>
   </body>
 </html>
+
+<style>
+  .site-footer {
+    max-width: calc(var(--content-width) + var(--gutter) * 2);
+    margin-inline: auto;
+    padding: 24px var(--gutter) 36px;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  .site-footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .site-footer a:hover,
+  .site-footer a[aria-current='page'] {
+    color: var(--text);
+    text-decoration: underline;
+  }
+</style>
