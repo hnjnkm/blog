@@ -11,6 +11,13 @@ const labels = {
   es: ['Comentarios', 'Nombre', 'Contraseña de edición', 'Comentario', 'Publicar', 'Editar', 'Guardar cambios', 'Cancelar', 'Aún no hay comentarios.', 'No se han podido cargar los comentarios.', 'No se ha podido guardar. Inténtalo de nuevo.', 'La contraseña no coincide.', 'Comentario guardado.'],
 } as const;
 const [title, name, password, body, post, edit, save, cancel, empty, loadError, error, wrong, saved] = labels[locale];
+const nicknames = {
+  ko: { button: '랜덤 생성', names: ['느긋한 수달', '꼼꼼한 펭귄', '엉뚱한 여우', '다정한 고래', '부지런한 다람쥐', '호기심 많은 고양이', '산책하는 토끼', '책 읽는 곰', '낮잠 자는 판다', '용감한 참새', '조용한 부엉이', '쾌활한 돌고래'] },
+  en: { button: 'Random name', names: ['Easygoing Otter', 'Careful Penguin', 'Curious Fox', 'Gentle Whale', 'Busy Squirrel', 'Playful Cat', 'Wandering Rabbit', 'Bookish Bear', 'Sleepy Panda', 'Brave Sparrow', 'Quiet Owl', 'Cheerful Dolphin'] },
+  'zh-cn': { button: '随机取名', names: ['悠闲的水獭', '认真的企鹅', '好奇的狐狸', '温柔的鲸鱼', '勤快的松鼠', '爱玩的小猫', '散步的兔子', '读书的熊', '打盹的熊猫', '勇敢的麻雀', '安静的猫头鹰', '开朗的海豚'] },
+  ja: { button: 'ランダム生成', names: ['のんびりカワウソ', '几帳面なペンギン', '好奇心旺盛なキツネ', 'やさしいクジラ', '働き者のリス', '遊び好きなネコ', '散歩するウサギ', '読書するクマ', 'お昼寝パンダ', '勇敢なスズメ', '静かなフクロウ', '陽気なイルカ'] },
+  es: { button: 'Nombre al azar', names: ['Nutria tranquila', 'Pingüino meticuloso', 'Zorro curioso', 'Ballena amable', 'Ardilla laboriosa', 'Gato juguetón', 'Conejo paseante', 'Oso lector', 'Panda dormilón', 'Gorrión valiente', 'Búho silencioso', 'Delfín alegre'] },
+}[locale];
 ---
 {api && (
   <section class="comments" aria-labelledby="comments-heading" data-comments={`${api}/comments/${encodeURIComponent(slug)}`}
@@ -18,7 +25,13 @@ const [title, name, password, body, post, edit, save, cancel, empty, loadError, 
     <h2 id="comments-heading">{title}</h2>
     <form hidden>
       <div class="identity">
-        <label>{name}<input class="smoothed" name="name" required maxlength="40" autocomplete="nickname" /></label>
+        <div class="name-field">
+          <label for="comment-name">{name}</label>
+          <div class="nickname-row">
+            <input id="comment-name" class="smoothed" name="name" required maxlength="40" autocomplete="nickname" />
+            <button class="header-button smoothed" type="button" data-nicknames={JSON.stringify(nicknames.names)}>{nicknames.button}</button>
+          </div>
+        </div>
         <label>{password}<input class="smoothed" name="password" type="password" required minlength="8" maxlength="128" autocomplete="off" /></label>
       </div>
       <label>{body}<textarea class="smoothed" name="body" rows="4" required maxlength="2000"></textarea></label>
@@ -51,6 +64,14 @@ const [title, name, password, body, post, edit, save, cancel, empty, loadError, 
     const body = form.elements.namedItem('body') as HTMLTextAreaElement;
     const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
     const cancel = form.querySelector<HTMLButtonElement>('[data-cancel]')!;
+    const generateName = form.querySelector<HTMLButtonElement>('[data-nicknames]')!;
+    const nicknames: string[] = JSON.parse(generateName.dataset.nicknames!);
+
+    generateName.addEventListener('click', () => {
+      const choices = nicknames.filter((nickname) => nickname !== name.value);
+      name.value = choices[Math.floor(Math.random() * choices.length)];
+      name.focus();
+    });
     const list = section.querySelector<HTMLOListElement>('.entries')!;
     const status = section.querySelector<HTMLElement>('[role="status"]')!;
     const date = new Intl.DateTimeFormat(document.documentElement.lang, { dateStyle: 'medium' });
@@ -144,6 +165,10 @@ const [title, name, password, body, post, edit, save, cancel, empty, loadError, 
   h2 { margin: 0 0 16px; font-size: 1.125rem; }
   .identity { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   label { display: grid; gap: 5px; margin-bottom: 10px; font-size: 14px; }
+  .name-field { min-width: 0; margin-bottom: 10px; }
+  .name-field label { margin-bottom: 5px; }
+  .nickname-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .nickname-row input { flex: 1 1 7em; }
   input, textarea {
     --corner-radius: 6px;
     min-width: 0;
