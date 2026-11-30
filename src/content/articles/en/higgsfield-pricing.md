@@ -40,7 +40,7 @@ The table uses Higgsfield’s published **US monthly rates before tax**, checked
 
 The credit cost depends on the model, resolution and clip length. The Generate button shows the cost before you start. At eight credits a generation and six attempts per shot, budget **48 credits for that shot**.
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp?v=pretendard" width="1280" height="720" alt="Eight times six equals 48." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=compact" width="1280" height="340" alt="Eight times six equals 48." loading="lazy" decoding="async">
   <figcaption>Credits for six generations</figcaption>
 </figure>
 Unused subscription credits do not roll over. They reset at renewal on monthly plans and every 30 days from purchase on annual plans. Check which models and dates are covered by Unlimited or free generations. Those website benefits do not extend to MCP, CLI, Canvas or Supercomputer.
