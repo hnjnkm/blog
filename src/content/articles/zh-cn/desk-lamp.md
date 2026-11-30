@@ -7,8 +7,8 @@ cardSummary: "从照明范围、安装方式和眩光三个方面选一盏适合
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /desk-lamp.webp
-coverAlt: "银色台灯照亮深色桌面"
+cover: /images/covers/desk-lamp-doodle.webp
+coverAlt: "杏色渐变背景上的黑色台灯剪影"
 coverCredit: "AI 生成的概念图"
 ---
 

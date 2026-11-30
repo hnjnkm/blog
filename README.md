@@ -37,3 +37,9 @@ npm run preview
 기존 블로그를 연결하려면 GitHub 저장소의 **Settings → Secrets and variables → Actions → Variables**에 Worker 주소를 `PUBLIC_COMMENTS_API`로 등록하고 **Actions → Deploy to GitHub Pages → Run workflow**를 실행합니다. 주소 끝에 `/comments`를 붙이지 않습니다.
 
 CLI에서 기존 저장소로 직접 배포하려면 저장소 루트에서 `npx wrangler deploy --config comments/wrangler.jsonc`를 실행합니다. Worker의 `ALLOWED_ORIGIN`에는 사이트의 오리진을 설정합니다. 댓글 비밀번호는 8자 이상이며 원문은 저장하지 않습니다.
+
+### 썸네일 제작 기준
+
+- 1280 × 720px(16:9) WebP로 저장하고, 같은 주제의 글과 번역본에는 같은 썸네일을 사용합니다.
+- 배경은 부드럽게 흐르는 컬러 그라디언트에 가장자리 안쪽 음영을 넣습니다. 밝기와 색 흐름은 통일하고 주제에 따라 팔레트를 바꿉니다.
+- 화면 가운데에 검정(#000)으로 채운 2D 두들 하나를 배치합니다. 두들에는 명암이나 질감을 넣지 않고, 글자와 추가 장식은 생략합니다.

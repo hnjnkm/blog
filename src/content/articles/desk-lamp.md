@@ -5,8 +5,8 @@ cardSummary: "빛이 닿는 범위, 설치 방식, 눈부심을 확인하면 작
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /desk-lamp.webp
-coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
+cover: /images/covers/desk-lamp-doodle.webp
+coverAlt: "살구색 그라디언트 위의 검은 조명 실루엣"
 coverCredit: AI로 제작한 콘셉트 이미지
 ---
 

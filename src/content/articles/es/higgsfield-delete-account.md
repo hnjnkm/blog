@@ -7,8 +7,7 @@ cardSummary: "Guarda tus creaciones, encuentra el menú de eliminación y consul
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: logo
+cover: /images/covers/higgsfield-doodle.webp
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---
