@@ -21,7 +21,7 @@ coverAlt: "Higgsfield"
 
 <figure>
   <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account。" loading="lazy" decoding="async">
-  <figcaption>注销入口位于 Personal Profile 页面底部。</figcaption>
+  <figcaption>Personal Profile 底部的注销入口</figcaption>
 </figure>
 
 1. 登录网站，点击头像并打开 **Manage Account**。

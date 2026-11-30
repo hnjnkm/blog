@@ -19,7 +19,7 @@ shareImage: /images/og/chatgpt-pricing-yellow.png
 
 <figure>
   <img src="../../images/chatgpt/ko/monthly-prices.webp" width="1280" height="720" alt="미국 월 요금 비교. Free 0달러, Go 8달러, Plus 20달러, Pro 100달러부터." loading="lazy" decoding="async">
-  <figcaption>미국 월 구독료를 비교했습니다. Go는 미국 출시 가격, Pro는 시작 가격입니다.</figcaption>
+  <figcaption>미국 월 구독료 비교</figcaption>
 </figure>
 
 2026년 11월 30일에 확인한 OpenAI 공식 자료를 바탕으로 개인용 플랜을 정리했습니다. 표의 가격은 미국 월 구독료를 기준으로 비교했습니다. Go는 미국 출시 안내에 나온 가격입니다. 이용할 수 있는 플랜과 최종 결제액은 거주 지역과 결제 경로에 따라 달라질 수 있습니다. [ChatGPT 공식 요금표](https://chatgpt.com/pricing/) · [Go 미국 가격 안내](https://openai.com/index/introducing-chatgpt-go/) · [Pro 요금 안내](https://help.openai.com/en/articles/9793128)
@@ -35,7 +35,7 @@ shareImage: /images/og/chatgpt-pricing-yellow.png
 
 <figure>
   <img src="../../images/chatgpt/ko/free-vs-go.webp" width="1280" height="720" alt="Free는 간헐적인 파일 첨부·이미지 생성, Go는 더 잦은 첨부·생성에 적합합니다." loading="lazy" decoding="async">
-  <figcaption>무료에서 첨부나 이미지 생성 한도에 자주 닿는다면 Go부터 비교해 보세요.</figcaption>
+  <figcaption>무료와 Go의 사용 한도</figcaption>
 </figure>
 
 **Free**에서도 파일 첨부와 이미지 생성, 심층 리서치를 제한적으로 쓸 수 있습니다. 짧은 글을 다듬거나 웹에서 찾은 내용을 질문하는 정도라면 무료에서 시작해도 좋겠습니다.
@@ -46,7 +46,7 @@ shareImage: /images/og/chatgpt-pricing-yellow.png
 
 <figure>
   <img src="../../images/chatgpt/ko/go-vs-plus.webp" width="1280" height="720" alt="Go는 일상 도구 사용량 확대, Plus는 고급 추론·심층 리서치·코딩에 적합합니다." loading="lazy" decoding="async">
-  <figcaption>자주 쓰는 기능의 한도를 늘릴지, 더 복잡한 작업에 쓸 도구가 필요한지 비교해 보세요.</figcaption>
+  <figcaption>Go와 Plus의 기능 차이</figcaption>
 </figure>
 
 **Plus**는 고급 추론 모델을 이용할 수 있고, 심층 리서치와 Codex 이용 범위도 넓어집니다. PDF 한 장을 요약하는 일과, 여러 자료의 근거를 대조해 보고서를 만드는 일은 필요한 도구가 다릅니다. 전자가 대부분이라면 Go의 추가 한도로 충분할 수 있고, 후자를 매주 한다면 Plus를 살펴볼 이유가 생깁니다.
@@ -57,7 +57,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 
 <figure>
   <img src="../../images/chatgpt/ko/pro-tiers.webp" width="1280" height="720" alt="ChatGPT Pro 세 단계의 미국 월 구독료. Pro 100은 100달러, Pro 200은 200달러, Pro 500은 500달러." loading="lazy" decoding="async">
-  <figcaption>세 단계의 미국 월 가격입니다. 작업이 멈추는 빈도를 기준으로 필요한 사용량을 비교해 보세요.</figcaption>
+  <figcaption>Pro 단계별 미국 월 요금</figcaption>
 </figure>
 
 **Pro**는 월 $100부터 시작하고, 공식 도움말에는 $100·$200·$500 세 가지 단계가 안내되어 있습니다. 단계마다 제공되는 사용량과 일부 고속 처리 기능이 다릅니다. Pro를 비교할 때는 평소 Plus에서 어떤 작업이 얼마나 자주 끊기는지 먼저 적어 두면 좋겠습니다. 긴 코딩 작업을 이어 가야 하는데 한도에 자주 걸린다면, 그 작업에 필요한 사용량을 기준으로 단계를 비교할 수 있습니다. [Pro 단계별 가격과 제공 범위](https://help.openai.com/en/articles/9793128)
@@ -66,7 +66,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 
 <figure>
   <img src="../../images/chatgpt/ko/checkout.webp" width="1280" height="720" alt="결제 경로 선택, 청구 통화 확인, 최종 금액 확인 순서로 보는 결제 체크리스트." loading="lazy" decoding="async">
-  <figcaption>웹과 앱 중 어디서 결제할지 고른 뒤, 확정 전에 통화와 최종 금액을 확인해 주세요.</figcaption>
+  <figcaption>구독 전 결제 확인 항목</figcaption>
 </figure>
 
 표의 달러 가격은 플랜끼리 비교할 때 참고하면 좋습니다. 실제로 구독한다면 **웹이나 앱의 결제 확정 화면에서 청구 통화와 최종 금액**을 확인해 주세요. 현지 가격은 미국 가격에 환율을 곱한 값과 다를 수 있고, 지역에 따라 세금이 결제액에 반영되는 방식도 다릅니다.
@@ -77,7 +77,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 
 <figure>
   <img src="../../images/chatgpt/ko/choose-a-plan.webp" width="1280" height="720" alt="가끔 사용하면 Free, 파일·이미지 사용이 늘면 Go, 복잡한 작업에는 Plus, Plus 한도가 자주 부족하면 Pro." loading="lazy" decoding="async">
-  <figcaption>요금제를 고를 때는 평소 어떤 작업에서 한도에 걸리는지부터 살펴보면 좋겠습니다.</figcaption>
+  <figcaption>작업별 요금제 선택 기준</figcaption>
 </figure>
 
 최근 일주일 동안 챗GPT에서 멈춘 작업을 떠올려 보세요. 멈춘 일이 거의 없었다면 Free, 파일이나 이미지 한도에 자주 걸렸다면 Go부터 비교해 볼 만합니다. 자료 조사와 복잡한 작업에 쓸 도구가 더 필요하다면 Plus, Plus의 한도가 이미 일을 가로막고 있다면 Pro를 살펴보시면 좋겠습니다. 그렇게 보면 요금표에서 자신에게 필요한 차이가 조금 더 선명해집니다.

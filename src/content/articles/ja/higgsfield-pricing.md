@@ -28,7 +28,7 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 
 <figure>
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starterは270、Plusは1,200、Ultraの基本構成は3,000クレジット。" loading="lazy" decoding="async">
-  <figcaption>個人向け有料プランの基本構成に含まれる月間クレジット。</figcaption>
+  <figcaption>有料プラン別の月間クレジット</figcaption>
 </figure>
 **Free**では生成画面と対応モデルを確認できます。月間クレジットの付与はなく、公式比較表では商用利用も対象外です。**Starter**は画像が中心で、動画を時々作る場合に検討しやすいプランです。必要なモデルと解像度が含まれているか確認しておきましょう。
 
@@ -39,7 +39,7 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 消費量はモデル、解像度、動画の長さによって異なり、実行前に生成ボタンで確認できます。仮に1回に8クレジットかかり、同じカットを6回試すなら、必要なのは **48クレジット**です。
 <figure>
   <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="8掛ける6は48。" loading="lazy" decoding="async">
-  <figcaption>6回生成した場合のクレジット計算例。</figcaption>
+  <figcaption>6回生成する場合のクレジット</figcaption>
 </figure>
 月払いのクレジットは更新時に、年払いは購入日から30日ごとにリセットされます。未使用分は繰り越せません。Unlimitedや無料生成には対象モデルと期間があり、ウェブサイトのこれらの特典はMCP、CLI、Canvas、Supercomputerには適用されません。
 

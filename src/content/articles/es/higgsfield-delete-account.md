@@ -21,7 +21,7 @@ Descarga desde [Assets](https://higgsfield.ai/asset/all) las imágenes y los ví
 
 <figure>
   <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
-  <figcaption>La sección para eliminar la cuenta está al final de Personal Profile.</figcaption>
+  <figcaption>Opción de borrado al final de Personal Profile</figcaption>
 </figure>
 
 1. Inicia sesión y abre **Manage Account** desde el icono de tu perfil.

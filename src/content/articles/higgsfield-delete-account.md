@@ -15,7 +15,7 @@ coverAlt: 힉스필드 로고
 
 <figure>
   <img src="../../images/higgsfield/cancel-or-delete.webp" width="1280" height="720" alt="구독 해지는 계정과 생성물을 유지하고, 계정 삭제는 생성물 삭제 절차까지 시작합니다." loading="lazy" decoding="async">
-  <figcaption>다음 결제만 멈추고 싶다면 구독을 해지하시면 됩니다.</figcaption>
+  <figcaption>구독 해지와 계정 삭제</figcaption>
 </figure>
 
 ## 힉스필드 계정을 삭제하는 방법
@@ -24,7 +24,7 @@ coverAlt: 힉스필드 로고
 
 <figure>
   <img src="../../images/higgsfield/delete-menu-path.webp" width="1280" height="720" alt="Manage Account, Personal Profile, Manage Account Deletion, Delete Account 순서로 이동하는 경로" loading="lazy" decoding="async">
-  <figcaption>계정 삭제 메뉴는 Personal Profile 하단에서 찾을 수 있습니다.</figcaption>
+  <figcaption>Personal Profile 하단의 삭제 메뉴</figcaption>
 </figure>
 
 1. 웹사이트에 로그인한 뒤 프로필 아이콘에서 **Manage Account**를 엽니다.

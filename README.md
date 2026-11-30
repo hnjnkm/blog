@@ -38,6 +38,8 @@ npm run preview
 
 CLI에서 기존 저장소로 직접 배포하려면 저장소 루트에서 `npx wrangler deploy --config comments/wrangler.jsonc`를 실행합니다. Worker의 `ALLOWED_ORIGIN`에는 사이트의 오리진을 설정합니다. 댓글 비밀번호는 8자 이상이며 원문은 저장하지 않습니다.
 
+본문 이미지 캡션은 모바일에서 한 줄에 읽을 수 있도록 핵심만 짧게 씁니다.
+
 ### 썸네일 제작 기준과 재사용 프롬프트
 
 ```text

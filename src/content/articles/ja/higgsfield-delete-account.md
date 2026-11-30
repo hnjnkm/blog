@@ -21,7 +21,7 @@ Higgsfieldの利用をやめるときは、作品を残したいかどうかを�
 
 <figure>
   <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account、Personal Profile、Manage Account Deletion、Delete Accountの順に進みます。" loading="lazy" decoding="async">
-  <figcaption>削除項目はPersonal Profileの下部にあります。</figcaption>
+  <figcaption>Personal Profile下部の削除項目</figcaption>
 </figure>
 
 1. ログインし、プロフィールアイコンから **Manage Account** を開きます。

@@ -22,7 +22,7 @@ Download anything you want to keep from [Assets](https://higgsfield.ai/asset/all
 
 <figure>
   <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
-  <figcaption>Find the deletion section at the bottom of Personal Profile.</figcaption>
+  <figcaption>Deletion at the bottom of Personal Profile</figcaption>
 </figure>
 
 1. Sign in to Higgsfield, select your profile icon, and open **Manage Account**.

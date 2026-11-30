@@ -28,7 +28,7 @@ coverAlt: "Higgsfield"
 
 <figure>
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter 270 点，Plus 1,200 点，Ultra 基础配置 3,000 点。" loading="lazy" decoding="async">
-  <figcaption>各个人付费套餐基础配置的每月点数。</figcaption>
+  <figcaption>各付费套餐的每月点数</figcaption>
 </figure>
 **Free** 适合了解界面和可用模型，不定期发放月度点数，官方对比表也未包含商用权益。**Starter** 适合以图片为主、偶尔制作视频的用户。订阅前请确认所需的视频模型和分辨率。
 
@@ -39,7 +39,7 @@ coverAlt: "Higgsfield"
 模型、分辨率和视频时长都会影响消耗，点击生成前可以看到所需点数。假设每次生成消耗 8 点，试做 6 次就是 **48 点**。
 <figure>
   <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="8 乘以 6 等于 48。" loading="lazy" decoding="async">
-  <figcaption>尝试生成六次时的点数计算示例。</figcaption>
+  <figcaption>生成六次的点数示例</figcaption>
 </figure>
 月付点数在续费时重置，年付点数自购买起每 30 天重置。未用完的订阅点数不会结转。Unlimited 和免费生成有适用模型与期限，网站上的这些权益不适用于 MCP、CLI、Canvas 或 Supercomputer。
 

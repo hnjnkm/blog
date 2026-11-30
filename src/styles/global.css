@@ -302,7 +302,7 @@ main {
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 18px 0; }
 .story figure { margin-inline: 0; }
-.story figcaption { margin-top: 10px; text-align: center; font-size: 13px; color: var(--muted); }
+.story figcaption { margin-top: 10px; text-align: center; font-size: 13px; line-height: 1.3; color: var(--muted); }
 .story h1 { word-break: break-all; font-size: clamp(30px, 5vw, 49px); line-height: 1.17; letter-spacing: var(--letter-spacing); margin: 12px 0; }
 .prose { font: 400 clamp(1.0625rem, 2.2vw, 1.1875rem)/1.8 var(--site-font); word-break: break-all; overflow-wrap: anywhere; }
 .prose { margin-top: 36px; }

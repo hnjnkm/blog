@@ -28,7 +28,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
 
 <figure>
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter incluye 270 créditos, Plus 1.200 y la configuración básica de Ultra 3.000." loading="lazy" decoding="async">
-  <figcaption>Créditos mensuales de la configuración básica de cada plan de pago.</figcaption>
+  <figcaption>Créditos mensuales por plan</figcaption>
 </figure>
 **Free** sirve para explorar la interfaz y los modelos disponibles. No incluye una asignación mensual de créditos ni uso comercial según la comparativa oficial. **Starter** puede encajar si trabajas principalmente con imágenes y generas vídeos de vez en cuando. Comprueba si ofrece el modelo y la resolución que necesitas.
 
@@ -39,7 +39,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
 El coste depende del modelo, la resolución y la duración. El botón de generación muestra cuántos créditos se descontarán. Si cada intento cuesta ocho y pruebas seis veces, necesitarás **48 créditos** para esa toma.
 <figure>
   <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="Ocho por seis son 48." loading="lazy" decoding="async">
-  <figcaption>Ejemplo de cálculo para seis generaciones.</figcaption>
+  <figcaption>Créditos para seis generaciones</figcaption>
 </figure>
 Los créditos se reinician al renovar un plan mensual o cada 30 días desde la compra en un plan anual. Los créditos de suscripción sin usar no se acumulan. Las ventajas Unlimited y las generaciones gratuitas de la web tienen modelos y plazos definidos, y no se aplican a MCP, CLI, Canvas ni Supercomputer.
 

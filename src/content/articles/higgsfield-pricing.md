@@ -26,7 +26,7 @@ coverAlt: 힉스필드 로고
 
 <figure>
   <img src="../../images/higgsfield/monthly-credits.webp" width="1280" height="720" alt="Starter 270, Plus 1,200, 기본 Ultra 3,000크레딧을 비교한 막대 그래프" loading="lazy" decoding="async">
-  <figcaption>개인 유료 플랜의 월 크레딧을 비교했습니다.</figcaption>
+  <figcaption>유료 플랜별 월 크레딧</figcaption>
 </figure>
 
 **Free**에서는 생성 화면과 지원 모델을 살펴볼 수 있습니다. 정기 지급 크레딧은 없고, 공식 비교표에서는 Free 결과물의 상업적 사용을 지원하지 않습니다. **Starter**는 이미지가 중심이고 영상은 간헐적으로 만드는 경우에 살펴볼 만합니다. 이때 원하는 영상 모델과 해상도가 Starter에 포함되는지 먼저 확인해 보시면 좋겠습니다.
@@ -41,7 +41,7 @@ coverAlt: 힉스필드 로고
 
 <figure>
   <img src="../../images/higgsfield/credit-calculation.webp" width="1280" height="720" alt="한 번에 8크레딧을 쓰는 작업을 여섯 번 시도하면 48크레딧이 드는 계산 예시" loading="lazy" decoding="async">
-  <figcaption>최종 영상이 한 편이어도 중간 시안을 만들 때마다 크레딧이 듭니다.</figcaption>
+  <figcaption>영상 여섯 번 생성 시 크레딧 예시</figcaption>
 </figure>
 
 예를 들어 한 번 생성하는 데 8크레딧이 들고, 쓸 만한 컷을 고르기까지 여섯 번 시도한다면 48크레딧이 필요합니다. 이런 식으로 **완성할 영상의 개수와 컷당 예상 시도 횟수**를 함께 적어 보면, 요금표의 숫자를 실제 작업량에 대입하기 쉬워집니다.
