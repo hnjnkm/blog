@@ -10,7 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "Sunoの解約方法：ウェブ・iPhone・Androidの支払い別"
 coverStyle: "color-card"
-coverTitle: "cancel\nsuno"
+coverTitle: "Suno\n解約方法"
 coverGlow: "#F5A66B"
 ---
 

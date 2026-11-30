@@ -8,7 +8,7 @@ publishedAt: 2026-11-30
 cover: /images/og/site.png
 coverAlt: Suno subscription cancellation
 coverStyle: color-card
-coverTitle: "cancel\nsuno"
+coverTitle: "수노\n구독 해지"
 coverGlow: "#F5A66B"
 ---
 

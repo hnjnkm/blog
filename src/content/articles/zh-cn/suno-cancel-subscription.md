@@ -10,7 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "如何取消 Suno 订阅：网页、iPhone 和 Android"
 coverStyle: "color-card"
-coverTitle: "cancel\nsuno"
+coverTitle: "Suno\n取消订阅"
 coverGlow: "#F5A66B"
 ---
 

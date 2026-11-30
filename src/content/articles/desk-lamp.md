@@ -7,7 +7,7 @@ type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
 coverStyle: color-card
-coverTitle: "desk\nlamp\nguide"
+coverTitle: "책상 조명\n비교"
 shareImage: /images/og/desk-lamp.png
 coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
 ---

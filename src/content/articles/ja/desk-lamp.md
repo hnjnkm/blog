@@ -9,7 +9,7 @@ type: "guide"
 publishedAt: "2026-11-30"
 cover: "/desk-lamp.webp"
 coverStyle: "color-card"
-coverTitle: "desk\nlamp\nguide"
+coverTitle: "デスクライト\n比較"
 shareImage: "/images/og/desk-lamp.png"
 coverAlt: "丸い台座と関節式アームのシルバーのライト"
 ---

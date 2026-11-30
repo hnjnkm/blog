@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { articleKey, getArticles } from '../lib/articles';
+import { articleKey } from '../lib/articles';
+import { language } from '../lib/locales';
 import KeyringCover from './KeyringCover.astro';
 import { sitePath } from '../lib/site-path';
 
@@ -11,19 +12,16 @@ interface Props {
 
 const { entry, lazy = false } = Astro.props;
 const { data } = entry;
-const englishArticle = data.coverStyle === 'color-card'
-  ? (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === articleKey(entry))?.data
-  : undefined;
-const coverTitle = englishArticle?.coverTitle ?? data.coverTitle;
+const { coverTitle } = data;
 if (data.coverStyle === 'color-card' && !coverTitle) {
-  throw new Error(`Set an English coverTitle for ${articleKey(entry)}.`);
+  throw new Error(`Set a localized coverTitle for ${data.locale}/${articleKey(entry)}.`);
 }
-const coverLines = coverTitle?.toLowerCase().split(/\r?\n/) ?? [];
+const coverLines = (data.locale === 'en' ? coverTitle?.toLowerCase() : coverTitle)?.split(/\r?\n/) ?? [];
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
   <div class="color-cover smoothed" data-category={data.category} style={data.coverGlow ? `--cover-edge: ${data.coverGlow}` : undefined} aria-hidden="true">
-    <svg class="color-cover-title" viewBox="0 0 640 360" lang="en" text-anchor="middle">
+    <svg class="color-cover-title" viewBox="0 0 640 360" lang={language[data.locale].tag} text-anchor="middle">
       {['cover-outline', 'cover-ink'].map((layer) => (
         <g class={layer}>
           {coverLines.map((line, index) => (
@@ -45,6 +43,13 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 )}
 
 <style>
+  @font-face {
+    font-family: "Cover Simplified Chinese";
+    src: url("../assets/noto-cover-sc.otf") format("opentype");
+    font-weight: 400;
+    font-display: block;
+  }
+
   .color-cover {
     --corner-radius: var(--thumbnail-radius, 24px);
     --cover-center: #8fc9df;
@@ -75,6 +80,7 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     font-size: 73.6px;
     font-weight: 500;
   }
+  .color-cover-title:lang(zh) { font-family: "Cover Simplified Chinese", var(--site-font); }
   .color-cover-title text { letter-spacing: -.065em; }
   .cover-outline {
     fill: white;

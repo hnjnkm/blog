@@ -9,7 +9,7 @@ type: "guide"
 publishedAt: "2026-11-30"
 cover: "/desk-lamp.webp"
 coverStyle: "color-card"
-coverTitle: "desk\nlamp\nguide"
+coverTitle: "桌面台灯\n对比"
 shareImage: "/images/og/desk-lamp.png"
 coverAlt: "带圆形底座和关节灯臂的银色台灯"
 ---

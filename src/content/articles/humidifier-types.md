@@ -8,7 +8,7 @@ publishedAt: 2026-11-30
 cover: /images/og/site.png
 coverAlt: Humidifier types
 coverStyle: color-card
-coverTitle: "humidifier\ntypes"
+coverTitle: "가습기\n종류 비교"
 ---
 
 이 글에서는 가열식·초음파식·기화식 가습기가 어떻게 작동하는지 알아보고, 침실에서 사용할 때 소음과 전기 사용량, 세척 방법이 어떻게 다른지 비교합니다. 하루 8시간 사용했을 때의 전력량을 계산하고, 물통과 필터를 얼마나 자주 관리해야 하는지 살펴봅니다.

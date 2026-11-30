@@ -8,7 +8,7 @@ publishedAt: 2026-11-30
 cover: /images/og/site.png
 coverAlt: Suno pricing
 coverStyle: color-card
-coverTitle: "suno\npricing"
+coverTitle: "수노\n요금제"
 coverGlow: "#F5A66B"
 ---
 
