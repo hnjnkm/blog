@@ -9,6 +9,7 @@ type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
 coverStyle: color-card
+shareImage: /images/og/desk-lamp.png
 coverAlt: "黒い机を照らす銀色のデスクライト"
 ---
 

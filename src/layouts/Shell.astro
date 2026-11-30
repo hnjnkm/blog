@@ -8,7 +8,7 @@ import { copy, language, localePath, type Locale } from '../lib/locales';
 import { sections, type Section } from '../lib/sections';
 import '../styles/global.css';
 
-const { title, description, active, article = false, locale, paths } = Astro.props;
+const { title, description, active, article = false, shareImage = "/images/og/site.png", locale, paths } = Astro.props;
 const lang = locale as Locale;
 const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
@@ -66,6 +66,10 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={absolute(shareImage)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={absolute(shareImage)} />
     <link rel="canonical" href={canonical} />
     {alternatives.map(([key, path]) => <link rel="alternate" hreflang={language[key].tag} href={absolute(path)} />)}
     {paths.ko && <link rel="alternate" hreflang="x-default" href={absolute(paths.ko)} />}

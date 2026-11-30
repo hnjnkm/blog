@@ -15,7 +15,7 @@ const published = articleDate(data.publishedAt, data.locale);
 const categoryLabel = t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]];
 const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
 ---
-<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} locale={data.locale} paths={paths} article>
+<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} locale={data.locale} paths={paths} shareImage={data.shareImage ?? data.cover} article>
   <article class="story">
     <div class="story-copy">
       <header class="story-heading">
