@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "suno\npricing"
+shareImage: /images/og/suno-pricing.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ When choosing a Suno plan, count how many versions you expect to generate and ho
 ## Prices and monthly song downloads
 
 <figure>
-  <img src="../../../images/suno/monthly-plans.webp" width="1280" height="720" alt="Monthly prices and download limits" loading="lazy" decoding="async">
+  <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="Monthly prices and download limits" loading="lazy" decoding="async">
   <figcaption>Monthly prices and download limits</figcaption>
 </figure>
 
@@ -37,7 +38,7 @@ Paid plan credits refresh monthly, including on annual subscriptions. Unused inc
 ## Can you use a song made on Free in a monetized video?
 
 <figure>
-  <img src="../../../images/suno/commercial-use.webp" width="1280" height="720" alt="Steps for commercial use" loading="lazy" decoding="async">
+  <img src="../../../images/suno/commercial-use.webp?v=pretendard" width="1280" height="720" alt="Steps for commercial use" loading="lazy" decoding="async">
   <figcaption>Steps for commercial use</figcaption>
 </figure>
 
@@ -48,7 +49,7 @@ Commercial use rights on eligible downloads survive cancellation. Copyright prot
 ## What is the difference between Pro and Premier?
 
 <figure>
-  <img src="../../../images/suno/pro-vs-premier.webp" width="1280" height="720" alt="Pro versus Premier" loading="lazy" decoding="async">
+  <img src="../../../images/suno/pro-vs-premier.webp?v=pretendard" width="1280" height="720" alt="Pro versus Premier" loading="lazy" decoding="async">
   <figcaption>Pro versus Premier</figcaption>
 </figure>
 
@@ -59,7 +60,7 @@ Premier provides 60 monthly song downloads and includes Suno Studio. Pro can cov
 ## When does Platinum make sense?
 
 <figure>
-  <img src="../../../images/suno/platinum.webp" width="1280" height="720" alt="When to consider Platinum" loading="lazy" decoding="async">
+  <img src="../../../images/suno/platinum.webp?v=pretendard" width="1280" height="720" alt="When to consider Platinum" loading="lazy" decoding="async">
   <figcaption>When to consider Platinum</figcaption>
 </figure>
 

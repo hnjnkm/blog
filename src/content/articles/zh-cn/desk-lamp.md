@@ -10,7 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/desk-lamp.webp"
 coverStyle: "color-card"
 coverTitle: "desk\nlamp\nguide"
-shareImage: "/images/og/desk-lamp.png"
+shareImage: "/images/og/desk-lamp.png?v=pretendard"
 coverAlt: "带圆形底座和关节灯臂的银色台灯"
 ---
 

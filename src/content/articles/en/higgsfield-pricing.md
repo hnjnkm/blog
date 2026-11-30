@@ -9,7 +9,7 @@ type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: /images/og/higgsfield-pricing.png?v=pretendard
 coverTitle: "Higgsfield\nPricing"
 coverAlt: "Higgsfield"
 ---
@@ -28,7 +28,7 @@ The table uses Higgsfield’s published **US monthly rates before tax**, checked
 | Ultra | $129+ | 3,000 / 6,000 / 9,000 | 8 |
 
 <figure>
-  <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter includes 270 credits, Plus 1,200 and base Ultra 3,000." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-credits.webp?v=pretendard" width="1280" height="720" alt="Starter includes 270 credits, Plus 1,200 and base Ultra 3,000." loading="lazy" decoding="async">
   <figcaption>Monthly credits by paid plan</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ The table uses Higgsfield’s published **US monthly rates before tax**, checked
 
 The credit cost depends on the model, resolution and clip length. The Generate button shows the cost before you start. At eight credits a generation and six attempts per shot, budget **48 credits for that shot**.
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="Eight times six equals 48." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=pretendard" width="1280" height="720" alt="Eight times six equals 48." loading="lazy" decoding="async">
   <figcaption>Credits for six generations</figcaption>
 </figure>
 Unused subscription credits do not roll over. They reset at renewal on monthly plans and every 30 days from purchase on annual plans. Check which models and dates are covered by Unlimited or free generations. Those website benefits do not extend to MCP, CLI, Canvas or Supercomputer.

@@ -9,6 +9,7 @@ cover: /images/og/site.png
 coverAlt: Suno subscription cancellation
 coverStyle: color-card
 coverTitle: "cancel\nsuno"
+shareImage: /images/og/suno-cancel-subscription.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -17,7 +18,7 @@ coverGlow: "#F5A66B"
 ## 수노 웹에서 결제한 구독 해지
 
 <figure>
-  <img src="../../images/suno/cancel/ko/web.webp" width="1280" height="720" alt="계정 페이지에서 내 구독 열기. 관리(Manage) 선택. 플랜 취소를 선택하고 마지막 단계 확인." loading="lazy" decoding="async">
+  <img src="../../images/suno/cancel/ko/web.webp?v=pretendard" width="1280" height="720" alt="계정 페이지에서 내 구독 열기. 관리(Manage) 선택. 플랜 취소를 선택하고 마지막 단계 확인." loading="lazy" decoding="async">
   <figcaption>웹에서 구독 해지</figcaption>
 </figure>
 
@@ -32,7 +33,7 @@ coverGlow: "#F5A66B"
 ## 아이폰에서 App Store로 결제한 수노 해지
 
 <figure>
-  <img src="../../images/suno/cancel/ko/ios.webp" width="1280" height="720" alt="설정에서 본인 이름 선택. 구독 목록에서 Suno 선택. 구독 취소 후 만료일 확인." loading="lazy" decoding="async">
+  <img src="../../images/suno/cancel/ko/ios.webp?v=pretendard" width="1280" height="720" alt="설정에서 본인 이름 선택. 구독 목록에서 Suno 선택. 구독 취소 후 만료일 확인." loading="lazy" decoding="async">
   <figcaption>아이폰에서 구독 해지</figcaption>
 </figure>
 
@@ -45,7 +46,7 @@ coverGlow: "#F5A66B"
 ## 안드로이드에서 Google Play로 결제한 수노 해지
 
 <figure>
-  <img src="../../images/suno/cancel/ko/android.webp" width="1280" height="720" alt="기기 설정에서 Google 계정 관리 열기. 결제 및 구독에서 구독 관리 선택. Suno 구독 취소." loading="lazy" decoding="async">
+  <img src="../../images/suno/cancel/ko/android.webp?v=pretendard" width="1280" height="720" alt="기기 설정에서 Google 계정 관리 열기. 결제 및 구독에서 구독 관리 선택. Suno 구독 취소." loading="lazy" decoding="async">
   <figcaption>안드로이드에서 구독 해지</figcaption>
 </figure>
 
@@ -60,7 +61,7 @@ Suno는 보통 웹 직접 결제를 처리합니다. 앱스토어에서 결제�
 ## 해지하기 전에 확인할 곡과 크레딧
 
 <figure>
-  <img src="../../images/suno/cancel/ko/before-cancel.webp" width="1280" height="720" alt="다음 결제일과 구독 만료일. 상업용 곡의 다운로드 여부. 별도 구매한 충전 크레딧." loading="lazy" decoding="async">
+  <img src="../../images/suno/cancel/ko/before-cancel.webp?v=pretendard" width="1280" height="720" alt="다음 결제일과 구독 만료일. 상업용 곡의 다운로드 여부. 별도 구매한 충전 크레딧." loading="lazy" decoding="async">
   <figcaption>해지 전 확인할 항목</figcaption>
 </figure>
 

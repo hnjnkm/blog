@@ -9,6 +9,7 @@ cover: /images/og/site.png
 coverAlt: Suno pricing
 coverStyle: color-card
 coverTitle: "suno\npricing"
+shareImage: /images/og/suno-pricing.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -17,7 +18,7 @@ coverGlow: "#F5A66B"
 ## 수노 요금제 가격과 월 다운로드 한도
 
 <figure>
-  <img src="../../images/suno/ko/monthly-plans.webp" width="1280" height="720" alt="월 결제 기준 Free는 무료, Pro는 10달러에 20곡, Premier는 30달러에 60곡, Platinum은 120달러에 120곡을 다운로드할 수 있습니다." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="월 결제 기준 Free는 무료, Pro는 10달러에 20곡, Premier는 30달러에 60곡, Platinum은 120달러에 120곡을 다운로드할 수 있습니다." loading="lazy" decoding="async">
   <figcaption>월 요금과 곡 다운로드 한도</figcaption>
 </figure>
 
@@ -35,7 +36,7 @@ coverGlow: "#F5A66B"
 ## 무료로 만든 곡도 유튜브나 광고에 쓸 수 있나요?
 
 <figure>
-  <img src="../../images/suno/ko/commercial-use.webp?v=text-only" width="1280" height="720" alt="유료 구독 중 곡을 만들고, 구독 중 수노 공식 기능으로 내려받은 뒤 이용할 플랫폼의 조건을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/commercial-use.webp?v=pretendard" width="1280" height="720" alt="유료 구독 중 곡을 만들고, 구독 중 수노 공식 기능으로 내려받은 뒤 이용할 플랫폼의 조건을 확인합니다." loading="lazy" decoding="async">
   <figcaption>상업용 음원 준비 순서</figcaption>
 </figure>
 
@@ -46,7 +47,7 @@ coverGlow: "#F5A66B"
 ## Pro와 Premier의 차이는 무엇인가요?
 
 <figure>
-  <img src="../../images/suno/ko/pro-vs-premier.webp?v=text-only" width="1280" height="720" alt="Pro는 월 20곡 다운로드, Premier는 월 60곡 다운로드와 Suno Studio를 제공합니다." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/pro-vs-premier.webp?v=pretendard" width="1280" height="720" alt="Pro는 월 20곡 다운로드, Premier는 월 60곡 다운로드와 Suno Studio를 제공합니다." loading="lazy" decoding="async">
   <figcaption>Pro와 Premier의 차이</figcaption>
 </figure>
 
@@ -57,7 +58,7 @@ Premier는 월 다운로드 한도가 60곡입니다. 한 달에 곡 파일을 �
 ## Platinum으로 올릴 만한 경우는 언제인가요?
 
 <figure>
-  <img src="../../images/suno/ko/platinum.webp" width="1280" height="720" alt="Platinum은 월 120곡 다운로드와 영상 크레딧 2만을 제공합니다. Premier에서 추가 구매할 비용과 비교하세요." loading="lazy" decoding="async">
+  <img src="../../images/suno/ko/platinum.webp?v=pretendard" width="1280" height="720" alt="Platinum은 월 120곡 다운로드와 영상 크레딧 2만을 제공합니다. Premier에서 추가 구매할 비용과 비교하세요." loading="lazy" decoding="async">
   <figcaption>Platinum을 비교할 기준</figcaption>
 </figure>
 

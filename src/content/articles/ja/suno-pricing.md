@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "suno\npricing"
+shareImage: /images/og/suno-pricing.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ Sunoのプランを選ぶときは、何曲生成するかと何曲をファイ�
 ## 料金と月間ダウンロード上限
 
 <figure>
-  <img src="../../../images/suno/monthly-plans.webp" width="1280" height="720" alt="月額とダウンロード上限" loading="lazy" decoding="async">
+  <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="月額とダウンロード上限" loading="lazy" decoding="async">
   <figcaption>月額とダウンロード上限</figcaption>
 </figure>
 
@@ -37,7 +38,7 @@ Sunoのプランを選ぶときは、何曲生成するかと何曲をファイ�
 ## 無料で作った曲は収益化動画に使えるか
 
 <figure>
-  <img src="../../../images/suno/commercial-use.webp" width="1280" height="720" alt="商用利用の手順" loading="lazy" decoding="async">
+  <img src="../../../images/suno/commercial-use.webp?v=pretendard" width="1280" height="720" alt="商用利用の手順" loading="lazy" decoding="async">
   <figcaption>商用利用の手順</figcaption>
 </figure>
 
@@ -48,7 +49,7 @@ Sunoのプランを選ぶときは、何曲生成するかと何曲をファイ�
 ## ProとPremierの違い
 
 <figure>
-  <img src="../../../images/suno/pro-vs-premier.webp" width="1280" height="720" alt="ProとPremierの比較" loading="lazy" decoding="async">
+  <img src="../../../images/suno/pro-vs-premier.webp?v=pretendard" width="1280" height="720" alt="ProとPremierの比較" loading="lazy" decoding="async">
   <figcaption>ProとPremierの比較</figcaption>
 </figure>
 
@@ -59,7 +60,7 @@ Premierは月60曲までダウンロードでき、Suno Studioも使えます。
 ## Platinumが向いている場合
 
 <figure>
-  <img src="../../../images/suno/platinum.webp" width="1280" height="720" alt="Platinumを検討する基準" loading="lazy" decoding="async">
+  <img src="../../../images/suno/platinum.webp?v=pretendard" width="1280" height="720" alt="Platinumを検討する基準" loading="lazy" decoding="async">
   <figcaption>Platinumを検討する基準</figcaption>
 </figure>
 

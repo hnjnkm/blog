@@ -9,7 +9,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
 coverTitle: "Delete\nHiggsfield\nAccount"
 coverAlt: "Higgsfield"
 ---
@@ -21,7 +21,7 @@ If you’re done with Higgsfield, first decide what you want to keep. Canceling 
 Download anything you want to keep from [Assets](https://higgsfield.ai/asset/all). Deletion also affects projects, trained characters, saved settings and remaining credits.
 
 <figure>
-  <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-delete.webp?v=pretendard" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
   <figcaption>Deletion at the bottom of Personal Profile</figcaption>
 </figure>
 

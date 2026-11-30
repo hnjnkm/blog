@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "如何取消 Suno 订阅：网页、iPhone 和 Android"
 coverStyle: "color-card"
 coverTitle: "cancel\nsuno"
+shareImage: /images/og/suno-cancel-subscription.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ coverGlow: "#F5A66B"
 ## 取消在 Suno 网页购买的订阅
 
 <figure>
-  <img src="../../../images/suno/cancel/web.webp" width="1280" height="720" alt="网页取消订阅" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/web.webp?v=pretendard" width="1280" height="720" alt="网页取消订阅" loading="lazy" decoding="async">
   <figcaption>网页取消订阅</figcaption>
 </figure>
 
@@ -34,7 +35,7 @@ coverGlow: "#F5A66B"
 ## 在 iPhone 上取消 App Store 订阅
 
 <figure>
-  <img src="../../../images/suno/cancel/ios.webp" width="1280" height="720" alt="iPhone 取消订阅" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/ios.webp?v=pretendard" width="1280" height="720" alt="iPhone 取消订阅" loading="lazy" decoding="async">
   <figcaption>iPhone 取消订阅</figcaption>
 </figure>
 
@@ -47,7 +48,7 @@ coverGlow: "#F5A66B"
 ## 在 Android 上取消 Google Play 订阅
 
 <figure>
-  <img src="../../../images/suno/cancel/android.webp" width="1280" height="720" alt="Android 取消订阅" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/android.webp?v=pretendard" width="1280" height="720" alt="Android 取消订阅" loading="lazy" decoding="async">
   <figcaption>Android 取消订阅</figcaption>
 </figure>
 
@@ -60,7 +61,7 @@ coverGlow: "#F5A66B"
 ## 取消前需要确认什么
 
 <figure>
-  <img src="../../../images/suno/cancel/before-cancel.webp" width="1280" height="720" alt="取消前的确认事项" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="取消前的确认事项" loading="lazy" decoding="async">
   <figcaption>取消前的确认事项</figcaption>
 </figure>
 

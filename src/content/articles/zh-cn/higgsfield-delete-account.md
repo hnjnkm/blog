@@ -9,7 +9,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
 coverAlt: "Higgsfield"
 ---
 
@@ -20,7 +20,7 @@ coverAlt: "Higgsfield"
 先从 [Assets](https://higgsfield.ai/asset/all) 下载需要保留的图片和视频。注销也会影响项目、训练过的角色、已保存的设置和剩余点数。
 
 <figure>
-  <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-delete.webp?v=pretendard" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account。" loading="lazy" decoding="async">
   <figcaption>Personal Profile 底部的注销入口</figcaption>
 </figure>
 

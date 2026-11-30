@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png"
+shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
 ---
 
 Un límite de archivos puede interrumpir el resumen de un PDF. Un límite de investigación puede dejar un informe a medias. Si lo primero te ocurre a menudo, empieza por comparar Go. Si necesitas herramientas para investigar y razonar a fondo, vale la pena mirar Plus.
@@ -20,7 +20,7 @@ Un límite de archivos puede interrumpir el resumen de un PDF. Un límite de inv
 ## Cuánto cuesta ChatGPT al mes
 
 <figure>
-  <img src="../../../images/chatgpt/monthly-prices.webp" width="1280" height="720" alt="Precios mensuales en EE. UU." loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="Precios mensuales en EE. UU." loading="lazy" decoding="async">
   <figcaption>Precios mensuales en EE. UU.</figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ Consulta de fuentes oficiales de OpenAI el 30 de noviembre de 2026. La tabla tom
 ## Qué diferencia hay entre Free y Go
 
 <figure>
-  <img src="../../../images/chatgpt/free-vs-go.webp" width="1280" height="720" alt="Límites de Free y Go" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/free-vs-go.webp?v=pretendard" width="1280" height="720" alt="Límites de Free y Go" loading="lazy" decoding="async">
   <figcaption>Límites de Free y Go</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ Free permite adjuntar archivos, generar imágenes y usar la investigación en pr
 ## ChatGPT Go o Plus: qué cambia
 
 <figure>
-  <img src="../../../images/chatgpt/go-vs-plus.webp" width="1280" height="720" alt="Funciones de Go y Plus" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/go-vs-plus.webp?v=pretendard" width="1280" height="720" alt="Funciones de Go y Plus" loading="lazy" decoding="async">
   <figcaption>Funciones de Go y Plus</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ Plus da acceso a razonamiento avanzado y amplía el uso de la investigación en 
 ## Cuándo merece la pena ChatGPT Pro
 
 <figure>
-  <img src="../../../images/chatgpt/pro-tiers.webp" width="1280" height="720" alt="Precios mensuales de Pro en EE. UU." loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/pro-tiers.webp?v=pretendard" width="1280" height="720" alt="Precios mensuales de Pro en EE. UU." loading="lazy" decoding="async">
   <figcaption>Precios mensuales de Pro en EE. UU.</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ Pro parte de 100 USD al mes. OpenAI enumera tres niveles, de 100, 200 y 500 USD,
 ## Cómo consultar el precio de ChatGPT en tu país
 
 <figure>
-  <img src="../../../images/chatgpt/checkout.webp" width="1280" height="720" alt="Qué revisar antes de pagar" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/checkout.webp?v=pretendard" width="1280" height="720" alt="Qué revisar antes de pagar" loading="lazy" decoding="async">
   <figcaption>Qué revisar antes de pagar</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Comprueba la moneda de facturación y el importe final antes de pagar. El precio
 ## Qué plan de ChatGPT te conviene
 
 <figure>
-  <img src="../../../images/chatgpt/choose-a-plan.webp" width="1280" height="720" alt="Planes según el uso" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/choose-a-plan.webp?v=pretendard" width="1280" height="720" alt="Planes según el uso" loading="lazy" decoding="async">
   <figcaption>Planes según el uso</figcaption>
 </figure>
 

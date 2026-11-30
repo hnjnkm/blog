@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "suno\npricing"
+shareImage: /images/og/suno-pricing.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ coverGlow: "#F5A66B"
 ## 价格和每月歌曲下载额度
 
 <figure>
-  <img src="../../../images/suno/monthly-plans.webp" width="1280" height="720" alt="月付价格与下载额度" loading="lazy" decoding="async">
+  <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="月付价格与下载额度" loading="lazy" decoding="async">
   <figcaption>月付价格与下载额度</figcaption>
 </figure>
 
@@ -37,7 +38,7 @@ coverGlow: "#F5A66B"
 ## 免费生成的歌曲能用于变现视频吗？
 
 <figure>
-  <img src="../../../images/suno/commercial-use.webp" width="1280" height="720" alt="准备商用歌曲的步骤" loading="lazy" decoding="async">
+  <img src="../../../images/suno/commercial-use.webp?v=pretendard" width="1280" height="720" alt="准备商用歌曲的步骤" loading="lazy" decoding="async">
   <figcaption>准备商用歌曲的步骤</figcaption>
 </figure>
 
@@ -48,7 +49,7 @@ coverGlow: "#F5A66B"
 ## Pro 和 Premier 有什么区别？
 
 <figure>
-  <img src="../../../images/suno/pro-vs-premier.webp" width="1280" height="720" alt="Pro 与 Premier 对比" loading="lazy" decoding="async">
+  <img src="../../../images/suno/pro-vs-premier.webp?v=pretendard" width="1280" height="720" alt="Pro 与 Premier 对比" loading="lazy" decoding="async">
   <figcaption>Pro 与 Premier 对比</figcaption>
 </figure>
 
@@ -59,7 +60,7 @@ Premier 每月可下载 60 首歌曲，并包含 Suno Studio。如果只需要�
 ## 什么情况下值得升级到 Platinum？
 
 <figure>
-  <img src="../../../images/suno/platinum.webp" width="1280" height="720" alt="何时考虑 Platinum" loading="lazy" decoding="async">
+  <img src="../../../images/suno/platinum.webp?v=pretendard" width="1280" height="720" alt="何时考虑 Platinum" loading="lazy" decoding="async">
   <figcaption>何时考虑 Platinum</figcaption>
 </figure>
 

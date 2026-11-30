@@ -9,7 +9,7 @@ type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: /images/og/higgsfield-pricing.png?v=pretendard
 coverAlt: "Higgsfield"
 ---
 
@@ -27,7 +27,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
 | Ultra | $129+ | 3,000 / 6,000 / 9,000 | 8 |
 
 <figure>
-  <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter incluye 270 créditos, Plus 1.200 y la configuración básica de Ultra 3.000." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-credits.webp?v=pretendard" width="1280" height="720" alt="Starter incluye 270 créditos, Plus 1.200 y la configuración básica de Ultra 3.000." loading="lazy" decoding="async">
   <figcaption>Créditos mensuales por plan</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
 
 El coste depende del modelo, la resolución y la duración. El botón de generación muestra cuántos créditos se descontarán. Si cada intento cuesta ocho y pruebas seis veces, necesitarás **48 créditos** para esa toma.
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="Ocho por seis son 48." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=pretendard" width="1280" height="720" alt="Ocho por seis son 48." loading="lazy" decoding="async">
   <figcaption>Créditos para seis generaciones</figcaption>
 </figure>
 Los créditos se reinician al renovar un plan mensual o cada 30 días desde la compra en un plan anual. Los créditos de suscripción sin usar no se acumulan. Las ventajas Unlimited y las generaciones gratuitas de la web tienen modelos y plazos definidos, y no se aplican a MCP, CLI, Canvas ni Supercomputer.

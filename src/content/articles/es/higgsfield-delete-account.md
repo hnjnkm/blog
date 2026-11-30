@@ -9,7 +9,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
 coverAlt: "Higgsfield"
 ---
 
@@ -20,7 +20,7 @@ Si vas a dejar de usar Higgsfield, piensa primero si quieres conservar tus creac
 Descarga desde [Assets](https://higgsfield.ai/asset/all) las imágenes y los vídeos que quieras guardar. La eliminación también afecta a proyectos, personajes entrenados, ajustes y créditos restantes.
 
 <figure>
-  <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-delete.webp?v=pretendard" width="1280" height="720" alt="Manage Account → Personal Profile → Manage Account Deletion → Delete Account." loading="lazy" decoding="async">
   <figcaption>Opción de borrado al final de Personal Profile</figcaption>
 </figure>
 

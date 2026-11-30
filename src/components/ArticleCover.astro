@@ -45,6 +45,13 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 )}
 
 <style>
+  @font-face {
+    font-family: Pretendard;
+    src: url(../assets/pretendard-latin.ttf) format("truetype");
+    font-weight: 45 920;
+    font-display: block;
+  }
+
   .color-cover {
     --corner-radius: var(--thumbnail-radius, 24px);
     --cover-center: #8fc9df;
@@ -71,11 +78,11 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     position: relative;
     width: 100%;
     height: 100%;
-    font-family: var(--site-font);
+    font-family: Pretendard, sans-serif;
     font-size: 73.6px;
     font-weight: 500;
   }
-  .color-cover-title text { letter-spacing: -.065em; }
+  .color-cover-title text { letter-spacing: -.04em; }
   .cover-outline {
     fill: white;
     filter: url(#cover-white-shape);

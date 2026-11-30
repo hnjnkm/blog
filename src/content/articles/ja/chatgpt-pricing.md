@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png"
+shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
 ---
 
 PDFを要約したいのにファイルを追加できなくなる日もあれば、調査レポートの途中で上限に達する日もあります。ファイルをもっと添付したいならGoから。調査や複雑な作業に使う機能が必要ならPlusを見てみるとよいでしょう。
@@ -20,7 +20,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 ## ChatGPTの月額料金一覧
 
 <figure>
-  <img src="../../../images/chatgpt/monthly-prices.webp" width="1280" height="720" alt="米国の月額料金" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="米国の月額料金" loading="lazy" decoding="async">
   <figcaption>米国の月額料金</figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 ## 無料プランとGoの違い
 
 <figure>
-  <img src="../../../images/chatgpt/free-vs-go.webp" width="1280" height="720" alt="無料プランとGoの利用上限" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/free-vs-go.webp?v=pretendard" width="1280" height="720" alt="無料プランとGoの利用上限" loading="lazy" decoding="async">
   <figcaption>無料プランとGoの利用上限</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 ## ChatGPT GoとPlusの違い
 
 <figure>
-  <img src="../../../images/chatgpt/go-vs-plus.webp" width="1280" height="720" alt="GoとPlusの機能比較" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/go-vs-plus.webp?v=pretendard" width="1280" height="720" alt="GoとPlusの機能比較" loading="lazy" decoding="async">
   <figcaption>GoとPlusの機能比較</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ Plusでは高度な推論モデルを利用でき、ディープリサーチやC
 ## ChatGPT Proが必要になる場面
 
 <figure>
-  <img src="../../../images/chatgpt/pro-tiers.webp" width="1280" height="720" alt="Proの米国月額料金" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/pro-tiers.webp?v=pretendard" width="1280" height="720" alt="Proの米国月額料金" loading="lazy" decoding="async">
   <figcaption>Proの米国月額料金</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ Proは月額100米ドルからで、100・200・500米ドルの三段階です�
 ## 自分の地域のChatGPT料金を確認する方法
 
 <figure>
-  <img src="../../../images/chatgpt/checkout.webp" width="1280" height="720" alt="契約前の確認項目" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/checkout.webp?v=pretendard" width="1280" height="720" alt="契約前の確認項目" loading="lazy" decoding="async">
   <figcaption>契約前の確認項目</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Proは月額100米ドルからで、100・200・500米ドルの三段階です�
 ## 自分に合うChatGPTプランの選び方
 
 <figure>
-  <img src="../../../images/chatgpt/choose-a-plan.webp" width="1280" height="720" alt="用途別のプラン選び" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/choose-a-plan.webp?v=pretendard" width="1280" height="720" alt="用途別のプラン選び" loading="lazy" decoding="async">
   <figcaption>用途別のプラン選び</figcaption>
 </figure>
 

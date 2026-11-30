@@ -10,7 +10,7 @@ coverAlt: ChatGPT 구독 취소
 coverStyle: color-card
 coverTitle: "cancel\nchatgpt"
 coverGlow: "#F3E656"
-shareImage: /images/og/chatgpt-cancel-subscription.png
+shareImage: /images/og/chatgpt-cancel-subscription.png?v=pretendard
 ---
 
 챗GPT를 아이폰에서 쓰고 있다고 해서 아이폰 설정에 구독이 뜨는 건 아닙니다. 처음에 웹에서 결제했다면 해지도 웹에서 해야 합니다. 메뉴를 찾기 전에 **결제 영수증을 열어 웹, Apple App Store, Google Play 중 어디에서 결제했는지** 먼저 확인해 보시면 좋겠습니다.
@@ -18,7 +18,7 @@ shareImage: /images/og/chatgpt-cancel-subscription.png
 ## 웹에서 결제한 챗GPT 구독은 어떻게 취소하나요?
 
 <figure>
-  <img src="../../images/chatgpt/cancel/ko/web.webp" width="1280" height="720" alt="ChatGPT 웹에서 설정, 결제, 플랜 취소 순서로 이동합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/cancel/ko/web.webp?v=pretendard" width="1280" height="720" alt="ChatGPT 웹에서 설정, 결제, 플랜 취소 순서로 이동합니다." loading="lazy" decoding="async">
   <figcaption>웹에서 결제한 구독의 취소 경로</figcaption>
 </figure>
 
@@ -27,7 +27,7 @@ shareImage: /images/og/chatgpt-cancel-subscription.png
 ## 아이폰에서 챗GPT 구독을 해지하려면 어디로 가나요?
 
 <figure>
-  <img src="../../images/chatgpt/cancel/ko/iphone.webp" width="1280" height="720" alt="아이폰 설정에서 본인 이름, 구독, ChatGPT, 구독 취소 순서로 이동합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/cancel/ko/iphone.webp?v=pretendard" width="1280" height="720" alt="아이폰 설정에서 본인 이름, 구독, ChatGPT, 구독 취소 순서로 이동합니다." loading="lazy" decoding="async">
   <figcaption>아이폰의 Apple 구독 관리 경로</figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ App Store에서 결제했다면 **아이폰 설정 → 본인 이름 → 구독 
 ## 안드로이드에서 챗GPT 구독은 어떻게 해지하나요?
 
 <figure>
-  <img src="../../images/chatgpt/cancel/ko/android.webp" width="1280" height="720" alt="Google Play의 구독 메뉴에서 ChatGPT를 골라 구독을 취소합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/cancel/ko/android.webp?v=pretendard" width="1280" height="720" alt="Google Play의 구독 메뉴에서 ChatGPT를 골라 구독을 취소합니다." loading="lazy" decoding="async">
   <figcaption>Google Play에서 구독을 취소하는 경로</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ Google Play에서 결제했다면 구매에 사용한 Google 계정으로 Play �
 ## 구독을 취소하면 언제까지 쓸 수 있나요? 환불도 되나요?
 
 <figure>
-  <img src="../../images/chatgpt/cancel/ko/renewal.webp" width="1280" height="720" alt="갱신 24시간 전까지 해지하고 결제한 기간이 끝나는 날짜를 확인합니다. 환불은 별도 신청이 필요합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/cancel/ko/renewal.webp?v=pretendard" width="1280" height="720" alt="갱신 24시간 전까지 해지하고 결제한 기간이 끝나는 날짜를 확인합니다. 환불은 별도 신청이 필요합니다." loading="lazy" decoding="async">
   <figcaption>해지 마감·이용 종료일·환불 확인</figcaption>
 </figure>
 

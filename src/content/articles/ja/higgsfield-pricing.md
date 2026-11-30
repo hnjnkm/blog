@@ -9,7 +9,7 @@ type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: /images/og/higgsfield-pricing.png?v=pretendard
 coverAlt: "Higgsfield"
 ---
 
@@ -27,7 +27,7 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 | Ultra | $129+ | 3,000 / 6,000 / 9,000 | 8 |
 
 <figure>
-  <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starterは270、Plusは1,200、Ultraの基本構成は3,000クレジット。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-credits.webp?v=pretendard" width="1280" height="720" alt="Starterは270、Plusは1,200、Ultraの基本構成は3,000クレジット。" loading="lazy" decoding="async">
   <figcaption>有料プラン別の月間クレジット</figcaption>
 </figure>
 
@@ -39,7 +39,7 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 
 消費量はモデル、解像度、動画の長さによって異なり、実行前に生成ボタンで確認できます。仮に1回に8クレジットかかり、同じカットを6回試すなら、必要なのは **48クレジット**です。
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp" width="1280" height="720" alt="8掛ける6は48。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=pretendard" width="1280" height="720" alt="8掛ける6は48。" loading="lazy" decoding="async">
   <figcaption>6回生成する場合のクレジット</figcaption>
 </figure>
 月払いのクレジットは更新時に、年払いは購入日から30日ごとにリセットされます。未使用分は繰り越せません。Unlimitedや無料生成には対象モデルと期間があり、ウェブサイトのこれらの特典はMCP、CLI、Canvas、Supercomputerには適用されません。

@@ -8,7 +8,7 @@ publishedAt: 2026-11-30
 cover: /desk-lamp.webp
 coverStyle: color-card
 coverTitle: "desk\nlamp\nguide"
-shareImage: /images/og/desk-lamp.png
+shareImage: /images/og/desk-lamp.png?v=pretendard
 coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
 ---
 

@@ -9,7 +9,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
 coverAlt: "Higgsfield"
 ---
 
@@ -20,7 +20,7 @@ Higgsfieldの利用をやめるときは、作品を残したいかどうかを�
 削除する前に、残したい画像や動画を [Assets](https://higgsfield.ai/asset/all) からダウンロードしてください。プロジェクト、学習済みキャラクター、設定、残りのクレジットも削除の対象になります。
 
 <figure>
-  <img src="../../../images/higgsfield/international-delete.webp" width="1280" height="720" alt="Manage Account、Personal Profile、Manage Account Deletion、Delete Accountの順に進みます。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-delete.webp?v=pretendard" width="1280" height="720" alt="Manage Account、Personal Profile、Manage Account Deletion、Delete Accountの順に進みます。" loading="lazy" decoding="async">
   <figcaption>Personal Profile下部の削除項目</figcaption>
 </figure>
 

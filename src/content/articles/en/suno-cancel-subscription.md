@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "How to cancel Suno on the web, iPhone or Android"
 coverStyle: "color-card"
 coverTitle: "cancel\nsuno"
+shareImage: /images/og/suno-cancel-subscription.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ Start with the receipt. If Suno billed you directly, cancel from your Suno accou
 ## Cancel a Suno subscription paid on the web
 
 <figure>
-  <img src="../../../images/suno/cancel/web.webp" width="1280" height="720" alt="Web cancellation" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/web.webp?v=pretendard" width="1280" height="720" alt="Web cancellation" loading="lazy" decoding="async">
   <figcaption>Web cancellation</figcaption>
 </figure>
 
@@ -34,7 +35,7 @@ If Manage is missing, check which account appears on the receipt. Apple and Goog
 ## Cancel an App Store subscription on iPhone
 
 <figure>
-  <img src="../../../images/suno/cancel/ios.webp" width="1280" height="720" alt="iPhone cancellation" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/ios.webp?v=pretendard" width="1280" height="720" alt="iPhone cancellation" loading="lazy" decoding="async">
   <figcaption>iPhone cancellation</figcaption>
 </figure>
 
@@ -47,7 +48,7 @@ Open **Settings → your name → Subscriptions → Suno → Cancel Subscription
 ## Cancel a Google Play subscription on Android
 
 <figure>
-  <img src="../../../images/suno/cancel/android.webp" width="1280" height="720" alt="Android cancellation" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/android.webp?v=pretendard" width="1280" height="720" alt="Android cancellation" loading="lazy" decoding="async">
   <figcaption>Android cancellation</figcaption>
 </figure>
 
@@ -60,7 +61,7 @@ Open **Settings → Google → your name → Manage your Google Account → Paym
 ## What to check before cancelling
 
 <figure>
-  <img src="../../../images/suno/cancel/before-cancel.webp" width="1280" height="720" alt="Before you cancel" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="Before you cancel" loading="lazy" decoding="async">
   <figcaption>Before you cancel</figcaption>
 </figure>
 

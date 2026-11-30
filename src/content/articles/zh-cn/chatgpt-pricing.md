@@ -12,7 +12,7 @@ coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
 coverTitle: "chatgpt\npricing"
-shareImage: "/images/og/chatgpt-pricing-yellow.png"
+shareImage: "/images/og/chatgpt-pricing-yellow.png?v=pretendard"
 ---
 
 想让 ChatGPT 总结一份 PDF，却已经无法上传文件。有时则是研究报告写到一半才遇到额度限制。如果主要是文件和图片用得不够，先看看 Go。如果常做资料调查或复杂任务，再对比 Plus 的功能和额度。
@@ -20,7 +20,7 @@ shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ## ChatGPT 各套餐每月多少钱？
 
 <figure>
-  <img src="../../../images/chatgpt/monthly-prices.webp" width="1280" height="720" alt="美国月费对比" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="美国月费对比" loading="lazy" decoding="async">
   <figcaption>美国月费对比</figcaption>
 </figure>
 
@@ -36,7 +36,7 @@ shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ## 免费版和 Go 有什么区别？
 
 <figure>
-  <img src="../../../images/chatgpt/free-vs-go.webp" width="1280" height="720" alt="免费版和 Go 的额度" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/free-vs-go.webp?v=pretendard" width="1280" height="720" alt="免费版和 Go 的额度" loading="lazy" decoding="async">
   <figcaption>免费版和 Go 的额度</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ## ChatGPT Go 和 Plus 怎么选？
 
 <figure>
-  <img src="../../../images/chatgpt/go-vs-plus.webp" width="1280" height="720" alt="Go 与 Plus 功能对比" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/go-vs-plus.webp?v=pretendard" width="1280" height="720" alt="Go 与 Plus 功能对比" loading="lazy" decoding="async">
   <figcaption>Go 与 Plus 功能对比</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ Plus 提供高级推理模型，并扩大深度研究和 Codex 的使用额度�
 ## 什么时候需要 ChatGPT Pro？
 
 <figure>
-  <img src="../../../images/chatgpt/pro-tiers.webp" width="1280" height="720" alt="Pro 各档美国月费" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/pro-tiers.webp?v=pretendard" width="1280" height="720" alt="Pro 各档美国月费" loading="lazy" decoding="async">
   <figcaption>Pro 各档美国月费</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ Pro 每月 100 美元起。官方列出 100、200 和 500 美元三档，使用�
 ## 如何查看所在地区的 ChatGPT 订阅价格？
 
 <figure>
-  <img src="../../../images/chatgpt/checkout.webp" width="1280" height="720" alt="付款前核对事项" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/checkout.webp?v=pretendard" width="1280" height="720" alt="付款前核对事项" loading="lazy" decoding="async">
   <figcaption>付款前核对事项</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ Pro 每月 100 美元起。官方列出 100、200 和 500 美元三档，使用�
 ## 哪个 ChatGPT 套餐适合我的工作？
 
 <figure>
-  <img src="../../../images/chatgpt/choose-a-plan.webp" width="1280" height="720" alt="按用途选择套餐" loading="lazy" decoding="async">
+  <img src="../../../images/chatgpt/choose-a-plan.webp?v=pretendard" width="1280" height="720" alt="按用途选择套餐" loading="lazy" decoding="async">
   <figcaption>按用途选择套餐</figcaption>
 </figure>
 

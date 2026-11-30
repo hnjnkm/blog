@@ -7,7 +7,7 @@ type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: /images/og/higgsfield-pricing.png?v=pretendard
 coverAlt: 힉스필드 로고
 ---
 
@@ -25,7 +25,7 @@ coverAlt: 힉스필드 로고
 | Ultra | $129부터 | 3,000 / 6,000 / 9,000 | 8개 |
 
 <figure>
-  <img src="../../images/higgsfield/monthly-credits.webp" width="1280" height="720" alt="Starter 270, Plus 1,200, 기본 Ultra 3,000크레딧을 비교한 막대 그래프" loading="lazy" decoding="async">
+  <img src="../../images/higgsfield/monthly-credits.webp?v=pretendard" width="1280" height="720" alt="Starter 270, Plus 1,200, 기본 Ultra 3,000크레딧을 비교한 막대 그래프" loading="lazy" decoding="async">
   <figcaption>유료 플랜별 월 크레딧</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ coverAlt: 힉스필드 로고
 크레딧은 이미지를 만들거나 영상을 생성할 때 차감되는 단위입니다. 모델, 해상도, 영상 길이에 따라 비용이 달라지며, 생성 버튼에서 실행하기 전 차감량을 확인할 수 있습니다.
 
 <figure>
-  <img src="../../images/higgsfield/credit-calculation.webp" width="1280" height="720" alt="한 번에 8크레딧을 쓰는 작업을 여섯 번 시도하면 48크레딧이 드는 계산 예시" loading="lazy" decoding="async">
+  <img src="../../images/higgsfield/credit-calculation.webp?v=pretendard" width="1280" height="720" alt="한 번에 8크레딧을 쓰는 작업을 여섯 번 시도하면 48크레딧이 드는 계산 예시" loading="lazy" decoding="async">
   <figcaption>영상 여섯 번 생성 시 크레딧 예시</figcaption>
 </figure>
 

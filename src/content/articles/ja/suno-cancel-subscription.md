@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "Sunoの解約方法：ウェブ・iPhone・Androidの支払い別"
 coverStyle: "color-card"
 coverTitle: "cancel\nsuno"
+shareImage: /images/og/suno-cancel-subscription.png?v=pretendard
 coverGlow: "#F5A66B"
 ---
 
@@ -19,7 +20,7 @@ coverGlow: "#F5A66B"
 ## Sunoのウェブで支払った場合
 
 <figure>
-  <img src="../../../images/suno/cancel/web.webp" width="1280" height="720" alt="ウェブで解約" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/web.webp?v=pretendard" width="1280" height="720" alt="ウェブで解約" loading="lazy" decoding="async">
   <figcaption>ウェブで解約</figcaption>
 </figure>
 
@@ -34,7 +35,7 @@ Sunoにログインし、アカウントページを開きます。<strong>My su
 ## iPhoneでApp Storeの契約を解約する
 
 <figure>
-  <img src="../../../images/suno/cancel/ios.webp" width="1280" height="720" alt="iPhoneで解約" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/ios.webp?v=pretendard" width="1280" height="720" alt="iPhoneで解約" loading="lazy" decoding="async">
   <figcaption>iPhoneで解約</figcaption>
 </figure>
 
@@ -47,7 +48,7 @@ iPhoneで<strong>設定 → 自分の名前 → サブスクリプション → 
 ## AndroidでGoogle Playの契約を解約する
 
 <figure>
-  <img src="../../../images/suno/cancel/android.webp" width="1280" height="720" alt="Androidで解約" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/android.webp?v=pretendard" width="1280" height="720" alt="Androidで解約" loading="lazy" decoding="async">
   <figcaption>Androidで解約</figcaption>
 </figure>
 
@@ -60,7 +61,7 @@ iPhoneで<strong>設定 → 自分の名前 → サブスクリプション → 
 ## 解約前に確認すること
 
 <figure>
-  <img src="../../../images/suno/cancel/before-cancel.webp" width="1280" height="720" alt="解約前の確認事項" loading="lazy" decoding="async">
+  <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="解約前の確認事項" loading="lazy" decoding="async">
   <figcaption>解約前の確認事項</figcaption>
 </figure>
 

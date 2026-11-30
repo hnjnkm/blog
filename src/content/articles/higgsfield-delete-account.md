@@ -7,14 +7,14 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: /images/og/higgsfield-delete-account.png?v=pretendard
 coverAlt: 힉스필드 로고
 ---
 
 힉스필드를 그만 쓰려고 할 때, 구독을 해지해야 할까요? 계정을 삭제해야 할까요? 두 기능 모두 이후 자동 결제를 멈추지만, 저장해 둔 작업을 계속 볼 수 있는지가 다릅니다. 어디까지 정리하고 싶은지부터 생각해 보시면 좋겠습니다.
 
 <figure>
-  <img src="../../images/higgsfield/cancel-or-delete.webp" width="1280" height="720" alt="구독 해지는 계정과 생성물을 유지하고, 계정 삭제는 생성물 삭제 절차까지 시작합니다." loading="lazy" decoding="async">
+  <img src="../../images/higgsfield/cancel-or-delete.webp?v=pretendard" width="1280" height="720" alt="구독 해지는 계정과 생성물을 유지하고, 계정 삭제는 생성물 삭제 절차까지 시작합니다." loading="lazy" decoding="async">
   <figcaption>구독 해지와 계정 삭제</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ coverAlt: 힉스필드 로고
 계정을 삭제하기 전에 [Assets](https://higgsfield.ai/asset/all)에서 보관할 이미지와 영상을 내려받아 주세요. 계정 삭제는 생성물 외에도 프로젝트, 학습한 캐릭터, 저장 설정, 남은 크레딧에 영향을 줍니다.
 
 <figure>
-  <img src="../../images/higgsfield/delete-menu-path.webp" width="1280" height="720" alt="Manage Account, Personal Profile, Manage Account Deletion, Delete Account 순서로 이동하는 경로" loading="lazy" decoding="async">
+  <img src="../../images/higgsfield/delete-menu-path.webp?v=pretendard" width="1280" height="720" alt="Manage Account, Personal Profile, Manage Account Deletion, Delete Account 순서로 이동하는 경로" loading="lazy" decoding="async">
   <figcaption>Personal Profile 하단의 삭제 메뉴</figcaption>
 </figure>
 
