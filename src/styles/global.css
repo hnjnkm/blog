@@ -24,7 +24,7 @@ img { display: block; width: 100%; height: auto; }
 .skip:focus { width: auto; height: auto; clip-path: none; z-index: 3; padding: 12px; background: #171717; }
 
 .sidebar { position: sticky; top: 0; align-self: start; min-height: 100dvh; padding: 25px 22px; border-right: 1px solid var(--line); }
-.brand { display: inline-block; font-size: 24px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.brand { display: inline-block; font-size: 24px; font-weight: 600; line-height: 1.2; white-space: nowrap; letter-spacing: -0.05em; }
 .intro { margin: 24px 0 30px; color: var(--muted); font-size: 13px; line-height: 1.6; }
 nav { display: grid; }
 nav a { padding: 9px 0; color: var(--muted); font-size: 14px; }
