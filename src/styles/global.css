@@ -326,6 +326,7 @@ main {
 .prose th { vertical-align: bottom; }
 
 @media (width > 900px) {
+  .card :is(h2, h3) { line-height: 1.2; letter-spacing: -.16em; }
   .story-heading h1 { -webkit-text-stroke-width: 0; }
 }
 @media (max-width: 900px) {
