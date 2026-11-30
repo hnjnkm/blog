@@ -7,8 +7,8 @@ cardSummary: "Check where the light falls, how the lamp mounts and whether it ca
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-manual.webp
-coverAlt: "Black-and-white technical illustration of a desk lamp"
+cover: /images/covers/desk-lamp-blueprint.webp
+coverAlt: "A desk lamp drafted in blue lines on a pale blue background"
 coverCredit: "AI-generated concept image"
 ---
 

@@ -5,7 +5,7 @@ cardSummary: "생성물을 백업하고 계정을 삭제하는 방법, 30일 복
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /images/covers/higgsfield-manual.webp
+cover: /images/covers/higgsfield-blueprint.webp
 coverAlt: 힉스필드 로고
 coverCredit: Higgsfield
 ---
