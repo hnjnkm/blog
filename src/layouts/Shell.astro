@@ -6,7 +6,7 @@ import { copy, language, localePath, type Locale } from '../lib/locales';
 import { sections } from '../lib/sections';
 import '../styles/global.css';
 
-const { title, description, active, label, article = false, locale, paths } = Astro.props;
+const { title, description, active, article = false, locale, paths } = Astro.props;
 const lang = locale as Locale;
 const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
@@ -98,7 +98,6 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
       </div>
     </header>
     <main id="main" class:list={{ "article-main": article }}>
-      {article && <div class="topbar"><span>{label}</span><slot name="meta" /></div>}
       <slot />
     </main>
   </body>

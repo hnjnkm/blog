@@ -13,18 +13,16 @@ const published = articleDate(data.publishedAt, data.locale);
 const categoryLabel = t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]];
 const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
 ---
-<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} label={`archive / ${categoryLabel}`} locale={data.locale} paths={paths} article>
-  <a slot="meta" href={categoryUrl}>{t.back}</a>
+<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} locale={data.locale} paths={paths} article>
   <article class="story">
     <div class="story-copy">
       <header class="story-heading">
-        <a class="card-chip card-chip-category smoothed" href={categoryUrl}>{categoryLabel}</a>
-        <h1>{data.title}</h1>
-        <div class="article-byline">
-          <span>{articleAuthor(data.author, data.locale)}</span>
-          <time datetime={published.datetime}>{published.label}</time>
+        <div class="card-chips">
+          <a class="card-chip card-chip-category smoothed" href={categoryUrl}>{categoryLabel}</a>
+          <span class="card-chip smoothed">{articleAuthor(data.author, data.locale)}</span>
         </div>
-        <p class="dek">{data.description}</p>
+        <h1>{data.title}</h1>
+        <time class="story-date" datetime={published.datetime}>{published.label}</time>
       </header>
       <figure>
         <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />

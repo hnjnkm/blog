@@ -29,7 +29,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
 ---
 {props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
 {listing && t && heading && (
-  <Shell title={listing.section ? `${heading} / Living Archive` : 'Living Archive'} description={t.intro} active={listing.section} label={`archive / ${heading}`} locale={listing.locale} paths={listing.paths}>
+  <Shell title={listing.section ? `${heading} / Living Archive` : 'Living Archive'} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
     {listing.section ? (
       <header class="listing-heading">
         <h1>{heading}</h1>
