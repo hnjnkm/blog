@@ -3,7 +3,7 @@ import { sitePath } from '../lib/site-path';
 import { render } from 'astro:content';
 import Shell from '../layouts/Shell.astro';
 import ArticleComments from './ArticleComments.astro';
-import { articleDate, articleKey } from '../lib/articles';
+import { articleAuthor, articleDate, articleKey } from '../lib/articles';
 import { copy, localePath } from '../lib/locales';
 const { article, paths } = Astro.props;
 const { data } = article;
@@ -21,7 +21,7 @@ const typeLink = { introduction: data.category, guide: 'guides', 'how-to': 'guid
         <a class="article-category" href={sitePath(localePath(data.locale, `/${typeLink}/`))}>{t.types[typeIndex]}</a>
         <h1>{data.title}</h1>
         <div class="article-byline">
-          <span>{data.author}</span>
+          <span>{articleAuthor(data.author, data.locale)}</span>
           <time datetime={published.datetime}>{published.label}</time>
         </div>
         <p class="dek">{data.description}</p>

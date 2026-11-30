@@ -198,6 +198,20 @@ a.article-category:hover { text-decoration: underline; text-underline-offset: 4p
   line-height: 1.5;
 }
 .article-byline span { color: var(--text); font-weight: 560; }
+.card-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.card-chip {
+  --corner-radius: 7px;
+  padding: 3px 8px;
+  background: var(--page);
+  color: var(--text);
+  font-size: .8125rem;
+  font-weight: 560;
+  line-height: 1.4;
+}
+.card-chip-category {
+  background: color-mix(in srgb, var(--accent) 15%, var(--card-surface));
+  color: var(--accent);
+}
 .card .article-byline { margin-top: 12px; }
 .story-heading .article-byline { display: grid; gap: 2px; margin-top: 0; font-size: .9375rem; }
 
@@ -228,7 +242,7 @@ a.article-category:hover { text-decoration: underline; text-underline-offset: 4p
   .category-feed .card-copy { padding: 14px 12px 16px; }
   .category-feed .card h2 { font-size: 1.3rem; }
   .card-copy { padding: 10px 7px 12px; }
-  .card .article-byline { column-gap: 8px; }
+  .card-chip { padding-inline: 6px; }
   .topbar { margin: 22px 0 18px; }
   .story-copy > figure { margin-top: 26px; }
 }

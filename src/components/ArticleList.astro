@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { sitePath } from '../lib/site-path';
 import { copy, type Locale } from '../lib/locales';
-import { articleDate, articlePath } from '../lib/articles';
+import { articleAuthor, articleDate, articlePath } from '../lib/articles';
 
 const { articles, locale } = Astro.props as { articles: CollectionEntry<'articles'>[]; locale: Locale };
 const t = copy[locale];
@@ -17,11 +17,13 @@ const t = copy[locale];
         <a href={sitePath(articlePath(entry))}>
           <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
           <div class="card-copy">
-            <span class="article-category">{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
+            <div class="card-chips">
+              <span class="card-chip card-chip-category smoothed">{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
+              <span class="card-chip smoothed">{articleAuthor(data.author, locale)}</span>
+            </div>
             <h2>{data.title}</h2>
             <p>{data.description}</p>
             <div class="article-byline">
-              <span>{data.author}</span>
               <time datetime={published.datetime}>{published.label}</time>
             </div>
           </div>
