@@ -12,6 +12,7 @@ const { title, description, active, label, article = false } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <meta name="description" content={description} />
+    <meta property="og:site_name" content="리빙 아카이브" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
@@ -20,7 +21,7 @@ const { title, description, active, label, article = false } = Astro.props;
   <body>
     <a class="skip" href="#main">본문 바로가기</a>
     <aside class="sidebar">
-      <a class="brand" href={sitePath("/")}>field<br />notes<span>.</span></a>
+      <a class="brand" href={sitePath("/")}>리빙<br />아카이브</a>
       <p class="intro">테크와 리빙을 위한<br />독립 매거진.</p>
       <nav aria-label="카테고리">
         {Object.entries(sections).map(([key, name]) => (
