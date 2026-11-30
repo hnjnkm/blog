@@ -7,9 +7,8 @@ cardSummary: "光の届く範囲、取り付け方法、まぶしさを確認し
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-blueprint.webp
-coverStyle: blueprint
-coverAlt: "淡い水色の背景に青い線で製図したデスクライト"
+cover: /images/covers/desk-lamp-afterimage.webp
+coverAlt: "明るい背景に緑の残像がにじむデスクライト"
 coverCredit: "AIで作成したコンセプト画像"
 ---
 

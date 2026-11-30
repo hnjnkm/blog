@@ -5,9 +5,8 @@ cardSummary: "빛이 닿는 범위, 설치 방식, 눈부심을 확인하면 작
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-blueprint.webp
-coverStyle: blueprint
-coverAlt: "연한 하늘색 배경에 파란 선으로 작도한 책상 조명"
+cover: /images/covers/desk-lamp-afterimage.webp
+coverAlt: "밝은 배경에 초록색 잔상이 번지는 책상 조명"
 coverCredit: AI로 제작한 콘셉트 이미지
 ---
 

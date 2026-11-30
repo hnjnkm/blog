@@ -7,8 +7,7 @@ cardSummary: "個人向けプランの月額、クレジット数、同時に生
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /images/covers/higgsfield-blueprint.webp
-coverStyle: blueprint
+cover: /images/covers/higgsfield-afterimage.webp
 coverAlt: "Higgsfield"
 coverCredit: Higgsfield
 ---

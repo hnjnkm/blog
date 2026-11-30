@@ -7,9 +7,8 @@ cardSummary: "Check where the light falls, how the lamp mounts and whether it ca
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /images/covers/desk-lamp-blueprint.webp
-coverStyle: blueprint
-coverAlt: "A desk lamp drafted in blue lines on a pale blue background"
+cover: /images/covers/desk-lamp-afterimage.webp
+coverAlt: "A desk lamp with a soft green afterimage on a pale background"
 coverCredit: "AI-generated concept image"
 ---
 
