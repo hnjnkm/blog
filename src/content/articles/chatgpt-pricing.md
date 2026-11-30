@@ -9,7 +9,7 @@ cover: /images/og/site.png
 coverAlt: ChatGPT pricing
 coverStyle: color-card
 coverGlow: "#F3E656"
-coverTitle: "챗GPT\n요금제"
+coverTitle: "챗GPT\n요금제 비교"
 shareImage: /images/og/chatgpt-pricing-yellow.png
 ---
 
