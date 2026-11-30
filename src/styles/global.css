@@ -1,7 +1,7 @@
 @font-face {
-  font-family: "Pretendard";
-  src: url("../assets/PretendardVariable.woff2") format("woff2");
-  font-weight: 45 920;
+  font-family: "GulimChe";
+  src: url("../assets/gulimche-regular.woff2") format("woff2");
+  font-weight: 400;
   font-display: swap;
 }
 
@@ -15,7 +15,8 @@
   --card-surface: #1a1a1a;
   --highlight: #fff;
   --focus: #eee;
-  font-family: "Pretendard", sans-serif;
+  font-family: var(--site-font);
+  --site-font: "GulimChe", sans-serif;
   --line: #292929;
   --divider: #202020;
   --button-fill: #252525;
@@ -298,8 +299,8 @@ main {
 .story-copy > figure { margin-block: 34px 0; }
 .story figure { margin-inline: 0; }
 .story figcaption { margin-top: 10px; text-align: center; font-size: 13px; color: var(--muted); }
-.story h1 { font: 680 clamp(30px, 5vw, 49px)/1.17 "Pretendard", sans-serif; letter-spacing: -.05em; margin: 12px 0; }
-.prose { font: 400 clamp(1.0625rem, 2.2vw, 1.1875rem)/1.8 "Pretendard", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+.story h1 { font: 680 clamp(30px, 5vw, 49px)/1.17 var(--site-font); letter-spacing: -.05em; margin: 12px 0; }
+.prose { font: 400 clamp(1.0625rem, 2.2vw, 1.1875rem)/1.8 var(--site-font); word-break: keep-all; overflow-wrap: anywhere; }
 .prose { margin-top: 36px; }
 .prose h2 { font-size: clamp(1.28rem, 3vw, 1.55rem); line-height: 1.3; margin: 34px 0 10px; }
 .prose p { margin: 0 0 17px; }
