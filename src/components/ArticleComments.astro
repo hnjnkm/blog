@@ -1,0 +1,164 @@
+---
+import type { Locale } from '../lib/locales';
+
+const { locale, slug } = Astro.props as { locale: Locale; slug: string };
+const api = import.meta.env.PUBLIC_COMMENTS_API?.replace(/\/$/, '');
+const labels = {
+  ko: ['댓글', '이름', '댓글 수정용 비밀번호', '댓글 내용', '댓글 등록', '수정', '수정 저장', '취소', '아직 댓글이 없습니다.', '댓글을 불러오지 못했습니다.', '저장하지 못했습니다. 다시 시도해 주세요.', '비밀번호가 일치하지 않습니다.', '댓글을 저장했습니다.'],
+  en: ['Comments', 'Name', 'Password for editing', 'Comment', 'Post comment', 'Edit', 'Save changes', 'Cancel', 'No comments yet.', 'Comments could not be loaded.', 'Could not save. Please try again.', 'The password does not match.', 'Comment saved.'],
+  'zh-cn': ['评论', '名称', '编辑密码', '评论内容', '发表评论', '编辑', '保存修改', '取消', '暂无评论。', '无法加载评论。', '保存失败，请重试。', '密码不正确。', '评论已保存。'],
+  ja: ['コメント', '名前', '編集用パスワード', 'コメント本文', '投稿する', '編集', '変更を保存', 'キャンセル', 'コメントはまだありません。', 'コメントを読み込めませんでした。', '保存できませんでした。再度お試しください。', 'パスワードが一致しません。', 'コメントを保存しました。'],
+  es: ['Comentarios', 'Nombre', 'Contraseña de edición', 'Comentario', 'Publicar', 'Editar', 'Guardar cambios', 'Cancelar', 'Aún no hay comentarios.', 'No se han podido cargar los comentarios.', 'No se ha podido guardar. Inténtalo de nuevo.', 'La contraseña no coincide.', 'Comentario guardado.'],
+} as const;
+const [title, name, password, body, post, edit, save, cancel, empty, loadError, error, wrong, saved] = labels[locale];
+---
+{api && (
+  <section class="comments" aria-labelledby="comments-heading" data-comments={`${api}/comments/${encodeURIComponent(slug)}`}
+    data-post={post} data-edit={edit} data-save={save} data-empty={empty} data-load-error={loadError} data-error={error} data-wrong={wrong} data-saved={saved}>
+    <h2 id="comments-heading">{title}</h2>
+    <form hidden>
+      <div class="identity">
+        <label>{name}<input class="smoothed" name="name" required maxlength="40" autocomplete="nickname" /></label>
+        <label>{password}<input class="smoothed" name="password" type="password" required minlength="8" maxlength="128" autocomplete="off" /></label>
+      </div>
+      <label>{body}<textarea class="smoothed" name="body" rows="4" required maxlength="2000"></textarea></label>
+      <div class="actions">
+        <button class="header-button smoothed" type="submit">{post}</button>
+        <button class="header-button smoothed" type="button" data-cancel hidden>{cancel}</button>
+      </div>
+    </form>
+    <p class="status" role="status"></p>
+    <ol class="entries"></ol>
+  </section>
+)}
+
+<script>
+  interface Comment {
+    id: string;
+    name: string;
+    body: string;
+    created_at: string;
+    updated_at: string | null;
+  }
+
+  const section = document.querySelector<HTMLElement>('[data-comments]');
+  if (section) {
+    const api = section.dataset.comments!;
+    const labels = section.dataset;
+    const form = section.querySelector<HTMLFormElement>('form')!;
+    const name = form.elements.namedItem('name') as HTMLInputElement;
+    const password = form.elements.namedItem('password') as HTMLInputElement;
+    const body = form.elements.namedItem('body') as HTMLTextAreaElement;
+    const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const cancel = form.querySelector<HTMLButtonElement>('[data-cancel]')!;
+    const list = section.querySelector<HTMLOListElement>('.entries')!;
+    const status = section.querySelector<HTMLElement>('[role="status"]')!;
+    const date = new Intl.DateTimeFormat(document.documentElement.lang, { dateStyle: 'medium' });
+    let editing: string | null = null;
+    let comments: Comment[] = [];
+
+    function resetForm() {
+      editing = null;
+      form.reset();
+      submit.textContent = labels.post!;
+      cancel.hidden = true;
+    }
+
+    function render() {
+      list.replaceChildren(...comments.map((comment) => {
+        const item = document.createElement('li');
+        const header = document.createElement('div');
+        const author = document.createElement('strong');
+        author.textContent = comment.name;
+        const time = document.createElement('time');
+        time.dateTime = comment.created_at;
+        time.textContent = date.format(new Date(comment.created_at));
+        const text = document.createElement('p');
+        text.textContent = comment.body;
+        const edit = document.createElement('button');
+        edit.className = 'header-button smoothed';
+        edit.type = 'button';
+        edit.textContent = labels.edit!;
+        edit.addEventListener('click', () => {
+          if (submit.disabled) return;
+          editing = comment.id;
+          name.value = comment.name;
+          body.value = comment.body;
+          password.value = '';
+          status.textContent = '';
+          submit.textContent = labels.save!;
+          cancel.hidden = false;
+          password.focus();
+        });
+        header.append(author, time, edit);
+        item.append(header, text);
+        return item;
+      }));
+    }
+
+    fetch(api).then(async (response) => {
+      if (!response.ok) throw new Error();
+      comments = await response.json();
+      render();
+      form.hidden = false;
+      if (!comments.length) status.textContent = labels.empty!;
+    }).catch(() => { status.textContent = labels.loadError!; });
+
+    cancel.addEventListener('click', () => {
+      if (submit.disabled) return;
+      resetForm();
+      name.focus();
+    });
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (submit.disabled) return;
+      submit.disabled = true;
+      status.textContent = '';
+      try {
+        const response = await fetch(editing ? `${api}/${editing}` : api, {
+          method: editing ? 'PATCH' : 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: name.value, body: body.value, password: password.value }),
+        });
+        const result = await response.json();
+        if (!response.ok) {
+          status.textContent = result.error === 'password' ? labels.wrong! : labels.error!;
+          return;
+        }
+        comments = editing ? comments.map((comment) => comment.id === editing ? result : comment) : [result, ...comments].slice(0, 100);
+        resetForm();
+        render();
+        status.textContent = labels.saved!;
+      } catch {
+        status.textContent = labels.error!;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .comments { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 16px; }
+  h2 { margin: 0 0 16px; font-size: 1.125rem; }
+  .identity { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  label { display: grid; gap: 5px; margin-bottom: 10px; font-size: 14px; }
+  input, textarea {
+    --corner-radius: 6px;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+  }
+  textarea { resize: vertical; }
+  .actions { display: flex; gap: 6px; }
+  .status, time { color: var(--muted); font-size: 13px; }
+  .entries { list-style: none; padding: 0; margin: 0; }
+  .entries :global(li) { padding: 12px 0; border-top: 1px solid var(--line); }
+  .entries :global(li > div) { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .entries :global(time) { color: var(--muted); font-size: 13px; }
+  .entries :global(p) { white-space: pre-wrap; overflow-wrap: anywhere; margin: 8px 0 0; }
+</style>

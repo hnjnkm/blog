@@ -2,7 +2,8 @@
 import { sitePath } from '../lib/site-path';
 import { render } from 'astro:content';
 import Shell from '../layouts/Shell.astro';
-import { articleDate } from '../lib/articles';
+import ArticleComments from './ArticleComments.astro';
+import { articleDate, articleKey } from '../lib/articles';
 import { copy, localePath } from '../lib/locales';
 const { article, paths } = Astro.props;
 const { data } = article;
@@ -25,6 +26,7 @@ const typeLink = { introduction: data.category, guide: 'guides', 'how-to': 'guid
         <p class="dek">{data.description}</p>
       </header>
       <div class="prose"><Content /></div>
+      <ArticleComments locale={data.locale} slug={articleKey(article)} />
     </div>
   </article>
 </Shell>

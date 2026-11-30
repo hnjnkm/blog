@@ -25,3 +25,13 @@ npm run preview
 
 저장소의 Settings → Pages에서 Source를 GitHub Actions로 선택합니다.
 `main`에 변경이 올라가면 배포 워크플로가 정적 사이트를 빌드합니다.
+
+## 댓글
+
+기사별 댓글은 별도 Cloudflare Worker에서 처리합니다. 번역본은 같은 댓글 스레드를 공유합니다.
+
+1. Cloudflare에 로그인하고 저장소 루트에서 `npx wrangler deploy --config comments/wrangler.jsonc`를 실행합니다.
+2. GitHub 저장소의 **Settings → Secrets and variables → Actions → Variables**에 Worker의 HTTPS 주소를 `PUBLIC_COMMENTS_API`로 등록합니다. 주소 끝에 `/comments`를 붙이지 않습니다.
+3. **Actions → Deploy to GitHub Pages → Run workflow**로 다시 배포합니다.
+
+Worker의 `ALLOWED_ORIGIN`에는 사이트의 오리진만 넣습니다(예: `https://hnjnkm.github.io`). 브라우저의 댓글 비밀번호는 기존 서비스 비밀번호와 별개로 8자 이상을 사용합니다. 원문 비밀번호는 저장하지 않습니다.

@@ -28,6 +28,7 @@ jobs:
       - run: npm ci
       - run: npm run build -- --site "$PAGES_ORIGIN" --base "${PAGES_BASE:-/}"
         env:
+          PUBLIC_COMMENTS_API: ${{ vars.PUBLIC_COMMENTS_API }}
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
