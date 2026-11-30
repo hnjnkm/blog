@@ -22,6 +22,7 @@
   --button-hover: #333333;
   --control-radius: 8px;
   --control-padding: 10px;
+  --control-height: 40px;
   --author-chip-surface: #303030;
   --muted: #a0a0a0;
   --content-width: 1160px;
@@ -119,6 +120,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .header-inner [data-search-open] { right: calc(var(--gutter) + var(--header-icon-size) + var(--header-icon-gap)); }
 .site-menu > summary { right: var(--gutter); }
 .header-button {
+  min-height: var(--control-height);
   white-space: nowrap;
   padding: 8px var(--control-padding);
   border: 0;
@@ -198,7 +200,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   gap: 8px;
   margin-top: 6px;
 }
-.menu-actions > button { width: 100%; min-height: 40px; padding-block: 6px; white-space: normal; }
+.menu-actions > button { width: 100%; white-space: normal; }
 .language-flag { --corner-radius: 2px; width: 24px; height: 16px; object-fit: contain; }
 main {
   max-width: calc(var(--content-width) + var(--gutter) * 2);

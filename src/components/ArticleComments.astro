@@ -24,20 +24,21 @@ const nicknames = {
     data-post={post} data-edit={edit} data-save={save} data-empty={empty} data-load-error={loadError} data-error={error} data-wrong={wrong} data-saved={saved}>
     <h2 id="comments-heading">{title}</h2>
     <form hidden>
-      <div class="identity">
-        <div class="identity-field">
+      <div class="comment-field">
+        <div class="comment-name-label">
           <label for="comment-name">{name}</label>
-          <div class="nickname-row">
-            <input id="comment-name" class="smoothed" name="name" required maxlength="40" autocomplete="nickname" />
-            <button class="header-button smoothed" type="button" data-nicknames={JSON.stringify(nicknames.names)}>{nicknames.button}</button>
-          </div>
+          <button class="header-button smoothed" type="button" data-nicknames={JSON.stringify(nicknames.names)}>{nicknames.button}</button>
         </div>
-        <div class="identity-field">
-          <label for="comment-password">{password}</label>
-          <input id="comment-password" class="smoothed" name="password" type="password" required minlength="8" maxlength="128" autocomplete="off" />
-        </div>
+        <input id="comment-name" class="smoothed" name="name" required maxlength="40" autocomplete="nickname" />
       </div>
-      <label>{body}<textarea class="smoothed" name="body" rows="4" required maxlength="2000"></textarea></label>
+      <div class="comment-field">
+        <label for="comment-password">{password}</label>
+        <input id="comment-password" class="smoothed" name="password" type="password" required minlength="8" maxlength="128" autocomplete="off" />
+      </div>
+      <div class="comment-field">
+        <label for="comment-body">{body}</label>
+        <textarea id="comment-body" class="smoothed" name="body" rows="4" required maxlength="2000"></textarea>
+      </div>
       <div class="actions">
         <button class="header-button smoothed" type="submit">{post}</button>
         <button class="header-button smoothed" type="button" data-cancel hidden>{cancel}</button>
@@ -166,28 +167,11 @@ const nicknames = {
 <style>
   .comments { margin-top: 56px; border-top: 1px solid var(--divider); padding-top: 24px; }
   h2 { margin: 0 0 20px; font-size: 1.25rem; }
-  .comments form { --form-gap: 8px; --control-height: 44px; }
-  .identity {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--form-gap);
-    align-items: start;
-    margin-bottom: calc(var(--form-gap) * 2);
-  }
-  label { display: grid; gap: var(--form-gap); margin-bottom: calc(var(--form-gap) * 2); font-size: 14px; }
-  .identity-field { display: grid; align-content: start; min-width: 0; gap: var(--form-gap); }
-  .identity-field label { margin: 0; line-height: 1.3; }
-  @supports (grid-template-rows: subgrid) {
-    .identity-field { grid-row: span 2; grid-template-rows: subgrid; }
-  }
-  .nickname-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--form-gap); }
-  .nickname-row button { max-width: 8em; white-space: normal; line-height: 1.2; }
-  .identity-field input { width: 100%; height: var(--control-height); }
-  form button { height: var(--control-height); }
-  @media (max-width: 440px) {
-    .identity-field label, .nickname-row button { font-size: 12px; }
-    .nickname-row button { max-width: 6em; padding-inline: 6px; }
-  }
+  .comments form { --form-gap: 8px; }
+  .comment-field { display: grid; gap: var(--form-gap); margin-bottom: calc(var(--form-gap) * 2); }
+  .comment-field label { font-size: 14px; line-height: 1.3; }
+  .comment-name-label { display: flex; align-items: center; justify-content: space-between; gap: var(--form-gap); }
+  .comment-field input { width: 100%; min-height: var(--control-height); }
   input, textarea {
     --corner-radius: var(--control-radius);
     min-width: 0;
