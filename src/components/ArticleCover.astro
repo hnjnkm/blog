@@ -14,9 +14,9 @@ const { data } = entry;
 const englishArticle = data.coverStyle === 'color-card'
   ? (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === articleKey(entry))?.data
   : undefined;
-const coverTitle = englishArticle?.coverTitle;
+const coverTitle = englishArticle?.coverTitle ?? data.coverTitle;
 if (data.coverStyle === 'color-card' && !coverTitle) {
-  throw new Error(`Set coverTitle on the English edition of ${articleKey(entry)}.`);
+  throw new Error(`Set an English coverTitle for ${articleKey(entry)}.`);
 }
 const coverLines = coverTitle?.toLowerCase().split(/\r?\n/) ?? [];
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
