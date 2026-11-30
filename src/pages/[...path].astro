@@ -3,7 +3,7 @@ import Shell from '../layouts/Shell.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ArticlePage from '../components/ArticlePage.astro';
 import { getArticles } from '../lib/articles';
-import { copy } from '../lib/locales';
+import { siteName, copy } from '../lib/locales';
 import { archiveRoutes } from '../lib/routes';
 import { sections } from '../lib/sections';
 
@@ -19,23 +19,23 @@ const listing = props.kind === 'listing' ? props : null;
 const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
 const t = listing && copy[listing.locale];
 const sectionIntro = {
-  ko: ['Living Archive에 새로 올라온 글을 모았습니다.', 'AI 서비스와 디지털 도구의 기능, 요금, 사용법을 살펴봅니다.', '일상과 작업 공간에서 쓰는 제품을 소개합니다.', '생활가전의 기능과 구매 전 확인할 점을 살펴봅니다.', '제품과 서비스를 고르는 데 필요한 기준과 사용법을 정리합니다.', '제품과 서비스의 할인 소식을 모았습니다.'],
-  en: ['Read the latest from Living Archive.', 'Explore features, pricing, and how-tos for AI services and digital tools.', 'Discover products for everyday life and workspaces.', 'What to look for when choosing home appliances.', 'Practical guidance on choosing and using products and services.', 'Find current offers on products and services.'],
-  'zh-cn': ['阅读 Living Archive 的最新文章。', '了解 AI 服务与数字工具的功能、价格和用法。', '发现适合日常生活和工作空间的产品。', '了解选购家电前值得关注的功能。', '了解如何选择和使用产品与服务。', '查看产品和服务的优惠信息。'],
-  ja: ['Living Archiveの新着記事をまとめています。', 'AIサービスやデジタルツールの機能、料金、使い方を紹介します。', '日常や作業スペースで使う製品を紹介します。', '家電を選ぶときに確認したい機能を紹介します。', '製品やサービスの選び方と使い方をまとめています。', '製品やサービスのセール情報をまとめています。'],
-  es: ['Lee los últimos artículos de Living Archive.', 'Explora funciones, precios y guías de servicios de IA y herramientas digitales.', 'Descubre productos para el día a día y tu espacio de trabajo.', 'Consulta qué funciones conviene revisar al comprar electrodomésticos.', 'Guías para elegir y utilizar productos y servicios.', 'Consulta las ofertas en productos y servicios.'],
+  ko: ['주드네에 새로 올라온 글을 모았습니다.', 'AI 서비스와 디지털 도구의 기능, 요금, 사용법을 살펴봅니다.', '일상과 작업 공간에서 쓰는 제품을 소개합니다.', '생활가전의 기능과 구매 전 확인할 점을 살펴봅니다.', '제품과 서비스를 고르는 데 필요한 기준과 사용법을 정리합니다.', '제품과 서비스의 할인 소식을 모았습니다.'],
+  en: ['Read the latest from judehome.', 'Explore features, pricing, and how-tos for AI services and digital tools.', 'Discover products for everyday life and workspaces.', 'What to look for when choosing home appliances.', 'Practical guidance on choosing and using products and services.', 'Find current offers on products and services.'],
+  'zh-cn': ['阅读 judehome 的最新文章。', '了解 AI 服务与数字工具的功能、价格和用法。', '发现适合日常生活和工作空间的产品。', '了解选购家电前值得关注的功能。', '了解如何选择和使用产品与服务。', '查看产品和服务的优惠信息。'],
+  ja: ['judehomeの新着記事をまとめています。', 'AIサービスやデジタルツールの機能、料金、使い方を紹介します。', '日常や作業スペースで使う製品を紹介します。', '家電を選ぶときに確認したい機能を紹介します。', '製品やサービスの選び方と使い方をまとめています。', '製品やサービスのセール情報をまとめています。'],
+  es: ['Lee los últimos artículos de judehome.', 'Explora funciones, precios y guías de servicios de IA y herramientas digitales.', 'Descubre productos para el día a día y tu espacio de trabajo.', 'Consulta qué funciones conviene revisar al comprar electrodomésticos.', 'Guías para elegir y utilizar productos y servicios.', 'Consulta las ofertas en productos y servicios.'],
 };
 const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf(listing.section)] : t && t.all;
 ---
 {props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
 {listing && t && heading && (
-  <Shell title={listing.section ? `${heading} / Living Archive` : 'Living Archive'} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
+  <Shell title={listing.section ? `${heading} / ${siteName(listing.locale)}` : siteName(listing.locale)} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
     {listing.section ? (
       <header class="listing-heading">
         <h1>{heading}</h1>
         <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>
       </header>
-    ) : <h1 class="sr-only">Living Archive</h1>}
+    ) : <h1 class="sr-only">{siteName(listing.locale)}</h1>}
     <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
       <ArticleList articles={articles} locale={listing.locale} />
     </div>

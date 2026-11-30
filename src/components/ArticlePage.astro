@@ -6,7 +6,7 @@ import Shell from '../layouts/Shell.astro';
 import ArticleComments from './ArticleComments.astro';
 import RelatedArticles from './RelatedArticles.astro';
 import { articleAuthor, articleDate, articleKey } from '../lib/articles';
-import { copy, localePath } from '../lib/locales';
+import { siteName, copy, localePath } from '../lib/locales';
 const { article, paths } = Astro.props;
 const { data } = article;
 const { Content } = await render(article);
@@ -15,7 +15,7 @@ const published = articleDate(data.publishedAt, data.locale);
 const categoryLabel = t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]];
 const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
 ---
-<Shell title={`${data.title} / Living Archive`} description={data.description} active={data.category} locale={data.locale} paths={paths} shareImage={data.shareImage ?? data.cover} article>
+<Shell title={`${data.title} / ${siteName(data.locale)}`} description={data.description} active={data.category} locale={data.locale} paths={paths} shareImage={data.shareImage ?? data.cover} article>
   <article class="story">
     <div class="story-copy">
       <header class="story-heading">

@@ -4,7 +4,7 @@ import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
-import { copy, language, localePath, type Locale } from '../lib/locales';
+import { siteName, copy, language, localePath, type Locale } from '../lib/locales';
 import { sections, type Section } from '../lib/sections';
 import '../styles/global.css';
 
@@ -62,7 +62,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
       })();
     </script>
     <meta name="description" content={description} />
-    <meta property="og:site_name" content="Living Archive" />
+    <meta property="og:site_name" content={siteName(lang)} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
@@ -89,7 +89,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <a class="skip" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href={sitePath(localePath(lang, "/"))} aria-label="Living Archive"><JudeneLogo aria-hidden="true" focusable="false" /></a>
+        <a class="brand" href={sitePath(localePath(lang, "/"))} aria-label={siteName(lang)}><JudeneLogo aria-hidden="true" focusable="false" /></a>
         <div class="header-actions">
           <LanguagePicker locale={lang} paths={paths} />
           <ArchiveSearch locale={lang} />
