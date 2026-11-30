@@ -76,6 +76,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
       <div class="header-inner">
         <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
         <div class="header-actions">
+          <LanguagePicker locale={lang} paths={paths} />
           <ArchiveSearch locale={lang} />
           <details class="site-menu">
             <summary class="header-button header-icon-button smoothed" aria-label={menu}><span class="header-menu-icon" aria-hidden="true"></span></summary>
@@ -88,7 +89,6 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
               <div class="menu-actions">
                 <PartnershipInquiry locale={lang} />
                 <button type="button" class="header-button smoothed" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
-                <LanguagePicker locale={lang} paths={paths} />
               </div>
             </div>
           </details>
