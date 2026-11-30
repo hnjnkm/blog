@@ -25,16 +25,18 @@ const nicknames = {
     <h2 id="comments-heading">{title}</h2>
     <form hidden>
       <div class="comment-fields">
-        <div class="comment-name-field smoothed">
+        <div class="comment-field comment-name-field smoothed">
           <input class="comment-input" name="name" aria-label={name} placeholder={name} required maxlength="40" autocomplete="nickname" />
           <button class="header-button smoothed" type="button" data-nicknames={JSON.stringify(nicknames.names)}>{nicknames.button}</button>
         </div>
         <input class="comment-input smoothed" name="password" aria-label={password} placeholder={password} type="password" required minlength="8" maxlength="128" autocomplete="off" />
-        <textarea class="comment-input smoothed" name="body" aria-label={body} placeholder={body} rows="4" required maxlength="2000"></textarea>
-      </div>
-      <div class="actions">
-        <button class="header-button smoothed" type="submit">{post}</button>
-        <button class="header-button smoothed" type="button" data-cancel hidden>{cancel}</button>
+        <div class="comment-field comment-body-field smoothed">
+          <textarea class="comment-input" name="body" aria-label={body} placeholder={body} rows="4" required maxlength="2000"></textarea>
+          <div class="actions">
+            <button class="header-button smoothed" type="submit">{post}</button>
+            <button class="header-button smoothed" type="button" data-cancel hidden>{cancel}</button>
+          </div>
+        </div>
       </div>
     </form>
     <p class="status" role="status"></p>
@@ -160,9 +162,9 @@ const nicknames = {
 <style>
   .comments { margin-top: 56px; border-top: 1px solid var(--divider); padding-top: 24px; }
   h2 { margin: 0 0 20px; font-size: 1.25rem; }
-  .comments form { --form-gap: 8px; }
+  .comments form { --form-gap: 8px; --button-inset: 4px; }
   .comment-fields { display: grid; gap: var(--form-gap); margin-bottom: var(--form-gap); }
-  .comment-input, .comment-name-field {
+  .comment-input, .comment-field {
     --corner-radius: var(--control-radius);
     width: 100%;
     min-width: 0;
@@ -177,11 +179,19 @@ const nicknames = {
     font-size: 16px;
   }
   .comment-input::placeholder { color: var(--muted); opacity: 1; }
-  .comment-name-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-inline-end: 4px; }
-  .comment-name-field .comment-input { background: transparent; }
-  .comment-name-field:focus-within { background: var(--input-focus); }
+  .comment-field { --corner-radius: calc(var(--control-radius) + var(--button-inset)); }
+  .comment-name-field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-inline-end: var(--button-inset); }
+  .comment-field .comment-input { background: transparent; }
+  .comment-field:focus-within { background: var(--input-focus); }
+  .comment-body-field { display: grid; }
   textarea { resize: vertical; }
-  .actions { display: flex; gap: var(--form-gap); }
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: var(--form-gap);
+    padding: var(--button-inset);
+  }
   .status, time { color: var(--muted); font-size: 13px; }
   .entries { list-style: none; padding: 0; margin: 0; }
   .entries :global(li) { padding: 12px 0; border-top: 1px solid var(--divider); }
