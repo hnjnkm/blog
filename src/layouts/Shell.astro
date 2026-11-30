@@ -1,4 +1,5 @@
 ---
+import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
 import { copy, language, localePath, type Locale } from '../lib/locales';
 import { sections } from '../lib/sections';
@@ -70,7 +71,10 @@ const canonical = absolute(paths[lang]);
     <aside class="sidebar">
       <div class="sidebar-header">
         <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
-        <button type="button" class="theme-toggle" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
+        <div class="header-actions">
+          <button type="button" class="header-button" data-theme-toggle data-light={t.light} data-dark={t.dark} hidden>{t.light}</button>
+          <PartnershipInquiry locale={lang} />
+        </div>
       </div>
       <p class="intro">{t.intro}</p>
       <nav aria-label={t.nav}>

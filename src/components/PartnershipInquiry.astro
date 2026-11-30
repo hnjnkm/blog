@@ -1,0 +1,90 @@
+---
+import type { Locale } from '../lib/locales';
+
+const { locale } = Astro.props as { locale: Locale };
+const email = 'partnerships@example.com';
+const labels = {
+  ko: ['광고·협업', '광고·협업 문의', '광고, 협찬, 협업 제안은 이메일로 보내 주세요.', '현재는 임시 주소입니다.', '이메일 주소', '주소 복사', '복사했습니다.', '주소를 선택했습니다. 직접 복사해 주세요.', '닫기'],
+  en: ['Advertise', 'Advertising and partnerships', 'Please email us with advertising, sponsorship, or collaboration proposals.', 'This is a placeholder address.', 'Email address', 'Copy address', 'Address copied.', 'Address selected. Please copy it manually.', 'Close'],
+  'zh-cn': ['广告与合作', '广告与合作咨询', '广告、赞助及合作提案请通过电子邮件发送。', '此地址为暂用示例。', '电子邮箱', '复制地址', '地址已复制。', '地址已选中，请手动复制。', '关闭'],
+  ja: ['広告・協業', '広告・協業のお問い合わせ', '広告、スポンサーシップ、協業のご提案はメールでお送りください。', '現在は仮のアドレスです。', 'メールアドレス', 'アドレスをコピー', 'コピーしました。', '選択したアドレスを手動でコピーしてください。', '閉じる'],
+  es: ['Publicidad', 'Publicidad y colaboraciones', 'Envíanos tus propuestas de publicidad, patrocinio o colaboración por correo electrónico.', 'Esta dirección es provisional.', 'Correo electrónico', 'Copiar dirección', 'Dirección copiada.', 'Dirección seleccionada. Cópiala manualmente.', 'Cerrar'],
+} as const;
+const [button, title, intro, placeholder, address, copy, copied, manual, close] = labels[locale];
+---
+
+<button type="button" class="header-button" data-partnership-open aria-haspopup="dialog" aria-controls="partnership-inquiry" hidden>{button}</button>
+<dialog id="partnership-inquiry" aria-labelledby="partnership-title" aria-describedby="partnership-intro">
+  <div class="inquiry-header">
+    <h2 id="partnership-title">{title}</h2>
+    <form method="dialog">
+      <button type="submit" class="header-button" autofocus>{close}</button>
+    </form>
+  </div>
+  <p id="partnership-intro">{intro}</p>
+  <p class="placeholder">{placeholder}</p>
+  <div class="address-row">
+    <input aria-label={address} type="text" value={email} readonly />
+    <button type="button" class="header-button" data-copy-email data-copied={copied} data-manual={manual}>{copy}</button>
+  </div>
+  <p class="copy-status" role="status"></p>
+</dialog>
+
+<script>
+  const opener = document.querySelector<HTMLButtonElement>('[data-partnership-open]');
+  const dialog = document.querySelector<HTMLDialogElement>('#partnership-inquiry');
+
+  if (opener && dialog && typeof dialog.showModal === 'function') {
+    const email = dialog.querySelector<HTMLInputElement>('input')!;
+    const copy = dialog.querySelector<HTMLButtonElement>('[data-copy-email]')!;
+    const status = dialog.querySelector<HTMLElement>('[role="status"]')!;
+
+    opener.hidden = false;
+    opener.addEventListener('click', () => {
+      status.textContent = '';
+      dialog.showModal();
+    });
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email.value);
+        status.textContent = copy.dataset.copied ?? '';
+      } catch {
+        email.focus();
+        email.select();
+        status.textContent = copy.dataset.manual ?? '';
+      }
+    });
+  }
+</script>
+
+<style>
+  dialog {
+    width: min(480px, calc(100% - 32px));
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--page);
+    color: var(--text);
+  }
+  dialog::backdrop { background: rgb(0 0 0 / 55%); }
+  .inquiry-header, .address-row { display: flex; align-items: center; gap: 8px; }
+  .inquiry-header { justify-content: space-between; }
+  h2 { margin: 0; font-size: 20px; }
+  p { margin: 14px 0; line-height: 1.5; }
+  .placeholder, .copy-status { color: var(--muted); font-size: 14px; }
+  .copy-status { min-height: 1.5em; margin: 8px 0 0; }
+  input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+  }
+  @media (max-width: 420px) {
+    .address-row { flex-wrap: wrap; }
+    input { flex-basis: 100%; }
+  }
+</style>
