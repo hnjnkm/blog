@@ -7,7 +7,10 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
-    coverTitle: z.string().trim().min(1).optional(),
+    coverTitle: z.string().trim().refine((value) => {
+      const lines = value.split(/\r?\n/);
+      return lines.length >= 2 && lines.length <= 3 && lines.every((line) => line.trim());
+    }, 'Cover titles must have two or three non-empty lines.').optional(),
     author: z.string().trim().min(1).default("Jude"),
     locale: z.enum(locales).default("ko"),
     translationKey: z.string().optional(),
