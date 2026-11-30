@@ -30,6 +30,7 @@ coverAlt: "Higgsfield"
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter 270 点，Plus 1,200 点，Ultra 基础配置 3,000 点。" loading="lazy" decoding="async">
   <figcaption>各付费套餐的每月点数</figcaption>
 </figure>
+
 **Free** 适合了解界面和可用模型，不定期发放月度点数，官方对比表也未包含商用权益。**Starter** 适合以图片为主、偶尔制作视频的用户。订阅前请确认所需的视频模型和分辨率。
 
 **Plus** 支持首尾帧控制和 Higgsfield Speak，并行视频任务从两个增至六个。如果经常用完 Plus 的点数，或者排队拖慢制作，可以考虑 **Ultra**。129 美元是 3,000 点数版本的起价。Team 和 Scale 面向共享工作空间。选择年付时，建议同时核对月均价与一次性扣款总额。

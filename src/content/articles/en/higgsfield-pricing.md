@@ -31,6 +31,7 @@ The table uses Higgsfield’s published **US monthly rates before tax**, checked
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter includes 270 credits, Plus 1,200 and base Ultra 3,000." loading="lazy" decoding="async">
   <figcaption>Monthly credits by paid plan</figcaption>
 </figure>
+
 **Free** lets you explore the interface and available models. It includes no recurring credits, and the official comparison does not include commercial use on this tier. **Starter** makes sense for image-led work and occasional video. Check whether your preferred model and resolution are included.
 
 **Plus** adds start/end-frame control and Higgsfield Speak, and increases the number of concurrent video jobs from two to six. Consider **Ultra** if Plus regularly runs out of credits or its queue limits slow you down. The $129 starting price is for 3,000 credits. Team and Scale serve shared workspaces. With annual billing, check the full upfront charge as well as the monthly equivalent.

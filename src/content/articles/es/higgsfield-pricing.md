@@ -30,6 +30,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
   <img src="../../../images/higgsfield/international-credits.webp" width="1280" height="720" alt="Starter incluye 270 créditos, Plus 1.200 y la configuración básica de Ultra 3.000." loading="lazy" decoding="async">
   <figcaption>Créditos mensuales por plan</figcaption>
 </figure>
+
 **Free** sirve para explorar la interfaz y los modelos disponibles. No incluye una asignación mensual de créditos ni uso comercial según la comparativa oficial. **Starter** puede encajar si trabajas principalmente con imágenes y generas vídeos de vez en cuando. Comprueba si ofrece el modelo y la resolución que necesitas.
 
 **Plus** añade el control de fotogramas inicial y final y Higgsfield Speak. También pasa de dos a seis trabajos de vídeo simultáneos. **Ultra** merece una comparación si agotas con frecuencia los créditos de Plus o si la cola retrasa tu trabajo. Los 129 dólares corresponden a la configuración inicial de 3.000 créditos. Team y Scale están pensados para espacios compartidos. Si eliges la modalidad anual, comprueba el importe total que se cobra por adelantado.

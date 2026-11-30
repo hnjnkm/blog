@@ -22,7 +22,7 @@ shareImage: /images/og/chatgpt-cancel-subscription.png
   <figcaption>웹에서 결제한 구독의 취소 경로</figcaption>
 </figure>
 
-결제에 사용한 계정으로 ChatGPT에 로그인한 뒤 **계정 메뉴 → 설정 → 결제(Billing)**로 들어갑니다. **플랜 취소(Cancel plan)** 항목에서 **취소(Cancel)**를 선택해 완료해 주세요. 결제 메뉴가 보이지 않는다면 영수증에 연결된 ChatGPT 계정으로 로그인했는지 확인하고, 같은 계정으로 다른 브라우저에서 다시 열어 보세요. [공식 구독 취소 안내](https://help.openai.com/en/articles/7232927)
+결제에 사용한 계정으로 ChatGPT에 로그인한 뒤 <strong>계정 메뉴 → 설정 → 결제(Billing)</strong>로 들어갑니다. **플랜 취소(Cancel plan)** 항목에서 <strong>취소(Cancel)</strong>를 선택해 완료해 주세요. 결제 메뉴가 보이지 않는다면 영수증에 연결된 ChatGPT 계정으로 로그인했는지 확인하고, 같은 계정으로 다른 브라우저에서 다시 열어 보세요. [공식 구독 취소 안내](https://help.openai.com/en/articles/7232927)
 
 ## 아이폰에서 챗GPT 구독을 해지하려면 어디로 가나요?
 
