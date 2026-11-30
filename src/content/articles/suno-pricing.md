@@ -16,6 +16,11 @@ coverGlow: "#F5A66B"
 
 ## 수노 요금제 가격과 월 다운로드 한도
 
+<figure>
+  <img src="../../images/suno/ko/monthly-plans.webp" width="1280" height="720" alt="월 결제 기준 Free는 무료, Pro는 10달러에 20곡, Premier는 30달러에 60곡, Platinum은 120달러에 120곡을 다운로드할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>월 요금과 곡 다운로드 한도</figcaption>
+</figure>
+
 2026년 11월 30일에 확인한 공식 웹 요금표의 미국 달러 기준 가격입니다. 연간 요금은 할인 행사 전 총액이고, 세금은 결제 단계에서 계산됩니다. 결제 전에는 계정의 결제 화면에서 통화, 세금, 갱신 금액까지 확인해 주세요.
 
 | 요금제 | 월 결제 | 연 결제 | 생성 크레딧 | 월 곡 다운로드 |
@@ -29,17 +34,32 @@ coverGlow: "#F5A66B"
 
 ## 무료로 만든 곡도 유튜브나 광고에 쓸 수 있나요?
 
+<figure>
+  <img src="../../images/suno/ko/commercial-use.webp" width="1280" height="720" alt="유료 구독 중 곡을 만들고, 구독 중 수노 공식 기능으로 내려받은 뒤 이용할 플랫폼의 조건을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>상업용 음원 준비 순서</figcaption>
+</figure>
+
 수노 무료 플랜은 개인적인 비상업적 이용에 적합합니다. 프롬프트에 장르나 분위기를 바꿔 넣어보고 결과를 수노 링크로 공유하는 정도라면 무료부터 써보세요. 수익화하는 유튜브 영상이나 유료 광고에 쓸 곡이라면, 유료 구독 중에 만들고 구독이 활성 상태일 때 수노에서 제공하는 다운로드 기능으로 파일을 받아두세요. 무료로 만든 곡은 나중에 구독해도 기본적으로 상업 이용 권한이 소급되지 않습니다.
 
 약관에 맞게 내려받은 곡의 상업 이용 권한은 구독을 취소한 뒤에도 유지됩니다. 상업 이용 허용과 저작권 보호 여부는 별개이고, 음원 유통사나 플랫폼의 등록 조건도 따로 확인해야 합니다.
 
 ## Pro와 Premier의 차이는 무엇인가요?
 
+<figure>
+  <img src="../../images/suno/ko/pro-vs-premier.webp" width="1280" height="720" alt="Pro는 월 20곡 다운로드, Premier는 월 60곡 다운로드와 Suno Studio를 제공합니다." loading="lazy" decoding="async">
+  <figcaption>Pro와 Premier의 차이</figcaption>
+</figure>
+
 한 달에 영상 네 편을 만들고 편당 최종 후보를 두 곡씩 내려받는다면 총 8곡입니다. 이 정도라면 Pro의 월 20곡 안에 들어옵니다. 실제로는 몇 번을 다시 생성하는지에 따라 크레딧 소모가 달라지니, 첫 달에는 생성과 다운로드 중 어느 한도에 먼저 닿는지 확인해 보세요.
 
 Premier는 한 달에 곡 파일을 더 많이 받아야 하거나 **Suno Studio** 안에서 편집할 때 살펴볼 만합니다. 이미 쓰는 영상 편집기에서 음량을 조절하고 끝을 잘라 쓰는 정도라면 Pro부터 시작할 수 있습니다. 반대로 수노 안에서 보컬과 반주를 나눠 편집하거나 여러 트랙을 쌓고 MIDI까지 만진다면 Studio가 포함된 Premier 쪽이 맞습니다.
 
 ## Platinum으로 올릴 만한 경우는 언제인가요?
+
+<figure>
+  <img src="../../images/suno/ko/platinum.webp" width="1280" height="720" alt="Platinum은 월 120곡 다운로드와 영상 크레딧 2만을 제공합니다. Premier에서 추가 구매할 비용과 비교하세요." loading="lazy" decoding="async">
+  <figcaption>Platinum을 비교할 기준</figcaption>
+</figure>
 
 Platinum은 월 120곡 다운로드와 별도의 영상용 크레딧을 제공합니다. 곡을 만들어 들어보는 데 시간을 많이 쓰더라도 최종 파일은 몇 개만 필요하다면, 다운로드 한도 때문에 이 플랜을 고를 이유는 적습니다. 팀 작업으로 매달 60곡 넘게 파일이 필요하거나 수노의 영상 기능을 꾸준히 쓴다면, Premier에서 필요한 만큼 추가 구매하는 비용과 Platinum의 월 $120을 비교해 보세요.
 
