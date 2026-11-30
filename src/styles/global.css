@@ -123,3 +123,11 @@ main { min-width: 0; padding: 0 18px 32px; }
 @media (prefers-reduced-motion: reduce) {
   .card img { transition: none; }
 }
+
+.sidebar .languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+}

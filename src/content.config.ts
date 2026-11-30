@@ -1,11 +1,14 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { locales } from './lib/locales';
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
+    locale: z.enum(locales).default("ko"),
+    translationKey: z.string().optional(),
     description: z.string(),
     category: z.enum(['tech', 'living', 'appliance']),
     type: z.enum(['introduction', 'guide', 'how-to', 'deal']),

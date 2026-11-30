@@ -1,9 +1,11 @@
 import { getCollection } from 'astro:content';
 import type { Section } from './sections';
+import { localePath, type Locale } from './locales';
+import type { CollectionEntry } from 'astro:content';
 
-export async function getArticles(section: Section = 'latest') {
+export async function getArticles(section: Section = 'latest', locale?: Locale) {
   const articles = await getCollection('articles', ({ data }) => {
-    if (data.draft) return false;
+    if (data.draft || (locale && data.locale !== locale)) return false;
     switch (section) {
       case 'latest': return true;
       case 'guides': return data.type === 'guide' || data.type === 'how-to';
@@ -16,4 +18,12 @@ export async function getArticles(section: Section = 'latest') {
 
 export function articleDate(date: Date) {
   return date.toISOString().slice(0, 10);
+}
+
+export function articleKey({ id, data }: CollectionEntry<'articles'>) {
+  return data.translationKey ?? id;
+}
+
+export function articlePath(article: CollectionEntry<'articles'>) {
+  return localePath(article.data.locale, `/articles/${articleKey(article)}/`);
 }

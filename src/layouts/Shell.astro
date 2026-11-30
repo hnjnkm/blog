@@ -1,12 +1,18 @@
 ---
 import { sitePath } from '../lib/site-path';
+import { copy, language, localePath, type Locale } from '../lib/locales';
 import { sections } from '../lib/sections';
 import '../styles/global.css';
 
-const { title, description, active, label, article = false } = Astro.props;
+const { title, description, active, label, article = false, locale, paths } = Astro.props;
+const lang = locale as Locale;
+const t = copy[lang];
+const alternatives = Object.entries(paths) as [Locale, string][];
+const absolute = (path: string) => new URL(sitePath(path), Astro.site ?? Astro.url.origin);
+const canonical = absolute(paths[lang]);
 ---
 <!doctype html>
-<html lang="ko">
+<html lang={language[lang].tag}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -16,16 +22,24 @@ const { title, description, active, label, article = false } = Astro.props;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
+    <link rel="canonical" href={canonical} />
+    {alternatives.map(([key, path]) => <link rel="alternate" hreflang={language[key].tag} href={absolute(path)} />)}
+    {paths.ko && <link rel="alternate" hreflang="x-default" href={absolute(paths.ko)} />}
     <title>{title}</title>
   </head>
   <body>
-    <a class="skip" href="#main">본문 바로가기</a>
+    <a class="skip" href="#main">{t.skip}</a>
     <aside class="sidebar">
-      <a class="brand" href={sitePath("/")}>Living Archive</a>
-      <p class="intro">테크와 리빙을 위한<br />독립 매거진.</p>
-      <nav aria-label="카테고리">
-        {Object.entries(sections).map(([key, name]) => (
-          <a href={sitePath(`/${key}/`)} aria-current={active === key ? 'page' : undefined}>{name}</a>
+      <a class="brand" href={sitePath(localePath(lang, "/"))}>Living Archive</a>
+      <p class="intro">{t.intro}</p>
+      <nav aria-label={t.nav}>
+        {Object.keys(sections).map((key, index) => (
+          <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[index]}</a>
+        ))}
+      </nav>
+      <nav class="languages" aria-label={t.languages}>
+        {alternatives.map(([key, path]) => (
+          <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-current={key === lang ? 'page' : undefined}>{language[key].name}</a>
         ))}
       </nav>
     </aside>

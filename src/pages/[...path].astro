@@ -1,0 +1,29 @@
+---
+import Shell from '../layouts/Shell.astro';
+import ArticleList from '../components/ArticleList.astro';
+import ArticlePage from '../components/ArticlePage.astro';
+import { getArticles } from '../lib/articles';
+import { copy } from '../lib/locales';
+import { archiveRoutes } from '../lib/routes';
+import { sections } from '../lib/sections';
+
+export async function getStaticPaths() {
+  return (await archiveRoutes()).map(({ path, props }) => ({
+    params: { path: path.slice(1, -1) || undefined },
+    props,
+  }));
+}
+
+const props = Astro.props;
+const listing = props.kind === 'listing' ? props : null;
+const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
+const t = listing && copy[listing.locale];
+const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf(listing.section)] : t && t.all;
+---
+{props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
+{listing && t && heading && (
+  <Shell title={listing.section ? `${heading} / Living Archive` : 'Living Archive'} description={t.intro} active={listing.section} label={`archive / ${heading}`} locale={listing.locale} paths={listing.paths}>
+    <span slot="meta">{articles.length}</span>
+    <ArticleList articles={articles} heading={heading} locale={listing.locale} />
+  </Shell>
+)}
