@@ -35,5 +35,5 @@ export function articlePath(article: CollectionEntry<'articles'>) {
 }
 
 export function articleAuthor(name: string, locale: Locale) {
-  return name === 'Eric' && locale === 'ko' ? '에릭' : name;
+  return name === 'Jude' && locale === 'ko' ? '주드' : name;
 }
