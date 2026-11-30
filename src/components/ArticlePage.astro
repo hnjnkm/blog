@@ -20,11 +20,11 @@ const typeLink = { introduction: data.category, guide: 'guides', 'how-to': 'guid
       <header class="story-heading">
         <a class="article-category" href={sitePath(localePath(data.locale, `/${typeLink}/`))}>{t.types[typeIndex]}</a>
         <h1>{data.title}</h1>
-        <p class="dek">{data.description}</p>
         <div class="article-byline">
           <span>{data.author}</span>
           <time datetime={published.datetime}>{published.label}</time>
         </div>
+        <p class="dek">{data.description}</p>
       </header>
       <figure>
         <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />

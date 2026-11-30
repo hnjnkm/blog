@@ -30,11 +30,13 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
 {props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
 {listing && t && heading && (
   <Shell title={listing.section ? `${heading} / Living Archive` : 'Living Archive'} description={t.intro} active={listing.section} label={`archive / ${heading}`} locale={listing.locale} paths={listing.paths}>
-    <header class="listing-heading">
-      <h1>{listing.section ? heading : 'Living Archive'}</h1>
-      <p>{listing.section ? sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)] : t.intro}</p>
-    </header>
-    <div class:list={{ 'category-feed': listing.section !== null }}>
+    {listing.section ? (
+      <header class="listing-heading">
+        <h1>{heading}</h1>
+        <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>
+      </header>
+    ) : <h1 class="sr-only">Living Archive</h1>}
+    <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
       <ArticleList articles={articles} locale={listing.locale} />
     </div>
   </Shell>
