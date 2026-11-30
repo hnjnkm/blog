@@ -17,7 +17,7 @@ shareImage: /images/og/chatgpt-pricing.png
 ## 챗GPT 요금제 가격 한눈에 보기
 
 <figure>
-  <img src="../../images/chatgpt/monthly-prices.webp" width="1280" height="720" alt="미국 월 요금 비교. Free 0달러, Go 8달러, Plus 20달러, Pro 100달러부터." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/monthly-prices.webp" width="1280" height="720" alt="미국 월 요금 비교. Free 0달러, Go 8달러, Plus 20달러, Pro 100달러부터." loading="lazy" decoding="async">
   <figcaption>미국 월 구독료를 비교했습니다. Go는 미국 출시 가격, Pro는 시작 가격입니다.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ shareImage: /images/og/chatgpt-pricing.png
 ## 무료와 Go의 차이는 무엇인가요?
 
 <figure>
-  <img src="../../images/chatgpt/free-vs-go.webp" width="1280" height="720" alt="Free는 간헐적인 파일 첨부·이미지 생성, Go는 더 잦은 첨부·생성에 적합합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/free-vs-go.webp" width="1280" height="720" alt="Free는 간헐적인 파일 첨부·이미지 생성, Go는 더 잦은 첨부·생성에 적합합니다." loading="lazy" decoding="async">
   <figcaption>무료에서 첨부나 이미지 생성 한도에 자주 닿는다면 Go부터 비교해 보세요.</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ shareImage: /images/og/chatgpt-pricing.png
 ## ChatGPT Go와 Plus, 어떤 차이에 돈을 내나요?
 
 <figure>
-  <img src="../../images/chatgpt/go-vs-plus.webp" width="1280" height="720" alt="Go는 일상 도구 사용량 확대, Plus는 고급 추론·심층 리서치·코딩에 적합합니다." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/go-vs-plus.webp" width="1280" height="720" alt="Go는 일상 도구 사용량 확대, Plus는 고급 추론·심층 리서치·코딩에 적합합니다." loading="lazy" decoding="async">
   <figcaption>자주 쓰는 기능의 한도를 늘릴지, 더 복잡한 작업에 쓸 도구가 필요한지 비교해 보세요.</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 ## ChatGPT Pro는 언제 필요할까요?
 
 <figure>
-  <img src="../../images/chatgpt/pro-tiers.webp" width="1280" height="720" alt="ChatGPT Pro 세 단계의 미국 월 구독료. Pro 100은 100달러, Pro 200은 200달러, Pro 500은 500달러." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/pro-tiers.webp" width="1280" height="720" alt="ChatGPT Pro 세 단계의 미국 월 구독료. Pro 100은 100달러, Pro 200은 200달러, Pro 500은 500달러." loading="lazy" decoding="async">
   <figcaption>세 단계의 미국 월 가격입니다. 작업이 멈추는 빈도를 기준으로 필요한 사용량을 비교해 보세요.</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 ## ChatGPT 구독료는 국가와 결제 경로에 따라 달라지나요?
 
 <figure>
-  <img src="../../images/chatgpt/checkout.webp" width="1280" height="720" alt="결제 경로 선택, 청구 통화 확인, 최종 금액 확인 순서로 보는 결제 체크리스트." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/checkout.webp" width="1280" height="720" alt="결제 경로 선택, 청구 통화 확인, 최종 금액 확인 순서로 보는 결제 체크리스트." loading="lazy" decoding="async">
   <figcaption>웹과 앱 중 어디서 결제할지 고른 뒤, 확정 전에 통화와 최종 금액을 확인해 주세요.</figcaption>
 </figure>
 
@@ -75,7 +75,7 @@ Plus도 기능별 사용 한도가 있습니다. 결제 전에 본인이 자주 
 ## 처음 결제한다면 어떤 요금제가 좋을까요?
 
 <figure>
-  <img src="../../images/chatgpt/choose-a-plan.webp" width="1280" height="720" alt="가끔 사용하면 Free, 파일·이미지 사용이 늘면 Go, 복잡한 작업에는 Plus, Plus 한도가 자주 부족하면 Pro." loading="lazy" decoding="async">
+  <img src="../../images/chatgpt/ko/choose-a-plan.webp" width="1280" height="720" alt="가끔 사용하면 Free, 파일·이미지 사용이 늘면 Go, 복잡한 작업에는 Plus, Plus 한도가 자주 부족하면 Pro." loading="lazy" decoding="async">
   <figcaption>요금제를 고를 때는 평소 어떤 작업에서 한도에 걸리는지부터 살펴보면 좋겠습니다.</figcaption>
 </figure>
 
