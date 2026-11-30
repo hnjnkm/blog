@@ -70,16 +70,20 @@ nav a[aria-current], nav a:hover { color: #fff; text-decoration: underline; text
 main { min-width: 0; padding: 0 18px 32px; }
 .topbar { min-height: 64px; display: flex; align-items: center; justify-content: space-between; color: var(--muted); gap: 12px; font-size: 13px; }
 .topbar a:hover { text-decoration: underline; }
-.archive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; }
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 16px;
+}
 .card { min-width: 0; background: #080808; }
 .card a { display: block; }
-.card img { --image-radius: 12px; aspect-ratio: 1; object-fit: cover; transition: opacity .15s; }
+.card img { --image-radius: 12px; aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .15s; }
 .card img.cover-logo, .story img.cover-logo {
   object-fit: contain;
   background: #fff;
-  aspect-ratio: 16 / 9;
   padding: 13% 28%;
 }
+.story img.cover-logo { aspect-ratio: 16 / 9; }
 .card a:hover img { opacity: .82; }
 .card-copy { padding: 13px 12px 16px; }
 .metadata { display: flex; gap: 12px; align-items: baseline; font-size: 13px; color: var(--muted); }
@@ -113,8 +117,11 @@ main { min-width: 0; padding: 0 18px 32px; }
   nav a { padding: 6px 0; }
   main { padding: 0 10px 24px; }
   .topbar { min-height: 42px; }
-  .archive-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+  .archive-grid { column-gap: 12px; }
   .story-copy { padding-inline: 4px; }
+}
+@media (max-width: 420px) {
+  .archive-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   .card img { transition: none; }
