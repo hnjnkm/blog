@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { articleKey, getArticles } from '../lib/articles';
 import KeyringCover from './KeyringCover.astro';
 import { sitePath } from '../lib/site-path';
 
@@ -10,11 +11,14 @@ interface Props {
 
 const { entry, lazy = false } = Astro.props;
 const { data } = entry;
+const englishTitle = data.coverStyle === 'color-card'
+  ? (await getArticles('latest', 'en')).find((candidate) => articleKey(candidate) === articleKey(entry))?.data.title
+  : undefined;
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
   <div class="color-cover smoothed" data-category={data.category} data-type={data.type} aria-hidden="true">
-    <span>{data.title}</span>
+    <span lang="en">{englishTitle ?? data.title}</span>
   </div>
 ) : data.coverStyle === 'keyring' ? (
   <KeyringCover entry={entry} instance={lazy ? 'related' : 'cover'} />
@@ -56,17 +60,15 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
   }
   .color-cover span {
     position: relative;
-    max-width: 76%;
-    padding: .3em .47em;
-    border: .12em solid #fff;
-    border-radius: .15em;
-    background: #fff;
+    max-width: 64%;
+    padding: .08em .15em;
     color: #111;
-    font-size: 5.6cqw;
+    font-size: 7.2cqw;
     font-weight: 700;
-    -webkit-text-stroke: .026em currentColor;
+    paint-order: stroke fill;
+    -webkit-text-stroke: .4em #fff;
     letter-spacing: var(--letter-spacing);
-    line-height: 1;
+    line-height: .96;
     text-align: center;
     text-wrap: balance;
     overflow-wrap: anywhere;
