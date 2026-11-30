@@ -58,8 +58,8 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
 </script>
 
 <style>
-  [data-partnership-open] { background: #1760c4; color: #fff; }
-  [data-partnership-open]:hover:not(:disabled) { background: #124fa3; }
+  [data-partnership-open] { background: var(--tech-chip-surface); color: var(--tech-chip-text); }
+  [data-partnership-open]:hover:not(:disabled) { background: color-mix(in srgb, var(--tech-chip-surface) 92%, var(--tech-chip-text)); }
   dialog {
     width: min(480px, calc(100% - 32px));
     padding: 22px;

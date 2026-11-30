@@ -25,6 +25,8 @@
   --control-padding: 10px;
   --control-height: 40px;
   --author-chip-surface: #303030;
+  --tech-chip-surface: #142d4a;
+  --tech-chip-text: #a7cdff;
   --muted: #a0a0a0;
   --content-width: 1160px;
   --reading-width: 720px;
@@ -45,6 +47,8 @@
   --button-hover: #dedede;
   --input-focus: #ebebeb;
   --author-chip-surface: #e8e8e8;
+  --tech-chip-surface: #e3efff;
+  --tech-chip-text: #154a92;
   --muted: #575757;
 }
 
@@ -270,16 +274,12 @@ main {
   color: var(--text);
 }
 .card-chip-category[data-category="tech"] {
-  background: #142d4a;
-  color: #a7cdff;
+  background: var(--tech-chip-surface);
+  color: var(--tech-chip-text);
 }
 .card-chip-category[data-category="living"] {
   background: #17392d;
   color: #b4e3cb;
-}
-:root[data-theme="light"] .card-chip-category[data-category="tech"] {
-  background: #e3efff;
-  color: #154a92;
 }
 :root[data-theme="light"] .card-chip-category[data-category="living"] {
   background: #e1eee6;
