@@ -39,7 +39,7 @@ La tabla recoge las **tarifas mensuales de Estados Unidos, antes de impuestos**,
 
 El coste depende del modelo, la resolución y la duración. El botón de generación muestra cuántos créditos se descontarán. Si cada intento cuesta ocho y pruebas seis veces, necesitarás **48 créditos** para esa toma.
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp?v=compact" width="1280" height="340" alt="Ocho por seis son 48." loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=worked-example" width="1280" height="720" alt="Ocho por seis son 48." loading="lazy" decoding="async">
   <figcaption>Créditos para seis generaciones</figcaption>
 </figure>
 Los créditos se reinician al renovar un plan mensual o cada 30 días desde la compra en un plan anual. Los créditos de suscripción sin usar no se acumulan. Las ventajas Unlimited y las generaciones gratuitas de la web tienen modelos y plazos definidos, y no se aplican a MCP, CLI, Canvas ni Supercomputer.

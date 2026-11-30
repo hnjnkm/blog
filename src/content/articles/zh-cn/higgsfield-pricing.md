@@ -39,7 +39,7 @@ coverAlt: "Higgsfield"
 
 模型、分辨率和视频时长都会影响消耗，点击生成前可以看到所需点数。假设每次生成消耗 8 点，试做 6 次就是 **48 点**。
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp?v=compact" width="1280" height="340" alt="8 乘以 6 等于 48。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=worked-example" width="1280" height="720" alt="8 乘以 6 等于 48。" loading="lazy" decoding="async">
   <figcaption>生成六次的点数示例</figcaption>
 </figure>
 月付点数在续费时重置，年付点数自购买起每 30 天重置。未用完的订阅点数不会结转。Unlimited 和免费生成有适用模型与期限，网站上的这些权益不适用于 MCP、CLI、Canvas 或 Supercomputer。

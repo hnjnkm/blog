@@ -39,7 +39,7 @@ Higgsfieldで動画を作るなら、どのプランが合うのでしょうか�
 
 消費量はモデル、解像度、動画の長さによって異なり、実行前に生成ボタンで確認できます。仮に1回に8クレジットかかり、同じカットを6回試すなら、必要なのは **48クレジット**です。
 <figure>
-  <img src="../../../images/higgsfield/international-calculation.webp?v=compact" width="1280" height="340" alt="8掛ける6は48。" loading="lazy" decoding="async">
+  <img src="../../../images/higgsfield/international-calculation.webp?v=worked-example" width="1280" height="720" alt="8掛ける6は48。" loading="lazy" decoding="async">
   <figcaption>6回生成する場合のクレジット</figcaption>
 </figure>
 月払いのクレジットは更新時に、年払いは購入日から30日ごとにリセットされます。未使用分は繰り越せません。Unlimitedや無料生成には対象モデルと期間があり、ウェブサイトのこれらの特典はMCP、CLI、Canvas、Supercomputerには適用されません。

@@ -54,7 +54,7 @@ coverAlt: 힉스필드 로고
 크레딧은 이미지를 만들거나 영상을 생성할 때 차감되는 단위입니다. 모델, 해상도, 영상 길이에 따라 비용이 달라지며, 생성 버튼에서 실행하기 전 차감량을 확인할 수 있습니다.
 
 <figure>
-  <img src="../../images/higgsfield/credit-calculation.webp?v=compact" width="1280" height="340" alt="한 번에 8크레딧을 쓰는 작업을 여섯 번 시도하면 48크레딧이 드는 계산 예시" loading="lazy" decoding="async">
+  <img src="../../images/higgsfield/credit-calculation.webp?v=worked-example" width="1280" height="720" alt="한 번에 8크레딧을 쓰는 작업을 여섯 번 시도하면 48크레딧이 드는 계산 예시" loading="lazy" decoding="async">
   <figcaption>영상 여섯 번 생성 시 크레딧 예시</figcaption>
 </figure>
 
