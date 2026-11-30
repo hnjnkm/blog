@@ -300,7 +300,7 @@ main {
 .card :is(h2, h3), .card p { overflow-wrap: anywhere; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
-.story-copy > figure { margin-block: 34px 0; }
+.story-copy > figure { margin-block: 18px 0; }
 .story figure { margin-inline: 0; }
 .story figcaption { margin-top: 10px; text-align: center; font-size: 13px; color: var(--muted); }
 .story h1 { word-break: break-all; font-size: clamp(30px, 5vw, 49px); line-height: 1.17; letter-spacing: var(--letter-spacing); margin: 12px 0; }
@@ -311,8 +311,9 @@ main {
   font-weight: 700;
   -webkit-text-stroke: .026em currentColor;
 }
-.prose p { margin: 0 0 17px; }
+.prose p { margin: 0 0 26px; }
 .prose figure { margin: 36px 0; }
+.prose :is(h2, h3, h4) + figure { margin-top: 14px; }
 .prose a { text-decoration: underline; text-underline-offset: .2em; }
 .article-sources { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 0 17px; }
 .prose .source-chip { text-decoration: none; padding-inline: 12px; }
@@ -327,7 +328,6 @@ main {
 @media (max-width: 600px) {
   .archive-grid { gap: 20px 6px; }
   .card-copy { padding: 10px; }
-  .story-copy > figure { margin-top: 26px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .card img { transition: none; }
