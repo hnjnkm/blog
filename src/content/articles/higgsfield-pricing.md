@@ -6,9 +6,8 @@ category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
-coverStyle: logo
+coverStyle: color-card
 coverAlt: 힉스필드 로고
-coverCredit: Higgsfield
 ---
 
 힉스필드(Higgsfield)에서 영상을 만든다면 어떤 요금제를 골라야 할까요? 요금표에는 월 가격과 크레딧이 먼저 보입니다. 하지만 같은 1,200크레딧이라도 어떤 모델을 쓰고, 한 컷을 몇 번씩 다시 만드느냐에 따라 한 달에 만들 수 있는 결과물은 달라집니다.

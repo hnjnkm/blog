@@ -8,9 +8,8 @@ category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
-coverStyle: logo
+coverStyle: color-card
 coverAlt: "Higgsfield"
-coverCredit: Higgsfield
 ---
 
 Si vas a dejar de usar Higgsfield, piensa primero si quieres conservar tus creaciones. Al cancelar la suscripción detienes la renovación automática y conservas la cuenta. Al eliminar la cuenta también se inicia el borrado de los trabajos guardados.

@@ -8,9 +8,8 @@ category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
-coverStyle: logo
+coverStyle: color-card
 coverAlt: "Higgsfield"
-coverCredit: Higgsfield
 ---
 
 Which Higgsfield plan makes sense for the videos you want to produce? Two people with the same credit allowance can finish very different amounts of work. The model they choose and the number of attempts per shot make a difference.

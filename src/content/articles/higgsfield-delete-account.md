@@ -6,9 +6,8 @@ category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
-coverStyle: logo
+coverStyle: color-card
 coverAlt: 힉스필드 로고
-coverCredit: Higgsfield
 ---
 
 힉스필드를 그만 쓰려고 할 때, 구독을 해지해야 할까요? 계정을 삭제해야 할까요? 두 기능 모두 이후 자동 결제를 멈추지만, 저장해 둔 작업을 계속 볼 수 있는지가 다릅니다. 어디까지 정리하고 싶은지부터 생각해 보시면 좋겠습니다.

@@ -8,8 +8,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
+coverStyle: color-card
 coverAlt: "Una lámpara plateada ilumina un escritorio oscuro"
-coverCredit: "Imagen conceptual generada con IA"
 ---
 
 Antes de poner una lámpara en un escritorio pequeño, piensa qué parte de la mesa quieres iluminar. El lugar donde lees un libro y el espacio donde tomas notas junto al teclado pueden necesitar la luz en posiciones distintas.

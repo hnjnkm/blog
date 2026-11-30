@@ -8,9 +8,8 @@ category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
-coverStyle: logo
+coverStyle: color-card
 coverAlt: "Higgsfield"
-coverCredit: Higgsfield
 ---
 
 If you’re done with Higgsfield, first decide what you want to keep. Canceling your subscription stops renewal and keeps your account and creations. Deleting it also starts the removal of your saved work.

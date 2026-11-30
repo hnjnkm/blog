@@ -8,8 +8,8 @@ category: living
 type: guide
 publishedAt: 2026-11-30
 cover: /desk-lamp.webp
+coverStyle: color-card
 coverAlt: "黒い机を照らす銀色のデスクライト"
-coverCredit: "AIで作成したコンセプト画像"
 ---
 
 小さな机にライトを置くなら、まずどこを明るくしたいかを考えてみてください。本を読む場所と、キーボードの横でメモを書く場所では、必要な光の位置が違います。

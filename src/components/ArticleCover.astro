@@ -12,7 +12,11 @@ const { entry, lazy = false } = Astro.props;
 const { data } = entry;
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
-{data.coverStyle === 'keyring' ? (
+{data.coverStyle === 'color-card' ? (
+  <div class="color-cover smoothed" data-category={data.category} data-type={data.type} aria-hidden="true">
+    <span>{data.title}</span>
+  </div>
+) : data.coverStyle === 'keyring' ? (
   <KeyringCover entry={entry} instance={lazy ? 'related' : 'cover'} />
 ) : (
 <div class:list={{ 'blueprint-cover': showPoints, 'cloud-cover smoothed': data.coverStyle === 'cloud' }}>
@@ -24,6 +28,50 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 )}
 
 <style>
+  .color-cover {
+    --corner-radius: var(--thumbnail-radius, 24px);
+    --cover-center: #8fc9df;
+    --cover-edge: #df8fb5;
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 9;
+    container-type: inline-size;
+    background: var(--cover-center);
+  }
+  .color-cover[data-type="how-to"] {
+    --cover-center: #f3e656;
+    --cover-edge: #8ac7c8;
+  }
+  .color-cover[data-category="living"] {
+    --cover-center: #bfe481;
+    --cover-edge: #3c60bd;
+  }
+  .color-cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 8cqw 3cqw var(--cover-edge);
+  }
+  .color-cover span {
+    position: relative;
+    max-width: 76%;
+    padding: .3em .47em;
+    border: .12em solid #fff;
+    border-radius: .15em;
+    background: #fff;
+    color: #111;
+    font-size: 5.6cqw;
+    font-weight: 700;
+    -webkit-text-stroke: .026em currentColor;
+    letter-spacing: var(--letter-spacing);
+    line-height: 1;
+    text-align: center;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+
   .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
   .cloud-cover img { height: 100%; object-fit: contain; }
   .blueprint-cover { position: relative; }
