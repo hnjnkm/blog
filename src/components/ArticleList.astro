@@ -11,14 +11,19 @@ const t = copy[locale];
   <div class="archive-grid">
     {articles.map((entry) => {
       const { data } = entry;
+      const published = articleDate(data.publishedAt, locale);
       return (
       <article class="card">
         <a href={sitePath(articlePath(entry))}>
           <img class:list={{ "cover-logo": data.coverStyle === "logo" }} src={sitePath(data.cover)} alt={data.coverAlt} width="1200" height="800" />
           <div class="card-copy">
-            <div class="metadata"><span>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span><time datetime={articleDate(data.publishedAt)}>{articleDate(data.publishedAt)}</time></div>
+            <span class="article-category">{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
             <h2>{data.title}</h2>
             <p>{data.description}</p>
+            <div class="article-byline">
+              <span>{data.author}</span>
+              <time datetime={published.datetime}>{published.label}</time>
+            </div>
           </div>
         </a>
       </article>

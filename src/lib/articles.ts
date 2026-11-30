@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import type { Section } from './sections';
-import { localePath, type Locale } from './locales';
+import { language, localePath, type Locale } from './locales';
 import type { CollectionEntry } from 'astro:content';
 
 export async function getArticles(section: Section = 'latest', locale?: Locale) {
@@ -16,8 +16,14 @@ export async function getArticles(section: Section = 'latest', locale?: Locale) 
   return articles.sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
 }
 
-export function articleDate(date: Date) {
-  return date.toISOString().slice(0, 10);
+export function articleDate(date: Date, locale: Locale) {
+  return {
+    datetime: date.toISOString(),
+    label: new Intl.DateTimeFormat(language[locale].tag, {
+      dateStyle: 'long',
+      timeZone: 'Asia/Seoul',
+    }).format(date),
+  };
 }
 
 export function articleKey({ id, data }: CollectionEntry<'articles'>) {
