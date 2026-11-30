@@ -1,11 +1,11 @@
 export const locales = ['ko', 'en', 'zh-cn', 'ja', 'es'] as const;
 export type Locale = typeof locales[number];
 export const language = {
-  ko: { tag: 'ko', name: '한국어' },
-  en: { tag: 'en', name: 'English' },
-  'zh-cn': { tag: 'zh-Hans', name: '简体中文' },
-  ja: { tag: 'ja', name: '日本語' },
-  es: { tag: 'es', name: 'Español' },
+  ko: { tag: 'ko', flag: 'kr', name: '한국어' },
+  en: { tag: 'en', flag: 'us', name: 'English' },
+  'zh-cn': { tag: 'zh-Hans', flag: 'cn', name: '简体中文' },
+  ja: { tag: 'ja', flag: 'jp', name: '日本語' },
+  es: { tag: 'es', flag: 'es', name: 'Español' },
 };
 
 export const copy = {

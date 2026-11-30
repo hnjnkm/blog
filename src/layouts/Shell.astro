@@ -3,7 +3,7 @@ import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
 import { sitePath } from '../lib/site-path';
 import { copy, language, localePath, type Locale } from '../lib/locales';
-import { sections } from '../lib/sections';
+import { sections, type Section } from '../lib/sections';
 import '../styles/global.css';
 
 const { title, description, active, article = false, locale, paths } = Astro.props;
@@ -12,6 +12,7 @@ const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
 const absolute = (path: string) => new URL(sitePath(path), Astro.site ?? Astro.url.origin);
 const canonical = absolute(paths[lang]);
+const menuSections = ['latest', 'living', 'tech'] as const satisfies readonly Section[];
 const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', es: 'Menú' }[lang];
 ---
 <!doctype html>
@@ -79,13 +80,15 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
             <summary class="header-button header-icon-button smoothed" aria-label={menu}><span class="header-menu-icon" aria-hidden="true"></span></summary>
             <div class="menu-panel smoothed">
               <nav aria-label={t.nav}>
-                {Object.keys(sections).map((key, index) => (
-                  <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[index]}</a>
+                {menuSections.map((key) => (
+                  <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[Object.keys(sections).indexOf(key)]}</a>
                 ))}
               </nav>
               <nav class="languages" aria-label={t.languages}>
                 {alternatives.map(([key, path]) => (
-                  <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-current={key === lang ? 'page' : undefined}>{language[key].name}</a>
+                  <a href={sitePath(path)} lang={language[key].tag} hreflang={language[key].tag} aria-label={language[key].name} title={language[key].name} aria-current={key === lang ? 'page' : undefined}>
+                    <img class="language-flag" src={sitePath(`/flags/${language[key].flag}.png`)} width="24" height="16" alt="" />
+                  </a>
                 ))}
               </nav>
               <div class="header-actions">
