@@ -13,7 +13,7 @@ const blueprint = data.coverStyle === 'blueprint';
 <div class:list={{ 'blueprint-cover': blueprint }}>
   <img class:list={{ 'cover-logo': data.coverStyle === 'logo' }} src={sitePath(data.cover)} alt={data.coverAlt} width="1280" height="720" loading={lazy ? 'lazy' : undefined} />
   {blueprint && <div class="blueprint-points" aria-hidden="true">
-    {Array.from({ length: 12 }, () => <span></span>)}
+    {Array.from({ length: 6 }, () => <span></span>)}
   </div>}
 </div>
 
@@ -21,14 +21,14 @@ const blueprint = data.coverStyle === 'blueprint';
   .blueprint-cover { position: relative; }
   .blueprint-points {
     position: absolute;
-    inset: -16.6667% 0;
+    inset: 5.5556% 0;
     display: grid;
-    grid-template: repeat(3, 1fr) / repeat(4, 1fr);
-    place-items: center;
+    grid-template-columns: repeat(3, 1%);
+    justify-content: space-evenly;
+    align-content: space-between;
     pointer-events: none;
   }
   .blueprint-points span {
-    width: 4%;
     aspect-ratio: 1;
     background: #111;
   }
