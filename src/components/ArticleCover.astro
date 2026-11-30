@@ -22,7 +22,7 @@ const coverLines = coverTitle?.toLowerCase().split(/\r?\n/) ?? [];
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
-  <div class="color-cover smoothed" data-category={data.category} data-type={data.type} aria-hidden="true">
+  <div class="color-cover smoothed" data-category={data.category} aria-hidden="true">
     <svg class="color-cover-title" viewBox="0 0 640 360" lang="en" text-anchor="middle">
       {['cover-outline', 'cover-ink'].map((layer) => (
         <g class={layer}>
@@ -55,10 +55,6 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     aspect-ratio: 16 / 9;
     container-type: inline-size;
     background: var(--cover-center);
-  }
-  .color-cover[data-type="how-to"] {
-    --cover-center: #f3e656;
-    --cover-edge: #8ac7c8;
   }
   .color-cover[data-category="living"] {
     --cover-center: #bfe481;
