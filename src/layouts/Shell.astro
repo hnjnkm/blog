@@ -76,7 +76,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
         <div class="header-actions">
           <ArchiveSearch locale={lang} />
           <details class="site-menu">
-            <summary class="header-button smoothed">{menu}</summary>
+            <summary class="header-button header-icon-button smoothed" aria-label={menu}><span class="header-menu-icon" aria-hidden="true"></span></summary>
             <div class="menu-panel smoothed">
               <nav aria-label={t.nav}>
                 {Object.keys(sections).map((key, index) => (

@@ -13,7 +13,7 @@ const [title, placeholder, close, empty] = {
 }[locale];
 const articles = await getArticles('latest', locale);
 ---
-<button class="header-button smoothed" type="button" data-search-open aria-haspopup="dialog" aria-controls="archive-search" hidden>{title}</button>
+<button class="header-button header-icon-button smoothed" type="button" data-search-open aria-label={title} aria-haspopup="dialog" aria-controls="archive-search" hidden><span class="header-search-icon" aria-hidden="true"></span></button>
 <dialog id="archive-search" class="archive-search smoothed" aria-labelledby="search-title">
   <div class="search-heading">
     <h2 id="search-title">{title}</h2>
