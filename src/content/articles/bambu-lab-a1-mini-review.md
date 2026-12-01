@@ -92,12 +92,21 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
 
 ## 진동 방지판을 깔고 집에서 썼습니다.
 
-제 경우에는 아래에 진동 방지판을 깔아두니 집에서 쓸 만했습니다. 팬과 헤드가 움직이는 소리는 남습니다. 원룸처럼 생활 공간과 출력 공간이 겹치면, 환기할 수 있는 평평한 자리에 놓고 짧은 출력부터 돌려보는 편이 좋습니다.
+저는 A1 mini 아래에 디와이엔텍 2중 진동방지패드를 깔았습니다. 아래 링크는 제가 사용한 검정색 250 × 250 × 27mm 제품으로, 패드 2개가 들어 있는 구성입니다. 제 경우에는 이 패드를 깔아두니 집에서 쓸 만했습니다. 팬과 헤드가 움직이는 소리는 남습니다. 원룸처럼 생활 공간과 출력 공간이 겹치면, 환기할 수 있는 평평한 자리에 놓고 짧은 출력부터 돌려보는 편이 좋습니다.
 
 <figure>
   <img src="../../images/bambu-a1/vibration.webp" width="1280" height="720" alt="프린터 밑 진동 방지판 배치" loading="lazy" decoding="async">
   <figcaption>프린터 밑 진동 방지판 배치</figcaption>
 </figure>
+
+<a class="product-link-preview" href="https://link.coupang.com/a/i7OHRWmGmy" rel="sponsored">
+  <span class="product-link-thumbnail"><img src="../../images/bambu-a1/dy-vibration-pad.webp" width="492" height="492" alt="" loading="lazy" decoding="async"></span>
+  <span class="product-link-copy">
+    <strong>디와이엔텍 2중 진동방지패드 ↗</strong>
+    <span>쿠팡 · 가격과 배송 보기</span>
+    <span class="product-link-domain">link.coupang.com</span>
+  </span>
+</a>
 
 ## 선반 깊이는 베드가 움직이는 범위까지 봅니다.
 
