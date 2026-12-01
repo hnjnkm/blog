@@ -360,7 +360,7 @@ main {
   grid-template-columns: minmax(0, 104px) minmax(0, 1fr);
   align-items: stretch;
   gap: 12px;
-  width: min(100%, 420px);
+  width: 100%;
   margin-block: 12px 17px;
   padding: var(--preview-padding);
   border: var(--preview-border) solid var(--divider);
