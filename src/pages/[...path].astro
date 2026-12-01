@@ -22,7 +22,7 @@ const listing = props.kind === 'listing' ? props : null;
 const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
 const isHome = listing?.section === null;
 const popularKeys = ['bambu-lab-a1-mini-review', 'chatgpt-pricing'];
-const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)) : [];
+const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 5) : [];
 const feed = articles.filter((article) => !popular.includes(article));
 const popularLabels = { ko: '인기글', en: 'Popular', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículos populares' };
 const t = listing && copy[listing.locale];
@@ -48,7 +48,9 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
       {popular.length > 0 && (
         <section class="home-popular" aria-labelledby="popular-heading">
           <h2 id="popular-heading">{popularLabels[listing.locale]}</h2>
-          <ArticleList articles={popular} locale={listing.locale} nested />
+          <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="popular-heading">
+            <ArticleList articles={popular} locale={listing.locale} nested />
+          </div>
         </section>
       )}
       <ArticleList articles={feed} locale={listing.locale} />
