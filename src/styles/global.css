@@ -360,10 +360,8 @@ main {
 .story-heading { margin-top: clamp(28px, 6vw, 56px); }
 .story-date { color: var(--muted); font-size: .9375rem; }
 
-.card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; margin: 0; }
+.card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; letter-spacing: var(--letter-spacing); margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-:root:is(:lang(en), :lang(es)) .card :is(h2, h3) { letter-spacing: 0; }
-:root:lang(zh) .card :is(h2, h3) { letter-spacing: -.02em; }
 .card :is(h2, h3), .card p { overflow-wrap: anywhere; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
@@ -405,7 +403,7 @@ main {
 .prose th { vertical-align: bottom; }
 
 @media (width > 900px) {
-  .card :is(h2, h3) { line-height: 1.12; letter-spacing: -.16em; }
+  .card :is(h2, h3) { line-height: 1.12; }
   :is(h1, h2, h3, h4, h5, h6, strong, b, th), .menu-panel > nav a[aria-current] {
     font-weight: 400;
     -webkit-text-stroke: .032em currentColor;
