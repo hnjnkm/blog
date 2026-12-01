@@ -45,6 +45,8 @@ const nicknames = {
 )}
 
 <script>
+  import { isPublicComment } from "../lib/comment-visibility";
+
   interface Comment {
     id: string;
     name: string;
@@ -118,7 +120,7 @@ const nicknames = {
 
     fetch(api).then(async (response) => {
       if (!response.ok) throw new Error();
-      comments = await response.json();
+      comments = (await response.json() as typeof comments).filter(isPublicComment);
       render();
       form.hidden = false;
       if (!comments.length) status.textContent = labels.empty!;

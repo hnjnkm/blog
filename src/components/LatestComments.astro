@@ -35,6 +35,8 @@ const threads = articles.map((entry) => ({
 )}
 
 <script>
+  import { isPublicComment } from "../lib/comment-visibility";
+
   interface Thread {
     slug: string;
     title: string;
@@ -42,6 +44,7 @@ const threads = articles.map((entry) => ({
   }
 
   interface Comment {
+    id: string;
     name: string;
     body: string;
     created_at: string;
@@ -53,7 +56,7 @@ const threads = articles.map((entry) => ({
       const response = await fetch(`${api}/comments/${encodeURIComponent(thread.slug)}`, { signal: AbortSignal.timeout(5000) });
       if (!response.ok) return [];
       const comments: Comment[] = await response.json();
-      return comments.slice(0, 5).map((comment) => ({ ...comment, thread }));
+      return comments.filter(isPublicComment).slice(0, 5).map((comment) => ({ ...comment, thread }));
     }));
 
     const latest = results
