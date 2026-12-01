@@ -268,9 +268,10 @@ main {
   [data-popular-carousel]:has(.popular-dots) .archive-grid::after { content: ""; }
 }
 .latest-comment-list { margin: 0; padding: 0; list-style: none; }
-.card .latest-comment-body { color: var(--text); font: var(--body-font); line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
-.card .latest-comment-title { font-size: .875rem; }
-.card .latest-comment-meta { margin-top: auto; font-size: .8125rem; }
+.latest-comment-list .card-copy { gap: 3px; padding-block: 6px; }
+.latest-comment-list .card p { font-size: .8125rem; line-height: 1.3; }
+.card .latest-comment-body { color: var(--text); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.card .latest-comment-meta { margin-top: auto; }
 .home-popular .card > :is(.color-cover, .cloud-cover, .blueprint-cover) {
   aspect-ratio: 3 / 1;
   min-height: 0;
