@@ -27,10 +27,8 @@ const threads = articles.map((entry) => ({
 {api && threads.length > 0 && (
   <section class="home-popular-carousel home-latest-comments" aria-labelledby="latest-comments-heading" data-latest-comments={api} data-threads={JSON.stringify(threads)} hidden>
     <h2 id="latest-comments-heading" class="sr-only">{title}</h2>
-    <div class="home-popular smoothed">
-      <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
-        <ul class="archive-grid latest-comment-list"></ul>
-      </div>
+    <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
+      <ul class="archive-grid latest-comment-list"></ul>
     </div>
     <div class="popular-dots"></div>
   </section>
