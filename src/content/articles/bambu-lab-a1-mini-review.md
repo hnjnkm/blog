@@ -33,6 +33,11 @@ coverAlt: 뱀부랩 A1 mini 사용 후기
 
 A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 트레이를 한 판으로 뽑으려면 A1이 맞습니다. 케이블 클립이나 작은 홀더를 하나씩 뽑는다면 A1 mini의 18cm 베드로도 충분합니다.
 
+<figure>
+  <img src="../../images/bambu-a1/bed-size.webp" width="1280" height="720" alt="두 모델의 가로·세로 출력 크기" loading="lazy" decoding="async">
+  <figcaption>두 모델의 가로·세로 출력 크기</figcaption>
+</figure>
+
 ## 사기 전에 뽑을 파일부터 열어봅니다
 
 <figure>
@@ -41,6 +46,11 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
 </figure>
 
 저라면 제일 먼저 만들 파일을 Bambu Studio에서 A1 mini로 설정해 열어봅니다. 물건이 18cm 안에 들어가도 바닥에 붙이는 브림이나 서포트 때문에 자리가 더 필요할 수 있습니다. 길쭉한 물건은 대각선으로 놓아보고, 그래도 자주 쪼개야 한다면 A1을 고를 이유가 생깁니다.
+
+<figure>
+  <img src="../../images/bambu-a1/slicer-fit.webp" width="1280" height="720" alt="Bambu Studio에서 크기 확인하기" loading="lazy" decoding="async">
+  <figcaption>Bambu Studio에서 크기 확인하기</figcaption>
+</figure>
 
 ## A1 mini로 시작해도 성능은 아쉽지 않았습니다
 
@@ -51,6 +61,11 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
 
 A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가지 않을 때였습니다. 베드에 들어가는 물건이라면 기본 성능 때문에 A1으로 바꿔야겠다는 생각은 들지 않았습니다. 두 모델의 기본 노즐 지름과 툴헤드 최고 속도도 같습니다. 실제 출력 시간은 모델과 설정에 따라 달라집니다.
 
+<figure>
+  <img src="../../images/bambu-a1/print-performance.webp" width="1280" height="720" alt="두 모델의 기본 노즐과 최고 속도" loading="lazy" decoding="async">
+  <figcaption>두 모델의 기본 노즐과 최고 속도</figcaption>
+</figure>
+
 ## 다색 출력이 필요하면 Combo를 봅니다
 
 <figure>
@@ -60,25 +75,55 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
 
 두 모델 모두 AMS lite를 붙이면 다색 출력이 됩니다. Combo는 이 장치가 포함된 구성입니다. 처음 뽑을 게 단색 부품이라면 본체로 시작해도 됩니다. 다색 출력이 목적이라면 필라멘트와 AMS lite를 둘 자리도 같이 봅니다.
 
+<figure>
+  <img src="../../images/bambu-a1/combo.webp" width="1280" height="720" alt="본체 구성과 Combo 비교" loading="lazy" decoding="async">
+  <figcaption>본체 구성과 Combo 비교</figcaption>
+</figure>
+
 ## 진동 방지판을 깔고 집에서 썼습니다
 
 제 경우에는 아래에 진동 방지판을 깔아두니 집에서 쓸 만했습니다. 팬과 헤드가 움직이는 소리는 남습니다. 원룸처럼 생활 공간과 출력 공간이 겹치면, 환기할 수 있는 평평한 자리에 놓고 짧은 출력부터 돌려보는 편이 좋습니다.
+
+<figure>
+  <img src="../../images/bambu-a1/vibration.webp" width="1280" height="720" alt="프린터 밑 진동 방지판 배치" loading="lazy" decoding="async">
+  <figcaption>프린터 밑 진동 방지판 배치</figcaption>
+</figure>
 
 ## 선반 깊이는 베드가 움직이는 범위까지 봅니다
 
 두 모델 모두 베드가 앞뒤로 움직입니다. 본체가 선반에 올라가도 뒤쪽 케이블이 벽에 눌리거나 앞으로 나온 베드가 물건에 닿을 수 있습니다. 설치 자리를 고를 때는 본체 깊이에 이 움직임까지 더해서 봅니다.
 
+<figure>
+  <img src="../../images/bambu-a1/clearance.webp" width="1280" height="720" alt="베드와 케이블에 필요한 설치 공간" loading="lazy" decoding="async">
+  <figcaption>베드와 케이블에 필요한 설치 공간</figcaption>
+</figure>
+
 ## 작은 크기는 안 쓸 때 더 좋았습니다
 
 A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. A1은 출력할 때 넓은 베드가 장점이지만 쉬는 동안에도 같은 자리를 차지합니다. 가끔 꺼내 쓰는 제게는 작은 몸집 자체가 꽤 큰 장점이었습니다.
+
+<figure>
+  <img src="../../images/bambu-a1/storage.webp" width="1280" height="720" alt="A1 mini와 A1의 본체 무게" loading="lazy" decoding="async">
+  <figcaption>A1 mini와 A1의 본체 무게</figcaption>
+</figure>
 
 ## 한동안 안 쓰고 다시 켜도 잘 뽑혔습니다
 
 제가 산 A1 mini는 지금까지 고장으로 손볼 일이 없었습니다. 한동안 안 쓰다가 다시 켰을 때도 노즐이 막혀 출력을 못 한 적은 없었습니다. 생각난 물건이 있을 때만 가끔 꺼내는 제 사용 방식에는 잘 맞았습니다.
 
+<figure>
+  <img src="../../images/bambu-a1/restart.webp" width="1280" height="720" alt="한동안 쉬었다가 다시 출력한 경험" loading="lazy" decoding="async">
+  <figcaption>한동안 쉬었다가 다시 출력한 경험</figcaption>
+</figure>
+
 ## 당장 뽑을 게 있으면 A1 mini부터 사도 됩니다
 
 지금 뽑고 싶은 게 있고 A1 mini의 베드에 들어간다면, 저는 A1 mini부터 써보는 쪽입니다. 더 큰 물건 때문에 파일을 자꾸 나누게 되면 그때 다음 기계를 골라도 늦지 않습니다. 저는 쿠팡에서 주문해 다음 날 받았고, 해보고 싶은 게 있을 때 바로 뽑아볼 수 있다는 게 좋았습니다. 현재 도착 예정일과 구성은 상품 페이지에서 확인할 수 있습니다.
+
+<figure>
+  <img src="../../images/bambu-a1/choose.webp" width="1280" height="720" alt="첫 출력물의 크기로 모델 고르기" loading="lazy" decoding="async">
+  <figcaption>첫 출력물의 크기로 모델 고르기</figcaption>
+</figure>
 
 <a class="product-link-preview" href="https://link.coupang.com/a/i7ue18IGES" rel="sponsored">
   <img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="" loading="lazy" decoding="async">
