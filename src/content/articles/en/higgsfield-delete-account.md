@@ -17,7 +17,7 @@ coverCredit: "Higgsfield"
 
 If you’re done with Higgsfield, first decide what you want to keep. Canceling your subscription stops renewal and keeps your account and creations. Deleting it also starts the removal of your saved work.
 
-## How to delete your account
+## How to delete your account.
 
 Download anything you want to keep from [Assets](https://higgsfield.ai/asset/all). Deletion also affects projects, trained characters, saved settings and remaining credits.
 
@@ -37,7 +37,7 @@ Higgsfield says confirmation automatically cancels an active subscription and st
 
 Sign in again within **30 days** to restore it. Once the window closes, content deleted from active systems cannot be recovered. Higgsfield lists exceptions for legally required retention, anonymized data and data already incorporated into model training. If you cannot sign in, email [support@higgsfield.ai](mailto:support@higgsfield.ai) to request deletion after an identity check.
 
-## How to stop renewal and keep your creations
+## How to stop renewal and keep your creations.
 
 Go to **Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription** and confirm. Check the subscription page for the end date of your paid period. For charges already made, see the [refund help center](https://higgsfield.ai/creator-hub/help-center/refunds).
 

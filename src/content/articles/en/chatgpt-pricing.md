@@ -17,7 +17,7 @@ coverCredit: "Andrew Neel / Unsplash"
 
 A file upload limit can interrupt a quick PDF summary. A research limit can stop a report halfway through. Both feel like hitting a ceiling, but they point to different upgrades. If you mainly need more uploads, start by comparing Go. If you routinely need more research and reasoning tools, take a look at Plus.
 
-## ChatGPT monthly pricing at a glance
+## ChatGPT monthly pricing at a glance.
 
 <figure>
   <img src="../../../images/chatgpt/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="US monthly prices" loading="lazy" decoding="async">

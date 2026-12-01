@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 选择 Suno 套餐时，可以分别计算要生成多少首候选曲，以及实际需要下载多少份文件。一段视频可能只用一首配乐，但挑选时常常要生成几个版本。生成候选曲消耗点数，保存最终文件则占用下载额度。
 
-## 价格和每月歌曲下载额度
+## 价格和每月歌曲下载额度。
 
 <figure>
   <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="月付价格与下载额度" loading="lazy" decoding="async">
@@ -68,7 +68,7 @@ Platinum 每月提供 120 首歌曲下载和 20,000 视觉点数。如果每月 
 
 非商用试用可以从 Free 开始，有商用歌曲需求可以从 Pro 开始。只有在需要 Studio 或经常触及下载额度时，再比较更高的套餐。
 
-## 资料来源
+## 资料来源。
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://suno.com/pricing">官方定价</a>

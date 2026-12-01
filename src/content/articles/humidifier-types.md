@@ -80,7 +80,7 @@ coverCredit: "Xiaomi"
 
 마지막으로 물통 크기와 가습량을 따로 봅니다. <strong>사용 가능한 물 3L를 시간당 300mL로 쓴다면 단순 계산으로 약 10시간</strong>입니다. 실제 시간은 운전 모드와 습도에 따라 달라지고, 물통 표시 용량과 가동에 쓸 수 있는 양이 다를 수 있습니다. 물통이 큰 모델부터 찾기보다 밤에 쓸 모드에서 필요한 가습량과 급수 간격을 먼저 정하면 비교할 제품이 줄어듭니다.
 
-## 출처
+## 출처.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://www.kca.go.kr/smartconsumer/sub.do?menukey=7714&amp;mode=view&amp;no=1003944731">한국소비자원 가습기 시험평가</a>

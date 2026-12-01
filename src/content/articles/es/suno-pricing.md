@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 Al elegir un plan de Suno, calcula cuántas versiones vas a generar y cuántos archivos necesitas guardar. Para un vídeo quizá uses una sola canción, aunque necesites varios intentos para encontrarla. Cada intento consume créditos y guardar la versión final consume una descarga.
 
-## Precios y descargas mensuales
+## Precios y descargas mensuales.
 
 <figure>
   <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="Precios y límites mensuales" loading="lazy" decoding="async">
@@ -68,7 +68,7 @@ Platinum incluye 120 descargas de canciones y 20.000 créditos visuales al mes. 
 
 Free es un buen punto de partida para pruebas no comerciales y Pro para una canción que quieras usar comercialmente. Tiene sentido subir de plan cuando necesites Studio o alcances el límite de descargas con frecuencia.
 
-## Fuentes
+## Fuentes.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://suno.com/pricing">Precios oficiales</a>

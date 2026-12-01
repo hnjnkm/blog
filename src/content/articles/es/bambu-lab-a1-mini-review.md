@@ -19,7 +19,7 @@ coverCredit: "Bambu Lab"
 
 Compré la Bambu Lab A1 mini como primera impresora 3D. Así me ha ido en casa y así la compararía con la A1. Para la A1 usé las especificaciones del fabricante.
 
-## La gran diferencia está en el tamaño de impresión
+## La gran diferencia está en el tamaño de impresión.
 
 <figure>
   <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
@@ -46,7 +46,7 @@ La cama de la A1 tiene aproximadamente el doble de superficie. Para una bandeja 
   <figcaption>Ancho de las camas</figcaption>
 </figure>
 
-## Abre el archivo antes de comprar
+## Abre el archivo antes de comprar.
 
 <figure>
   <img src="../../../images/bambu-a1/studio.webp" width="1490" height="972" alt="Bambu Studio · Bambu Handy · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
@@ -60,7 +60,7 @@ Yo cargaría el modelo en Bambu Studio con el perfil de la A1 mini. Aunque el ob
   <figcaption>Comprueba si cabe la pieza</figcaption>
 </figure>
 
-## La A1 mini me bastó para empezar
+## La A1 mini me bastó para empezar.
 
 <figure>
   <img src="../../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="A1 mini · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
@@ -74,7 +74,7 @@ Con las piezas que cabían en la cama, no sentí que necesitara cambiar de impre
   <figcaption>Especificaciones en común</figcaption>
 </figure>
 
-## El Combo tiene sentido si vas a imprimir en varios colores
+## El Combo tiene sentido si vas a imprimir en varios colores.
 
 <figure>
   <img src="../../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="AMS lite · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
@@ -88,7 +88,7 @@ Las dos admiten impresión multicolor con AMS lite, incluido en el Combo. Si lo 
   <figcaption>Impresora o Combo</figcaption>
 </figure>
 
-## Una base antivibración me ayudó en casa
+## Una base antivibración me ayudó en casa.
 
 Con una base antivibración debajo, pude usarla cómodamente en casa. El ventilador y el cabezal se siguen oyendo. En una habitación donde también duermes o trabajas, probaría una impresión corta en una superficie estable y en un sitio que puedas ventilar.
 
@@ -97,7 +97,7 @@ Con una base antivibración debajo, pude usarla cómodamente en casa. El ventila
   <figcaption>Montaje antivibración</figcaption>
 </figure>
 
-## La cama necesita espacio para moverse
+## La cama necesita espacio para moverse.
 
 En ambas impresoras la cama va hacia delante y hacia atrás. Que la base quepa en un estante no basta: hay que dejar holgura para el cable de atrás y para el recorrido de la cama por delante.
 
@@ -106,7 +106,7 @@ En ambas impresoras la cama va hacia delante y hacia atrás. Que la base quepa e
   <figcaption>Espacio de instalación</figcaption>
 </figure>
 
-## El tamaño se agradece entre impresiones
+## El tamaño se agradece entre impresiones.
 
 Me resultó fácil mover la A1 mini o guardarla. La saco cuando tengo algo que hacer y agradezco que ocupe poco el resto del tiempo.
 
@@ -115,7 +115,7 @@ Me resultó fácil mover la A1 mini o guardarla. La saco cuando tengo algo que h
   <figcaption>Peso de cada impresora</figcaption>
 </figure>
 
-## Volví a imprimir después de dejarla parada
+## Volví a imprimir después de dejarla parada.
 
 Por ahora no he tenido que reparar mi A1 mini. Cuando volví a usarla después de un tiempo, tampoco se atascó la boquilla. Es lo que necesitaba para imprimir solo cuando tengo un proyecto.
 
@@ -124,7 +124,7 @@ Por ahora no he tenido que reparar mi A1 mini. Cuando volví a usarla después d
   <figcaption>Volver a imprimir</figcaption>
 </figure>
 
-## Elige pensando en la primera pieza
+## Elige pensando en la primera pieza.
 
 Si tienes una pieza en mente y cabe en la cama, empezaría por la A1 mini. Me plantearía la A1 si tuviera que dividir modelos a menudo. Yo pedí la mía en Coupang, en Corea del Sur, y llegó al día siguiente. El precio, la entrega y el contenido del paquete dependen de la tienda de tu región.
 
@@ -137,7 +137,7 @@ Si tienes una pieza en mente y cabe en la cama, empezaría por la A1 mini. Me pl
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">Consultar disponibilidad por región · Bambu Lab</a>
 </div>
 
-## Fuentes
+## Fuentes.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

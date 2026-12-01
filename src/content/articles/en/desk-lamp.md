@@ -17,7 +17,7 @@ coverCredit: "Louis Poulsen"
 
 Where do you need the light? A notebook and keyboard can leave little room for a lamp base. If you often move between the centre of the desk and a stack of paper to one side, the reach of the arm matters more. This comparison uses published specifications.
 
-## Prices and specifications
+## Prices and specifications.
 
 US prices in dollars, checked on November 30, 2026. Where available, the regular price is shown. Bulb specifications refer to US models. Local prices, sockets and included accessories may differ.
 
@@ -32,7 +32,7 @@ US prices in dollars, checked on November 30, 2026. Where available, the regular
 
 </div>
 
-## Artemide Tolomeo Micro · For a small desk
+## Artemide Tolomeo Micro · For a small desk.
 
 <figure>
   <img src="../../../images/desk-lamps/tolomeo.webp" width="1024" height="1024" alt="Silver articulated lamp with a round base" loading="lazy" decoding="async">
@@ -45,7 +45,7 @@ US prices in dollars, checked on November 30, 2026. Where available, the regular
 
 The articulated arm lets you aim the light at an open notebook. Artemide offers a base, a clamp and a fixed desk mount. A clamp frees up surface space, provided there is room under the top and between the desk and the wall. Check whether the seller includes the mount and bulb.
 
-## Anglepoise Type 75 · For moving the light often
+## Anglepoise Type 75 · For moving the light often.
 
 <figure>
   <img src="../../../images/desk-lamps/type-75.webp" width="1000" height="1000" alt="Black spring-arm lamp with a round base" loading="lazy" decoding="async">
@@ -58,7 +58,7 @@ The articulated arm lets you aim the light at an open notebook. Artemide offers 
 
 The springs hold the arm in position. The standard model has a 19.5 cm base and reaches up to 71 cm from base to shade. The usable reach depends on whether the arm clears your monitor and any shelf. The link is for the standard Jet Black model; the Type 75 Mini is a different size.
 
-## IKEA FORSÅ · For reading and writing
+## IKEA FORSÅ · For reading and writing.
 
 <figure>
   <img src="../../../images/desk-lamps/forsa.webp" width="1280" height="1280" alt="Nickel-plated lamp with a curved shade" loading="lazy" decoding="async">
@@ -71,7 +71,7 @@ The springs hold the arm in position. The standard model has a 19.5 cm base and 
 
 The arm and shade are adjustable. At about 15 cm across, the base is 4.5 cm narrower than the Type 75’s. Draw both circles on paper and place them on the desk with your notebook open to see what space remains. The US model takes a separately sold E12 bulb.
 
-## Louis Poulsen AJ Table · For one fixed spot
+## Louis Poulsen AJ Table · For one fixed spot.
 
 <figure>
   <img src="../../../images/desk-lamps/aj-table.webp" width="1200" height="1200" alt="Orange lamp with an angled shade and ring-shaped base" loading="lazy" decoding="async">
@@ -88,7 +88,7 @@ Arne Jacobsen designed the AJ for Copenhagen’s SAS Royal Hotel. Its shade tilt
 
 FORSÅ is enough for reading or writing in one spot. A Tolomeo Micro clamp frees up desk space. Type 75 suits work that moves across the desk, while AJ Table suits a fixed position where adjusting the shade is enough.
 
-## Sources
+## Sources.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://onlinestore.artemide.com/products/tolomeo-micro-table">Artemide · Tolomeo Micro</a>

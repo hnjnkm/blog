@@ -15,7 +15,7 @@ coverCredit: "Andrew Neel / Unsplash"
 
 챗GPT(ChatGPT)를 쓰다 보면 같은 한도에 걸려도 상황이 조금씩 다릅니다. PDF를 몇 개 올렸더니 더 이상 첨부할 수 없는 날이 있고, 자료를 찾아 보고서로 정리하는 작업이 중간에 멈추는 날도 있습니다. 전자라면 Go부터 비교해 볼 만하고, 후자라면 Plus에서 쓸 수 있는 도구와 한도를 살펴보는 편이 좋겠습니다.
 
-## 챗GPT 요금제 가격 한눈에 보기
+## 챗GPT 요금제 가격 한눈에 보기.
 
 <figure>
   <img src="../../images/chatgpt/ko/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="미국 월 요금 비교. Free 0달러, Go 8달러, Plus 20달러, Pro 100달러부터." loading="lazy" decoding="async">

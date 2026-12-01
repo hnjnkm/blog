@@ -17,7 +17,7 @@ coverCredit: "Andrew Neel / Unsplash"
 
 PDFを要約したいのにファイルを追加できなくなる日もあれば、調査レポートの途中で上限に達する日もあります。ファイルをもっと添付したいならGoから。調査や複雑な作業に使う機能が必要ならPlusを見てみるとよいでしょう。
 
-## ChatGPTの月額料金一覧
+## ChatGPTの月額料金一覧。
 
 <figure>
   <img src="../../../images/chatgpt/monthly-prices.webp?v=pretendard" width="1280" height="720" alt="米国の月額料金" loading="lazy" decoding="async">
@@ -33,7 +33,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 | Plus | $20 |
 | Pro | $100 / $200 / $500 |
 
-## 無料プランとGoの違い
+## 無料プランとGoの違い。
 
 <figure>
   <img src="../../../images/chatgpt/free-vs-go.webp?v=pretendard" width="1280" height="720" alt="無料プランとGoの利用上限" loading="lazy" decoding="async">
@@ -42,7 +42,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 
 無料プランでもファイル添付、画像生成、ディープリサーチを一定の範囲で使えます。短い文章や質問が中心なら、まず無料で試してみてください。PDFや画像を扱う機会が増え、上限に何度も達するならGoを比較してみましょう。Goには広告が表示される場合があります。
 
-## ChatGPT GoとPlusの違い
+## ChatGPT GoとPlusの違い。
 
 <figure>
   <img src="../../../images/chatgpt/go-vs-plus.webp?v=pretendard" width="1280" height="720" alt="GoとPlusの機能比較" loading="lazy" decoding="async">
@@ -51,7 +51,7 @@ PDFを要約したいのにファイルを追加できなくなる日もあれ�
 
 Plusでは高度な推論モデルを利用でき、ディープリサーチやCodexの利用枠も広がります。PDF一枚の要約と、複数の資料を照合するレポートでは必要な機能が違います。後者を毎週行うなら、Plusでよく使う機能の利用上限を確認するとよいでしょう。
 
-## ChatGPT Proが必要になる場面
+## ChatGPT Proが必要になる場面。
 
 <figure>
   <img src="../../../images/chatgpt/pro-tiers.webp?v=pretendard" width="1280" height="720" alt="Proの米国月額料金" loading="lazy" decoding="async">
@@ -60,7 +60,7 @@ Plusでは高度な推論モデルを利用でき、ディープリサーチやC
 
 Proは月額100米ドルからで、100・200・500米ドルの三段階です。利用枠や一部の高速処理機能が異なります。Plusでどの作業がどれくらい止まるかを先に書き出すと、必要な段階を比べやすくなります。
 
-## 自分の地域のChatGPT料金を確認する方法
+## 自分の地域のChatGPT料金を確認する方法。
 
 <figure>
   <img src="../../../images/chatgpt/checkout.webp?v=pretendard" width="1280" height="720" alt="契約前の確認項目" loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ Proは月額100米ドルからで、100・200・500米ドルの三段階です�
 
 支払いを確定する前に、請求通貨と最終金額を確認してください。現地価格は米国価格を換算した額と異なることがあり、税の扱いも地域で異なります。ウェブ契約はChatGPT、iPhoneやAndroidのアプリからの契約はApp StoreやGoogle Playで管理されます。切り替える前に、現在の契約先を確認しておきましょう。
 
-## 自分に合うChatGPTプランの選び方
+## 自分に合うChatGPTプランの選び方。
 
 <figure>
   <img src="../../../images/chatgpt/choose-a-plan.webp?v=pretendard" width="1280" height="720" alt="用途別のプラン選び" loading="lazy" decoding="async">

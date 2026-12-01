@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 Start with the receipt. If Suno billed you directly, cancel from your Suno account, even if you usually use the iPhone app. For an Apple or Google Play receipt, manage the subscription with that store.
 
-## Cancel a Suno subscription paid on the web
+## Cancel a Suno subscription paid on the web.
 
 <figure>
   <img src="../../../images/suno/cancel/web.webp?v=pretendard" width="1280" height="720" alt="Web cancellation" loading="lazy" decoding="async">
@@ -32,7 +32,7 @@ Sign in to Suno and open Account. Under **My subscription**, select **Manage**, 
 
 If Manage is missing, check which account appears on the receipt. Apple and Google Play purchases are managed by those stores.
 
-## Cancel an App Store subscription on iPhone
+## Cancel an App Store subscription on iPhone.
 
 <figure>
   <img src="../../../images/suno/cancel/ios.webp?v=pretendard" width="1280" height="720" alt="iPhone cancellation" loading="lazy" decoding="async">
@@ -45,7 +45,7 @@ If Manage is missing, check which account appears on the receipt. Apple and Goog
 
 Open **Settings → your name → Subscriptions → Suno → Cancel Subscription**. If Suno is missing, check the Apple Account used to buy it. An expiration date in place of a cancel button may mean renewal has already stopped.
 
-## Cancel a Google Play subscription on Android
+## Cancel a Google Play subscription on Android.
 
 <figure>
   <img src="../../../images/suno/cancel/android.webp?v=pretendard" width="1280" height="720" alt="Android cancellation" loading="lazy" decoding="async">
@@ -58,7 +58,7 @@ Open **Settings → your name → Subscriptions → Suno → Cancel Subscription
 
 Open **Settings → Google → your name → Manage your Google Account → Payments & subscriptions → Manage subscriptions → Suno**, then cancel. If you have multiple Google accounts, use the one that received the receipt. For billing help, contact the store that charged you.
 
-## What to check before cancelling
+## What to check before cancelling.
 
 <figure>
   <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="Before you cancel" loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ Check the renewal date before cancelling and confirm that billing shows an expir
 
 Download tracks you plan to use commercially through Suno while your paid subscription is active. Commercial use rights for qualifying downloads remain after cancellation. Purchased top-up credits do not expire, but you need an active paid plan to use them.
 
-## Sources
+## Sources.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">Web cancellation instructions</a>

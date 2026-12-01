@@ -19,7 +19,7 @@ coverCredit: "Bambu Lab"
 
 I bought the Bambu Lab A1 mini as my first 3D printer. Here's what I learned using it at home, along with the differences I would look at when choosing between it and the A1. The A1 specs are from Bambu Lab.
 
-## The biggest difference is build size
+## The biggest difference is build size.
 
 <figure>
   <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Official Bambu Lab image" loading="lazy" decoding="async">
@@ -46,7 +46,7 @@ The A1 has roughly twice the bed area of the A1 mini. I'd pick the A1 for a 200 
   <figcaption>Build plate width</figcaption>
 </figure>
 
-## Open your first model before buying
+## Open your first model before buying.
 
 <figure>
   <img src="../../../images/bambu-a1/studio.webp" width="1490" height="972" alt="Bambu Studio · Bambu Handy · Official Bambu Lab image" loading="lazy" decoding="async">
@@ -60,7 +60,7 @@ I'd load the file in Bambu Studio with the A1 mini selected. A model that fits o
   <figcaption>Check model fit</figcaption>
 </figure>
 
-## The A1 mini was plenty for a first printer
+## The A1 mini was plenty for a first printer.
 
 <figure>
   <img src="../../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="A1 mini · Official Bambu Lab image" loading="lazy" decoding="async">
@@ -74,7 +74,7 @@ When a part fit on the bed, I rarely felt the need for a bigger machine. Both ha
   <figcaption>Shared specifications</figcaption>
 </figure>
 
-## Get the Combo if you want multiple colors
+## Get the Combo if you want multiple colors.
 
 <figure>
   <img src="../../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="AMS lite · Official Bambu Lab image" loading="lazy" decoding="async">
@@ -88,7 +88,7 @@ Both models support multicolor printing with AMS lite, which is included in the 
   <figcaption>Printer or Combo</figcaption>
 </figure>
 
-## A damping pad helped me print at home
+## A damping pad helped me print at home.
 
 With a vibration-damping pad underneath, the A1 mini was practical for me at home. You can still hear the fan and the moving head. In a room where you also work or sleep, I'd try a short print first, on a stable surface in a spot you can ventilate.
 
@@ -97,7 +97,7 @@ With a vibration-damping pad underneath, the A1 mini was practical for me at hom
   <figcaption>Vibration-damping setup</figcaption>
 </figure>
 
-## Leave space for the bed to move
+## Leave space for the bed to move.
 
 The bed moves forward and back on both printers. A shelf that fits the base can still be too shallow once you account for the cable behind the printer and the bed extending toward you.
 
@@ -106,7 +106,7 @@ The bed moves forward and back on both printers. A shelf that fits the base can 
   <figcaption>Installation clearance</figcaption>
 </figure>
 
-## The size mattered more between prints
+## The size mattered more between prints.
 
 I found the A1 mini easy to move or put away. I use it when I have something to make, and in the stretches in between I'm glad I'm not giving up more room to it.
 
@@ -115,7 +115,7 @@ I found the A1 mini easy to move or put away. I use it when I have something to 
   <figcaption>Printer weight</figcaption>
 </figure>
 
-## How it printed after sitting idle
+## How it printed after sitting idle.
 
 My A1 mini hasn't needed a repair so far. When I started printing again after leaving it unused for a while, the nozzle didn't clog. That suited the way I use it, a project at a time.
 
@@ -124,7 +124,7 @@ My A1 mini hasn't needed a repair so far. When I started printing again after le
   <figcaption>Restarting after a break</figcaption>
 </figure>
 
-## Choose based on what you want to make now
+## Choose based on what you want to make now.
 
 If there's a part you want to print now and it fits, I'd start with the A1 mini. I'd consider the A1 if I regularly had to split models to get them onto the smaller bed. I ordered mine through Coupang in South Korea and it arrived the next day. Check the price, estimated delivery and bundle contents for your own region.
 
@@ -137,7 +137,7 @@ If there's a part you want to print now and it fits, I'd start with the A1 mini.
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">Check regional availability · Bambu Lab</a>
 </div>
 
-## Sources
+## Sources.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

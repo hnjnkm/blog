@@ -21,7 +21,7 @@ coverCredit: "Bambu Lab"
 
 첫 3D 프린터로 뱀부랩 A1 mini를 샀습니다. A1과 크기·사양을 비교하고, A1 mini를 집에서 써보니 어땠는지 정리했습니다.
 
-## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다
+## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다.
 
 <figure>
   <img src="../../images/bambu-a1/a1.webp" width="1600" height="987" alt="뱀부랩 A1 제품과 베드 주변이 보이는 제조사 이미지" loading="lazy" decoding="async">
@@ -48,7 +48,7 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
   <figcaption>두 모델의 가로·세로 출력 크기</figcaption>
 </figure>
 
-## 사기 전에 뽑을 파일부터 열어봅니다
+## 사기 전에 뽑을 파일부터 열어봅니다.
 
 <figure>
   <img src="../../images/bambu-a1/studio.webp" width="1490" height="972" alt="뱀부랩의 프린터와 Bambu Studio, Bambu Handy를 함께 보여주는 공식 이미지" loading="lazy" decoding="async">
@@ -62,7 +62,7 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
   <figcaption>Bambu Studio에서 크기 확인하기</figcaption>
 </figure>
 
-## A1 mini로 시작해도 성능은 아쉽지 않았습니다
+## A1 mini로 시작해도 성능은 아쉽지 않았습니다.
 
 <figure>
   <img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="한쪽 기둥과 작은 출력 베드를 갖춘 뱀부랩 A1 mini 제조사 이미지" loading="lazy" decoding="async">
@@ -76,7 +76,7 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
   <figcaption>두 모델의 기본 노즐과 최고 속도</figcaption>
 </figure>
 
-## 다색 출력이 필요하면 Combo를 봅니다
+## 다색 출력이 필요하면 Combo를 봅니다.
 
 <figure>
   <img src="../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="뱀부랩이 다색 출력을 설명하는 데 사용한 공식 이미지" loading="lazy" decoding="async">
@@ -90,7 +90,7 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
   <figcaption>본체 구성과 Combo 비교</figcaption>
 </figure>
 
-## 진동 방지판을 깔고 집에서 썼습니다
+## 진동 방지판을 깔고 집에서 썼습니다.
 
 제 경우에는 아래에 진동 방지판을 깔아두니 집에서 쓸 만했습니다. 팬과 헤드가 움직이는 소리는 남습니다. 원룸처럼 생활 공간과 출력 공간이 겹치면, 환기할 수 있는 평평한 자리에 놓고 짧은 출력부터 돌려보는 편이 좋습니다.
 
@@ -99,7 +99,7 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
   <figcaption>프린터 밑 진동 방지판 배치</figcaption>
 </figure>
 
-## 선반 깊이는 베드가 움직이는 범위까지 봅니다
+## 선반 깊이는 베드가 움직이는 범위까지 봅니다.
 
 두 모델 모두 베드가 앞뒤로 움직입니다. 본체가 선반에 올라가도 뒤쪽 케이블이 벽에 눌리거나 앞으로 나온 베드가 물건에 닿을 수 있습니다. 설치 자리를 고를 때는 본체 깊이에 이 움직임까지 더해서 봅니다.
 
@@ -108,7 +108,7 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
   <figcaption>베드와 케이블에 필요한 설치 공간</figcaption>
 </figure>
 
-## 작은 크기는 안 쓸 때 더 좋았습니다
+## 작은 크기는 안 쓸 때 더 좋았습니다.
 
 A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. A1은 출력할 때 넓은 베드가 장점이지만 쉬는 동안에도 같은 자리를 차지합니다. 가끔 꺼내 쓰는 제게는 작은 몸집 자체가 꽤 큰 장점이었습니다.
 
@@ -117,7 +117,7 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
   <figcaption>A1 mini와 A1의 본체 무게</figcaption>
 </figure>
 
-## 한동안 안 쓰고 다시 켜도 잘 뽑혔습니다
+## 한동안 안 쓰고 다시 켜도 잘 뽑혔습니다.
 
 제가 산 A1 mini는 지금까지 고장으로 손볼 일이 없었습니다. 한동안 안 쓰다가 다시 켰을 때도 노즐이 막혀 출력을 못 한 적은 없었습니다. 생각난 물건이 있을 때만 가끔 꺼내는 제 사용 방식에는 잘 맞았습니다.
 
@@ -126,7 +126,7 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
   <figcaption>한동안 쉬었다가 다시 출력한 경험</figcaption>
 </figure>
 
-## 당장 뽑을 게 있으면 A1 mini부터 사도 됩니다
+## 당장 뽑을 게 있으면 A1 mini부터 사도 됩니다.
 
 지금 뽑고 싶은 게 있고 A1 mini의 베드에 들어간다면, 저는 A1 mini부터 써보는 쪽입니다. 더 큰 물건 때문에 파일을 자꾸 나누게 되면 그때 다음 기계를 골라도 늦지 않습니다. 저는 쿠팡에서 주문해 다음 날 받았고, 해보고 싶은 게 있을 때 바로 뽑아볼 수 있다는 게 좋았습니다. 현재 도착 예정일과 구성은 상품 페이지에서 확인할 수 있습니다.
 
@@ -144,7 +144,7 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
   </span>
 </a>
 
-## 출처
+## 출처.
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>
