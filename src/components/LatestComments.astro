@@ -1,0 +1,98 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { articleKey, articlePath } from '../lib/articles';
+import { sitePath } from '../lib/site-path';
+import type { Locale } from '../lib/locales';
+
+interface Props {
+  articles: CollectionEntry<'articles'>[];
+  locale: Locale;
+}
+
+const { articles, locale } = Astro.props;
+const api = import.meta.env.PUBLIC_COMMENTS_API?.replace(/\/$/, '');
+const title = {
+  ko: '최신 댓글',
+  en: 'Latest comments',
+  ja: '最新のコメント',
+  es: 'Comentarios recientes',
+  'zh-cn': '最新评论',
+}[locale];
+const threads = articles.map((entry) => ({
+  slug: articleKey(entry),
+  title: entry.data.title,
+  href: sitePath(articlePath(entry)) + '#comments-heading',
+}));
+---
+{api && threads.length > 0 && (
+  <section class="home-popular" aria-labelledby="latest-comments-heading" data-latest-comments={api} data-threads={JSON.stringify(threads)} hidden>
+    <h2 id="latest-comments-heading">{title}</h2>
+    <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
+      <ul class="archive-grid latest-comment-list"></ul>
+    </div>
+  </section>
+)}
+
+<script>
+  interface Thread {
+    slug: string;
+    title: string;
+    href: string;
+  }
+
+  interface Comment {
+    name: string;
+    body: string;
+    created_at: string;
+  }
+
+  async function loadLatestComments(section: HTMLElement) {
+    const { latestComments: api, threads } = section.dataset;
+    const results = await Promise.allSettled((JSON.parse(threads!) as Thread[]).map(async (thread) => {
+      const response = await fetch(`${api}/comments/${encodeURIComponent(thread.slug)}`, { signal: AbortSignal.timeout(5000) });
+      if (!response.ok) return [];
+      const comments: Comment[] = await response.json();
+      return comments.slice(0, 5).map((comment) => ({ ...comment, thread }));
+    }));
+
+    const latest = results
+      .flatMap((result) => result.status === 'fulfilled' ? result.value : [])
+      .sort((a, b) => b.created_at.localeCompare(a.created_at))
+      .slice(0, 5);
+    if (!latest.length) return;
+
+    const list = section.querySelector('ul')!;
+    const dateFormat = new Intl.DateTimeFormat(document.documentElement.lang, { dateStyle: 'medium' });
+    for (const comment of latest) {
+      const item = document.createElement('li');
+      item.className = 'card';
+      const copy = document.createElement('div');
+      copy.className = 'card-copy';
+
+      const article = document.createElement('h3');
+      const link = document.createElement('a');
+      link.className = 'card-article-link';
+      link.href = comment.thread.href;
+      link.textContent = comment.thread.title;
+      article.append(link);
+
+      const body = document.createElement('p');
+      body.className = 'latest-comment-body';
+      body.textContent = comment.body;
+
+      const metadata = document.createElement('p');
+      metadata.className = 'latest-comment-meta';
+      const time = document.createElement('time');
+      time.dateTime = comment.created_at;
+      time.textContent = dateFormat.format(new Date(comment.created_at));
+      metadata.append(comment.name, ' · ', time);
+      copy.append(article, body, metadata);
+      item.append(copy);
+      list.append(item);
+    }
+    section.hidden = false;
+  }
+
+  const section = document.querySelector<HTMLElement>('[data-latest-comments]');
+  if (section) void loadLatestComments(section);
+</script>

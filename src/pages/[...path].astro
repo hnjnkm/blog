@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import LatestComments from '../components/LatestComments.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ArticlePage from '../components/ArticlePage.astro';
 import { articleKey, getArticles } from '../lib/articles';
@@ -52,6 +53,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
           </div>
         </section>
       )}
+      {isHome && <LatestComments articles={articles} locale={listing.locale} />}
       <ArticleList articles={articles} locale={listing.locale} />
     </div>
   </Shell>

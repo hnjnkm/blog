@@ -240,6 +240,9 @@ main {
   grid-auto-columns: calc((100% - var(--archive-column-gap)) / 2);
 }
 .home-popular .card { scroll-snap-align: start; }
+.latest-comment-list { margin: 0; padding: 0; list-style: none; }
+.latest-comment-body { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.card .latest-comment-meta { margin-top: auto; font-size: .8125rem; }
 .home-popular .card > :is(.color-cover, .cloud-cover, .blueprint-cover) {
   aspect-ratio: 3 / 1;
   min-height: 0;
