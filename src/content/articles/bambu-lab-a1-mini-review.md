@@ -130,7 +130,7 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
 </figure>
 
 <a class="product-link-preview" href="https://link.coupang.com/a/i7ue18IGES" rel="sponsored">
-  <img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="" loading="lazy" decoding="async">
+  <span class="product-link-thumbnail"><img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="" loading="lazy" decoding="async"></span>
   <span class="product-link-copy">
     <strong>뱀부랩 A1 mini 3D 프린터 ↗</strong>
     <span>쿠팡 · 가격과 배송 보기</span>
