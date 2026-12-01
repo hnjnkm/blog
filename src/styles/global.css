@@ -125,7 +125,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   padding-inline: var(--gutter);
 }
 .brand { display: flex; align-items: center; justify-content: center; min-height: var(--header-row-height); width: 44px; color: var(--highlight); }
-.brand svg { display: block; width: 36px; height: auto; }
+.brand svg { display: block; width: 28.8px; height: auto; }
 .header-inner [data-language-open], .header-inner [data-search-open], .site-menu > summary {
   position: absolute;
   top: 0;
