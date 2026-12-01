@@ -3,7 +3,8 @@
   "main": "worker.js",
   "compatibility_date": "2026-11-30",
   "vars": {
-    "ALLOWED_ORIGIN": "https://hnjnkm.github.io"
+    "ALLOWED_ORIGIN": "https://hnjnkm.github.io",
+    "CUSTOM_ORIGIN": "https://juderoom.com"
   },
   "durable_objects": {
     "bindings": [{ "name": "THREADS", "class_name": "CommentThread" }]

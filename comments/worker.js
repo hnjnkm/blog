@@ -12,15 +12,16 @@ async function passwordHash(password, salt) {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin');
-    if (origin && origin !== env.ALLOWED_ORIGIN) return response({ error: 'origin' }, 403);
+    if (origin && origin !== env.ALLOWED_ORIGIN && origin !== env.CUSTOM_ORIGIN) return response({ error: 'origin' }, 403);
     const match = new URL(request.url).pathname.match(/^\/comments\/([a-z0-9-]{1,120})(?:\/([a-f0-9-]{36}))?$/);
     if (!match) return response({ error: 'notFound' }, 404);
     const [, slug, id] = match;
     const headers = {
-      'Access-Control-Allow-Origin': env.ALLOWED_ORIGIN,
+      'Access-Control-Allow-Origin': origin ?? env.ALLOWED_ORIGIN,
       'Access-Control-Allow-Methods': 'GET, POST, PATCH, OPTIONS',
       'Access-Control-Allow-Headers': 'Content-Type',
       'Cache-Control': 'no-store',
+      Vary: 'Origin',
       'Vary': 'Origin',
     };
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers });

@@ -86,7 +86,7 @@ coverGlow: "#F5A66B"
 
 ```sh
 npm ci
-npm run build -- --site https://hnjnkm.github.io --base /blog/
+npm run build -- --site https://juderoom.com --base /
 ```
 
 - 콘텐츠 스키마는 `src/content.config.ts`, 링크와 로케일은 `src/lib/`, 공통 스타일은 `src/styles/global.css`에 있다. 현재 동작을 확인할 때 문서의 수치와 해당 코드도 대조한다.

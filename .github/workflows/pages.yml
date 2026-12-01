@@ -26,7 +26,7 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
-      - run: npm run build -- --site "$PAGES_ORIGIN" --base "${PAGES_BASE:-/}"
+      - run: npm run build -- --site "https://${PAGES_ORIGIN#*://}" --base "${PAGES_BASE:-/}"
         env:
           PUBLIC_COMMENTS_API: ${{ vars.PUBLIC_COMMENTS_API || 'https://living-archive-comments.loveroy96.workers.dev' }}
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
