@@ -1,6 +1,5 @@
 ---
 import JuderoomLogo from '../assets/juderoom-logo.svg';
-import gulimCheUrl from '../assets/gulimche-regular.woff2?url';
 import gulimUrl from '../assets/gulim-regular.woff2?url';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
@@ -24,7 +23,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
 <html lang={language[lang].tag}>
   <head>
     <meta charset="utf-8" />
-    <link rel="preload" href={lang === 'ko' ? gulimCheUrl : gulimUrl} as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href={gulimUrl} as="font" type="font/woff2" crossorigin="anonymous" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href={sitePath('/favicon.svg')} />
     <meta name="theme-color" content="#000000" />

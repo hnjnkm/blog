@@ -5,13 +5,6 @@
   font-display: block;
 }
 
-@font-face {
-  font-family: "GulimChe";
-  src: url("../assets/gulimche-regular.woff2") format("woff2");
-  font-weight: 400;
-  font-display: block;
-}
-
 :root {
   color-scheme: dark;
   background: var(--page);
@@ -25,7 +18,7 @@
   font-family: var(--site-font);
   --letter-spacing: -.04em;
   letter-spacing: var(--letter-spacing);
-  --site-font: "GulimChe", sans-serif;
+  --site-font: "Gulim", sans-serif;
   --line: #292929;
   --divider: #202020;
   --button-fill: #252525;
@@ -44,10 +37,6 @@
   --content-width: 1160px;
   --reading-width: 720px;
   --gutter: clamp(16px, 4vw, 44px);
-}
-
-:root:not(:lang(ko)) {
-  --site-font: "Gulim", sans-serif;
 }
 
 :root[data-theme="light"] {
