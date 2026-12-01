@@ -9,7 +9,7 @@ publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
 coverTitle: "힉스필드\n계정 삭제"
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: "/images/og/covers/higgsfield-delete-account-ko.png"
 coverAlt: 힉스필드 로고
 ---
 

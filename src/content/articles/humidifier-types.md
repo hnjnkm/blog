@@ -8,6 +8,7 @@ type: guide
 publishedAt: 2026-11-30
 cover: /images/og/site.png
 coverAlt: Humidifier types
+shareImage: "/images/og/covers/humidifier-types-ko.png"
 coverStyle: color-card
 coverTitle: "가습기\n종류 비교"
 ---

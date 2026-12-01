@@ -10,6 +10,7 @@ type: "how-to"
 publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "Cómo cancelar Suno en la web, iPhone o Android"
+shareImage: "/images/og/covers/suno-cancel-subscription-es.png"
 coverStyle: "color-card"
 coverTitle: "Suno\ncancelar plan"
 ---

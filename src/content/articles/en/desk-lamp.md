@@ -12,7 +12,7 @@ cover: "/desk-lamp.webp"
 coverStyle: "color-card"
 coverTitle: "Desk\nLamp\nGuide"
 coverEmphasis: [1, 2]
-shareImage: "/images/og/desk-lamp.png"
+shareImage: "/images/og/covers/desk-lamp-en.png"
 coverAlt: "Silver articulated lamp with a round base"
 ---
 

@@ -11,7 +11,7 @@ publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
 coverTitle: "Higgsfield\n注销账号"
-shareImage: /images/og/higgsfield-delete-account.png
+shareImage: "/images/og/covers/higgsfield-delete-account-zh-cn.png"
 coverAlt: "Higgsfield"
 ---
 

@@ -7,6 +7,7 @@ category: tech
 type: guide
 publishedAt: 2026-12-01
 cover: /images/bambu-a1/a1-mini.webp
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-ko.png"
 coverStyle: color-card
 coverTitle: "뱀부랩\nA1 mini\n사용 후기"
 coverEmphasis: [1, 2]

@@ -10,6 +10,7 @@ type: "how-to"
 publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "如何取消 Suno 订阅：网页、iPhone 和 Android"
+shareImage: "/images/og/covers/suno-cancel-subscription-zh-cn.png"
 coverStyle: "color-card"
 coverTitle: "Suno\n取消订阅"
 ---

@@ -8,6 +8,7 @@ type: how-to
 publishedAt: 2026-11-30
 cover: /images/og/site.png
 coverAlt: Suno subscription cancellation
+shareImage: "/images/og/covers/suno-cancel-subscription-ko.png"
 coverStyle: color-card
 coverTitle: "수노\n구독 해지"
 ---

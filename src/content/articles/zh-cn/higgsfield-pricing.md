@@ -11,7 +11,7 @@ publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
 coverTitle: "Higgsfield\n套餐价格"
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: "/images/og/covers/higgsfield-pricing-zh-cn.png"
 coverAlt: "Higgsfield"
 ---
 

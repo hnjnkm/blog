@@ -12,7 +12,7 @@ cover: "/images/og/site.png"
 coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverTitle: "ChatGPT\n料金プラン"
-shareImage: "/images/og/chatgpt-pricing-yellow.png"
+shareImage: "/images/og/covers/chatgpt-pricing-ja.png"
 ---
 
 PDFを要約したいのにファイルを追加できなくなる日もあれば、調査レポートの途中で上限に達する日もあります。ファイルをもっと添付したいならGoから。調査や複雑な作業に使う機能が必要ならPlusを見てみるとよいでしょう。

@@ -12,7 +12,7 @@ cover: "/desk-lamp.webp"
 coverStyle: "color-card"
 coverTitle: "Lámparas\nde escritorio"
 coverEmphasis: [1, 2]
-shareImage: "/images/og/desk-lamp.png"
+shareImage: "/images/og/covers/desk-lamp-es.png"
 coverAlt: "Lámpara articulada plateada con base circular"
 ---
 

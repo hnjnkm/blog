@@ -10,7 +10,7 @@ type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: "/images/og/covers/higgsfield-pricing-en.png"
 coverTitle: "Higgsfield\nPricing"
 coverAlt: "Higgsfield"
 ---

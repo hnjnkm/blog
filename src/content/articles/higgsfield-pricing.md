@@ -9,7 +9,7 @@ publishedAt: 2026-11-30T09:01:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
 coverTitle: "힉스필드\n요금제 비교"
-shareImage: /images/og/higgsfield-pricing.png
+shareImage: "/images/og/covers/higgsfield-pricing-ko.png"
 coverAlt: 힉스필드 로고
 ---
 
