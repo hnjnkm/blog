@@ -21,6 +21,15 @@ coverCredit: "Bambu Lab"
 
 첫 3D 프린터로 뱀부랩 A1 mini를 샀습니다. A1과 크기·사양을 비교하고, A1 mini를 집에서 써보니 어땠는지 정리했습니다.
 
+<a class="product-link-preview" href="https://link.coupang.com/a/i7ue18IGES" rel="sponsored">
+  <span class="product-link-thumbnail"><img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="" loading="lazy" decoding="async"></span>
+  <span class="product-link-copy">
+    <strong>뱀부랩 A1 mini 3D 프린터 ↗</strong>
+    <span>쿠팡 · 가격과 배송 보기</span>
+    <span class="product-link-domain">link.coupang.com</span>
+  </span>
+</a>
+
 ## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다.
 
 <figure>
