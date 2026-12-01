@@ -27,6 +27,8 @@ coverAlt: 뱀부랩 A1 mini 사용 후기
   <figcaption>A1 · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
+<div class="a1-comparison">
+
 | 항목 | A1 mini | A1 |
 | --- | --- | --- |
 | 최대 출력 크기 | 180 × 180 × 180 mm | 256 × 256 × 256 mm |
@@ -35,6 +37,8 @@ coverAlt: 뱀부랩 A1 mini 사용 후기
 | 베드 최고 온도 | 80°C | 100°C |
 | 본체 무게 | 5.5 kg | 8.3 kg |
 | 다색 출력 | AMS lite 별도 또는 Combo | AMS lite 별도 또는 Combo |
+
+</div>
 
 A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 트레이를 한 판으로 뽑으려면 A1이 맞습니다. 케이블 클립이나 작은 홀더를 하나씩 뽑는다면 A1 mini의 18cm 베드로도 충분합니다.
 
