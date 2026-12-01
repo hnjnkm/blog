@@ -4,6 +4,7 @@ translationKey: "suno-pricing"
 title: "Suno 价格与套餐对比：免费版、Pro、Premier 和 Platinum"
 description: "比较 Suno 的价格、生成点数、每月下载上限和商用条件。"
 cardSummary: "比较 Suno 的价格、生成点数、每月下载上限和商用条件。"
+topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

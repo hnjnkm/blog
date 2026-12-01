@@ -4,6 +4,7 @@ translationKey: "suno-cancel-subscription"
 title: "如何取消 Suno 订阅：网页、iPhone 和 Android"
 description: "在原付款渠道取消 Suno 订阅，确认续费日期、歌曲下载和剩余点数。"
 cardSummary: "在原付款渠道取消 Suno 订阅，确认续费日期、歌曲下载和剩余点数。"
+topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"

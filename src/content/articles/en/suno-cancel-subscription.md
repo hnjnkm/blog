@@ -4,6 +4,7 @@ translationKey: "suno-cancel-subscription"
 title: "How to cancel Suno on the web, iPhone or Android"
 description: "Cancel Suno where you paid and check your tracks, credits and renewal date before the subscription ends."
 cardSummary: "Cancel Suno where you paid and check your tracks, credits and renewal date before the subscription ends."
+topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"

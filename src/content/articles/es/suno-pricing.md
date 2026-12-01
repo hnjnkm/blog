@@ -4,6 +4,7 @@ translationKey: "suno-pricing"
 title: "Precios de Suno: comparativa de Free, Pro, Premier y Platinum"
 description: "Compara los precios, créditos, límites de descarga y derechos de uso comercial de Suno."
 cardSummary: "Compara los precios, créditos, límites de descarga y derechos de uso comercial de Suno."
+topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

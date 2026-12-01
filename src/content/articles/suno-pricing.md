@@ -2,6 +2,7 @@
 title: "수노(Suno) 요금제 비교: 무료·Pro·Premier·Platinum 가격과 상업 이용"
 description: "수노 무료·Pro·Premier·Platinum의 가격, 생성 크레딧, 곡 다운로드 한도를 비교하고 상업 이용과 Suno Studio가 필요한 경우를 정리합니다."
 cardSummary: "수노의 네 가지 요금제를 비교하고, 만들 곡의 수와 실제로 내려받을 곡의 수를 기준으로 플랜을 고릅니다."
+topic: suno
 category: tech
 type: guide
 publishedAt: 2026-11-30

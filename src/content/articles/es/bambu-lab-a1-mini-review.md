@@ -4,6 +4,7 @@ translationKey: "bambu-lab-a1-mini-review"
 title: "Bambu Lab A1 mini: mi experiencia y por qué la elegí frente a la A1"
 description: "Compré la A1 mini como primera impresora 3D. La comparo con la A1 por volumen de impresión, espacio y uso en casa."
 cardSummary: "Compré la A1 mini como primera impresora 3D. La comparo con la A1 por volumen de impresión, espacio y uso en casa."
+topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"

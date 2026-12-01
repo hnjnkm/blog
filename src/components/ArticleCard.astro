@@ -1,9 +1,10 @@
 ---
+import TopicChip from './TopicChip.astro';
 import ArticleCover from './ArticleCover.astro';
 import type { CollectionEntry } from 'astro:content';
 import { sitePath } from '../lib/site-path';
 import { copy } from '../lib/locales';
-import { articleAuthor, articlePath } from '../lib/articles';
+import { articlePath } from '../lib/articles';
 
 interface Props {
   entry: CollectionEntry<'articles'>;
@@ -17,15 +18,13 @@ const t = copy[locale];
 const Heading = nested ? 'h3' : 'h2';
 ---
 <article class="card">
-  <a href={sitePath(articlePath(entry))}>
-    <ArticleCover entry={entry} lazy={nested} />
-    <div class="card-copy">
-      <div class="card-chips">
-        <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
-        <span class="card-chip smoothed">{articleAuthor(data.author, locale)}</span>
-      </div>
-      <Heading>{data.title}</Heading>
-      <p>{data.cardSummary}</p>
+  <ArticleCover entry={entry} lazy={nested} />
+  <div class="card-copy">
+    <div class="card-chips">
+      <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
+      <TopicChip topic={data.topic} locale={locale} />
     </div>
-  </a>
+    <Heading><a class="card-article-link" href={sitePath(articlePath(entry))}>{data.title}</a></Heading>
+    <p>{data.cardSummary}</p>
+  </div>
 </article>

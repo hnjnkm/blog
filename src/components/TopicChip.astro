@@ -1,0 +1,12 @@
+---
+import { sitePath } from '../lib/site-path';
+import { topicPath, topics, type Topic } from '../lib/topics';
+import type { Locale } from '../lib/locales';
+
+interface Props {
+  topic: Topic;
+  locale: Locale;
+}
+const { topic, locale } = Astro.props;
+---
+<a class="card-chip card-chip-topic smoothed" href={sitePath(topicPath(topic, locale))}>{topics[topic][locale]}</a>

@@ -4,6 +4,7 @@ translationKey: "bambu-lab-a1-mini-review"
 title: "Bambu Lab A1 mini 使用体验：和 A1 对比后，我为什么选了它"
 description: "我的第一台 3D 打印机是 A1 mini。对比 A1 的打印尺寸和摆放要求，聊聊我在家使用的感受。"
 cardSummary: "我的第一台 3D 打印机是 A1 mini。对比 A1 的打印尺寸和摆放要求，聊聊我在家使用的感受。"
+topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"

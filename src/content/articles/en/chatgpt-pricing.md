@@ -4,6 +4,7 @@ translationKey: "chatgpt-pricing"
 title: "ChatGPT Pricing Compared: Free, Go, Plus, and Pro"
 description: "Compare ChatGPT monthly prices, plan features, and usage limits, and learn how to check your local subscription price."
 cardSummary: "Compare ChatGPT plans and find the one that fits how you work."
+topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

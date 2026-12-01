@@ -6,6 +6,7 @@ import { getArticles } from '../lib/articles';
 import { siteName, copy } from '../lib/locales';
 import { archiveRoutes } from '../lib/routes';
 import { sections } from '../lib/sections';
+import { topics } from '../lib/topics';
 
 export async function getStaticPaths() {
   return (await archiveRoutes()).map(({ path, props }) => ({
@@ -15,6 +16,8 @@ export async function getStaticPaths() {
 }
 
 const props = Astro.props;
+const topicListing = props.kind === 'topic' ? props : null;
+const topicHeading = topicListing && topics[topicListing.topic][topicListing.locale];
 const listing = props.kind === 'listing' ? props : null;
 const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
 const t = listing && copy[listing.locale];
@@ -39,5 +42,11 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
     <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
       <ArticleList articles={articles} locale={listing.locale} />
     </div>
+  </Shell>
+)}
+{topicListing && topicHeading && (
+  <Shell title={`${topicHeading} / ${siteName()}`} description={topicListing.articles[0].data.description} locale={topicListing.locale} paths={topicListing.paths}>
+    <header class="listing-heading"><h1>{topicHeading}</h1></header>
+    <ArticleList articles={topicListing.articles} locale={topicListing.locale} />
   </Shell>
 )}

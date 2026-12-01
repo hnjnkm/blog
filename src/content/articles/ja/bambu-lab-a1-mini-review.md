@@ -4,6 +4,7 @@ translationKey: "bambu-lab-a1-mini-review"
 title: "Bambu Lab A1 mini使用レビュー｜A1と比較して選んだ理由"
 description: "初めて買った3Dプリンター、A1 miniの使用レビュー。A1と造形サイズや設置スペースを比較します。"
 cardSummary: "初めて買った3Dプリンター、A1 miniの使用レビュー。A1と造形サイズや設置スペースを比較します。"
+topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"

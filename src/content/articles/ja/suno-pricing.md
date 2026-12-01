@@ -4,6 +4,7 @@ translationKey: "suno-pricing"
 title: "Sunoの料金プラン比較：無料・Pro・Premier・Platinum"
 description: "Sunoの料金、生成クレジット、楽曲のダウンロード上限、商用利用条件を比較します。"
 cardSummary: "Sunoの料金、生成クレジット、楽曲のダウンロード上限、商用利用条件を比較します。"
+topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

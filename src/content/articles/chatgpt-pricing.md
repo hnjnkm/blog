@@ -2,6 +2,7 @@
 title: "챗GPT 요금제 비교: 무료·Go·Plus·Pro 가격과 차이"
 description: "ChatGPT 개인 요금제의 미국 월 가격과 기능 차이를 비교합니다. 무료로 충분한 경우, Go와 Plus의 차이, Pro를 고를 때 볼 기준과 현지 결제 금액 확인 방법을 정리했습니다."
 cardSummary: "챗GPT 무료·Go·Plus·Pro의 월 가격과 기능을 비교하고, 작업에 맞는 플랜을 고르는 기준을 정리했습니다."
+topic: chatgpt
 category: tech
 type: guide
 publishedAt: 2026-11-30

@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { locales } from './lib/locales';
+import { topics } from './lib/topics';
 
 const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
@@ -17,6 +18,7 @@ const articles = defineCollection({
     translationKey: z.string().optional(),
     description: z.string(),
     cardSummary: z.string().trim().min(1).max(120),
+    topic: z.enum(Object.keys(topics) as [keyof typeof topics, ...(keyof typeof topics)[]]),
     category: z.enum(['tech', 'living', 'appliance']),
     type: z.enum(['introduction', 'guide', 'how-to', 'deal']),
     publishedAt: z.coerce.date(),

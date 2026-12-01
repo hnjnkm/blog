@@ -4,6 +4,7 @@ translationKey: "desk-lamp"
 title: "Four classic desk lamps compared: Tolomeo, Type 75, FORSÅ and AJ"
 description: "Compare four desk lamps by US price, mounting, adjustability and bulb type."
 cardSummary: "Compare four desk lamps by US price, mounting, adjustability and bulb type."
+topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"

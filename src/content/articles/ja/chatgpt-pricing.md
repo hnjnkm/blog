@@ -4,6 +4,7 @@ translationKey: "chatgpt-pricing"
 title: "ChatGPTの料金プラン比較｜無料・Go・Plus・Proの月額と違い"
 description: "ChatGPTの個人向けプランを月額、機能、利用上限で比較し、現地での請求額の確認方法も紹介します。"
 cardSummary: "無料・Go・Plus・Proを比較し、作業に合うプランの選び方をまとめました。"
+topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

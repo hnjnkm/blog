@@ -4,6 +4,7 @@ translationKey: "suno-pricing"
 title: "Suno pricing explained: Free, Pro, Premier and Platinum"
 description: "Compare Suno prices, song credits, download limits and commercial use rights."
 cardSummary: "Compare Suno prices, song credits, download limits and commercial use rights."
+topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

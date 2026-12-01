@@ -4,6 +4,7 @@ translationKey: higgsfield-pricing
 title: "Precios de Higgsfield: comparación de Free, Starter, Plus y Ultra"
 description: "Compara el precio mensual, los créditos y los vídeos simultáneos, y estima cuántos créditos necesita tu proyecto."
 cardSummary: "Compara el precio mensual, los créditos y los vídeos simultáneos, y estima cuántos créditos necesita tu proyecto."
+topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00

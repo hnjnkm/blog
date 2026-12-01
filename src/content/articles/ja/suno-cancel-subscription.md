@@ -4,6 +4,7 @@ translationKey: "suno-cancel-subscription"
 title: "Sunoの解約方法：ウェブ・iPhone・Androidの支払い別"
 description: "Sunoを支払ったサービスで解約する手順と、更新日、楽曲のダウンロード、クレジットの確認方法を紹介します。"
 cardSummary: "Sunoを支払ったサービスで解約する手順と、更新日、楽曲のダウンロード、クレジットの確認方法を紹介します。"
+topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"

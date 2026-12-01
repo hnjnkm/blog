@@ -4,6 +4,7 @@ translationKey: "desk-lamp"
 title: "Comparativa de cuatro lámparas de escritorio: Tolomeo, Type 75, FORSÅ y AJ"
 description: "Comparamos cuatro lámparas de escritorio por precio en EE. UU., montaje, ajuste y casquillo."
 cardSummary: "Comparamos cuatro lámparas de escritorio por precio en EE. UU., montaje, ajuste y casquillo."
+topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"

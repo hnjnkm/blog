@@ -33,7 +33,3 @@ export function articleKey({ id, data }: CollectionEntry<'articles'>) {
 export function articlePath(article: CollectionEntry<'articles'>) {
   return localePath(article.data.locale, `/articles/${articleKey(article)}/`);
 }
-
-export function articleAuthor(name: string, locale: Locale) {
-  return name === 'Jude' && locale === 'ko' ? '주드' : name;
-}

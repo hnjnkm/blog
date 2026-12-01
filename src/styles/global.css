@@ -248,7 +248,11 @@ main {
   z-index: -1;
   background: var(--card-surface);
 }
-.card a { display: flex; flex-direction: column; height: 100%; }
+.card { display: flex; flex-direction: column; }
+.card-article-link::after { content: ""; position: absolute; inset: 0; }
+.card-article-link:focus-visible::after { outline: 2px solid var(--focus); border-radius: var(--card-radius); }
+.card .card-chip-topic { position: relative; z-index: 1; }
+.card-chip-topic:hover { background: var(--button-hover); }
 .card img { --corner-radius: var(--thumbnail-radius); aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .15s; }
 .card img.cover-logo, .story img.cover-logo {
   object-fit: contain;
@@ -256,7 +260,7 @@ main {
   padding: 13% 28%;
 }
 .story img.cover-logo { aspect-ratio: 16 / 9; }
-.card a:hover img { opacity: .82; }
+.card:has(.card-article-link:hover) img { opacity: .82; }
 .card-copy {
   display: flex;
   flex: 1;

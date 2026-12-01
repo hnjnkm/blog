@@ -4,6 +4,7 @@ translationKey: "chatgpt-pricing"
 title: "ChatGPT 订阅价格对比：免费版、Go、Plus 和 Pro 有什么区别？"
 description: "比较 ChatGPT 个人套餐的月费、功能和使用额度，并了解如何核对所在地区的实际订阅价格。"
 cardSummary: "对比 ChatGPT 四种个人套餐，按工作需要选出适合自己的方案。"
+topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"

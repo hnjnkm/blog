@@ -4,6 +4,7 @@ translationKey: "desk-lamp"
 title: "デスクライト4選を比較：トロメオ・タイプ75・フォルソー・AJ"
 description: "定番デスクライト4機種を、米国価格、設置方法、可動範囲、電球の規格で比較します。"
 cardSummary: "定番デスクライト4機種を、米国価格、設置方法、可動範囲、電球の規格で比較します。"
+topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"

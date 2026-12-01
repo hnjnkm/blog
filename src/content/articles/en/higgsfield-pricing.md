@@ -4,6 +4,7 @@ translationKey: higgsfield-pricing
 title: "Higgsfield pricing compared: Free, Starter, Plus and Ultra"
 description: "Compare monthly prices, credits and concurrent video jobs, then estimate how many credits your workflow needs."
 cardSummary: "Compare monthly prices, credits and concurrent video jobs, then estimate how many credits your workflow needs."
+topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00

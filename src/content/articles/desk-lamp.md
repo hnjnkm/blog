@@ -2,6 +2,7 @@
 title: "유명 책상 조명 4종 비교: 톨로메오·앵글포이즈·이케아·루이스폴센"
 description: "아르테미데 톨로메오 마이크로, 앵글포이즈 타입 75, 이케아 포르소, 루이스폴센 AJ 테이블을 설치 공간과 작업 방식으로 비교합니다."
 cardSummary: "책상 조명 네 가지를 비교하고, 노트를 펼치는 자리와 모니터 앞 공간에 맞는 모델을 고릅니다."
+topic: desk-lamps
 category: living
 type: guide
 publishedAt: 2026-11-30

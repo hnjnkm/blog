@@ -4,6 +4,7 @@ translationKey: "suno-cancel-subscription"
 title: "Cómo cancelar Suno en la web, iPhone o Android"
 description: "Cancela Suno donde pagaste y revisa tus canciones, créditos y fecha de renovación antes de que termine el plan."
 cardSummary: "Cancela Suno donde pagaste y revisa tus canciones, créditos y fecha de renovación antes de que termine el plan."
+topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"

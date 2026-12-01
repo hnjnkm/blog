@@ -4,6 +4,7 @@ translationKey: higgsfield-delete-account
 title: "Cómo eliminar tu cuenta de Higgsfield o cancelar la suscripción"
 description: "Guarda tus creaciones, encuentra el menú de eliminación y consulta el plazo de recuperación de 30 días."
 cardSummary: "Guarda tus creaciones, encuentra el menú de eliminación y consulta el plazo de recuperación de 30 días."
+topic: higgsfield
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00

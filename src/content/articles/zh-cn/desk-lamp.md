@@ -4,6 +4,7 @@ translationKey: "desk-lamp"
 title: "四款经典桌面台灯对比：Tolomeo、Type 75、FORSÅ 与 AJ"
 description: "比较四款台灯在美国的价格、安装方式、调节范围和灯泡规格。"
 cardSummary: "比较四款台灯在美国的价格、安装方式、调节范围和灯泡规格。"
+topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"

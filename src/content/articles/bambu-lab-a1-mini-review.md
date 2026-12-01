@@ -2,6 +2,7 @@
 title: "뱀부랩 A1 mini 사용 후기: A1 대신 A1 mini를 고른 이유"
 description: "직접 산 뱀부랩 A1 mini 후기. A1과 출력 크기, 속도, 설치 공간을 비교하고 첫 3D 프린터를 고르는 기준을 정리했습니다."
 cardSummary: "직접 산 A1 mini를 써본 경험을 바탕으로, 첫 3D 프린터에서 출력 크기와 설치 공간 중 무엇을 먼저 봐야 하는지 정리했습니다."
+topic: bambu-lab-a1
 category: tech
 type: guide
 publishedAt: 2026-12-01

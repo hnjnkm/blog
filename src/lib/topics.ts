@@ -1,0 +1,16 @@
+import { localePath, type Locale } from './locales';
+
+export const topics = {
+  'bambu-lab-a1': { ko: 'A1 시리즈', en: 'A1 Series', ja: 'A1シリーズ', es: 'Serie A1', 'zh-cn': 'A1 系列' },
+  chatgpt: { ko: 'ChatGPT', en: 'ChatGPT', ja: 'ChatGPT', es: 'ChatGPT', 'zh-cn': 'ChatGPT' },
+  higgsfield: { ko: 'Higgsfield', en: 'Higgsfield', ja: 'Higgsfield', es: 'Higgsfield', 'zh-cn': 'Higgsfield' },
+  suno: { ko: 'Suno', en: 'Suno', ja: 'Suno', es: 'Suno', 'zh-cn': 'Suno' },
+  'desk-lamps': { ko: '책상 조명', en: 'Desk lamps', ja: 'デスクライト', es: 'Lámparas de escritorio', 'zh-cn': '桌面台灯' },
+  humidifiers: { ko: '가습기', en: 'Humidifiers', ja: '加湿器', es: 'Humidificadores', 'zh-cn': '加湿器' },
+} satisfies Record<string, Record<Locale, string>>;
+
+export type Topic = keyof typeof topics;
+
+export function topicPath(topic: Topic, locale: Locale) {
+  return localePath(locale, `/topics/${topic}/`);
+}

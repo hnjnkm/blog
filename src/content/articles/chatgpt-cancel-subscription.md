@@ -2,6 +2,7 @@
 title: "챗GPT 구독 취소 방법: 웹·아이폰·안드로이드에서 해지하기"
 description: "ChatGPT 구독을 웹, 아이폰, 안드로이드에서 취소하는 방법과 해지 버튼이 안 보일 때 확인할 항목, 갱신일과 환불 신청 경로를 정리했습니다."
 cardSummary: "챗GPT를 어디서 결제했는지부터 확인하고, 웹·앱별 구독 취소 경로와 다음 결제일을 살펴봅니다."
+topic: chatgpt
 category: tech
 type: how-to
 publishedAt: 2026-11-30

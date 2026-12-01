@@ -2,6 +2,7 @@
 title: "힉스필드 요금제 비교: Free부터 Ultra까지"
 description: 개인 요금제의 월 결제액, 크레딧, 동시 생성 수를 비교하고 작업량에 맞는 플랜을 고르는 기준을 정리했습니다.
 cardSummary: "개인 요금제의 월 결제액, 크레딧, 동시 생성 수를 비교하고 작업량에 맞는 플랜을 고르는 기준을 정리했습니다."
+topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00

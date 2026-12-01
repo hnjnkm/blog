@@ -4,6 +4,7 @@ translationKey: "bambu-lab-a1-mini-review"
 title: "Bambu Lab A1 mini review: Why I picked it over the A1"
 description: "My A1 mini review compares build size, home printing, and storage with the A1."
 cardSummary: "My A1 mini review compares build size, home printing, and storage with the A1."
+topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"

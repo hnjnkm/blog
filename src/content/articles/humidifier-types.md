@@ -2,6 +2,7 @@
 title: "가열식·초음파·기화식 가습기 차이: 침실에는 어떤 방식이 맞을까?"
 description: "가습기 세 방식의 작동 원리, 침실 소음, 소비전력, 물통 세척과 필터 교체를 비교합니다. 하루 8시간 사용량 계산과 구매 기준도 정리했습니다."
 cardSummary: "가열식·초음파식·기화식 가습기를 소음, 전기 사용량, 세척으로 비교하고 침실에 맞는 방식을 고릅니다."
+topic: humidifiers
 category: living
 type: guide
 publishedAt: 2026-11-30

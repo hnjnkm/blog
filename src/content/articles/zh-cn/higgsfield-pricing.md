@@ -4,6 +4,7 @@ translationKey: higgsfield-pricing
 title: "Higgsfield 套餐对比：Free、Starter、Plus 与 Ultra"
 description: "比较 Higgsfield 个人套餐的月费、每月点数和并行视频任务数，并估算项目的点数预算。"
 cardSummary: "比较 Higgsfield 个人套餐的月费、每月点数和并行视频任务数，并估算项目的点数预算。"
+topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
