@@ -20,6 +20,6 @@ export function localePath(locale: Locale, path: string) {
   return locale === 'ko' ? path : `/${locale}${path}`;
 }
 
-export function siteName(locale: Locale) {
-  return locale === "ko" ? "주드네" : "judehome";
+export function siteName() {
+  return "juderoom";
 }

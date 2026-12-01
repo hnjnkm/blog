@@ -1,5 +1,5 @@
 ---
-import JudeneLogo from '../assets/judene-logo.svg';
+import JuderoomLogo from '../assets/juderoom-logo.svg';
 import gulimCheUrl from '../assets/gulimche-regular.woff2?url';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
@@ -65,7 +65,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
       })();
     </script>
     <meta name="description" content={description} />
-    <meta property="og:site_name" content={siteName(lang)} />
+    <meta property="og:site_name" content={siteName()} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
@@ -76,6 +76,14 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <link rel="canonical" href={canonical} />
     {alternatives.map(([key, path]) => <link rel="alternate" hreflang={language[key].tag} href={absolute(path)} />)}
     {paths.ko && <link rel="alternate" hreflang="x-default" href={absolute(paths.ko)} />}
+    {paths.ko === "/" && lang === "ko" && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: siteName(),
+        url: canonical.href,
+      })} />
+    )}
     <title>{title}</title>
   </head>
   <body>
@@ -92,7 +100,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <a class="skip" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href={sitePath(localePath(lang, "/"))} aria-label={siteName(lang)}><JudeneLogo aria-hidden="true" focusable="false" /></a>
+        <a class="brand" href={sitePath(localePath(lang, "/"))} aria-label={siteName()}><JuderoomLogo aria-hidden="true" focusable="false" /></a>
         <div class="header-actions">
           <LanguagePicker locale={lang} paths={paths} />
           <ArchiveSearch locale={lang} />
@@ -117,7 +125,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
       <slot />
     </main>
     <footer class="site-footer">
-      <nav aria-label="주드네" lang="ko">
+      <nav aria-label={siteName()} lang="ko">
         {infoPageKeys.map((key) => {
           const path = `/info/${key}/`;
           return <a href={sitePath(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{infoPages[key].title}</a>;

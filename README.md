@@ -1,6 +1,6 @@
-# judehome · 주드네
+# juderoom
 
-테크와 리빙을 다루는 독립 블로그입니다. 글 작성, 이미지, 화면 및 발행 기준은 [주드네 운영·제작 가이드](docs/judehome-guide.md)에 정리했습니다.
+테크와 리빙을 다루는 독립 블로그입니다. 글 작성, 이미지, 화면 및 발행 기준은 [juderoom 운영·제작 가이드](docs/juderoom-guide.md)에 정리했습니다.
 
 ## 실행
 
