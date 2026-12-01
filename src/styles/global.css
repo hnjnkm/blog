@@ -333,8 +333,11 @@ main {
 .prose th { vertical-align: bottom; }
 
 @media (width > 900px) {
-  .card :is(h2, h3) { line-height: 1.12; letter-spacing: -.16em; font-weight: 400; -webkit-text-stroke-width: 0; }
-  .story-heading h1 { -webkit-text-stroke-width: 0; }
+  .card :is(h2, h3) { line-height: 1.12; letter-spacing: -.16em; }
+  :is(h1, h2, h3, h4, h5, h6, strong, b, th), .menu-panel > nav a[aria-current] {
+    font-weight: 400;
+    -webkit-text-stroke: .012em currentColor;
+  }
 }
 @media (max-width: 900px) {
   .archive-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
