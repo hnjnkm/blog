@@ -225,7 +225,9 @@ main {
 }
 .article-main { max-width: calc(var(--reading-width) + var(--gutter) * 2); }
 .home-feed { margin-top: clamp(20px, 5vw, 48px); }
-.home-popular { --popular-inset: 12px; margin-bottom: clamp(28px, 5vw, 48px); padding: var(--popular-inset); border-radius: calc(var(--card-radius) + var(--popular-inset)); background: var(--button-fill); }
+.home-popular { --popular-inset: var(--card-inset); margin-bottom: clamp(28px, 5vw, 48px); padding: var(--popular-inset); border-radius: calc(var(--card-radius) + var(--popular-inset)); background: var(--button-fill); }
+.home-popular-carousel { margin-bottom: clamp(28px, 5vw, 48px); }
+.home-popular-carousel > .home-popular { margin-bottom: 0; }
 .home-popular > h2:not(.sr-only) { margin: 0 0 12px; font: var(--body-font); -webkit-text-stroke-width: 0; }
 .home-popular-scroll {
   overflow-x: auto;
@@ -244,7 +246,7 @@ main {
 .popular-dots button {
   display: grid;
   place-items: center;
-  width: 28px;
+  width: 13px;
   height: 24px;
   padding: 0;
   border: 0;
