@@ -8,6 +8,7 @@ publishedAt: 2026-12-01
 cover: /images/bambu-a1/a1-mini.webp
 coverStyle: color-card
 coverTitle: "뱀부랩\nA1 mini\n사용 후기"
+coverEmphasis: [1, 2]
 coverAlt: 뱀부랩 A1 mini 사용 후기
 ---
 

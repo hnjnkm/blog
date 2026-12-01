@@ -11,6 +11,7 @@ const articles = defineCollection({
       const lines = value.split(/\r?\n/);
       return lines.length >= 2 && lines.length <= 3 && lines.every((line) => line.trim());
     }, 'Cover titles must have two or three non-empty lines.').optional(),
+    coverEmphasis: z.array(z.number().int().min(1).max(3)).default([1]),
     author: z.string().trim().min(1).default("Jude"),
     locale: z.enum(locales).default("ko"),
     translationKey: z.string().optional(),

@@ -11,6 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "How to cancel Suno on the web, iPhone or Android"
 coverStyle: "color-card"
 coverTitle: "cancel\nsuno"
+coverEmphasis: [2]
 coverGlow: "#F5A66B"
 ---
 

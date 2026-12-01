@@ -25,7 +25,7 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
       {['cover-outline', 'cover-ink'].map((layer) => (
         <g class={layer}>
           {coverLines.map((line, index) => (
-            <text x="320" y={202 + (index - (coverLines.length - 1) / 2) * 62}>{line}</text>
+            <text x="320" y={202 + (index - (coverLines.length - 1) / 2) * 64} font-weight={data.coverEmphasis.includes(index + 1) ? 600 : 300}>{line}</text>
           ))}
         </g>
       ))}
@@ -45,8 +45,15 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 <style>
   @font-face {
     font-family: "Gothic A1";
-    src: url("../assets/gothic-a1-medium.woff") format("woff");
-    font-weight: 500;
+    src: url("../assets/gothic-a1-light.woff") format("woff");
+    font-weight: 300;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Gothic A1";
+    src: url("../assets/gothic-a1-semibold.woff") format("woff");
+    font-weight: 600;
     font-display: swap;
   }
 
@@ -85,7 +92,6 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
     height: 100%;
     font-family: "Gothic A1", var(--site-font);
     font-size: 73.6px;
-    font-weight: 500;
   }
   .color-cover-title:lang(zh) { font-family: "Gothic A1", "Cover Simplified Chinese", var(--site-font); }
   .color-cover-title text { letter-spacing: -.065em; }

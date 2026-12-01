@@ -10,6 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/desk-lamp.webp"
 coverStyle: "color-card"
 coverTitle: "desk\nlamp\nguide"
+coverEmphasis: [1, 2]
 shareImage: "/images/og/desk-lamp.png"
 coverAlt: "Silver articulated lamp with a round base"
 ---

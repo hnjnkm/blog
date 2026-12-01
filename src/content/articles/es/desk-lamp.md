@@ -10,6 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/desk-lamp.webp"
 coverStyle: "color-card"
 coverTitle: "lámparas\nde escritorio"
+coverEmphasis: [1, 2]
 shareImage: "/images/og/desk-lamp.png"
 coverAlt: "Lámpara articulada plateada con base circular"
 ---

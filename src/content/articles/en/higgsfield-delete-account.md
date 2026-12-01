@@ -11,6 +11,7 @@ cover: /higgsfield-logo.png
 coverStyle: color-card
 shareImage: /images/og/higgsfield-delete-account.png
 coverTitle: "Delete\nHiggsfield\nAccount"
+coverEmphasis: [2]
 coverAlt: "Higgsfield"
 ---
 
