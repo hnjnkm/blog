@@ -9,7 +9,6 @@ cover: /images/og/site.png
 coverAlt: Suno pricing
 coverStyle: color-card
 coverTitle: "수노\n요금제 비교"
-coverGlow: "#F5A66B"
 ---
 
 수노(Suno) 요금제를 고를 때는 **한 달에 몇 곡을 만들지**와 **실제로 몇 곡을 내려받아 쓸지**를 따로 세어보면 좋겠습니다. 영상 한 편에 쓸 배경음악도 마음에 드는 버전을 찾으려면 여러 번 생성하게 됩니다. 그렇게 만든 후보는 생성 크레딧을 쓰고, 최종 파일을 받을 때는 다운로드 한도를 씁니다.

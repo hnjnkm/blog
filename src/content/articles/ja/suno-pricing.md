@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "Suno\n料金プラン"
-coverGlow: "#F5A66B"
 ---
 
 Sunoのプランを選ぶときは、何曲生成するかと何曲をファイルとして使うかを分けて考えます。動画に使う曲が1曲でも、候補を探すために何度か生成することがあります。候補の生成にはクレジットを使い、ファイルの取得にはダウンロード枠を使います。

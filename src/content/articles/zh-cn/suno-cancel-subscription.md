@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "如何取消 Suno 订阅：网页、iPhone 和 Android"
 coverStyle: "color-card"
 coverTitle: "Suno\n取消订阅"
-coverGlow: "#F5A66B"
 ---
 
 取消前可以先看付款收据。如果费用由 Suno 直接收取，即使平时在 iPhone 上使用，也要在 Suno 账户中取消。收据由 Apple 或 Google Play 发出时，应通过对应商店管理订阅。

@@ -10,7 +10,6 @@ publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
-coverGlow: "#F3E656"
 coverTitle: "ChatGPT\n料金プラン"
 shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ---

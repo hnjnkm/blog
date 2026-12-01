@@ -22,7 +22,7 @@ const latinRun = /([\p{Script=Latin}][\p{Script=Latin}\p{Number}]*|\p{Number}+[\
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
-  <div class="color-cover smoothed" data-category={data.category} style={data.coverGlow ? `--cover-edge: ${data.coverGlow}` : undefined} aria-hidden="true">
+  <div class="color-cover smoothed" data-category={data.category} aria-hidden="true">
     <svg class="color-cover-title" viewBox="0 0 640 360" lang={language[data.locale].tag} text-anchor="middle">
       {['cover-outline', 'cover-ink'].map((layer) => (
         <g class={layer}>

@@ -12,7 +12,6 @@ coverAlt: "How to cancel Suno on the web, iPhone or Android"
 coverStyle: "color-card"
 coverTitle: "Cancel\nSuno"
 coverEmphasis: [2]
-coverGlow: "#F5A66B"
 ---
 
 Start with the receipt. If Suno billed you directly, cancel from your Suno account, even if you usually use the iPhone app. For an Apple or Google Play receipt, manage the subscription with that store.

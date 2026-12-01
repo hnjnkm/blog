@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Sunoの解約方法：ウェブ・iPhone・Androidの支払い別"
 coverStyle: "color-card"
 coverTitle: "Suno\n解約方法"
-coverGlow: "#F5A66B"
 ---
 
 解約先は領収書で確認できます。ウェブでSunoに直接支払った場合、普段iPhoneのアプリを使っていてもSunoのアカウントから解約します。AppleやGoogle Playの領収書が届いている場合は、それぞれのストアで手続きします。

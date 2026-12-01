@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "Suno\nprecios"
-coverGlow: "#F5A66B"
 ---
 
 Al elegir un plan de Suno, calcula cuántas versiones vas a generar y cuántos archivos necesitas guardar. Para un vídeo quizá uses una sola canción, aunque necesites varios intentos para encontrarla. Cada intento consume créditos y guardar la versión final consume una descarga.

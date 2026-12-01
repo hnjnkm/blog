@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "Suno\n套餐价格"
-coverGlow: "#F5A66B"
 ---
 
 选择 Suno 套餐时，可以分别计算要生成多少首候选曲，以及实际需要下载多少份文件。一段视频可能只用一首配乐，但挑选时常常要生成几个版本。生成候选曲消耗点数，保存最终文件则占用下载额度。

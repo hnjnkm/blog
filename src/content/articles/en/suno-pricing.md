@@ -11,7 +11,6 @@ cover: "/images/og/site.png"
 coverAlt: "Suno pricing"
 coverStyle: "color-card"
 coverTitle: "Suno\nPricing"
-coverGlow: "#F5A66B"
 ---
 
 When choosing a Suno plan, count how many versions you expect to generate and how many files you actually need. One video may use a single track, even if it takes several tries to find it. Those tries use generation credits; saving the final file uses the download allowance.

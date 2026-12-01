@@ -9,7 +9,6 @@ cover: /images/og/site.png
 coverAlt: ChatGPT 구독 취소
 coverStyle: color-card
 coverTitle: "챗GPT\n구독 해지"
-coverGlow: "#F3E656"
 shareImage: /images/og/chatgpt-cancel-subscription.png
 ---
 
