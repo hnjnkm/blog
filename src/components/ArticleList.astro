@@ -3,11 +3,11 @@ import type { CollectionEntry } from 'astro:content';
 import ArticleCard from './ArticleCard.astro';
 import { copy, type Locale } from '../lib/locales';
 
-const { articles, locale } = Astro.props as { articles: CollectionEntry<'articles'>[]; locale: Locale };
+const { articles, locale, nested = false } = Astro.props as { articles: CollectionEntry<'articles'>[]; locale: Locale; nested?: boolean };
 const t = copy[locale];
 ---
 {articles.length ? (
   <div class="archive-grid">
-    {articles.map((entry) => <ArticleCard entry={entry} />)}
+    {articles.map((entry) => <ArticleCard entry={entry} nested={nested} />)}
   </div>
 ) : <p class="empty">{t.empty}</p>}
