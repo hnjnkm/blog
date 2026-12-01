@@ -45,6 +45,14 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
         }
 
         document.addEventListener('DOMContentLoaded', () => {
+          const menu = document.querySelector('.site-menu');
+          menu.addEventListener('click', (event) => {
+            const item = event.target.closest('.menu-panel a, .menu-panel button');
+            if (!item) return;
+            const restoreFocus = menu.contains(document.activeElement);
+            menu.open = false;
+            if (restoreFocus) menu.querySelector('summary').focus();
+          });
           const button = document.querySelector('[data-theme-toggle]');
           function updateLabel() {
             button.textContent = root.dataset.theme === 'light' ? button.dataset.dark : button.dataset.light;

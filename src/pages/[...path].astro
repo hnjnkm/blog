@@ -76,15 +76,25 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
   const dots = [...carousel?.querySelectorAll<HTMLButtonElement>('.popular-dots button') ?? []];
 
   if (carousel && track && dots.length) {
+    // Two trailing copies keep a full viewport visible on desktop at the wrap.
+    const copies = cards.slice(0, 2).map((card) => {
+      const copy = card.cloneNode(true) as HTMLElement;
+      copy.setAttribute('aria-hidden', 'true');
+      copy.querySelectorAll('a').forEach((link) => { link.tabIndex = -1; });
+      card.parentElement!.append(copy);
+      return copy;
+    });
+    const slides = [...cards, ...copies];
     let current = 0;
+    let settleTimer: ReturnType<typeof setTimeout>;
     let timer: ReturnType<typeof setTimeout>;
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-    const position = (index: number) => cards[index].offsetLeft - cards[0].offsetLeft;
+    const position = (index: number) => slides[index].offsetLeft - slides[0].offsetLeft;
 
     function schedule() {
       clearTimeout(timer);
       if (!document.hidden && !reducedMotion.matches && !carousel!.matches(':hover, :focus-within')) {
-        timer = setTimeout(() => goTo((current + 1) % cards.length), 3000);
+        timer = setTimeout(() => goTo(current + 1), 3000);
       }
     }
 
@@ -95,8 +105,15 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
 
     track.addEventListener('scroll', () => {
       const left = track.scrollLeft;
-      current = cards.reduce((nearest, _, index) =>
-        Math.abs(position(index) - left) < Math.abs(position(nearest) - left) ? index : nearest, 0);
+      const nearest = slides.reduce((best, _, index) =>
+        Math.abs(position(index) - left) < Math.abs(position(best) - left) ? index : best, 0);
+      current = nearest % cards.length;
+      clearTimeout(settleTimer);
+      if (nearest >= cards.length) {
+        settleTimer = setTimeout(() => {
+          track.scrollTo({ left: position(current), behavior: 'instant' });
+        }, 120);
+      }
       dots.forEach((dot, index) => {
         if (index === current) dot.setAttribute('aria-current', 'true');
         else dot.removeAttribute('aria-current');

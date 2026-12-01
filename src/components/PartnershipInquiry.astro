@@ -39,6 +39,11 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
     const copy = dialog.querySelector<HTMLButtonElement>('[data-copy-email]')!;
     const status = dialog.querySelector<HTMLElement>('[role="status"]')!;
 
+    const menu = opener.closest('.site-menu');
+    if (menu) {
+      menu.after(dialog);
+      dialog.addEventListener('close', () => menu.querySelector('summary')?.focus());
+    }
     opener.hidden = false;
     opener.addEventListener('click', () => {
       status.textContent = '';
