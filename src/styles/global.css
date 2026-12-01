@@ -60,6 +60,7 @@
 }
 
 * { box-sizing: border-box; letter-spacing: inherit; }
+.contact-email { letter-spacing: -.02em; }
 [lang]:is(:lang(ko), :lang(ja)) { --letter-spacing: -.12em; letter-spacing: var(--letter-spacing); }
 [lang]:is(:lang(en), :lang(zh), :lang(es)) { --letter-spacing: -.04em; letter-spacing: var(--letter-spacing); }
 html, body, dialog, .menu-panel { touch-action: manipulation; }

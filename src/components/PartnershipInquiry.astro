@@ -23,7 +23,7 @@ const [button, title, intro, address, copy, copied, manual, close] = labels[loca
   </div>
   <p id="partnership-intro">{intro}</p>
   <div class="address-row">
-    <input class="smoothed" aria-label={address} type="text" value={contactEmail} readonly />
+    <input class="smoothed contact-email" aria-label={address} type="text" value={contactEmail} readonly />
     <button type="button" class="header-button smoothed" data-copy-email data-copied={copied} data-manual={manual}>{copy}</button>
   </div>
   <p class="copy-status" role="status"></p>

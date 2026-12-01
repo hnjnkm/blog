@@ -20,7 +20,7 @@ const paths = { ko: `/info/${Astro.params.page}/` };
       <section>
         <h2>{heading}</h2>
         {text && <p>{text}</p>}
-        {email && <p><a href={`mailto:${email}`}>{email}</a></p>}
+        {email && <p><a class="contact-email" href={`mailto:${email}`}>{email}</a></p>}
       </section>
     ) : <p>{text}</p>)}
   </article>
