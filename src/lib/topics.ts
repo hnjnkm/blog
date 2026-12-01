@@ -1,7 +1,7 @@
 import { localePath, type Locale } from './locales';
 
 export const topics = {
-  'bambu-lab-a1': { ko: 'A1 시리즈', en: 'A1 Series', ja: 'A1シリーズ', es: 'Serie A1', 'zh-cn': 'A1 系列' },
+  'bambu-lab-a1': { ko: '뱀부랩', en: 'Bambu Lab', ja: 'Bambu Lab', es: 'Bambu Lab', 'zh-cn': 'Bambu Lab' },
   chatgpt: { ko: 'ChatGPT', en: 'ChatGPT', ja: 'ChatGPT', es: 'ChatGPT', 'zh-cn': 'ChatGPT' },
   higgsfield: { ko: 'Higgsfield', en: 'Higgsfield', ja: 'Higgsfield', es: 'Higgsfield', 'zh-cn': 'Higgsfield' },
   suno: { ko: 'Suno', en: 'Suno', ja: 'Suno', es: 'Suno', 'zh-cn': 'Suno' },
