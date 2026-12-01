@@ -21,15 +21,18 @@ const title = {
 const threads = articles.map((entry) => ({
   slug: articleKey(entry),
   title: entry.data.title,
-  href: sitePath(articlePath(entry)) + '#comments-heading',
+  href: sitePath(articlePath(entry)),
 }));
 ---
 {api && threads.length > 0 && (
-  <section class="home-popular" aria-labelledby="latest-comments-heading" data-latest-comments={api} data-threads={JSON.stringify(threads)} hidden>
+  <section class="home-popular-carousel home-latest-comments" aria-labelledby="latest-comments-heading" data-latest-comments={api} data-threads={JSON.stringify(threads)} hidden>
     <h2 id="latest-comments-heading" class="sr-only">{title}</h2>
-    <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
-      <ul class="archive-grid latest-comment-list"></ul>
+    <div class="home-popular smoothed">
+      <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
+        <ul class="archive-grid latest-comment-list"></ul>
+      </div>
     </div>
+    <div class="popular-dots"></div>
   </section>
 )}
 
@@ -91,7 +94,32 @@ const threads = articles.map((entry) => ({
       item.append(copy);
       list.append(item);
     }
+    const track = section.querySelector<HTMLElement>('.home-popular-scroll')!;
+    const pagination = section.querySelector('.popular-dots')!;
+    const cards = Array.from(list.children) as HTMLElement[];
+    const position = (index: number) => cards[index].offsetLeft - cards[0].offsetLeft;
+    const dots = latest.map((comment, index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `${index + 1} / ${latest.length}: ${comment.thread.title}`);
+      dot.addEventListener('click', () => track.scrollTo({
+        left: position(index),
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      }));
+      pagination.append(dot);
+      return dot;
+    });
+    const showCurrent = () => {
+      const current = cards.reduce((nearest, _, index) =>
+        Math.abs(position(index) - track.scrollLeft) < Math.abs(position(nearest) - track.scrollLeft) ? index : nearest, 0);
+      dots.forEach((dot, index) => {
+        if (index === current) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+    };
+    track.addEventListener('scroll', showCurrent, { passive: true });
     section.hidden = false;
+    showCurrent();
   }
 
   const section = document.querySelector<HTMLElement>('[data-latest-comments]');

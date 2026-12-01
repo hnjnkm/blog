@@ -265,8 +265,9 @@ main {
 }
 .popular-dots button[aria-current]::before { background: var(--highlight); opacity: 1; }
 @media (width > 900px) {
-  [data-popular-carousel]:has(.popular-dots) .archive-grid::after { content: ""; }
+  .home-popular-carousel:has(.popular-dots button:nth-child(2)) .archive-grid::after { content: ""; }
 }
+.home-latest-comments { margin-block: clamp(28px, 5vw, 48px) 0; }
 .latest-comment-list { margin: 0; padding: 0; list-style: none; }
 .latest-comment-list .card-copy { gap: 3px; padding-block: 6px; }
 .latest-comment-list .card p { font-size: .8125rem; line-height: 1.3; }

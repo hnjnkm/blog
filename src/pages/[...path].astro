@@ -59,8 +59,8 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
           </div>}
         </section>
       )}
-      {isHome && <LatestComments articles={articles} locale={listing.locale} />}
       <ArticleList articles={articles} locale={listing.locale} />
+      {isHome && <LatestComments articles={articles} locale={listing.locale} />}
     </div>
   </Shell>
 )}
