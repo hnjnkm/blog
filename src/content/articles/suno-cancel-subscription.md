@@ -6,11 +6,11 @@ topic: suno
 category: tech
 type: how-to
 publishedAt: 2026-11-30
-cover: "/images/covers/suno-cancel-subscription-photo.webp"
-coverAlt: "어두운 조명 아래 턴테이블에 놓인 바이닐 레코드"
-shareImage: "/images/og/covers/suno-cancel-subscription-photo.jpg"
+cover: "/images/covers/suno-cancel-subscription-piano.webp"
+coverAlt: "따뜻한 빛이 비치는 피아노 건반"
+shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"
 coverStyle: "photo"
-coverCredit: "Dmitry Spravko / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 수노(Suno) 구독을 해지할 때 먼저 볼 것은 어디에서 음악을 만들었는지가 아니라 어디에서 결제했는지입니다. 아이폰에서 수노를 쓰더라도 처음에 웹에서 결제했다면 Suno 계정에서 해지해야 합니다. 결제처가 기억나지 않는다면 영수증에 Suno, Apple, Google Play 중 어디가 표시되는지 확인하면 됩니다.

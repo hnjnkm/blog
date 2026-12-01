@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-cancel-subscription-photo.webp"
-coverAlt: "昏暗灯光下唱盘上的黑胶唱片"
-shareImage: "/images/og/covers/suno-cancel-subscription-photo.jpg"
+cover: "/images/covers/suno-cancel-subscription-piano.webp"
+coverAlt: "映着暖光的钢琴琴键"
+shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"
 coverStyle: "photo"
-coverCredit: "Dmitry Spravko / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 取消前可以先看付款收据。如果费用由 Suno 直接收取，即使平时在 iPhone 上使用，也要在 Suno 账户中取消。收据由 Apple 或 Google Play 发出时，应通过对应商店管理订阅。

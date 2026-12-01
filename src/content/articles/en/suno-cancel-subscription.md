@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-cancel-subscription-photo.webp"
-coverAlt: "Vinyl record on a dimly lit turntable"
-shareImage: "/images/og/covers/suno-cancel-subscription-photo.jpg"
+cover: "/images/covers/suno-cancel-subscription-piano.webp"
+coverAlt: "Piano keys reflecting warm light"
+shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"
 coverStyle: "photo"
-coverCredit: "Dmitry Spravko / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 Start with the receipt. If Suno billed you directly, cancel from your Suno account, even if you usually use the iPhone app. For an Apple or Google Play receipt, manage the subscription with that store.

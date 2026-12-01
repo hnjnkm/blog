@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-cancel-subscription-photo.webp"
-coverAlt: "ほの暗い光で照らされたターンテーブルのレコード"
-shareImage: "/images/og/covers/suno-cancel-subscription-photo.jpg"
+cover: "/images/covers/suno-cancel-subscription-piano.webp"
+coverAlt: "暖かな光が映るピアノの鍵盤"
+shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"
 coverStyle: "photo"
-coverCredit: "Dmitry Spravko / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 解約先は領収書で確認できます。ウェブでSunoに直接支払った場合、普段iPhoneのアプリを使っていてもSunoのアカウントから解約します。AppleやGoogle Playの領収書が届いている場合は、それぞれのストアで手続きします。
