@@ -71,6 +71,7 @@
 
 * { box-sizing: border-box; letter-spacing: inherit; }
 .contact-email { letter-spacing: -.02em; }
+.japanese-latin { letter-spacing: 0; }
 [lang]:is(:lang(ko), :lang(ja)) { --letter-spacing: -.12em; letter-spacing: var(--letter-spacing); }
 [lang]:is(:lang(en), :lang(zh), :lang(es)) { --letter-spacing: -.04em; letter-spacing: var(--letter-spacing); }
 html, body, dialog, .menu-panel { touch-action: manipulation; }
@@ -372,7 +373,7 @@ main {
 
 .card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-:root:lang(en) .card :is(h2, h3) { letter-spacing: 0; }
+:root:is(:lang(en), :lang(es)) .card :is(h2, h3) { letter-spacing: 0; }
 :root:lang(zh) .card :is(h2, h3) { letter-spacing: -.02em; }
 .card :is(h2, h3), .card p { overflow-wrap: anywhere; }
 .card p { line-height: 1.5; }

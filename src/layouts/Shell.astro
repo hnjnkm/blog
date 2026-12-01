@@ -142,6 +142,37 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
         })}
       </nav>
     </footer>
+    {lang === 'ja' && <script is:inline>
+      for (const root of document.querySelectorAll('.card :is(h2, h3), .story-heading h1, .story-copy .prose')) {
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            return node.parentElement.closest('code, pre, script, style')
+              ? NodeFilter.FILTER_REJECT
+              : NodeFilter.FILTER_ACCEPT;
+          },
+        });
+        const textNodes = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode);
+        for (const node of textNodes) {
+          const text = node.nodeValue;
+          const runs = text.matchAll(/[A-Za-z0-9]+(?:[ .,+:/_&%-]+[A-Za-z0-9]+)*%?/g);
+          const fragment = document.createDocumentFragment();
+          let offset = 0;
+          for (const match of runs) {
+            fragment.append(text.slice(offset, match.index));
+            const span = document.createElement('span');
+            span.className = 'japanese-latin';
+            span.textContent = match[0];
+            fragment.append(span);
+            offset = match.index + match[0].length;
+          }
+          if (offset) {
+            fragment.append(text.slice(offset));
+            node.replaceWith(fragment);
+          }
+        }
+      }
+    </script>}
   </body>
 </html>
 
