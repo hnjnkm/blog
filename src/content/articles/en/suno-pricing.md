@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-pricing-photo.webp"
-coverAlt: "Beige headphones on a warm-toned surface"
-shareImage: "/images/og/covers/suno-pricing-photo.jpg"
+cover: "/images/covers/suno-pricing-headphones.webp"
+coverAlt: "Black-and-white photograph of headphones and their shadow"
+shareImage: "/images/og/covers/suno-pricing-headphones.jpg"
 coverStyle: "photo"
-coverCredit: "Creatopy / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 When choosing a Suno plan, count how many versions you expect to generate and how many files you actually need. One video may use a single track, even if it takes several tries to find it. Those tries use generation credits; saving the final file uses the download allowance.

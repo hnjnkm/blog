@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-pricing-photo.webp"
-coverAlt: "暖色の背景に置かれたベージュのヘッドホン"
-shareImage: "/images/og/covers/suno-pricing-photo.jpg"
+cover: "/images/covers/suno-pricing-headphones.webp"
+coverAlt: "ヘッドホンとその影を写したモノクロ写真"
+shareImage: "/images/og/covers/suno-pricing-headphones.jpg"
 coverStyle: "photo"
-coverCredit: "Creatopy / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 Sunoのプランを選ぶときは、何曲生成するかと何曲をファイルとして使うかを分けて考えます。動画に使う曲が1曲でも、候補を探すために何度か生成することがあります。候補の生成にはクレジットを使い、ファイルの取得にはダウンロード枠を使います。

@@ -6,8 +6,8 @@ topic: bambu-lab-a1
 category: tech
 type: guide
 publishedAt: 2026-12-01
-cover: "/images/covers/bambu-lab-a1-mini-review-photo.webp"
-shareImage: "/images/og/covers/bambu-lab-a1-mini-review-photo.jpg"
+cover: "/images/covers/bambu-lab-a1-mini-review-studio.webp"
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-studio.jpg"
 coverStyle: "photo"
 coverAlt: "필라멘트 스풀을 장착한 뱀부랩 A1 mini"
 coverCredit: "Bambu Lab"

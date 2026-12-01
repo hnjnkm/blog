@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/covers/suno-pricing-photo.webp"
-coverAlt: "暖色背景上的米色耳机"
-shareImage: "/images/og/covers/suno-pricing-photo.jpg"
+cover: "/images/covers/suno-pricing-headphones.webp"
+coverAlt: "耳机与投影的黑白照片"
+shareImage: "/images/og/covers/suno-pricing-headphones.jpg"
 coverStyle: "photo"
-coverCredit: "Creatopy / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 选择 Suno 套餐时，可以分别计算要生成多少首候选曲，以及实际需要下载多少份文件。一段视频可能只用一首配乐，但挑选时常常要生成几个版本。生成候选曲消耗点数，保存最终文件则占用下载额度。

@@ -6,11 +6,11 @@ topic: suno
 category: tech
 type: guide
 publishedAt: 2026-11-30
-cover: "/images/covers/suno-pricing-photo.webp"
-coverAlt: "따뜻한 색 바탕에 놓인 베이지색 헤드폰"
-shareImage: "/images/og/covers/suno-pricing-photo.jpg"
+cover: "/images/covers/suno-pricing-headphones.webp"
+coverAlt: "빛과 그림자가 드리운 헤드폰의 흑백 사진"
+shareImage: "/images/og/covers/suno-pricing-headphones.jpg"
 coverStyle: "photo"
-coverCredit: "Creatopy / Unsplash"
+coverCredit: "Unsplash"
 ---
 
 수노(Suno) 요금제를 고를 때는 **한 달에 몇 곡을 만들지**와 **실제로 몇 곡을 내려받아 쓸지**를 따로 세어보면 좋겠습니다. 영상 한 편에 쓸 배경음악도 마음에 드는 버전을 찾으려면 여러 번 생성하게 됩니다. 그렇게 만든 후보는 생성 크레딧을 쓰고, 최종 파일을 받을 때는 다운로드 한도를 씁니다.
