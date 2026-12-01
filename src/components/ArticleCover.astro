@@ -17,6 +17,8 @@ if (data.coverStyle === 'color-card' && !coverTitle) {
   throw new Error(`Set a localized coverTitle for ${data.locale}/${articleKey(entry)}.`);
 }
 const coverLines = (data.locale === 'en' ? coverTitle?.toLowerCase() : coverTitle)?.split(/\r?\n/) ?? [];
+const mixedTitle = /\p{Script=Hangul}/u.test(coverTitle ?? '') && /\p{Script=Latin}/u.test(coverTitle ?? '');
+const latinRun = /([\p{Script=Latin}][\p{Script=Latin}\p{Number}]*|\p{Number}+[\p{Script=Latin}][\p{Script=Latin}\p{Number}]*)/u;
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
@@ -25,7 +27,7 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
       {['cover-outline', 'cover-ink'].map((layer) => (
         <g class={layer}>
           {coverLines.map((line, index) => (
-            <text x="320" y={202 + (index - (coverLines.length - 1) / 2) * 64} font-weight={data.coverEmphasis.includes(index + 1) ? 600 : 300}>{line}</text>
+            <text x="320" y={202 + (index - (coverLines.length - 1) / 2) * 70} font-weight={data.coverEmphasis.includes(index + 1) ? 600 : 300}>{mixedTitle ? line.split(latinRun).map((part, partIndex) => partIndex % 2 ? <tspan class="cover-latin">{part}</tspan> : part) : line}</text>
           ))}
         </g>
       ))}
@@ -96,6 +98,7 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
   .color-cover-title:lang(zh) { font-family: "Gothic A1", "Cover Simplified Chinese", var(--site-font); }
   .color-cover-title text { letter-spacing: -.065em; }
   .color-cover-title:lang(ko) text { letter-spacing: -.16em; }
+  .color-cover-title:lang(ko) .cover-latin { letter-spacing: -.11em; }
   .cover-outline {
     fill: white;
     filter: url(#cover-white-shape);
