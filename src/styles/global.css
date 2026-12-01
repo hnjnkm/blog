@@ -226,7 +226,7 @@ main {
 .article-main { max-width: calc(var(--reading-width) + var(--gutter) * 2); }
 .home-feed { margin-top: clamp(20px, 5vw, 48px); }
 .home-popular { --popular-inset: 12px; margin-bottom: clamp(28px, 5vw, 48px); padding: var(--popular-inset); border-radius: calc(var(--card-radius) + var(--popular-inset)); background: var(--button-fill); }
-.home-popular > h2 { margin: 0 0 12px; font: var(--body-font); -webkit-text-stroke-width: 0; }
+.home-popular > h2:not(.sr-only) { margin: 0 0 12px; font: var(--body-font); -webkit-text-stroke-width: 0; }
 .home-popular-scroll {
   overflow-x: auto;
   scrollbar-width: none;
@@ -240,6 +240,29 @@ main {
   grid-auto-columns: calc((100% - var(--archive-column-gap)) / 2);
 }
 .home-popular .card { scroll-snap-align: start; }
+.popular-dots { display: flex; justify-content: center; margin-top: 6px; }
+.popular-dots button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.popular-dots button::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: .48;
+}
+.popular-dots button[aria-current]::before { background: var(--highlight); opacity: 1; }
+@media (width > 900px) {
+  [data-popular-carousel]:has(.popular-dots) .archive-grid::after { content: ""; }
+}
 .latest-comment-list { margin: 0; padding: 0; list-style: none; }
 .latest-comment-body { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .card .latest-comment-meta { margin-top: auto; font-size: .8125rem; }

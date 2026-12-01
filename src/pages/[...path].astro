@@ -25,6 +25,7 @@ const isHome = listing?.section === null;
 const popularKeys = ['bambu-lab-a1-mini-review', 'chatgpt-pricing', 'desk-lamp'];
 const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 5) : [];
 const popularLabels = { ko: '인기 있는 글', en: 'Popular', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículos populares' };
+const popularPageLabel = { ko: '인기글', en: 'Popular article', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículo popular' };
 const t = listing && copy[listing.locale];
 const sectionIntro = {
   ko: ['juderoom에 새로 올라온 글을 모았습니다.', 'AI 서비스와 디지털 도구의 기능, 요금, 사용법을 살펴봅니다.', '일상과 작업 공간에서 쓰는 제품을 소개합니다.', '생활가전의 기능과 구매 전 확인할 점을 살펴봅니다.', '제품과 서비스를 고르는 데 필요한 기준과 사용법을 정리합니다.', '제품과 서비스의 할인 소식을 모았습니다.'],
@@ -46,11 +47,14 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
     ) : <h1 class="sr-only">{siteName()}</h1>}
     <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
       {popular.length > 0 && (
-        <section class="home-popular" aria-labelledby="popular-heading">
-          <h2 id="popular-heading">{popularLabels[listing.locale]}</h2>
+        <section class="home-popular" aria-labelledby="popular-heading" data-popular-carousel>
+          <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
           <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="popular-heading">
             <ArticleList articles={popular} locale={listing.locale} nested />
           </div>
+          {popular.length > 1 && <div class="popular-dots">
+            {popular.map((entry, index) => <button type="button" aria-label={`${popularPageLabel[listing.locale]} ${index + 1}: ${entry.data.title}`} aria-current={index === 0 ? 'true' : undefined}></button>)}
+          </div>}
         </section>
       )}
       {isHome && <LatestComments articles={articles} locale={listing.locale} />}
@@ -64,3 +68,48 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
     <ArticleList articles={topicListing.articles} locale={topicListing.locale} />
   </Shell>
 )}
+
+<script>
+  const carousel = document.querySelector<HTMLElement>('[data-popular-carousel]');
+  const track = carousel?.querySelector<HTMLElement>('.home-popular-scroll');
+  const cards = [...carousel?.querySelectorAll<HTMLElement>('.card') ?? []];
+  const dots = [...carousel?.querySelectorAll<HTMLButtonElement>('.popular-dots button') ?? []];
+
+  if (carousel && track && dots.length) {
+    let current = 0;
+    let timer: ReturnType<typeof setTimeout>;
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const position = (index: number) => cards[index].offsetLeft - cards[0].offsetLeft;
+
+    function schedule() {
+      clearTimeout(timer);
+      if (!document.hidden && !reducedMotion.matches && !carousel!.matches(':hover, :focus-within')) {
+        timer = setTimeout(() => goTo((current + 1) % cards.length), 3000);
+      }
+    }
+
+    function goTo(index: number) {
+      track!.scrollTo({ left: position(index), behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+      schedule();
+    }
+
+    track.addEventListener('scroll', () => {
+      const left = track.scrollLeft;
+      current = cards.reduce((nearest, _, index) =>
+        Math.abs(position(index) - left) < Math.abs(position(nearest) - left) ? index : nearest, 0);
+      dots.forEach((dot, index) => {
+        if (index === current) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+    }, { passive: true });
+
+    dots.forEach((dot, index) => dot.addEventListener('click', () => goTo(index)));
+    for (const event of ['pointerenter', 'pointerleave', 'focusin', 'focusout', 'touchend']) {
+      carousel.addEventListener(event, () => setTimeout(schedule, 0));
+    }
+    carousel.addEventListener('touchstart', () => clearTimeout(timer), { passive: true });
+    document.addEventListener('visibilitychange', schedule);
+    reducedMotion.addEventListener('change', schedule);
+    schedule();
+  }
+</script>
