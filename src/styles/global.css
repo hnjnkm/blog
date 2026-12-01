@@ -342,6 +342,15 @@ main {
   .card img { transition: none; }
 }
 
+.prose .review-note {
+  --corner-radius: 16px;
+  margin-block: 0 26px;
+  padding: 14px 16px;
+  background: var(--card-surface);
+  word-break: normal;
+}
+.prose .review-note p { margin: 0; }
+
 .prose .product-link-preview {
   --preview-padding: 8px;
   --preview-border: 1px;

@@ -13,6 +13,10 @@ coverAlt: 뱀부랩 A1 mini 사용 후기
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
+<aside class="review-note smoothed" aria-label="리뷰 안내">
+  <p>직접 써본 제품만 리뷰합니다. 사용 후기와 의견은 모두 100% 제 생각입니다. 궁금한 점을 <a href="#comments-heading">댓글</a>로 남겨주시면 답변드리겠습니다.</p>
+</aside>
+
 첫 3D 프린터로 뱀부랩 A1 mini를 샀습니다. A1과 크기·사양을 비교하고, A1 mini를 집에서 써보니 어땠는지 정리했습니다.
 
 ## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다
