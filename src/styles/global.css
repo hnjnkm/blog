@@ -268,7 +268,7 @@ main {
   [data-popular-carousel]:has(.popular-dots) .archive-grid::after { content: ""; }
 }
 .latest-comment-list { margin: 0; padding: 0; list-style: none; }
-.card .latest-comment-body { color: var(--text); font: var(--body-font); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.card .latest-comment-body { color: var(--text); font: var(--body-font); line-height: 1.45; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .card .latest-comment-title { font-size: .875rem; }
 .card .latest-comment-meta { margin-top: auto; font-size: .8125rem; }
 .home-popular .card > :is(.color-cover, .cloud-cover, .blueprint-cover) {
