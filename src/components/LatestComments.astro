@@ -26,7 +26,7 @@ const threads = articles.map((entry) => ({
 ---
 {api && threads.length > 0 && (
   <section class="home-popular" aria-labelledby="latest-comments-heading" data-latest-comments={api} data-threads={JSON.stringify(threads)} hidden>
-    <h2 id="latest-comments-heading">{title}</h2>
+    <h2 id="latest-comments-heading" class="sr-only">{title}</h2>
     <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="latest-comments-heading">
       <ul class="archive-grid latest-comment-list"></ul>
     </div>
@@ -69,7 +69,8 @@ const threads = articles.map((entry) => ({
       const copy = document.createElement('div');
       copy.className = 'card-copy';
 
-      const article = document.createElement('h3');
+      const article = document.createElement('p');
+      article.className = 'latest-comment-title';
       const link = document.createElement('a');
       link.className = 'card-article-link';
       link.href = comment.thread.href;
@@ -86,7 +87,7 @@ const threads = articles.map((entry) => ({
       time.dateTime = comment.created_at;
       time.textContent = dateFormat.format(new Date(comment.created_at));
       metadata.append(comment.name, ' · ', time);
-      copy.append(article, body, metadata);
+      copy.append(body, article, metadata);
       item.append(copy);
       list.append(item);
     }
