@@ -37,6 +37,15 @@ coverCredit: "Bambu Lab"
   <figcaption>A1 · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
+<a class="product-link-preview" href="https://link.coupang.com/a/i7Pib1OGey" rel="sponsored">
+  <span class="product-link-thumbnail"><img src="../../images/bambu-a1/a1.webp" width="1600" height="987" alt="" loading="lazy" decoding="async"></span>
+  <span class="product-link-copy">
+    <strong>뱀부랩 A1 3D 프린터 ↗</strong>
+    <span>쿠팡 · 가격과 배송 보기</span>
+    <span class="product-link-domain">link.coupang.com</span>
+  </span>
+</a>
+
 <div class="a1-comparison">
 
 | 항목 | A1 mini | A1 |
