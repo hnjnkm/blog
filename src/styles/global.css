@@ -227,7 +227,7 @@ main {
 .home-feed { margin-top: clamp(20px, 5vw, 48px); }
 .home-popular { --popular-inset: var(--card-inset); margin-bottom: clamp(28px, 5vw, 48px); padding: var(--popular-inset); border-radius: calc(var(--card-radius) + var(--popular-inset)); background: var(--button-fill); }
 .home-popular-carousel { margin-bottom: clamp(28px, 5vw, 48px); }
-.home-popular-carousel > .home-popular { --popular-inset: 0px; --corner-radius: var(--card-radius); margin-bottom: 0; border-radius: var(--corner-radius); }
+.home-popular-carousel > .home-popular { --corner-radius: calc(var(--card-radius) + var(--popular-inset)); margin-bottom: 0; border-radius: var(--corner-radius); }
 .home-popular > h2:not(.sr-only) { margin: 0 0 12px; font: var(--body-font); -webkit-text-stroke-width: 0; }
 .home-popular-scroll {
   border-radius: var(--card-radius);
