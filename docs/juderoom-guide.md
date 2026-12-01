@@ -70,5 +70,5 @@ npm run build -- --site https://juderoom.com --base /
 ```
 
 - 콘텐츠 스키마는 `src/content.config.ts`, 링크와 로케일은 `src/lib/`, 공통 스타일은 `src/styles/global.css`에 있다. 현재 동작을 확인할 때 문서의 수치와 해당 코드도 대조한다.
-- 발행 전 빌드에서 제목, 표, 이미지와 캡션, 출처, 글 주소, 언어 전환, 깨진 Markdown을 확인한다. 발행 요청이 들어오면 초안 표시를 해제하고 필요한 변경을 `main`에 반영한다. GitHub Actions의 Pages 배포 후 공개 글과 이미지 URL을 확인한다.
+- 발행 전 빌드에서 제목, 표, 이미지와 캡션, 출처, 글 주소, 언어 전환, 깨진 Markdown을 확인한다. 새 글은 작성과 검증을 마치면 초안 표시를 해제하고 `main`에 반영해 배포한다. 사용자가 초안만 요청한 경우에는 초안으로 둔다. GitHub Actions의 Pages 배포 후 공개 글과 이미지 URL을 확인한다.
 - 댓글은 별도 Cloudflare Worker에서 처리한다. 사이트 콘텐츠 배포와 Worker 배포는 서로 다른 작업이다. 환경 변수와 배포 명령은 [README](../README.md)의 댓글 항목을 따른다.
