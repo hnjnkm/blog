@@ -26,7 +26,6 @@
   --letter-spacing: -.04em;
   letter-spacing: var(--letter-spacing);
   --site-font: "GulimChe", sans-serif;
-  --body-font: 400 clamp(1.0625rem, 2.2vw, 1.1875rem)/1.65 var(--site-font);
   --line: #292929;
   --divider: #202020;
   --button-fill: #252525;
@@ -383,8 +382,15 @@ main {
 .story figcaption { margin-top: 10px; text-align: center; font-size: 13px; line-height: 1.3; color: var(--muted); }
 .story h1 { word-break: break-all; font-size: clamp(30px, 5vw, 49px); line-height: 1.17; letter-spacing: var(--letter-spacing); margin: 12px 0; }
 .story-heading h1 { line-height: 1.12; }
-.prose { font: var(--body-font); word-break: break-all; overflow-wrap: anywhere; }
-.prose { margin-top: 36px; }
+.prose {
+  font-family: inherit;
+  font-size: clamp(1.0625rem, 2.2vw, 1.1875rem);
+  font-weight: 400;
+  line-height: 1.65;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  margin-top: 36px;
+}
 .prose h2 { font-size: clamp(1.28rem, 3vw, 1.55rem); margin: clamp(120px, 18vw, 176px) 0 10px; }
 .prose :is(h2, h3, h4, h5, h6) { line-height: 1.22; }
 :is(h1, h2, h3, h4, h5, h6, strong, b, th) {
