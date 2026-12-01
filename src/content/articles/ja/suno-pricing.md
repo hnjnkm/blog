@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 Sunoのプランを選ぶときは、何曲生成するかと何曲をファイルとして使うかを分けて考えます。動画に使う曲が1曲でも、候補を探すために何度か生成することがあります。候補の生成にはクレジットを使い、ファイルの取得にはダウンロード枠を使います。
 
-## 料金と月間ダウンロード上限。
+## 料金と月間ダウンロード上限
 
 <figure>
   <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="月額とダウンロード上限" loading="lazy" decoding="async">
@@ -46,7 +46,7 @@ Sunoのプランを選ぶときは、何曲生成するかと何曲をファイ�
 
 条件を満たしてダウンロードした曲の商用利用権は、解約後も継続します。著作権として保護されるかどうかや、配信先の登録条件は別途確認が必要です。
 
-## ProとPremierの違い。
+## ProとPremierの違い
 
 <figure>
   <img src="../../../images/suno/pro-vs-premier.webp?v=pretendard" width="1280" height="720" alt="ProとPremierの比較" loading="lazy" decoding="async">
@@ -57,7 +57,7 @@ Sunoのプランを選ぶときは、何曲生成するかと何曲をファイ�
 
 Premierは月60曲までダウンロードでき、Suno Studioも使えます。外部の動画編集ソフトで曲を短くしたり音量を調整したりする程度ならProで対応できます。Suno内でトラックを重ね、ボーカルや伴奏を分けて編集したりMIDIを扱ったりするならPremierが候補です。
 
-## Platinumが向いている場合。
+## Platinumが向いている場合
 
 <figure>
   <img src="../../../images/suno/platinum.webp?v=pretendard" width="1280" height="720" alt="Platinumを検討する基準" loading="lazy" decoding="async">
@@ -68,7 +68,7 @@ Platinumは月120曲のダウンロードと月20,000の映像用クレジット
 
 非商用の試用ならFree、商用に使う曲があるならProが出発点です。Studioが必要になったときや、ダウンロード上限に何度も達するときに上位プランを比べると選びやすくなります。
 
-## 出典。
+## 出典
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://suno.com/pricing">公式料金表</a>

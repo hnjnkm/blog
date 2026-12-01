@@ -17,7 +17,7 @@ coverCredit: "Higgsfield"
 
 Si vas a dejar de usar Higgsfield, piensa primero si quieres conservar tus creaciones. Al cancelar la suscripción detienes la renovación automática y conservas la cuenta. Al eliminar la cuenta también se inicia el borrado de los trabajos guardados.
 
-## Cómo eliminar la cuenta.
+## Cómo eliminar la cuenta
 
 Descarga desde [Assets](https://higgsfield.ai/asset/all) las imágenes y los vídeos que quieras guardar. La eliminación también afecta a proyectos, personajes entrenados, ajustes y créditos restantes.
 
@@ -37,7 +37,7 @@ Según la ayuda oficial, al confirmar la eliminación se cancela cualquier suscr
 
 Puedes restaurarla si vuelves a iniciar sesión en un plazo de **30 días**. Pasado ese tiempo, el contenido eliminado de los sistemas activos deja de estar disponible para su recuperación. La política recoge excepciones para datos que deben conservarse por ley, datos anonimizados y datos ya incorporados al entrenamiento de modelos. Si no puedes acceder, escribe a [support@higgsfield.ai](mailto:support@higgsfield.ai) para solicitar la eliminación previa verificación de identidad.
 
-## Cómo detener el próximo cobro y conservar tus creaciones.
+## Cómo detener el próximo cobro y conservar tus creaciones
 
 Abre **Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription** y confirma. La renovación se detiene y tanto la cuenta como las creaciones se conservan. En la pantalla de suscripción puedes consultar cuándo termina el periodo de pago. Si ya te han cobrado, revisa la [ayuda sobre reembolsos](https://higgsfield.ai/creator-hub/help-center/refunds).
 

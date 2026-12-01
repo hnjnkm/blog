@@ -137,7 +137,7 @@ A1 mini 换地方或收起来都比较方便。我通常有东西要做才会拿
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">查看各地购买信息 · Bambu Lab</a>
 </div>
 
-## 资料来源。
+## 资料来源
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

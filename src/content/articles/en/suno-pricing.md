@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 When choosing a Suno plan, count how many versions you expect to generate and how many files you actually need. One video may use a single track, even if it takes several tries to find it. Those tries use generation credits; saving the final file uses the download allowance.
 
-## Prices and monthly song downloads.
+## Prices and monthly song downloads
 
 <figure>
   <img src="../../../images/suno/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="Monthly prices and download limits" loading="lazy" decoding="async">
@@ -68,7 +68,7 @@ Platinum includes 120 monthly song downloads and 20,000 monthly visual credits. 
 
 Start with Free for non-commercial experiments or Pro for a track you plan to use commercially. Consider the higher plans when you need Studio or regularly run into the download limit.
 
-## Sources.
+## Sources
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://suno.com/pricing">Official pricing</a>

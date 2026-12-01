@@ -17,7 +17,7 @@ coverCredit: "Unsplash"
 
 解約先は領収書で確認できます。ウェブでSunoに直接支払った場合、普段iPhoneのアプリを使っていてもSunoのアカウントから解約します。AppleやGoogle Playの領収書が届いている場合は、それぞれのストアで手続きします。
 
-## Sunoのウェブで支払った場合。
+## Sunoのウェブで支払った場合
 
 <figure>
   <img src="../../../images/suno/cancel/web.webp?v=pretendard" width="1280" height="720" alt="ウェブで解約" loading="lazy" decoding="async">
@@ -58,7 +58,7 @@ iPhoneで<strong>設定 → 自分の名前 → サブスクリプション → 
 
 <strong>設定 → Google → 自分の名前 → Google アカウントを管理 → お支払いと定期購入 → 定期購入を管理 → Suno</strong>の順に進み、解約します。複数のGoogleアカウントがある場合は、領収書が届いたアカウントで確認します。請求について不明な点は、支払先のストアに問い合わせます。
 
-## 解約前に確認すること。
+## 解約前に確認すること
 
 <figure>
   <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="解約前の確認事項" loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ iPhoneで<strong>設定 → 自分の名前 → サブスクリプション → 
 
 商用利用する楽曲は、有料契約が有効な間にSunoの正式な機能からダウンロードしておくと安心です。条件を満たしたダウンロードの商用利用権は解約後も継続します。追加購入したクレジットは失効しませんが、利用には有効な有料契約が必要です。
 
-## 出典。
+## 出典
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">ウェブ契約の解約案内</a>

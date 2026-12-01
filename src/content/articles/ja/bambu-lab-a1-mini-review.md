@@ -19,7 +19,7 @@ coverCredit: "Bambu Lab"
 
 最初の3DプリンターにBambu Lab A1 miniを買いました。自宅で使って感じたことと、A1と迷ったときに確認したい違いをまとめます。A1の比較にはメーカー公表の仕様を使いました。
 
-## いちばん大きな違いは造形サイズ。
+## いちばん大きな違いは造形サイズ
 
 <figure>
   <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Bambu Lab公式画像" loading="lazy" decoding="async">
@@ -137,7 +137,7 @@ A1 miniは、置き場所を変えたり片づけたりしやすいと感じま�
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">地域別の販売情報 · Bambu Lab</a>
 </div>
 
-## 出典。
+## 出典
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

@@ -58,7 +58,7 @@ En el iPhone, abre **Ajustes → tu nombre → Suscripciones → Suno → Cancel
 
 Abre **Ajustes → Google → tu nombre → Gestionar tu cuenta de Google → Pagos y suscripciones → Gestionar suscripciones → Suno** y cancela. Si tienes varias cuentas, usa la que recibió el recibo. Para resolver dudas de facturación, contacta con la tienda que efectuó el cobro.
 
-## Qué revisar antes de cancelar.
+## Qué revisar antes de cancelar
 
 <figure>
   <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="Antes de cancelar" loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ Revisa la fecha de renovación antes de cancelar y comprueba después si aparece
 
 Descarga por el canal oficial de Suno las canciones que quieras usar comercialmente mientras el plan de pago esté activo. Los derechos de uso comercial de las descargas que cumplan las condiciones se conservan tras la baja. Los créditos adicionales comprados no caducan, pero para usarlos hace falta un plan de pago activo.
 
-## Fuentes.
+## Fuentes
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">Instrucciones para la web</a>

@@ -137,7 +137,7 @@ Si tienes una pieza en mente y cabe en la cama, empezaría por la A1 mini. Me pl
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">Consultar disponibilidad por región · Bambu Lab</a>
 </div>
 
-## Fuentes.
+## Fuentes
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

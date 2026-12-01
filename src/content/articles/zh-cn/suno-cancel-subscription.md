@@ -69,7 +69,7 @@ coverCredit: "Unsplash"
 
 计划用于商用的歌曲，可以在付费订阅有效时通过 Suno 的正式功能下载。符合条款的下载内容在取消后仍可商用。额外购买的点数不会过期，但只有在付费订阅有效时才能使用。
 
-## 资料来源。
+## 资料来源
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">网页取消指南</a>

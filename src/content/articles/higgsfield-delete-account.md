@@ -20,7 +20,7 @@ coverCredit: "Higgsfield"
   <figcaption>구독 해지와 계정 삭제</figcaption>
 </figure>
 
-## 힉스필드 계정을 삭제하는 방법.
+## 힉스필드 계정을 삭제하는 방법
 
 계정을 삭제하기 전에 [Assets](https://higgsfield.ai/asset/all)에서 보관할 이미지와 영상을 내려받아 주세요. 계정 삭제는 생성물 외에도 프로젝트, 학습한 캐릭터, 저장 설정, 남은 크레딧에 영향을 줍니다.
 
@@ -42,7 +42,7 @@ coverCredit: "Higgsfield"
 
 로그인 자체가 어렵다면 [support@higgsfield.ai](mailto:support@higgsfield.ai)로 문의해 본인 확인 후 삭제를 요청할 수 있습니다.
 
-## 다음 결제만 멈추는 방법.
+## 다음 결제만 멈추는 방법
 
 **Manage Account → Subscription → Plan Settings → Manage Subscription → Show → Cancel Subscription** 순서로 이동해 해지를 확정합니다. 이후 자동 갱신은 중단되고 계정과 생성물은 유지됩니다. 남은 유료 기간이 언제 끝나는지는 구독 화면에서 확인할 수 있습니다. 이미 청구된 금액을 돌려받고 싶다면 [환불 도움말](https://higgsfield.ai/creator-hub/help-center/refunds)에서 조건을 따로 확인해 주세요.
 

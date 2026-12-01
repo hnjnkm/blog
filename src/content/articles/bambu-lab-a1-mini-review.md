@@ -30,7 +30,7 @@ coverCredit: "Bambu Lab"
   </span>
 </a>
 
-## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다.
+## A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다
 
 <figure>
   <img src="../../images/bambu-a1/a1.webp" width="1600" height="987" alt="뱀부랩 A1 제품과 베드 주변이 보이는 제조사 이미지" loading="lazy" decoding="async">
@@ -171,7 +171,7 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
   </span>
 </a>
 
-## 출처.
+## 출처
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

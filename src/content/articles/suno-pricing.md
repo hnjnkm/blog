@@ -15,7 +15,7 @@ coverCredit: "Unsplash"
 
 수노(Suno) 요금제를 고를 때는 **한 달에 몇 곡을 만들지**와 **실제로 몇 곡을 내려받아 쓸지**를 따로 세어보면 좋겠습니다. 영상 한 편에 쓸 배경음악도 마음에 드는 버전을 찾으려면 여러 번 생성하게 됩니다. 그렇게 만든 후보는 생성 크레딧을 쓰고, 최종 파일을 받을 때는 다운로드 한도를 씁니다.
 
-## 수노 요금제 가격과 월 다운로드 한도.
+## 수노 요금제 가격과 월 다운로드 한도
 
 <figure>
   <img src="../../images/suno/ko/monthly-plans.webp?v=pretendard" width="1280" height="720" alt="월 결제 기준 Free는 무료, Pro는 10달러에 20곡, Premier는 30달러에 60곡, Platinum은 120달러에 120곡을 다운로드할 수 있습니다." loading="lazy" decoding="async">
@@ -66,7 +66,7 @@ Platinum은 월 120곡 다운로드와 월 20,000 영상 크레딧을 제공합�
 
 처음 한 달은 **비상업적 테스트라면 Free, 사용할 곡이 정해져 있다면 Pro**부터 보면 됩니다. Studio가 필요하거나 다운로드 한도에 꾸준히 닿을 때 다음 플랜을 비교해도 늦지 않습니다.
 
-## 출처.
+## 출처
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://suno.com/pricing">수노 공식 요금표</a>

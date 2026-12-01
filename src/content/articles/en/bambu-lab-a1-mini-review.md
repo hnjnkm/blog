@@ -115,7 +115,7 @@ I found the A1 mini easy to move or put away. I use it when I have something to 
   <figcaption>Printer weight</figcaption>
 </figure>
 
-## How it printed after sitting idle.
+## How it printed after sitting idle
 
 My A1 mini hasn't needed a repair so far. When I started printing again after leaving it unused for a while, the nozzle didn't clog. That suited the way I use it, a project at a time.
 
@@ -137,7 +137,7 @@ If there's a part you want to print now and it fits, I'd start with the A1 mini.
   <a class="source-chip card-chip smoothed" href="https://bambulab.com/">Check regional availability · Bambu Lab</a>
 </div>
 
-## Sources.
+## Sources
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://bambulab-us.myshopify.com/products/a1-mini">Bambu Lab A1 mini</a>

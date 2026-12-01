@@ -15,7 +15,7 @@ coverCredit: "Unsplash"
 
 수노(Suno) 구독을 해지할 때 먼저 볼 것은 어디에서 음악을 만들었는지가 아니라 어디에서 결제했는지입니다. 아이폰에서 수노를 쓰더라도 처음에 웹에서 결제했다면 Suno 계정에서 해지해야 합니다. 결제처가 기억나지 않는다면 영수증에 Suno, Apple, Google Play 중 어디가 표시되는지 확인하면 됩니다.
 
-## 수노 웹에서 결제한 구독 해지.
+## 수노 웹에서 결제한 구독 해지
 
 <figure>
   <img src="../../images/suno/cancel/ko/web.webp?v=pretendard" width="1280" height="720" alt="계정 페이지에서 내 구독 열기. 관리(Manage) 선택. 플랜 취소를 선택하고 마지막 단계 확인." loading="lazy" decoding="async">
@@ -30,7 +30,7 @@ coverCredit: "Unsplash"
 
 관리 메뉴가 없다면 결제 영수증에 연결된 계정으로 로그인했는지부터 확인하는 편이 좋습니다. Apple이나 Google Play에서 발행한 영수증이라면 아래 앱스토어 경로에서 구독을 관리할 수 있습니다.
 
-## 아이폰에서 App Store로 결제한 수노 해지.
+## 아이폰에서 App Store로 결제한 수노 해지
 
 <figure>
   <img src="../../images/suno/cancel/ko/ios.webp?v=pretendard" width="1280" height="720" alt="설정에서 본인 이름 선택. 구독 목록에서 Suno 선택. 구독 취소 후 만료일 확인." loading="lazy" decoding="async">
@@ -43,7 +43,7 @@ coverCredit: "Unsplash"
 
 아이폰에서 <strong>설정 → 본인 이름 → 구독 → Suno → 구독 취소</strong> 순서로 이동합니다. Suno가 목록에 없다면 구매에 사용한 Apple 계정으로 로그인했는지 확인합니다. 취소 버튼 대신 만료일이 표시된다면 이미 갱신이 중단된 상태일 수 있습니다.
 
-## 안드로이드에서 Google Play로 결제한 수노 해지.
+## 안드로이드에서 Google Play로 결제한 수노 해지
 
 <figure>
   <img src="../../images/suno/cancel/ko/android.webp?v=pretendard" width="1280" height="720" alt="기기 설정에서 Google 계정 관리 열기. 결제 및 구독에서 구독 관리 선택. Suno 구독 취소." loading="lazy" decoding="async">
@@ -58,7 +58,7 @@ coverCredit: "Unsplash"
 
 Suno는 보통 웹 직접 결제를 처리합니다. 앱스토어에서 결제했는데 해지 메뉴를 찾기 어렵다면 해당 결제처의 지원 메뉴에서 확인할 수 있습니다.
 
-## 해지하기 전에 확인할 곡과 크레딧.
+## 해지하기 전에 확인할 곡과 크레딧
 
 <figure>
   <img src="../../images/suno/cancel/ko/before-cancel.webp?v=pretendard" width="1280" height="720" alt="다음 결제일과 구독 만료일. 상업용 곡의 다운로드 여부. 별도 구매한 충전 크레딧." loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ Suno는 보통 웹 직접 결제를 처리합니다. 앱스토어에서 결제�
 
 상업적으로 쓸 곡이 남아 있다면 유료 구독이 유효할 때 수노가 제공하는 기능으로 파일을 내려받는 편이 좋습니다. 약관에 맞게 확보한 다운로드의 상업 이용 권한은 해지 이후에도 유지됩니다. 별도로 구매한 충전 크레딧은 만료되지 않지만, 사용하려면 활성 유료 구독이 필요합니다.
 
-## 출처.
+## 출처
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">웹 구독 취소 안내</a>

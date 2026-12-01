@@ -58,7 +58,7 @@ Open **Settings → your name → Subscriptions → Suno → Cancel Subscription
 
 Open **Settings → Google → your name → Manage your Google Account → Payments & subscriptions → Manage subscriptions → Suno**, then cancel. If you have multiple Google accounts, use the one that received the receipt. For billing help, contact the store that charged you.
 
-## What to check before cancelling.
+## What to check before cancelling
 
 <figure>
   <img src="../../../images/suno/cancel/before-cancel.webp?v=pretendard" width="1280" height="720" alt="Before you cancel" loading="lazy" decoding="async">
@@ -69,7 +69,7 @@ Check the renewal date before cancelling and confirm that billing shows an expir
 
 Download tracks you plan to use commercially through Suno while your paid subscription is active. Commercial use rights for qualifying downloads remain after cancellation. Purchased top-up credits do not expire, but you need an active paid plan to use them.
 
-## Sources.
+## Sources
 
 <div class="article-sources">
   <a class="source-chip card-chip smoothed" href="https://help.suno.com/en/articles/4797249">Web cancellation instructions</a>
