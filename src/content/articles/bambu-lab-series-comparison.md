@@ -18,7 +18,7 @@ coverCredit: "Bambu Lab"
 ## A·P·H 시리즈는 출력하려는 물건부터 대입해 봅니다.
 
 <figure>
-  <img src="../../images/bambu-series/series-overview.webp" width="1280" height="720" alt="A는 PLA 출력, P는 256mm급 반복 출력, H는 대형 부품과 가열 챔버에 적합합니다." loading="lazy" decoding="async">
+  <img src="../../images/bambu-series/series-overview-typeset.webp" width="1280" height="720" alt="A는 PLA 출력, P는 256mm급 반복 출력, H는 대형 부품과 가열 챔버에 적합합니다." loading="lazy" decoding="async">
   <figcaption>A·P·H 시리즈별 선택 기준</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ H2C는 한쪽에서 Vortek으로 핫엔드를 교체합니다. 도구에 재료�
 ## 색이 몇 개인지보다 출력 중 몇 번 바꾸는지가 중요합니다.
 
 <figure>
-  <img src="../../images/bambu-series/material-changes.webp" width="1280" height="720" alt="색 경계가 한 곳이면 한 번 교체하고, 두 색이 여러 층에서 교차하면 교체가 반복됩니다." loading="lazy" decoding="async">
+  <img src="../../images/bambu-series/material-changes-typeset.webp" width="1280" height="720" alt="색 경계가 한 곳이면 한 번 교체하고, 두 색이 여러 층에서 교차하면 교체가 반복됩니다." loading="lazy" decoding="async">
   <figcaption>두 색을 쓰는 배치에 따른 교체 횟수</figcaption>
 </figure>
 
@@ -150,7 +150,7 @@ Combo라는 이름이 같아도 포함된 장비는 모델마다 다릅니다. A
 ## 국내에서는 본체와 Combo의 구성부터 비교합니다.
 
 <figure>
-  <img src="../../images/bambu-series/combo-check.webp" width="1280" height="720" alt="단품 구성품과 Combo의 AMS 및 도구 수, 국내 입고일과 AS 접수처를 비교합니다." loading="lazy" decoding="async">
+  <img src="../../images/bambu-series/combo-check-typeset.webp" width="1280" height="720" alt="단품 구성품과 Combo의 AMS 및 도구 수, 국내 입고일과 AS 접수처를 비교합니다." loading="lazy" decoding="async">
   <figcaption>국내 단품·Combo 확인 항목</figcaption>
 </figure>
 
@@ -159,7 +159,7 @@ Combo라는 이름이 같아도 포함된 장비는 모델마다 다릅니다. A
 ## 처음이라면 바로 뽑고 싶은 파일 하나로 정할 수 있습니다.
 
 <figure>
-  <img src="../../images/bambu-series/first-print.webp" width="1280" height="720" alt="180mm급은 A1 mini, 더 큰 출력은 A1 또는 A2L, 밀폐형이 필요하면 P1S·P2S나 H2S를 비교합니다." loading="lazy" decoding="async">
+  <img src="../../images/bambu-series/first-print-typeset.webp" width="1280" height="720" alt="180mm급은 A1 mini, 더 큰 출력은 A1 또는 A2L, 밀폐형이 필요하면 P1S·P2S나 H2S를 비교합니다." loading="lazy" decoding="async">
   <figcaption>첫 출력물에 맞는 프린터 고르기</figcaption>
 </figure>
 

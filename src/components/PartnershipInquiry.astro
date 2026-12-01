@@ -4,13 +4,13 @@ import type { Locale } from '../lib/locales';
 
 const { locale } = Astro.props as { locale: Locale };
 const labels = {
-  ko: ['광고·협업 제안', '광고·협업 문의', '광고, 협찬, 협업 제안은 이메일로 보내 주세요.', '이메일 가안입니다. 현재 수신할 수 없습니다.', '이메일 주소', '주소 복사', '복사했습니다.', '주소를 선택했습니다. 직접 복사해 주세요.', '닫기'],
-  en: ['Advertising & partnerships', 'Advertising and partnerships', 'Please email us with advertising, sponsorship, or collaboration proposals.', 'This is a placeholder address and cannot receive email.', 'Email address', 'Copy address', 'Address copied.', 'Address selected. Please copy it manually.', 'Close'],
-  'zh-cn': ['广告与合作提案', '广告与合作咨询', '广告、赞助及合作提案请通过电子邮件发送。', '此地址为示例，无法接收邮件。', '电子邮箱', '复制地址', '地址已复制。', '地址已选中，请手动复制。', '关闭'],
-  ja: ['広告・協業のご提案', '広告・協業のお問い合わせ', '広告、スポンサーシップ、協業のご提案はメールでお送りください。', '仮のアドレスのため、現在は受信できません。', 'メールアドレス', 'アドレスをコピー', 'コピーしました。', '選択したアドレスを手動でコピーしてください。', '閉じる'],
-  es: ['Publicidad y colaboraciones', 'Publicidad y colaboraciones', 'Envíanos tus propuestas de publicidad, patrocinio o colaboración por correo electrónico.', 'Esta dirección es provisional y no puede recibir correos.', 'Correo electrónico', 'Copiar dirección', 'Dirección copiada.', 'Dirección seleccionada. Cópiala manualmente.', 'Cerrar'],
+  ko: ['광고·협업 제안', '광고·협업 문의', '광고, 협찬, 협업 제안은 이메일로 보내 주세요.', '이메일 주소', '주소 복사', '복사했습니다.', '주소를 선택했습니다. 직접 복사해 주세요.', '닫기'],
+  en: ['Advertising & partnerships', 'Advertising and partnerships', 'Please email us with advertising, sponsorship, or collaboration proposals.', 'Email address', 'Copy address', 'Address copied.', 'Address selected. Please copy it manually.', 'Close'],
+  'zh-cn': ['广告与合作提案', '广告与合作咨询', '广告、赞助及合作提案请通过电子邮件发送。', '电子邮箱', '复制地址', '地址已复制。', '地址已选中，请手动复制。', '关闭'],
+  ja: ['広告・協業のご提案', '広告・協業のお問い合わせ', '広告、スポンサーシップ、協業のご提案はメールでお送りください。', 'メールアドレス', 'アドレスをコピー', 'コピーしました。', '選択したアドレスを手動でコピーしてください。', '閉じる'],
+  es: ['Publicidad y colaboraciones', 'Publicidad y colaboraciones', 'Envíanos tus propuestas de publicidad, patrocinio o colaboración por correo electrónico.', 'Correo electrónico', 'Copiar dirección', 'Dirección copiada.', 'Dirección seleccionada. Cópiala manualmente.', 'Cerrar'],
 } as const;
-const [button, title, intro, placeholder, address, copy, copied, manual, close] = labels[locale];
+const [button, title, intro, address, copy, copied, manual, close] = labels[locale];
 ---
 
 <button type="button" class="header-button smoothed" data-partnership-open aria-haspopup="dialog" aria-controls="partnership-inquiry" hidden>{button}</button>
@@ -22,7 +22,6 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
     </form>
   </div>
   <p id="partnership-intro">{intro}</p>
-  <p class="placeholder">{placeholder}</p>
   <div class="address-row">
     <input class="smoothed" aria-label={address} type="text" value={contactEmail} readonly />
     <button type="button" class="header-button smoothed" data-copy-email data-copied={copied} data-manual={manual}>{copy}</button>
@@ -78,7 +77,7 @@ const [button, title, intro, placeholder, address, copy, copied, manual, close] 
   .inquiry-header { justify-content: space-between; }
   h2 { margin: 0; font-size: 20px; }
   p { margin: 14px 0; line-height: 1.5; }
-  .placeholder, .copy-status { color: var(--muted); font-size: 14px; }
+  .copy-status { color: var(--muted); font-size: 14px; }
   .copy-status { min-height: 1.5em; margin: 8px 0 0; }
   input {
     flex: 1;
