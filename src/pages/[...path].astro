@@ -49,7 +49,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
       {popular.length > 0 && (
         <section class="home-popular-carousel" aria-labelledby="popular-heading" data-popular-carousel>
           <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
-          <div class="home-popular">
+          <div class="home-popular smoothed">
             <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="popular-heading">
               <ArticleList articles={popular} locale={listing.locale} nested />
             </div>
