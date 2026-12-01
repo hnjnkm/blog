@@ -10,7 +10,7 @@ publishedAt: "2026-11-30"
 cover: "/images/og/site.png"
 coverAlt: "How to cancel Suno on the web, iPhone or Android"
 coverStyle: "color-card"
-coverTitle: "cancel\nsuno"
+coverTitle: "Cancel\nSuno"
 coverEmphasis: [2]
 coverGlow: "#F5A66B"
 ---

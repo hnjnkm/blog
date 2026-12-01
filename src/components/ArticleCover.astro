@@ -16,7 +16,7 @@ const { coverTitle } = data;
 if (data.coverStyle === 'color-card' && !coverTitle) {
   throw new Error(`Set a localized coverTitle for ${data.locale}/${articleKey(entry)}.`);
 }
-const coverLines = (data.locale === 'en' ? coverTitle?.toLowerCase() : coverTitle)?.split(/\r?\n/) ?? [];
+const coverLines = coverTitle?.split(/\r?\n/) ?? [];
 const mixedTitle = /\p{Script=Hangul}/u.test(coverTitle ?? '') && /\p{Script=Latin}/u.test(coverTitle ?? '');
 const latinRun = /([\p{Script=Latin}][\p{Script=Latin}\p{Number}]*|\p{Number}+[\p{Script=Latin}][\p{Script=Latin}\p{Number}]*)/u;
 const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);

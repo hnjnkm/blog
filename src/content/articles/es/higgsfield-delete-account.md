@@ -9,7 +9,7 @@ type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
 cover: /higgsfield-logo.png
 coverStyle: color-card
-coverTitle: "higgsfield\nborrar cuenta"
+coverTitle: "Higgsfield\nborrar cuenta"
 shareImage: /images/og/higgsfield-delete-account.png
 coverAlt: "Higgsfield"
 ---

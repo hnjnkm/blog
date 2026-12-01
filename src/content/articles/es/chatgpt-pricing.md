@@ -11,7 +11,7 @@ cover: "/images/og/site.png"
 coverAlt: "ChatGPT pricing"
 coverStyle: "color-card"
 coverGlow: "#F3E656"
-coverTitle: "chatgpt\nprecios"
+coverTitle: "ChatGPT\nprecios"
 shareImage: "/images/og/chatgpt-pricing-yellow.png"
 ---
 
