@@ -360,9 +360,13 @@ main {
 .story-heading { margin-top: clamp(28px, 6vw, 56px); }
 .story-date { color: var(--muted); font-size: .9375rem; }
 
-.card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; letter-spacing: var(--letter-spacing); margin: 0; }
+.card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
-.card :is(h2, h3), .card p { overflow-wrap: anywhere; }
+.card :is(h2, h3, p) {
+  letter-spacing: calc(var(--letter-spacing) + .02em);
+  overflow-wrap: anywhere;
+}
+.card :is(h2, h3) .japanese-latin { letter-spacing: .02em; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 18px 0; }
