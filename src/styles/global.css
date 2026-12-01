@@ -378,6 +378,8 @@ main {
   -webkit-text-stroke: .026em currentColor;
 }
 .prose p { margin: 0 0 26px; }
+.story-copy .prose :is(h2, h3, h4, h5, h6):has(+ p) { margin-block-end: 6px; }
+.story-copy .prose p + p { margin-block-start: clamp(34px, 4vw, 44px); }
 .prose figure { margin: 36px 0; }
 .prose :is(h2, h3, h4) + figure { margin-top: 14px; }
 .prose a { text-decoration: underline; text-underline-offset: .2em; }
