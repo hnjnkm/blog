@@ -8,11 +8,11 @@ topic: higgsfield
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-coverTitle: "Higgsfield\nborrar cuenta"
-shareImage: "/images/og/covers/higgsfield-delete-account-es.png"
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-delete-account-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"
+coverAlt: "Dos siluetas frente a una pantalla iluminada"
+coverCredit: "Higgsfield"
 ---
 
 Si vas a dejar de usar Higgsfield, piensa primero si quieres conservar tus creaciones. Al cancelar la suscripción detienes la renovación automática y conservas la cuenta. Al eliminar la cuenta también se inicia el borrado de los trabajos guardados.

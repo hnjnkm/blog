@@ -8,11 +8,11 @@ topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-coverTitle: "Higgsfield\n料金プラン"
-shareImage: "/images/og/covers/higgsfield-pricing-ja.png"
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-pricing-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-pricing-photo.jpg"
+coverAlt: "街中でピンクのジャケットを着た人物がバイクに乗る映像の一コマ"
+coverCredit: "Higgsfield"
 ---
 
 Higgsfieldで動画を作るなら、どのプランが合うのでしょうか。同じクレジット数でも、使うモデルや、1カットを仕上げるまでに何回生成するかで、作れる動画の本数は変わります。

@@ -8,11 +8,11 @@ topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/og/site.png"
-coverAlt: "ChatGPT pricing"
-coverStyle: "color-card"
-coverTitle: "ChatGPT\n料金プラン"
-shareImage: "/images/og/covers/chatgpt-pricing-ja.png"
+cover: "/images/covers/chatgpt-pricing-photo.webp"
+coverAlt: "明るい仕事部屋の白い机に置かれたノートパソコン"
+coverStyle: "photo"
+shareImage: "/images/og/covers/chatgpt-pricing-photo.jpg"
+coverCredit: "Andrew Neel / Unsplash"
 ---
 
 PDFを要約したいのにファイルを追加できなくなる日もあれば、調査レポートの途中で上限に達する日もあります。ファイルをもっと添付したいならGoから。調査や複雑な作業に使う機能が必要ならPlusを見てみるとよいでしょう。

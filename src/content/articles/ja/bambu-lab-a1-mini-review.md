@@ -8,11 +8,11 @@ topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"
-cover: "/images/bambu-a1/a1-mini.webp"
-shareImage: "/images/og/covers/bambu-lab-a1-mini-review-ja.png"
-coverStyle: "color-card"
-coverTitle: "A1 mini\n使用レビュー"
-coverAlt: "Bambu Lab A1 mini使用レビュー｜A1と比較して選んだ理由"
+cover: "/images/covers/bambu-lab-a1-mini-review-photo.webp"
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-photo.jpg"
+coverStyle: "photo"
+coverAlt: "フィラメントを装着したBambu Lab A1 mini"
+coverCredit: "Bambu Lab"
 ---
 
 <aside class="review-note smoothed"><p>レビューするのは自分で使った製品だけです。感想はすべて私個人のものです。気になることがあれば<a href="#comments-heading">コメント</a>で聞いてください。</p></aside>

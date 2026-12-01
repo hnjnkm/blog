@@ -6,11 +6,11 @@ topic: chatgpt
 category: tech
 type: guide
 publishedAt: 2026-11-30
-cover: /images/og/site.png
-coverAlt: ChatGPT pricing
-coverStyle: color-card
-coverTitle: "챗GPT\n요금제 비교"
-shareImage: "/images/og/covers/chatgpt-pricing-ko.png"
+cover: "/images/covers/chatgpt-pricing-photo.webp"
+coverAlt: "밝은 작업실의 흰 책상 위에 놓인 노트북"
+coverStyle: "photo"
+shareImage: "/images/og/covers/chatgpt-pricing-photo.jpg"
+coverCredit: "Andrew Neel / Unsplash"
 ---
 
 챗GPT(ChatGPT)를 쓰다 보면 같은 한도에 걸려도 상황이 조금씩 다릅니다. PDF를 몇 개 올렸더니 더 이상 첨부할 수 없는 날이 있고, 자료를 찾아 보고서로 정리하는 작업이 중간에 멈추는 날도 있습니다. 전자라면 Go부터 비교해 볼 만하고, 후자라면 Plus에서 쓸 수 있는 도구와 한도를 살펴보는 편이 좋겠습니다.

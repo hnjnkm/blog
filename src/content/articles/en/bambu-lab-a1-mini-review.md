@@ -8,11 +8,11 @@ topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"
-cover: "/images/bambu-a1/a1-mini.webp"
-shareImage: "/images/og/covers/bambu-lab-a1-mini-review-en.png"
-coverStyle: "color-card"
-coverTitle: "Bambu Lab\nA1 mini\nReview"
-coverAlt: "Bambu Lab A1 mini review: Why I picked it over the A1"
+cover: "/images/covers/bambu-lab-a1-mini-review-photo.webp"
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-photo.jpg"
+coverStyle: "photo"
+coverAlt: "Bambu Lab A1 mini with filament spools"
+coverCredit: "Bambu Lab"
 ---
 
 <aside class="review-note smoothed"><p>I review products I've used myself. These are my own opinions. If you have a question, leave a <a href="#comments-heading">comment</a> and I'll reply.</p></aside>

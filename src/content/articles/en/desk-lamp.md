@@ -8,12 +8,11 @@ topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/desk-lamp.webp"
-coverStyle: "color-card"
-coverTitle: "Desk\nLamp\nGuide"
-coverEmphasis: [1, 2]
-shareImage: "/images/og/covers/desk-lamp-en.png"
-coverAlt: "Silver articulated lamp with a round base"
+cover: "/images/covers/desk-lamp-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/desk-lamp-photo.jpg"
+coverAlt: "Orange AJ Table Lamp against a white background"
+coverCredit: "Louis Poulsen"
 ---
 
 Where do you need the light? A notebook and keyboard can leave little room for a lamp base. If you often move between the centre of the desk and a stack of paper to one side, the reach of the arm matters more. This comparison uses published specifications.

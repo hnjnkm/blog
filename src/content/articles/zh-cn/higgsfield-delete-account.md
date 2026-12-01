@@ -8,11 +8,11 @@ topic: higgsfield
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-coverTitle: "Higgsfield\n注销账号"
-shareImage: "/images/og/covers/higgsfield-delete-account-zh-cn.png"
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-delete-account-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"
+coverAlt: "明亮屏幕前的两个人影"
+coverCredit: "Higgsfield"
 ---
 
 不再使用 Higgsfield 时，可以先想一想是否还需要保留作品。取消订阅会停止自动续费，账户和生成内容仍会保留。注销账户则会启动内容删除流程。

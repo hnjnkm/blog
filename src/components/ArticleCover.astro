@@ -19,7 +19,7 @@ if (data.coverStyle === 'color-card' && !coverTitle) {
 const coverLines = coverTitle?.split(/\r?\n/) ?? [];
 const mixedTitle = /\p{Script=Hangul}/u.test(coverTitle ?? '') && /\p{Script=Latin}/u.test(coverTitle ?? '');
 const latinRun = /([\p{Script=Latin}][\p{Script=Latin}\p{Number}]*|\p{Number}+[\p{Script=Latin}][\p{Script=Latin}\p{Number}]*)/u;
-const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
+const showPoints = ['blueprint', 'logo'].includes(data.coverStyle);
 ---
 {data.coverStyle === 'color-card' ? (
   <div class="color-cover smoothed" data-category={data.category} aria-hidden="true">
@@ -36,7 +36,7 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
 ) : data.coverStyle === 'keyring' ? (
   <KeyringCover entry={entry} instance={lazy ? 'related' : 'cover'} />
 ) : (
-<div class:list={{ 'blueprint-cover': showPoints, 'cloud-cover smoothed': data.coverStyle === 'cloud' }}>
+<div class:list={{ 'blueprint-cover': showPoints, 'cloud-cover smoothed': data.coverStyle === 'cloud', 'photo-cover': data.coverStyle === 'photo' }}>
   <img class:list={{ 'cover-logo': data.coverStyle === 'logo' }} src={sitePath(data.cover)} alt={data.coverAlt} width="1280" height="720" loading={lazy ? 'lazy' : undefined} />
   {showPoints && <div class="blueprint-points" aria-hidden="true">
     {Array.from({ length: 6 }, () => <span></span>)}
@@ -91,6 +91,8 @@ const showPoints = ['blueprint', 'photo', 'logo'].includes(data.coverStyle);
   }
   .cover-ink { fill: #111; }
 
+  .photo-cover { aspect-ratio: 16 / 9; }
+  .photo-cover img { --corner-radius: var(--thumbnail-radius, 24px); height: 100%; object-fit: cover; }
   .cloud-cover { aspect-ratio: 16 / 9; --corner-radius: var(--thumbnail-radius, 24px); background: linear-gradient(to bottom, #9bc2da, #e4ebf1); }
   .cloud-cover img { height: 100%; object-fit: contain; }
   .blueprint-cover { position: relative; }

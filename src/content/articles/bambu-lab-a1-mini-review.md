@@ -6,12 +6,11 @@ topic: bambu-lab-a1
 category: tech
 type: guide
 publishedAt: 2026-12-01
-cover: /images/bambu-a1/a1-mini.webp
-shareImage: "/images/og/covers/bambu-lab-a1-mini-review-ko.png"
-coverStyle: color-card
-coverTitle: "뱀부랩\nA1 mini\n사용 후기"
-coverEmphasis: [1, 2]
-coverAlt: 뱀부랩 A1 mini 사용 후기
+cover: "/images/covers/bambu-lab-a1-mini-review-photo.webp"
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-photo.jpg"
+coverStyle: "photo"
+coverAlt: "필라멘트 스풀을 장착한 뱀부랩 A1 mini"
+coverCredit: "Bambu Lab"
 ---
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.

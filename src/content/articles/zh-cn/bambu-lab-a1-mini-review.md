@@ -8,11 +8,11 @@ topic: bambu-lab-a1
 category: "tech"
 type: "guide"
 publishedAt: "2026-12-01"
-cover: "/images/bambu-a1/a1-mini.webp"
-shareImage: "/images/og/covers/bambu-lab-a1-mini-review-zh-cn.png"
-coverStyle: "color-card"
-coverTitle: "A1 mini\n使用体验"
-coverAlt: "Bambu Lab A1 mini 使用体验：和 A1 对比后，我为什么选了它"
+cover: "/images/covers/bambu-lab-a1-mini-review-photo.webp"
+shareImage: "/images/og/covers/bambu-lab-a1-mini-review-photo.jpg"
+coverStyle: "photo"
+coverAlt: "装有耗材卷的 Bambu Lab A1 mini"
+coverCredit: "Bambu Lab"
 ---
 
 <aside class="review-note smoothed"><p>我只评测自己用过的产品，体验和看法都是我自己的。有问题欢迎<a href="#comments-heading">留言</a>，我会回复。</p></aside>

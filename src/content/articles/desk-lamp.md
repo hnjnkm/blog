@@ -6,11 +6,11 @@ topic: desk-lamps
 category: living
 type: guide
 publishedAt: 2026-11-30
-cover: /desk-lamp.webp
-coverStyle: color-card
-coverTitle: "책상 조명\n비교"
-shareImage: "/images/og/covers/desk-lamp-ko.png"
-coverAlt: 검은 책상에 따뜻한 빛을 비추는 은색 스탠드
+cover: "/images/covers/desk-lamp-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/desk-lamp-photo.jpg"
+coverAlt: "흰 배경에 놓인 주황색 AJ 테이블 램프"
+coverCredit: "Louis Poulsen"
 ---
 
 책상 조명을 고를 때 먼저 볼 것은 빛이 필요한 위치입니다. 노트와 키보드를 동시에 펼치면 받침대 하나도 거슬릴 수 있고, 반대로 모니터 옆에서 종이 샘플을 자주 살펴본다면 빛을 옆으로 옮길 수 있는 조명이 편합니다. 아르테미데 톨로메오 마이크로, 앵글포이즈 타입 75, 이케아 포르소, 루이스폴센 AJ 테이블을 **받침대가 차지하는 자리와 빛을 옮기는 방식**으로 비교했습니다. 기준은 제조사 공개 사양입니다.

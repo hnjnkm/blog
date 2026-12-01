@@ -8,11 +8,11 @@ topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/desk-lamp.webp"
-coverStyle: "color-card"
-coverTitle: "桌面台灯\n对比"
-shareImage: "/images/og/covers/desk-lamp-zh-cn.png"
-coverAlt: "带圆形底座和关节灯臂的银色台灯"
+cover: "/images/covers/desk-lamp-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/desk-lamp-photo.jpg"
+coverAlt: "白色背景中的橙色 AJ 台灯"
+coverCredit: "Louis Poulsen"
 ---
 
 选台灯时，可以先确定光要照在哪里。键盘和笔记本同时摊开时，底座也会占用宝贵的空间。如果经常在桌面中央和一侧之间切换，灯臂能伸多远就更重要。本文以公开规格为比较依据。

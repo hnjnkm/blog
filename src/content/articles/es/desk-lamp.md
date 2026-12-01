@@ -8,12 +8,11 @@ topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/desk-lamp.webp"
-coverStyle: "color-card"
-coverTitle: "Lámparas\nde escritorio"
-coverEmphasis: [1, 2]
-shareImage: "/images/og/covers/desk-lamp-es.png"
-coverAlt: "Lámpara articulada plateada con base circular"
+cover: "/images/covers/desk-lamp-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/desk-lamp-photo.jpg"
+coverAlt: "Lámpara AJ naranja sobre fondo blanco"
+coverCredit: "Louis Poulsen"
 ---
 
 ¿Dónde hace falta la luz? Una libreta abierta y un teclado pueden dejar poco sitio para la base. Si alternas entre el centro de la mesa y unos papeles a un lado, importa más el alcance del brazo. La comparación se basa en las especificaciones publicadas.

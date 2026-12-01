@@ -8,11 +8,11 @@ topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/og/site.png"
-coverAlt: "ChatGPT pricing"
-coverStyle: "color-card"
-coverTitle: "ChatGPT\n套餐价格"
-shareImage: "/images/og/covers/chatgpt-pricing-zh-cn.png"
+cover: "/images/covers/chatgpt-pricing-photo.webp"
+coverAlt: "明亮工作室里白色书桌上的笔记本电脑"
+coverStyle: "photo"
+shareImage: "/images/og/covers/chatgpt-pricing-photo.jpg"
+coverCredit: "Andrew Neel / Unsplash"
 ---
 
 想让 ChatGPT 总结一份 PDF，却已经无法上传文件。有时则是研究报告写到一半才遇到额度限制。如果主要是文件和图片用得不够，先看看 Go。如果常做资料调查或复杂任务，再对比 Plus 的功能和额度。

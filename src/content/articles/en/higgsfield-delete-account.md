@@ -8,12 +8,11 @@ topic: higgsfield
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-shareImage: "/images/og/covers/higgsfield-delete-account-en.png"
-coverTitle: "Delete\nHiggsfield\nAccount"
-coverEmphasis: [2]
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-delete-account-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"
+coverAlt: "Two silhouettes in front of a bright screen"
+coverCredit: "Higgsfield"
 ---
 
 If you’re done with Higgsfield, first decide what you want to keep. Canceling your subscription stops renewal and keeps your account and creations. Deleting it also starts the removal of your saved work.

@@ -8,11 +8,11 @@ topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/og/site.png"
-coverAlt: "ChatGPT pricing"
-coverStyle: "color-card"
-coverTitle: "ChatGPT\nprecios"
-shareImage: "/images/og/covers/chatgpt-pricing-es.png"
+cover: "/images/covers/chatgpt-pricing-photo.webp"
+coverAlt: "Portátil sobre un escritorio blanco en una habitación luminosa"
+coverStyle: "photo"
+shareImage: "/images/og/covers/chatgpt-pricing-photo.jpg"
+coverCredit: "Andrew Neel / Unsplash"
 ---
 
 Un límite de archivos puede interrumpir el resumen de un PDF. Un límite de investigación puede dejar un informe a medias. Si lo primero te ocurre a menudo, empieza por comparar Go. Si necesitas herramientas para investigar y razonar a fondo, vale la pena mirar Plus.

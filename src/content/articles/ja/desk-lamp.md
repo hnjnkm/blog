@@ -8,11 +8,11 @@ topic: desk-lamps
 category: "living"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/desk-lamp.webp"
-coverStyle: "color-card"
-coverTitle: "デスクライト\n比較"
-shareImage: "/images/og/covers/desk-lamp-ja.png"
-coverAlt: "丸い台座と関節式アームのシルバーのライト"
+cover: "/images/covers/desk-lamp-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/desk-lamp-photo.jpg"
+coverAlt: "白い背景に置かれたオレンジ色のAJテーブルランプ"
+coverCredit: "Louis Poulsen"
 ---
 
 デスクライトを選ぶときは、どこを照らしたいかから考えます。キーボードとノートを同時に広げると、台座を置く場所は意外と限られます。机の中央と端で作業を切り替えるなら、アームが届く範囲も重要です。比較には公開仕様を使いました。

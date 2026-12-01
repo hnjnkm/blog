@@ -8,11 +8,11 @@ topic: higgsfield
 category: tech
 type: how-to
 publishedAt: 2026-11-30T09:00:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-coverTitle: "Higgsfield\nアカウント削除"
-shareImage: "/images/og/covers/higgsfield-delete-account-ja.png"
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-delete-account-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"
+coverAlt: "明るいスクリーンの前に見える二人のシルエット"
+coverCredit: "Higgsfield"
 ---
 
 Higgsfieldの利用をやめるときは、作品を残したいかどうかを先に考えてみてください。サブスクリプションを解約すると自動更新が止まり、アカウントは残ります。アカウントを削除すると、保存した作品の削除手続きも始まります。

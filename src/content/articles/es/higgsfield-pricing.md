@@ -8,11 +8,11 @@ topic: higgsfield
 category: tech
 type: guide
 publishedAt: 2026-11-30T09:01:00+09:00
-cover: /higgsfield-logo.png
-coverStyle: color-card
-coverTitle: "Higgsfield\nprecios"
-shareImage: "/images/og/covers/higgsfield-pricing-es.png"
-coverAlt: "Higgsfield"
+cover: "/images/covers/higgsfield-pricing-photo.webp"
+coverStyle: "photo"
+shareImage: "/images/og/covers/higgsfield-pricing-photo.jpg"
+coverAlt: "Fotograma de una persona con chaqueta rosa en una moto por la ciudad"
+coverCredit: "Higgsfield"
 ---
 
 ¿Qué plan de Higgsfield encaja con el vídeo que quieres hacer? La misma cantidad de créditos puede dar para proyectos muy distintos. El modelo que elijas y los intentos que necesites para lograr cada toma cambian el cálculo.

@@ -8,11 +8,11 @@ topic: chatgpt
 category: "tech"
 type: "guide"
 publishedAt: "2026-11-30"
-cover: "/images/og/site.png"
-coverAlt: "ChatGPT pricing"
-coverStyle: "color-card"
-coverTitle: "ChatGPT\nPricing"
-shareImage: "/images/og/covers/chatgpt-pricing-en.png"
+cover: "/images/covers/chatgpt-pricing-photo.webp"
+coverAlt: "Laptop on a white desk in a bright workspace"
+coverStyle: "photo"
+shareImage: "/images/og/covers/chatgpt-pricing-photo.jpg"
+coverCredit: "Andrew Neel / Unsplash"
 ---
 
 A file upload limit can interrupt a quick PDF summary. A research limit can stop a report halfway through. Both feel like hitting a ceiling, but they point to different upgrades. If you mainly need more uploads, start by comparing Go. If you routinely need more research and reasoning tools, take a look at Plus.

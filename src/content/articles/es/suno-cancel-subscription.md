@@ -8,11 +8,11 @@ topic: suno
 category: "tech"
 type: "how-to"
 publishedAt: "2026-11-30"
-cover: "/images/og/site.png"
-coverAlt: "Cómo cancelar Suno en la web, iPhone o Android"
-shareImage: "/images/og/covers/suno-cancel-subscription-es.png"
-coverStyle: "color-card"
-coverTitle: "Suno\ncancelar plan"
+cover: "/images/covers/suno-cancel-subscription-photo.webp"
+coverAlt: "Disco de vinilo en un tocadiscos con poca luz"
+shareImage: "/images/og/covers/suno-cancel-subscription-photo.jpg"
+coverStyle: "photo"
+coverCredit: "Dmitry Spravko / Unsplash"
 ---
 
 El recibo indica dónde cancelar. Si Suno te cobró directamente, la baja se tramita desde tu cuenta de Suno, aunque uses la aplicación de iPhone. Si el recibo es de Apple o Google Play, la suscripción se gestiona en esa tienda.
