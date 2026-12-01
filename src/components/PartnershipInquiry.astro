@@ -14,7 +14,7 @@ const [button, title, intro, address, copy, copied, manual, close] = labels[loca
 ---
 
 <button type="button" class="header-button smoothed" data-partnership-open aria-haspopup="dialog" aria-controls="partnership-inquiry" hidden>{button}</button>
-<dialog class="smoothed" id="partnership-inquiry" aria-labelledby="partnership-title" aria-describedby="partnership-intro">
+<dialog closedby="any" class="smoothed" id="partnership-inquiry" aria-labelledby="partnership-title" aria-describedby="partnership-intro">
   <div class="inquiry-header">
     <h2 id="partnership-title">{title}</h2>
     <form method="dialog">

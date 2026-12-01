@@ -1,6 +1,7 @@
 ---
 import JuderoomLogo from '../assets/juderoom-logo.svg';
 import gulimCheUrl from '../assets/gulimche-regular.woff2?url';
+import gulimUrl from '../assets/gulim-regular.woff2?url';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
@@ -23,7 +24,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
 <html lang={language[lang].tag}>
   <head>
     <meta charset="utf-8" />
-    <link rel="preload" href={gulimCheUrl} as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href={lang === 'ko' ? gulimCheUrl : gulimUrl} as="font" type="font/woff2" crossorigin="anonymous" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href={sitePath('/favicon.svg')} />
     <meta name="theme-color" content="#000000" />
@@ -143,6 +144,27 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     </footer>
   </body>
 </html>
+
+<script>
+  if (typeof HTMLDialogElement !== 'undefined' && !('closedBy' in HTMLDialogElement.prototype)) {
+    for (const dialog of document.querySelectorAll<HTMLDialogElement>('dialog[closedby="any"]')) {
+      function isBackdrop(event: MouseEvent) {
+        if (event.target !== dialog) return false;
+        const { left, right, top, bottom } = dialog.getBoundingClientRect();
+        return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+      }
+
+      let startedOnBackdrop = false;
+      dialog.addEventListener('pointerdown', (event) => {
+        startedOnBackdrop = isBackdrop(event);
+      });
+      dialog.addEventListener('click', (event) => {
+        if (startedOnBackdrop && isBackdrop(event)) dialog.close();
+        startedOnBackdrop = false;
+      });
+    }
+  }
+</script>
 
 <style>
   .site-footer {

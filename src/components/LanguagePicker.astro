@@ -15,7 +15,7 @@ const current = language[locale];
 <button class="header-button header-icon-button smoothed" type="button" data-language-open aria-label={`${title} · ${current.name}`} aria-haspopup="dialog" aria-controls="language-picker" hidden>
   <img class="language-flag" src={sitePath(`/flags/${current.flag}.png`)} width="24" height="16" alt="" />
 </button>
-<dialog id="language-picker" class="smoothed" aria-labelledby="language-title">
+<dialog closedby="any" id="language-picker" class="smoothed" aria-labelledby="language-title">
   <div class="language-heading">
     <h2 id="language-title">{title}</h2>
     <form method="dialog"><button class="header-button smoothed" autofocus>{close}</button></form>

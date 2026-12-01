@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Gulim";
+  src: url("../assets/gulim-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
   font-family: "GulimChe";
   src: url("../assets/gulimche-regular.woff2") format("woff2");
   font-weight: 400;
@@ -38,6 +45,10 @@
   --content-width: 1160px;
   --reading-width: 720px;
   --gutter: clamp(16px, 4vw, 44px);
+}
+
+:root:not(:lang(ko)) {
+  --site-font: "Gulim", sans-serif;
 }
 
 :root[data-theme="light"] {
@@ -362,6 +373,8 @@ main {
 
 .card :is(h2, h3) { font-size: clamp(16px, 1.7vw, 21px); line-height: 1.22; margin: 0; }
 .card p, .empty { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
+:root:lang(en) .card :is(h2, h3) { letter-spacing: 0; }
+:root:lang(zh) .card :is(h2, h3) { letter-spacing: -.02em; }
 .card :is(h2, h3), .card p { overflow-wrap: anywhere; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
