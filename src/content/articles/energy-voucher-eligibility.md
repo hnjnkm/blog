@@ -12,8 +12,7 @@ coverAlt: "여름 선풍기와 겨울 난방기 일러스트"
 shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 ---
 
-기초생활수급자라면 에너지바우처를 받을 수 있을까요?<br>
-2026년 신청 자격을 우리 집과 부모님 사례로 살펴봅니다.
+2026년 에너지바우처 대상자는 가구가 받는 기초생활급여와 주민등록등본에 올라 있는 가족을 기준으로 정합니다. 예를 들어 혼자 사는 부모님이 주거급여를 받는다면 부모님의 출생연도부터 확인하면 됩니다. 아래 표에서 우리 집의 신청 자격과 이미 받는 겨울 난방비 지원이 겹치는지 확인할 수 있습니다.
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/seasons.webp" width="1280" height="720" alt="여름에는 전기요금을, 겨울에는 집에서 쓰는 난방 에너지 비용을 지원합니다." loading="lazy" decoding="async">
