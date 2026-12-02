@@ -237,9 +237,11 @@ main {
 .home-popular-scroll::-webkit-scrollbar { display: none; }
 .home-popular-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .home-popular-carousel .archive-grid {
+  --carousel-column-gap: calc(2 * var(--archive-column-gap));
+  column-gap: var(--carousel-column-gap);
   grid-template-columns: none;
   grid-auto-flow: column;
-  grid-auto-columns: calc((100% - var(--archive-column-gap)) / 2);
+  grid-auto-columns: calc((100% - var(--carousel-column-gap)) / 2);
 }
 .home-popular-carousel .archive-grid:has(> .card:only-child) { grid-auto-columns: 100%; }
 .home-popular-carousel .card { scroll-snap-align: start; }
