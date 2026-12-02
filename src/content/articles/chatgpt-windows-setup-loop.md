@@ -6,6 +6,7 @@ topic: chatgpt
 category: tech
 type: guide
 publishedAt: 2026-12-02
+draft: true
 cover: "/images/covers/chatgpt-pricing-photo.webp"
 coverAlt: "밝은 작업실의 흰 책상 위에 놓인 노트북"
 coverStyle: "photo"
