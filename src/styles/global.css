@@ -366,7 +366,8 @@ main {
   letter-spacing: calc(var(--letter-spacing) + .02em);
   overflow-wrap: anywhere;
 }
-.card :is(.card-article-link, .card-summary) {
+.home-popular-carousel .card-article-link,
+.card .card-summary {
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
