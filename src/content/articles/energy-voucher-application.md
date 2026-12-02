@@ -77,13 +77,6 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 | 작년에 받은 뒤 이사했거나 세대원 수가 달라졌습니다. | 변경된 정보로 신규 신청해야 합니다. |
 | 올해 지원받는 도중 주소나 세대원 정보가 바뀌었습니다. | 주소지 주민센터에 변경 사실을 알리고 재신청합니다. |
 
-<a class="product-link-preview" href="/articles/energy-voucher-eligibility/">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>1편 · 에너지바우처 대상자 확인 ↗</strong><span>우리 집이 두 가지 자격 기준을 충족하는지 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
-</a>
-
-승인 후 요금 차감과 국민행복카드 중 어떤 방식으로 쓰는지, 남은 금액은 어디서 확인하는지는 3편에서 이어집니다.
-
 ## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://www.energyv.or.kr/info/apl_info.do">
@@ -94,4 +87,18 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 <a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do">
   <span class="product-link-thumbnail"><img src="../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>2026년도 지원 일정 ↗</strong><span>신청 중단 기간과 사용 기한을 확인합니다.</span><span class="product-link-domain">energyv.or.kr</span></span>
+</a>
+
+## ⑦ 에너지바우처 시리즈
+
+<a class="product-link-preview" href="/articles/energy-voucher-eligibility/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>1편 · 에너지바우처 대상자 확인 ↗</strong><span>기초생활급여와 세대원 조건을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+현재 읽고 있는 글은 2편입니다.
+
+<a class="product-link-preview" href="/articles/energy-voucher-usage/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>3편 · 에너지바우처 지원금액과 사용법 ↗</strong><span>요금 차감과 카드 결제, 잔액 조회 방법을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

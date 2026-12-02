@@ -4,12 +4,10 @@ import { getArticles } from '../lib/articles';
 import ArticleCard from './ArticleCard.astro';
 
 const { article } = Astro.props as { article: CollectionEntry<'articles'> };
-const { locale, category } = article.data;
-const candidates = (await getArticles('latest', locale)).filter((entry) => entry.id !== article.id);
-const related = [
-  ...candidates.filter((entry) => entry.data.category === category),
-  ...candidates.filter((entry) => entry.data.category !== category),
-].slice(0, 6);
+const { locale, topic } = article.data;
+const related = (await getArticles('latest', locale))
+  .filter((entry) => topic && entry.id !== article.id && entry.data.topic === topic)
+  .slice(0, 6);
 
 const heading = {
   ko: '함께 읽기',

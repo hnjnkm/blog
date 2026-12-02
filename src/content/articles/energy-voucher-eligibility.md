@@ -94,11 +94,6 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
   <span class="product-link-copy"><strong>에너지바우처 상담센터에 전화하기 ↗</strong><span>대상 여부와 중복 지원을 문의할 수 있습니다.</span><span class="product-link-domain">1600-3190</span></span>
 </a>
 
-<a class="product-link-preview" href="/articles/energy-voucher-application/">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>2편 · 에너지바우처 신청 방법 ↗</strong><span>신청 경로와 부모님 대신 방문할 때 필요한 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
-</a>
-
 ## ⑥ 출처
 
 <a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do">
@@ -114,4 +109,18 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 <a class="product-link-preview" href="https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&amp;boardNo=10025025">
   <span class="product-link-thumbnail"><img src="../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>한국에너지공단 동절기 안내 ↗</strong><span>겨울철 사용 방법을 안내합니다.</span><span class="product-link-domain">www.energy.or.kr</span></span>
+</a>
+
+## ⑦ 에너지바우처 시리즈
+
+현재 읽고 있는 글은 1편입니다.
+
+<a class="product-link-preview" href="/articles/energy-voucher-application/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>2편 · 에너지바우처 신청 방법 ↗</strong><span>본인 신청과 대리 신청에 필요한 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+<a class="product-link-preview" href="/articles/energy-voucher-usage/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>3편 · 에너지바우처 지원금액과 사용법 ↗</strong><span>요금 차감과 카드 결제, 잔액 조회 방법을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
