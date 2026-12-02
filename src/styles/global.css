@@ -226,7 +226,7 @@ main {
 }
 .article-main { max-width: calc(var(--reading-width) + var(--gutter) * 2); }
 .home-feed { margin-top: clamp(20px, 5vw, 48px); }
-.home-popular-carousel { margin-bottom: clamp(28px, 5vw, 48px); }
+.home-popular-carousel { margin-bottom: clamp(56px, 10vw, 96px); }
 .home-popular-scroll {
   border-radius: var(--card-radius);
   overflow-x: auto;
@@ -237,11 +237,9 @@ main {
 .home-popular-scroll::-webkit-scrollbar { display: none; }
 .home-popular-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .home-popular-carousel .archive-grid {
-  --carousel-column-gap: calc(2 * var(--archive-column-gap));
-  column-gap: var(--carousel-column-gap);
   grid-template-columns: none;
   grid-auto-flow: column;
-  grid-auto-columns: calc((100% - var(--carousel-column-gap)) / 2);
+  grid-auto-columns: calc((100% - var(--archive-column-gap)) / 2);
 }
 .home-popular-carousel .archive-grid:has(> .card:only-child) { grid-auto-columns: 100%; }
 .home-popular-carousel .card { scroll-snap-align: start; }
@@ -268,7 +266,7 @@ main {
 @media (width > 900px) {
   .home-popular-carousel:has(.popular-dots button:nth-child(2)) .archive-grid::after { content: ""; }
 }
-.home-latest-comments { margin-block: clamp(28px, 5vw, 48px) 0; }
+.home-latest-comments { margin-block: clamp(56px, 10vw, 96px) 0; }
 .latest-comment-list { margin: 0; padding: 0; list-style: none; }
 .latest-comment-list .card-copy { gap: 3px; padding-block: 6px; }
 .latest-comment-list .card p { font-size: .8125rem; line-height: 1.3; }
