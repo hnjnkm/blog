@@ -7,6 +7,7 @@ export const topics = {
   suno: { ko: 'Suno', en: 'Suno', ja: 'Suno', es: 'Suno', 'zh-cn': 'Suno' },
   'desk-lamps': { ko: '책상 조명', en: 'Desk lamps', ja: 'デスクライト', es: 'Lámparas de escritorio', 'zh-cn': '桌面台灯' },
   humidifiers: { ko: '가습기', en: 'Humidifiers', ja: '加湿器', es: 'Humidificadores', 'zh-cn': '加湿器' },
+  'energy-voucher': { ko: '에너지바우처', en: 'Energy voucher', ja: 'エネルギーバウチャー', es: 'Bono energético', 'zh-cn': '能源补助券' },
 } satisfies Record<string, Record<Locale, string>>;
 
 export type Topic = keyof typeof topics;
