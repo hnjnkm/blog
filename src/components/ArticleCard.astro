@@ -9,18 +9,21 @@ import { articlePath } from '../lib/articles';
 interface Props {
   entry: CollectionEntry<'articles'>;
   nested?: boolean;
+  recommended?: boolean;
 }
 
-const { entry, nested = false } = Astro.props;
+const { entry, nested = false, recommended = false } = Astro.props;
 const { data } = entry;
 const { locale } = data;
 const t = copy[locale];
+const recommendation = { ko: '추천', en: 'Recommended', es: 'Recomendado', ja: 'おすすめ', 'zh-cn': '推荐' }[locale];
 const Heading = nested ? 'h3' : 'h2';
 ---
 <article class="card">
   <ArticleCover entry={entry} lazy={nested} />
   <div class="card-copy">
     <div class="card-chips">
+      {recommended && <span class="card-chip card-chip-recommended smoothed">{recommendation}</span>}
       <span class="card-chip card-chip-category smoothed" data-category={data.category}>{t.sections[({ tech: 1, living: 2, appliance: 3 })[data.category]]}</span>
       <TopicChip topic={data.topic} locale={locale} />
     </div>

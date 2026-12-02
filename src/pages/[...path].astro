@@ -50,7 +50,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
         <section class="home-popular-carousel" aria-labelledby="popular-heading" data-popular-carousel>
           <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
           <div class="home-popular-scroll" role="group" tabindex="0" aria-labelledby="popular-heading">
-            <ArticleList articles={popular} locale={listing.locale} nested />
+            <ArticleList articles={popular} locale={listing.locale} nested recommended />
           </div>
           {popular.length > 1 && <div class="popular-dots">
             {popular.map((entry, index) => <button type="button" aria-label={`${popularPageLabel[listing.locale]} ${index + 1}: ${entry.data.title}`} aria-current={index === 0 ? 'true' : undefined}></button>)}
