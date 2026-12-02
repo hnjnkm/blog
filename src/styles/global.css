@@ -372,7 +372,7 @@ main {
   overflow: hidden;
 }
 .card :is(h2, h3) .mixed-latin:lang(ja) { letter-spacing: .02em; }
-.card p { line-height: 1.5; }
+.card .card-summary { line-height: 1.35; }
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 18px 0; }
 .story figure { margin-inline: 0; }
