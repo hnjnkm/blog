@@ -8,6 +8,7 @@ type: guide
 publishedAt: 2026-12-02
 cover: "/images/covers/energy-voucher-seasons.webp"
 coverStyle: "photo"
+coverCaption: "여름 냉방비와 겨울 난방비를 지원합니다."
 coverAlt: "여름 선풍기와 겨울 난방기 일러스트"
 shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 ---
@@ -16,6 +17,7 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/seasons.webp" width="1280" height="720" alt="여름에는 전기요금을, 겨울에는 집에서 쓰는 난방 에너지 비용을 지원합니다." loading="lazy" decoding="async">
+  <figcaption>여름에는 전기요금을 줄일 수 있습니다.</figcaption>
 </figure>
 
 ## ① 에너지바우처란 무엇인가요?
@@ -24,6 +26,7 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/criteria.webp" width="1280" height="720" alt="기초생활급여를 받고, 같은 등본에 아래 조건에 해당하는 사람이 한 명 이상 있어야 합니다." loading="lazy" decoding="async">
+  <figcaption>급여 종류와 등본상 가족을 함께 봅니다.</figcaption>
 </figure>
 
 ## ② 우리 집도 신청할 수 있을까요?
@@ -43,6 +46,7 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/families.webp" width="1280" height="720" alt="주거급여를 받는 1960년생 어르신과 2021년생 미취학 아동이 있는 주거급여 가구는 두 조건을 충족합니다." loading="lazy" decoding="async">
+  <figcaption>혼자 사는 부모님도 대상이 될 수 있습니다.</figcaption>
 </figure>
 
 ## ③ 혼자 사는 부모님도 받을 수 있을까요?
@@ -58,6 +62,7 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/winter.webp" width="1280" height="720" alt="겨울 연료비나 연탄 지원을 받고 있다면 행정복지센터에서 중복 여부를 확인합니다." loading="lazy" decoding="async">
+  <figcaption>겨울 난방비는 중복 지원 여부를 확인합니다.</figcaption>
 </figure>
 
 ## ④ 다른 난방비 지원을 받고 있다면?
@@ -72,6 +77,7 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/deadline.webp" width="1280" height="720" alt="신청은 2026년 12월 31일까지, 일반 바우처의 겨울 사용은 2027년 5월 31일까지입니다." loading="lazy" decoding="async">
+  <figcaption>신청 마감일과 사용 마감일은 다릅니다.</figcaption>
 </figure>
 
 ## ⑤ 언제까지, 어디에서 신청하나요?

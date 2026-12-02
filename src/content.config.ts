@@ -26,6 +26,7 @@ const articles = defineCollection({
     shareImage: z.string().optional(),
     coverStyle: z.enum(['photo', 'logo', 'blueprint', 'cloud', 'keyring', 'color-card']).default('photo'),
     coverAlt: z.string(),
+    coverCaption: z.string().optional(),
     coverCredit: z.string().optional(),
     draft: z.boolean().default(false),
   }),

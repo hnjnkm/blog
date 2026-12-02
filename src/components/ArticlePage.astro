@@ -29,7 +29,7 @@ const categoryUrl = sitePath(localePath(data.locale, `/${data.category}/`));
       </header>
       <figure>
         <ArticleCover entry={article} />
-        {data.coverCredit && <figcaption>{data.coverCredit}</figcaption>}
+        {(data.coverCaption || data.coverCredit) && <figcaption>{[data.coverCaption, data.coverCredit].filter(Boolean).join(' · ')}</figcaption>}
       </figure>
       <div class="prose"><Content /></div>
       <ArticleComments locale={data.locale} slug={articleKey(article)} />
