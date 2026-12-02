@@ -94,7 +94,10 @@ shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
   <span class="product-link-copy"><strong>에너지바우처 상담센터에 전화하기 ↗</strong><span>대상 여부와 중복 지원을 문의할 수 있습니다.</span><span class="product-link-domain">1600-3190</span></span>
 </a>
 
-다음 편에서는 에너지바우처 신청 방법과 부모님 대신 신청할 때 필요한 서류를 다룹니다.
+<a class="product-link-preview" href="/articles/energy-voucher-application/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>2편 · 에너지바우처 신청 방법 ↗</strong><span>신청 경로와 부모님 대신 방문할 때 필요한 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
 
 ## ⑥ 출처
 
