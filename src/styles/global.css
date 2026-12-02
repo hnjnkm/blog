@@ -61,10 +61,10 @@
 * { box-sizing: border-box; letter-spacing: inherit; }
 .contact-email { letter-spacing: -.02em; }
 .mixed-latin { letter-spacing: 0; }
-[lang]:lang(ko) { --letter-spacing: -.14em; letter-spacing: var(--letter-spacing); }
+[lang]:lang(ko) { --letter-spacing: -.16em; letter-spacing: var(--letter-spacing); }
 [lang]:lang(ja) { --letter-spacing: -.12em; letter-spacing: var(--letter-spacing); }
-.mixed-latin:lang(ko) { letter-spacing: -.10em; }
-.card :is(h2, h3, p) .mixed-latin:lang(ko) { letter-spacing: -.08em; }
+.mixed-latin:lang(ko) { letter-spacing: -.08em; }
+.card :is(h2, h3, p) .mixed-latin:lang(ko) { letter-spacing: -.06em; }
 [lang]:is(:lang(en), :lang(zh), :lang(es)) { --letter-spacing: -.04em; letter-spacing: var(--letter-spacing); }
 html, body, dialog, .menu-panel { touch-action: manipulation; }
 body { margin: 0; min-height: 100dvh; }
