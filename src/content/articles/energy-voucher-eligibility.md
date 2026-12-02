@@ -10,10 +10,10 @@ cover: "/images/covers/energy-voucher-seasons.webp"
 coverStyle: "photo"
 coverAlt: "여름 선풍기와 겨울 난방기 일러스트"
 shareImage: "/images/og/covers/energy-voucher-seasons.jpg"
-coverCredit: "이라스토야"
 ---
 
-본 글에서는 2026년 에너지바우처 대상자와 기초생활수급자 가구의 신청 자격을 확인하는 방법에 대해 알아보도록 하겠습니다.
+기초생활수급자라면 우리 집도 난방비를 지원받을 수 있을까요?<br>
+본 글에서는 2026년 에너지바우처 신청 자격에 대해 알아보도록 하겠습니다.
 
 *2026년 12월 2일 기준*
 
@@ -50,9 +50,14 @@ coverCredit: "이라스토야"
   <img src="../../images/energy-voucher/families.webp" width="1280" height="720" alt="주거급여를 받는 1960년생 어르신과 2021년생 미취학 아동이 있는 주거급여 가구는 두 조건을 충족합니다." loading="lazy" decoding="async">
 </figure>
 
-**혼자 사는 1960년생 부모님**이 주거급여를 받는다면 두 조건을 모두 충족합니다. 기초연금만 받는 경우에는 첫 번째 조건을 충족하지 못합니다.
+혼자 사는 부모님은 부모님 본인이 받는 급여와 출생연도를 보면 됩니다.
 
-**주거급여를 받는 부부**의 등본에 2021년생 미취학 자녀가 있다면 영유아 기준에 해당합니다. 부부만 살고 둘 다 표에 해당하는 항목이 없다면 지원 대상에서 빠집니다.
+| 우리 집 상황 | 2026년 자격 판단 |
+| --- | --- |
+| 1960년생 부모님이 혼자 살며 주거급여를 받음 | 두 조건 충족. 주거급여를 받고 노인 기준에도 해당합니다. |
+| 같은 부모님이 기초연금만 받음 | 급여 조건 미충족. 기초연금은 대상 급여 네 가지에 포함되지 않습니다. |
+| 주거급여를 받는 부부와 2021년생 미취학 자녀가 같은 등본에 있음 | 두 조건 충족. 자녀가 영유아 기준에 해당합니다. |
+| 주거급여를 받는 부부만 살고 둘 다 ②의 표에 해당하지 않음 | 세대원 조건 미충족. 주거급여만으로는 어렵습니다. |
 
 ## ④ 다른 난방비 지원을 받고 있다면?
 
@@ -60,13 +65,13 @@ coverCredit: "이라스토야"
   <img src="../../images/energy-voucher/winter.webp" width="1280" height="720" alt="겨울 연료비나 연탄 지원을 받고 있다면 행정복지센터에서 중복 여부를 확인합니다." loading="lazy" decoding="async">
 </figure>
 
-다음 지원은 일반 에너지바우처의 **겨울 지원**과 함께 받을 수 없습니다. 여름 바우처를 쓴 뒤 겨울 지원을 바꾸려면 주소지 행정복지센터에 문의하면 됩니다.
+| 현재 가구 상황 | 에너지바우처에 미치는 영향 |
+| --- | --- |
+| 2026년 10월~2027년 3월 긴급복지 동절기 연료비를 받음 | 같은 겨울 일반 바우처와 중복 지원 불가 |
+| 2026년도 연탄쿠폰 또는 연탄전환 에너지바우처를 받음 | 같은 겨울 일반 바우처와 중복 지원 불가 |
+| 세대원 모두가 보장시설에서 급여를 받음 | 가구 전체가 에너지바우처 지원 대상에서 제외 |
 
-- 긴급복지 동절기 연료비(2026년 10월~2027년 3월)
-- 2026년도 연탄쿠폰
-- 2026년도 연탄전환 에너지바우처
-
-별도로, 세대원 모두가 보장시설에서 급여를 받는 가구는 에너지바우처 대상에서 제외됩니다.
+여름 바우처를 쓴 뒤 겨울에는 다른 난방비 지원을 받으려면, 주소지 행정복지센터에 변경 가능 여부를 문의하면 됩니다.
 
 ## ⑤ 언제까지, 어디에서 신청하나요?
 
@@ -103,9 +108,4 @@ coverCredit: "이라스토야"
 <a class="product-link-preview" href="https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&amp;boardNo=10025025">
   <span class="product-link-thumbnail"><img src="../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>한국에너지공단 동절기 안내 ↗</strong><span>겨울철 사용 안내</span><span class="product-link-domain">www.energy.or.kr</span></span>
-</a>
-
-<a class="product-link-preview" href="https://www.irasutoya.com/">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/kaden_senpuki.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>이라스토야 ↗</strong><span>표지와 본문 도식에 사용한 일러스트</span><span class="product-link-domain">www.irasutoya.com</span></span>
 </a>
