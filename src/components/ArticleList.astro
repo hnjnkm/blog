@@ -7,7 +7,21 @@ const { articles, locale, nested = false, recommended = false } = Astro.props as
 const t = copy[locale];
 ---
 {articles.length ? (
-  <div class="archive-grid">
+  <div class="archive-grid" data-adaptive-summaries={!nested ? '' : undefined}>
     {articles.map((entry) => <ArticleCard entry={entry} nested={nested} recommended={recommended} />)}
   </div>
 ) : <p class="empty">{t.empty}</p>}
+
+<script>
+  const observer = new ResizeObserver((entries) => {
+    for (const { target, contentRect } of entries) {
+      if (!(target instanceof HTMLElement)) continue;
+      const lineHeight = parseFloat(getComputedStyle(target).lineHeight);
+      const lines = Math.max(2, Math.floor((contentRect.height + 0.05) / lineHeight));
+      target.style.setProperty('--summary-lines', String(lines));
+    }
+  });
+
+  document.querySelectorAll('[data-adaptive-summaries] .card-summary')
+    .forEach((summary) => observer.observe(summary));
+</script>
