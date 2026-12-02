@@ -35,7 +35,10 @@ As of December 2, 2026, applications close on December 31. New applications and 
 
 Sign in to Bokjiro using identity verification. Follow **Service Application (서비스 신청) → Welfare Service Application (복지서비스 신청) → Welfare Benefit Application (복지급여 신청)** and select Energy Voucher (에너지바우처). Enter your household details, choose how to use the voucher and submit the form. The official responsible for your address receives the application.
 
-<a class="product-link-preview" href="https://www.bokjiro.go.kr/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span></a>
+<a class="product-link-preview" href="https://www.bokjiro.go.kr/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span>
+</a>
 
 <figure class="section-illustration">
   <img src="../../../images/energy-voucher/en/apply-documents.webp" width="1280" height="720" alt="Where to go — Local community center; Bill deduction — Most recent paid bill" loading="lazy" decoding="async">
@@ -78,14 +81,26 @@ If your parent cannot travel and no relative can visit, call their local center.
 
 ## ⑥ Official sources
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/apl_info.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official application guide ↗</strong><span>Check documents and representative requirements.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/apl_info.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official application guide ↗</strong><span>Check documents and representative requirements.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
 ## ⑦ Energy Voucher series
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-eligibility/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 1 · Eligibility ↗</strong><span>Check the benefit and household rules for a parent living alone or a family receiving housing assistance.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-eligibility/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 1 · Eligibility ↗</strong><span>Check the benefit and household rules for a parent living alone or a family receiving housing assistance.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
 
 You are reading Part 2.
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-usage/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 3 · Amounts and usage ↗</strong><span>Find the annual amount for your household, choose a winter payment method and check your remaining balance.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-usage/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 3 · Amounts and usage ↗</strong><span>Find the annual amount for your household, choose a winter payment method and check your remaining balance.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>

@@ -79,20 +79,38 @@ Sign in to Bokjiro and open **Welfare Wallet (복지지갑) → My Welfare Walle
 
 If the balance is higher than expected, check your latest bill for a deduction or confirm that the seller processed your payment against the voucher. For a transaction breakdown, use the program’s official chatbot or call **1600-3190**.
 
-<a class="product-link-preview" href="https://www.bokjiro.go.kr/ssis-tbu/loginView.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span></a>
+<a class="product-link-preview" href="https://www.bokjiro.go.kr/ssis-tbu/loginView.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span>
+</a>
 
 ## ⑤ Official sources
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/use_info.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official payment guide ↗</strong><span>Check how to pay for your energy source.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/use_info.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official payment guide ↗</strong><span>Check how to pay for your energy source.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/balance_inquiry.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official balance guide ↗</strong><span>Find the balance lookup steps and helpline.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/balance_inquiry.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official balance guide ↗</strong><span>Find the balance lookup steps and helpline.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
 ## ⑥ Energy Voucher series
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-eligibility/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 1 · Eligibility ↗</strong><span>Check the benefit and household rules for a parent living alone or a family receiving housing assistance.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-eligibility/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 1 · Eligibility ↗</strong><span>Check the benefit and household rules for a parent living alone or a family receiving housing assistance.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-application/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 2 · How to apply ↗</strong><span>Apply online or at a local community service center, including on behalf of a parent.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-application/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 2 · How to apply ↗</strong><span>Apply online or at a local community service center, including on behalf of a parent.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
 
 You are reading Part 3.

@@ -84,22 +84,43 @@ If you used the summer voucher and want to switch to another winter scheme, cont
 
 Apply through Bokjiro or the community service center for your registered address by **December 31, 2026**. A short processing pause is expected in late December, so check before visiting in the final week. The regular winter voucher can be used through **May 31, 2027**.
 
-<a class="product-link-preview" href="https://www.bokjiro.go.kr/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span></a>
+<a class="product-link-preview" href="https://www.bokjiro.go.kr/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="tel:16003190"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Call the Energy Voucher helpline ↗</strong><span>Ask about eligibility and overlapping benefits.</span><span class="product-link-domain">1600-3190</span></span></a>
+<a class="product-link-preview" href="tel:16003190">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Call the Energy Voucher helpline ↗</strong><span>Ask about eligibility and overlapping benefits.</span><span class="product-link-domain">1600-3190</span></span>
+</a>
 
 ## ⑥ Official sources
 
-<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energyv.or.kr/info/support_info.do">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official eligibility, amounts and dates ↗</strong><span>Check the household rules and current program limits.</span><span class="product-link-domain">www.energyv.or.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span></a>
+<a class="product-link-preview" href="https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/calender_takujou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Apply through Bokjiro ↗</strong><span>Sign in and select the Energy Voucher service.</span><span class="product-link-domain">www.bokjiro.go.kr</span></span>
+</a>
 
-<a class="product-link-preview" href="https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&amp;boardNo=10025025"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Korea Energy Agency winter guide ↗</strong><span>Read the winter program guidance.</span><span class="product-link-domain">www.energy.or.kr</span></span></a>
+<a class="product-link-preview" href="https://www.energy.or.kr/front/board/View3.do?boardMngNo=3&amp;boardNo=10025025">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Korea Energy Agency winter guide ↗</strong><span>Read the winter program guidance.</span><span class="product-link-domain">www.energy.or.kr</span></span>
+</a>
 
 ## ⑦ Energy Voucher series
 
 You are reading Part 1.
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-application/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 2 · How to apply ↗</strong><span>Apply online or at a local community service center, including on behalf of a parent.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-application/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 2 · How to apply ↗</strong><span>Apply online or at a local community service center, including on behalf of a parent.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
 
-<a class="product-link-preview" href="/en/articles/energy-voucher-usage/"><span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span><span class="product-link-copy"><strong>Part 3 · Amounts and usage ↗</strong><span>Find the annual amount for your household, choose a winter payment method and check your remaining balance.</span><span class="product-link-domain">juderoom.com</span></span></a>
+<a class="product-link-preview" href="/en/articles/energy-voucher-usage/">
+  <span class="product-link-thumbnail"><img src="../../../images/energy-voucher/sekiyu_stove.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 3 · Amounts and usage ↗</strong><span>Find the annual amount for your household, choose a winter payment method and check your remaining balance.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
