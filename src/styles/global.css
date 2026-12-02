@@ -366,6 +366,13 @@ main {
   letter-spacing: calc(var(--letter-spacing) + .02em);
   overflow-wrap: anywhere;
 }
+.card :is(.card-article-link, .card-summary) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  min-block-size: 2lh;
+  overflow: hidden;
+}
 .card :is(h2, h3) .japanese-latin { letter-spacing: .02em; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }

@@ -25,6 +25,6 @@ const Heading = nested ? 'h3' : 'h2';
       <TopicChip topic={data.topic} locale={locale} />
     </div>
     <Heading><a class="card-article-link" href={sitePath(articlePath(entry))}>{data.title}</a></Heading>
-    <p>{data.cardSummary}</p>
+    <p class="card-summary">{data.cardSummary}</p>
   </div>
 </article>
