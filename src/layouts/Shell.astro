@@ -141,11 +141,14 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
         })}
       </nav>
     </footer>
-    {lang === 'ja' && <script is:inline>
-      for (const root of document.querySelectorAll('.card :is(h2, h3), .story-heading h1, .story-copy .prose')) {
+    {(lang === 'ja' || lang === 'ko') && <script is:inline>
+      const selector = document.documentElement.lang === 'ko'
+        ? '#main'
+        : '.card :is(h2, h3), .story-heading h1, .story-copy .prose';
+      for (const root of document.querySelectorAll(selector)) {
         const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
           acceptNode(node) {
-            return node.parentElement.closest('code, pre, script, style')
+            return node.parentElement.closest('code, pre, script, style, svg, .contact-email')
               ? NodeFilter.FILTER_REJECT
               : NodeFilter.FILTER_ACCEPT;
           },
@@ -160,7 +163,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
           for (const match of runs) {
             fragment.append(text.slice(offset, match.index));
             const span = document.createElement('span');
-            span.className = 'japanese-latin';
+            span.className = 'mixed-latin';
             span.textContent = match[0];
             fragment.append(span);
             offset = match.index + match[0].length;

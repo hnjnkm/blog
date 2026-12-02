@@ -60,8 +60,11 @@
 
 * { box-sizing: border-box; letter-spacing: inherit; }
 .contact-email { letter-spacing: -.02em; }
-.japanese-latin { letter-spacing: 0; }
-[lang]:is(:lang(ko), :lang(ja)) { --letter-spacing: -.12em; letter-spacing: var(--letter-spacing); }
+.mixed-latin { letter-spacing: 0; }
+[lang]:lang(ko) { --letter-spacing: -.14em; letter-spacing: var(--letter-spacing); }
+[lang]:lang(ja) { --letter-spacing: -.12em; letter-spacing: var(--letter-spacing); }
+.mixed-latin:lang(ko) { letter-spacing: -.12em; }
+.card :is(h2, h3, p) .mixed-latin:lang(ko) { letter-spacing: -.10em; }
 [lang]:is(:lang(en), :lang(zh), :lang(es)) { --letter-spacing: -.04em; letter-spacing: var(--letter-spacing); }
 html, body, dialog, .menu-panel { touch-action: manipulation; }
 body { margin: 0; min-height: 100dvh; }
@@ -305,8 +308,6 @@ main {
 .card-article-link::after { content: ""; position: absolute; inset: 0; }
 .card-article-link:focus-visible::after { outline: 2px solid var(--focus); border-radius: var(--card-radius); }
 .card .card-chip-topic { position: relative; z-index: 1; }
-.card-chip-recommended { background: #683215; color: #ffd4ae; }
-:root[data-theme="light"] .card-chip-recommended { background: #ffe2c7; color: #843700; }
 .card-chip-topic:hover { background: var(--button-hover); }
 .card img { --corner-radius: var(--thumbnail-radius); aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .15s; }
 .card img.cover-logo, .story img.cover-logo {
@@ -335,6 +336,8 @@ main {
   font-size: .8125rem;
   line-height: 1.4;
 }
+.card-chip-recommended { background: #683215; color: #ffd4ae; }
+:root[data-theme="light"] .card-chip-recommended { background: #ffe2c7; color: #843700; }
 .card-chip-category {
   background: var(--author-chip-surface);
   color: var(--text);
@@ -368,7 +371,7 @@ main {
   min-block-size: 2lh;
   overflow: hidden;
 }
-.card :is(h2, h3) .japanese-latin { letter-spacing: .02em; }
+.card :is(h2, h3) .mixed-latin:lang(ja) { letter-spacing: .02em; }
 .card p { line-height: 1.5; }
 .story { min-width: 0; }
 .story-copy > figure { margin-block: 18px 0; }
