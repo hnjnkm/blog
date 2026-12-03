@@ -109,3 +109,8 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 </a>
 
 현재 읽고 있는 글은 3편입니다.
+
+<a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>복지로 온라인 신청이 가능한 급여와 주민센터 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>

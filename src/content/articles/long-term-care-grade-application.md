@@ -127,3 +127,8 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
   <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
+
+<a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>복지로 온라인 신청이 가능한 급여와 주민센터 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
