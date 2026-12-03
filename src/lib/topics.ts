@@ -1,6 +1,7 @@
 import { localePath, type Locale } from './locales';
 
 export const topics = {
+  'home-heating': { ko: '난방비', en: 'Home heating', ja: '暖房費', es: 'Calefacción', 'zh-cn': '家庭供暖' },
   'window-condensation': { ko: '창문 결로', en: 'Window condensation', ja: '窓の結露', es: 'Condensación en ventanas', 'zh-cn': '窗户结露' },
   'appliance-rebate': { ko: '고효율 가전 환급', en: 'Appliance rebates', ja: '省エネ家電補助', es: 'Ayudas para electrodomésticos', 'zh-cn': '节能家电补贴' },
   'long-term-care': { ko: '장기요양', en: 'Long-term care', ja: '長期介護', es: 'Cuidados de larga duración', 'zh-cn': '长期护理' },
