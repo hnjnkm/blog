@@ -87,6 +87,13 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 ## ⑥ 돌봄·복지 시리즈
 
 <a class="product-link-preview" href="/articles/long-term-care-grade-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>1편 · 장기요양등급 신청 방법 ↗</strong><span>가족 대리 신청과 방문조사 준비를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+현재 읽고 있는 글은 2편입니다.
+
+<a class="product-link-preview" href="/articles/senior-living-expense-support/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

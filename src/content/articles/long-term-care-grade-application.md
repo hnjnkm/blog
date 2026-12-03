@@ -116,7 +116,14 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 
 ## ⑦ 돌봄·복지 시리즈
 
+현재 읽고 있는 글은 1편입니다.
+
 <a class="product-link-preview" href="/articles/long-term-care-after-grade/">
   <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>2편 · 장기요양등급 받은 후 할 일 ↗</strong><span>방문요양과 주야간보호 기관을 찾고 계약하는 순서를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+  <span class="product-link-copy"><strong>2편 · 장기요양등급 받은 후 할 일 ↗</strong><span>방문요양과 주야간보호를 비교하고 기관을 찾습니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+<a class="product-link-preview" href="/articles/senior-living-expense-support/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
