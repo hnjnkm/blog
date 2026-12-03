@@ -1,0 +1,96 @@
+---
+title: "장기요양등급 신청 방법: 가족 대리 신청부터 방문조사까지"
+description: "부모님 장기요양등급을 대신 신청하는 방법을 정리했습니다. 온라인·방문 접수, 대리인 서류, 방문조사 연락처와 의사소견서 제출 순서를 확인합니다."
+cardSummary: "부모님이나 조부모님 대신 장기요양등급을 신청할 때 어디로 가고 어떤 서류를 챙겨야 하는지 정리했습니다."
+topic: long-term-care
+category: living
+type: guide
+publishedAt: 2026-12-03
+cover: "/images/covers/long-term-care-grade-application.webp"
+shareImage: "/images/og/covers/long-term-care-grade-application.jpg"
+coverStyle: "photo"
+coverAlt: "어르신과 상담 창구를 나란히 그린 그림"
+coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
+---
+
+부모님이나 할머니가 혼자 씻거나 식사를 준비하기 어려워졌다면 장기요양등급을 신청할 수 있습니다. 가족이 대신 접수할 때는 어르신이 신청 대상인지 먼저 확인하고, 대리인 신분증과 필요한 서류를 챙깁니다. 신청서에 누구의 연락처를 남길지부터 방문조사와 의사소견서 제출, 결과 확인까지 차례로 살펴봅니다.
+
+<figure class="section-illustration">
+  <img src="../../images/long-term-care/eligibility.webp" width="1280" height="720" alt="65세 이상 · 일상에 도움이 필요합니다. / 65세 미만 · 노인성 질병을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>나이와 일상에서 필요한 도움을 함께 봅니다.</figcaption>
+</figure>
+
+## ① 누가 장기요양등급을 신청할 수 있나요?
+
+장기요양등급을 받기 위한 첫 절차는 국민건강보험공단에 **장기요양인정**을 신청하는 일입니다. 장기요양보험 가입자와 피부양자, 의료급여 수급권자가 신청할 수 있습니다.
+
+| 어르신의 상황 | 신청 전에 확인할 사항 |
+| --- | --- |
+| 만 65세 이상입니다. | 노인성 질병 진단이 없어도 신청할 수 있습니다. |
+| 만 65세 미만입니다. | 치매나 뇌혈관질환 등 법령에서 정한 노인성 질병이 있어야 합니다. 해당 질병을 확인할 진단서나 의사소견서를 준비합니다. |
+
+공단은 6개월 이상 혼자 일상생활을 하기 어려운지 살핍니다. 병명과 함께 씻기, 화장실 이용, 이동처럼 실제로 도움이 필요한 일을 적어두면 방문조사 때 설명하기 편합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/long-term-care/routes.webp" width="1280" height="720" alt="온라인 · 공단에서 신청합니다. / 방문 · 장기요양운영센터로 갑니다." loading="lazy" decoding="async">
+  <figcaption>공단에 접수하며, 가족은 대리 신청할 수 있습니다.</figcaption>
+</figure>
+
+## ② 가족이 대신 신청하려면 어디로 가나요?
+
+신청을 받는 곳은 **국민건강보험공단 장기요양운영센터**입니다. 방문 외에 우편·팩스 접수도 가능하며, 공단 노인장기요양보험 홈페이지와 건강보험25시 앱에서도 신청할 수 있습니다. 만 65세 미만의 최초·재신청과 외국인의 신청은 홈페이지와 앱에서 접수할 수 없으므로 센터에 서류 접수 방법을 확인합니다.
+
+| 신청 상황 | 준비할 서류와 확인 사항 |
+| --- | --- |
+| 가족이 방문해 대신 신청합니다. | 장기요양인정 신청서에 어르신과 대리인 정보를 적고, 대리인 신분증을 가져갑니다. |
+| 가족이 온라인으로 대신 신청합니다. | 대리인 본인 인증으로 진행합니다. 화면에서 대리 관계 확인이나 첨부가 필요하면 안내에 따릅니다. |
+| 주민등록상 주소가 다르거나 서류를 보내려 합니다. | 접수할 센터에 가족관계 확인용 서류가 필요한지, 제출 방법을 먼저 확인합니다. 우편·팩스 접수에는 대리인 신분증 사본을 첨부합니다. |
+
+공단 대표전화 **1577-1000**에 어르신의 주소지를 알려주면 담당 운영센터와 접수 경로를 확인할 수 있습니다.
+
+<a class="product-link-preview" href="https://www.longtermcare.or.kr/">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>노인장기요양보험 홈페이지 ↗</strong><span>장기요양인정 신청 메뉴에서 접수를 시작합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
+</a>
+
+<figure class="section-illustration">
+  <img src="../../images/long-term-care/contacts.webp" width="1280" height="720" alt="신청인 · 어르신 정보를 적습니다. / 조사 연락 · 일정을 잡을 번호를 남깁니다." loading="lazy" decoding="async">
+  <figcaption>신청인과 대리인, 일정 연락을 받을 사람을 구분합니다.</figcaption>
+</figure>
+
+## ③ 신청서에는 누구의 연락처와 주소를 쓰나요?
+
+예를 들어 할머니는 자택에 혼자 계시고 손녀가 접수와 조사 일정을 맡는다면, 신청인란에는 할머니 정보를 적고 대리인란에는 손녀 정보를 적습니다. 접수할 때 아래 세 가지를 함께 확인하면 연락이 엇갈리는 일을 줄일 수 있습니다.
+
+| 확인할 항목 | 어떻게 적거나 전달하나요? |
+| --- | --- |
+| 대리인 정보 | 대리 신청하는 가족의 이름, 어르신과의 관계, 연락처를 적습니다. |
+| 방문조사 연락처와 장소 | 일정 조율이 가능한 가족 번호를 담당자에게 알립니다. 어르신이 주민등록 주소와 다른 곳에 머문다면 실제 방문할 장소도 따로 전달합니다. |
+| 결과 통지서 수령지 | 주민등록 주소와 우편물을 받을 주소가 다르다면 접수 시 희망 수령지를 알리고, 공단에 그 주소로 발송되는지 확인합니다. |
+
+<figure class="section-illustration">
+  <img src="../../images/long-term-care/review.webp" width="1280" height="720" alt="방문조사 · 평소 생활을 설명합니다. / 등급 결과 · 인정서와 이용계획서를 봅니다." loading="lazy" decoding="async">
+  <figcaption>방문조사와 의사소견서를 바탕으로 등급을 판정합니다.</figcaption>
+</figure>
+
+## ④ 접수 뒤 방문조사부터 결과까지 어떻게 진행되나요?
+
+| 순서 | 가족이 확인할 일 |
+| --- | --- |
+| 1. 방문조사 | 공단 직원과 방문 일정을 잡습니다. 최근 넘어졌던 일이나 혼자 씻기 어려운 정도 등 평소에 도움이 필요한 상황을 설명합니다. |
+| 2. 의사소견서 제출 | 공단에서 안내한 발급 절차와 제출 기한을 확인합니다. 만 65세 이상으로 접수할 때 소견서를 내지 않았다면 안내에 따라 등급판정위원회에 자료가 넘어가기 전에 제출합니다. |
+| 3. 등급판정과 결과 통지 | 등급판정위원회가 조사 결과와 의사소견서 등을 검토합니다. 인정되면 장기요양인정서와 개인별장기요양이용계획서를 확인합니다. |
+
+판정은 원칙적으로 신청서를 낸 날부터 30일 이내에 이뤄집니다. 정밀조사 등 부득이한 사유가 있으면 30일 범위에서 연장될 수 있습니다. 방문요양이나 주야간보호를 알아볼 때는 결과와 함께 받은 서류에서 이용 가능한 급여 종류부터 확인하면 됩니다.
+
+## ⑤ 공식 안내
+
+<a class="product-link-preview" href="https://www.longtermcare.or.kr/npbs/e/b/201/npeb201m01.web?menuId=npe0000000030">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>국민건강보험공단 장기요양인정 안내 ↗</strong><span>신청 자격과 접수 방법을 확인합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://www.law.go.kr/법령/노인장기요양보험법">
+  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>노인장기요양보험법 ↗</strong><span>대리 신청과 등급판정에 관한 근거를 확인합니다.</span><span class="product-link-domain">law.go.kr</span></span>
+</a>
