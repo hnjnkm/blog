@@ -6,17 +6,17 @@ topic: long-term-care
 category: living
 type: guide
 publishedAt: 2026-12-03
-cover: "/images/covers/long-term-care-after-grade.webp"
-shareImage: "/images/og/covers/long-term-care-after-grade.jpg"
+cover: "/images/covers/long-term-care-after-grade-consultation.webp"
+shareImage: "/images/og/covers/long-term-care-after-grade-consultation.jpg"
 coverStyle: "photo"
-coverAlt: "장기요양 서류와 상담 창구를 나란히 그린 그림"
+coverAlt: "상담 창구에서 돌봄 서비스 이용을 상담하는 모습"
 coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 ---
 
 부모님이 장기요양등급을 받았다면 장기요양인정서에서 이용 가능한 급여를 확인하고, 원하는 장기요양기관에 직접 연락합니다. 집에서 요양보호사의 도움을 받는 방문요양과 낮 동안 기관에서 지내는 주야간보호는 가족이 비워야 하는 시간과 어르신의 이동 여건에 따라 선택이 달라집니다. 두 서비스를 비교하고, 상담할 때 이용 시간과 한 달 비용을 확인하는 방법까지 정리합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-documents.webp" width="1280" height="720" alt="장기요양인정서 · 이용 가능한 급여를 봅니다. / 이용계획서 · 한도와 권고 내용을 봅니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-documents-guide.webp" width="1280" height="720" alt="장기요양인정서 · 이용 가능한 급여를 봅니다. / 이용계획서 · 한도와 권고 내용을 봅니다." loading="lazy" decoding="async">
   <figcaption>두 서류를 옆에 두고 기관에 연락합니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 두 가지를 함께 이용하고 싶다면 일정이 겹치지 않는지, 월 한도액 안에서 가능한지 각 기관과 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-search.webp" width="1280" height="720" alt="기관 검색 · 급여 종류와 지역을 고릅니다. / 상담과 계약 · 일정과 비용을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-search-steps.webp" width="1280" height="720" alt="기관 검색 · 급여 종류와 지역을 고릅니다. / 상담과 계약 · 일정과 비용을 확인합니다." loading="lazy" decoding="async">
   <figcaption>검색한 기관에 전화해 실제 이용 가능 여부를 확인합니다.</figcaption>
 </figure>
 
