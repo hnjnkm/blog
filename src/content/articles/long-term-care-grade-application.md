@@ -6,10 +6,10 @@ topic: long-term-care
 category: living
 type: guide
 publishedAt: 2026-12-03
-cover: "/images/covers/long-term-care-grade-application-lavender.webp"
-shareImage: "/images/og/covers/long-term-care-grade-application-lavender.jpg"
+cover: "/images/covers/long-term-care-grade-application-elder.webp"
+shareImage: "/images/og/covers/long-term-care-grade-application-elder.jpg"
 coverStyle: "photo"
-coverAlt: "어르신과 상담 창구를 나란히 그린 그림"
+coverAlt: "중앙에 배치한 어르신 일러스트"
 coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 ---
 
