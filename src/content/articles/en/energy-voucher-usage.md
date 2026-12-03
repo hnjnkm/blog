@@ -7,7 +7,7 @@ cardSummary: "Find the annual amount for your household, choose a winter payment
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-12-02
+publishedAt: 2026-11-26
 cover: "/images/covers/energy-voucher-usage.webp"
 coverStyle: "photo"
 coverAlt: "A fuel container and a heater illustrate winter fuel purchases."

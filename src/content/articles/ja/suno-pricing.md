@@ -7,7 +7,7 @@ cardSummary: "Sunoの料金、生成クレジット、楽曲のダウンロー�
 topic: suno
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-16"
 cover: "/images/covers/suno-pricing-headphones.webp"
 coverAlt: "ヘッドホンとその影を写したモノクロ写真"
 shareImage: "/images/og/covers/suno-pricing-headphones.jpg"

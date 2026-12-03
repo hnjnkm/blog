@@ -5,7 +5,7 @@ cardSummary: "수노의 네 가지 요금제를 비교하고, 만들 곡의 수�
 topic: suno
 category: tech
 type: guide
-publishedAt: 2026-11-30
+publishedAt: 2026-11-16
 cover: "/images/covers/suno-pricing-headphones.webp"
 coverAlt: "빛과 그림자가 드리운 헤드폰의 흑백 사진"
 shareImage: "/images/og/covers/suno-pricing-headphones.jpg"

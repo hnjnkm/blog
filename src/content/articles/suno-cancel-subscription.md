@@ -5,7 +5,7 @@ cardSummary: "수노를 결제한 곳에 따라 구독 해지 경로가 달라�
 topic: suno
 category: tech
 type: how-to
-publishedAt: 2026-11-30
+publishedAt: 2026-11-19
 cover: "/images/covers/suno-cancel-subscription-piano.webp"
 coverAlt: "따뜻한 빛이 비치는 피아노 건반"
 shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"

@@ -7,7 +7,7 @@ cardSummary: "Compare Suno prices, song credits, download limits and commercial 
 topic: suno
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-16"
 cover: "/images/covers/suno-pricing-headphones.webp"
 coverAlt: "Black-and-white photograph of headphones and their shadow"
 shareImage: "/images/og/covers/suno-pricing-headphones.jpg"

@@ -5,7 +5,7 @@ cardSummary: "챗GPT를 어디서 결제했는지부터 확인하고, 웹·앱�
 topic: chatgpt
 category: tech
 type: how-to
-publishedAt: 2026-11-30
+publishedAt: 2026-11-17
 cover: "/images/covers/chatgpt-cancel-subscription-photo.webp"
 coverAlt: "햇빛이 비치는 책상의 휴대전화와 노트북"
 coverStyle: "photo"

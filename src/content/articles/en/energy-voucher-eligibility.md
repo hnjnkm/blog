@@ -7,7 +7,7 @@ cardSummary: "Check the benefit and household rules for a parent living alone or
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-12-02
+publishedAt: 2026-11-22
 cover: "/images/covers/energy-voucher-seasons.webp"
 coverStyle: "photo"
 coverCaption: "The voucher helps pay for summer cooling and winter heating."

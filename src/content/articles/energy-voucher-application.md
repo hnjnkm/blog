@@ -5,7 +5,7 @@ cardSummary: "복지로에서 직접 신청하거나 부모님 주소지 주민�
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-12-02
+publishedAt: 2026-11-24
 cover: "/images/covers/energy-voucher-application.webp"
 coverStyle: "photo"
 coverAlt: "신청 서류와 행정복지센터 상담 창구를 나란히 그린 그림"

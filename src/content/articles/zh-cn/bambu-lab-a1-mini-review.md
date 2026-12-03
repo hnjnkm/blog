@@ -7,7 +7,7 @@ cardSummary: "我的第一台 3D 打印机是 A1 mini。对比 A1 的打印尺�
 topic: bambu-lab-a1
 category: "tech"
 type: "guide"
-publishedAt: "2026-12-01"
+publishedAt: "2026-11-21"
 cover: "/images/covers/bambu-lab-a1-mini-review-studio.webp"
 shareImage: "/images/og/covers/bambu-lab-a1-mini-review-studio.jpg"
 coverStyle: "photo"

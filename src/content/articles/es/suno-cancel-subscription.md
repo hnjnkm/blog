@@ -7,7 +7,7 @@ cardSummary: "Cancela Suno donde pagaste y revisa tus canciones, créditos y fec
 topic: suno
 category: "tech"
 type: "how-to"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-19"
 cover: "/images/covers/suno-cancel-subscription-piano.webp"
 coverAlt: "Teclas de piano que reflejan una luz cálida"
 shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"

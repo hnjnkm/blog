@@ -5,7 +5,7 @@ cardSummary: "Check the exact model code, energy grade and label date before buy
 topic: "appliance-rebate"
 category: "living"
 type: "guide"
-publishedAt: "2026-12-03"
+publishedAt: "2026-12-02"
 cover: "/images/covers/high-efficiency-appliance-rebate-products.webp"
 shareImage: "/images/og/covers/high-efficiency-appliance-rebate-products.jpg"
 coverStyle: "photo"

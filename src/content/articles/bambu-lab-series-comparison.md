@@ -5,7 +5,7 @@ cardSummary: "A1 mini부터 A2L, P3C, H3C까지. 출력물 크기와 소재, 색
 topic: bambu-lab-a1
 category: tech
 type: guide
-publishedAt: 2026-12-01
+publishedAt: 2026-11-23
 cover: "/images/covers/bambu-lab-series-comparison.webp"
 shareImage: "/images/og/covers/bambu-lab-series-comparison.jpg"
 coverStyle: "photo"

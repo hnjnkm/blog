@@ -7,7 +7,7 @@ cardSummary: "了解如何备份作品、找到注销入口，以及注销后 30
 topic: higgsfield
 category: tech
 type: how-to
-publishedAt: 2026-11-30T09:00:00+09:00
+publishedAt: 2026-11-20T09:00:00+09:00
 cover: "/images/covers/higgsfield-delete-account-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"

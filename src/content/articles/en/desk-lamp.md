@@ -7,7 +7,7 @@ cardSummary: "Compare four desk lamps by US price, mounting, adjustability and b
 topic: desk-lamps
 category: "living"
 type: "guide"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-14"
 cover: "/images/covers/desk-lamp-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/desk-lamp-photo.jpg"

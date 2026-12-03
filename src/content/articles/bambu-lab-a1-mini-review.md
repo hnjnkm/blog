@@ -5,7 +5,7 @@ cardSummary: "직접 산 A1 mini를 써본 경험을 바탕으로, 첫 3D 프린
 topic: bambu-lab-a1
 category: tech
 type: guide
-publishedAt: 2026-12-01
+publishedAt: 2026-11-21
 cover: "/images/covers/bambu-lab-a1-mini-review-studio.webp"
 shareImage: "/images/og/covers/bambu-lab-a1-mini-review-studio.jpg"
 coverStyle: "photo"

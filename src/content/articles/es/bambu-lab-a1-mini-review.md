@@ -7,7 +7,7 @@ cardSummary: "Compré la A1 mini como primera impresora 3D. La comparo con la A1
 topic: bambu-lab-a1
 category: "tech"
 type: "guide"
-publishedAt: "2026-12-01"
+publishedAt: "2026-11-21"
 cover: "/images/covers/bambu-lab-a1-mini-review-studio.webp"
 shareImage: "/images/og/covers/bambu-lab-a1-mini-review-studio.jpg"
 coverStyle: "photo"

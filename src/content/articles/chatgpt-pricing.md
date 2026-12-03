@@ -5,7 +5,7 @@ cardSummary: "챗GPT 무료·Go·Plus·Pro의 월 가격과 기능을 비교하�
 topic: chatgpt
 category: tech
 type: guide
-publishedAt: 2026-11-30
+publishedAt: 2026-11-15
 cover: "/images/covers/chatgpt-pricing-photo.webp"
 coverAlt: "밝은 작업실의 흰 책상 위에 놓인 노트북"
 coverStyle: "photo"

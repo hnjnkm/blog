@@ -7,7 +7,7 @@ cardSummary: "Find the account deletion menu, back up your work, and understand 
 topic: higgsfield
 category: tech
 type: how-to
-publishedAt: 2026-11-30T09:00:00+09:00
+publishedAt: 2026-11-20T09:00:00+09:00
 cover: "/images/covers/higgsfield-delete-account-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/higgsfield-delete-account-photo.jpg"

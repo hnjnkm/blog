@@ -5,7 +5,7 @@ cardSummary: "만 65세 생일이 있는 달의 전달부터 기초연금을 신
 topic: long-term-care
 category: living
 type: guide
-publishedAt: 2026-12-03
+publishedAt: 2026-11-30
 cover: "/images/covers/basic-pension-application.webp"
 shareImage: "/images/og/covers/basic-pension-application.jpg"
 coverStyle: "photo"

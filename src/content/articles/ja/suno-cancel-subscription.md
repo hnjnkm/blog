@@ -7,7 +7,7 @@ cardSummary: "Sunoを支払ったサービスで解約する手順と、更新�
 topic: suno
 category: "tech"
 type: "how-to"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-19"
 cover: "/images/covers/suno-cancel-subscription-piano.webp"
 coverAlt: "暖かな光が映るピアノの鍵盤"
 shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"

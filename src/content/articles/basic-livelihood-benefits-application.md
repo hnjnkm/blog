@@ -5,7 +5,7 @@ cardSummary: "생계·의료급여는 주민센터에서 신청하고, 주거급
 topic: long-term-care
 category: living
 type: guide
-publishedAt: 2026-12-03
+publishedAt: 2026-11-29
 cover: "/images/covers/basic-livelihood-benefits-application-center.webp"
 shareImage: "/images/og/covers/basic-livelihood-benefits-application-center.jpg"
 coverStyle: "photo"

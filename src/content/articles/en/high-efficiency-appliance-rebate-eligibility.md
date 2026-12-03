@@ -5,7 +5,7 @@ cardSummary: "Check KEPCO eligibility, purchase dates and funding before buying 
 topic: "appliance-rebate"
 category: "living"
 type: "guide"
-publishedAt: "2026-12-03"
+publishedAt: "2026-12-01"
 cover: "/images/covers/high-efficiency-appliance-rebate-eligibility.webp"
 shareImage: "/images/og/covers/high-efficiency-appliance-rebate-eligibility.jpg"
 coverStyle: "photo"

@@ -5,7 +5,7 @@ cardSummary: "기초연금과 기초생활수급자의 차이부터 확인하고
 topic: long-term-care
 category: living
 type: guide
-publishedAt: 2026-12-03
+publishedAt: 2026-11-28
 cover: "/images/covers/senior-living-expense-support.webp"
 shareImage: "/images/og/covers/senior-living-expense-support.jpg"
 coverStyle: "photo"

@@ -7,7 +7,7 @@ cardSummary: "在原付款渠道取消 Suno 订阅，确认续费日期、歌曲
 topic: suno
 category: "tech"
 type: "how-to"
-publishedAt: "2026-11-30"
+publishedAt: "2026-11-19"
 cover: "/images/covers/suno-cancel-subscription-piano.webp"
 coverAlt: "映着暖光的钢琴琴键"
 shareImage: "/images/og/covers/suno-cancel-subscription-piano.jpg"

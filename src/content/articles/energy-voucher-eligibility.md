@@ -5,7 +5,7 @@ cardSummary: "기초생활수급자라면 에너지바우처를 받을 수 있�
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-12-02
+publishedAt: 2026-11-22
 cover: "/images/covers/energy-voucher-seasons.webp"
 coverStyle: "photo"
 coverCaption: "에너지바우처는 여름 냉방비와 겨울 난방비를 지원합니다."

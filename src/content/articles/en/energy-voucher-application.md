@@ -7,7 +7,7 @@ cardSummary: "Apply online or at a local community service center, including on 
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-12-02
+publishedAt: 2026-11-24
 cover: "/images/covers/energy-voucher-application.webp"
 coverStyle: "photo"
 coverAlt: "Application documents sit beside a community service desk."

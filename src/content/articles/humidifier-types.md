@@ -5,7 +5,7 @@ cardSummary: "가열식·초음파식·기화식 가습기를 소음, 전기 사
 topic: humidifiers
 category: living
 type: guide
-publishedAt: 2026-11-30
+publishedAt: 2026-11-18
 cover: "/images/covers/humidifier-types-photo.webp"
 coverAlt: "햇빛이 드는 나무 테이블 위의 흰 가습기"
 shareImage: "/images/og/covers/humidifier-types-photo.jpg"

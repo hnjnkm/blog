@@ -5,7 +5,7 @@ cardSummary: "부모님이나 조부모님 대신 장기요양등급을 신청�
 topic: long-term-care
 category: living
 type: guide
-publishedAt: 2026-12-03
+publishedAt: 2026-11-25
 cover: "/images/covers/long-term-care-grade-application-elder.webp"
 shareImage: "/images/og/covers/long-term-care-grade-application-elder.jpg"
 coverStyle: "photo"

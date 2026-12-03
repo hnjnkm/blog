@@ -5,7 +5,7 @@ cardSummary: "고효율 가전 환급 대상이 궁금하다면 으뜸효율 종
 topic: "appliance-rebate"
 category: "living"
 type: "guide"
-publishedAt: "2026-12-03"
+publishedAt: "2026-12-01"
 cover: "/images/covers/high-efficiency-appliance-rebate-eligibility.webp"
 shareImage: "/images/og/covers/high-efficiency-appliance-rebate-eligibility.jpg"
 coverStyle: "photo"

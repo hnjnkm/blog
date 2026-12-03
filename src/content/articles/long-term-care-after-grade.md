@@ -5,7 +5,7 @@ cardSummary: "장기요양인정서에서 이용할 수 있는 급여를 확인�
 topic: long-term-care
 category: living
 type: guide
-publishedAt: 2026-12-03
+publishedAt: 2026-11-27
 cover: "/images/covers/long-term-care-after-grade-consultation.webp"
 shareImage: "/images/og/covers/long-term-care-after-grade-consultation.jpg"
 coverStyle: "photo"
