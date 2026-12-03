@@ -59,7 +59,29 @@ coverAlt: "연한 녹색 배경에 놓인 세탁기 일러스트"
 
 끝자리까지 맞는 모델이 검색되지 않거나 판매 페이지의 라벨이 대표 이미지라면, 판매자에게 선택한 모델의 라벨 사진을 요청합니다. 검색 결과와 받은 제품의 라벨이 다르면 실제 라벨과 한전의 안내를 기준으로 확인합니다.
 
-## ④ 공식 안내
+<figure class="section-illustration">
+  <img src="../../images/appliance-rebate/products-missing-ko.webp" width="1280" height="720" alt="조회 결과가 없다면 제조사와 모델명 끝자리를 대조합니다." loading="lazy" decoding="async">
+  <figcaption>모델명 끝자리까지 확인해야 같은 제품을 찾을 수 있습니다.</figcaption>
+</figure>
+
+## ④ 모델명이 조회되지 않으면 어떻게 하나요?
+
+예를 들어 판매 페이지에는 ‘A100’이라고 적혀 있지만 결제 옵션은 ‘A100-W’라면, A100의 검색 결과를 그대로 적용하지 않습니다. 두 코드는 설명을 위한 예시입니다. 판매자에게 실제 배송 모델의 전체 모델명과 효율 라벨 사진을 받아 처음부터 다시 대조합니다.
+
+공단 제품 검색에서 전체 모델명으로 결과가 안 나오면 제조사와 품목을 맞추고, 모델명의 공통 부분으로 검색 범위를 넓혀 봅니다. 비슷한 결과가 나오더라도 확인할 대상은 구매 옵션과 끝자리까지 일치하는 모델입니다. 모델이 정확히 일치하는데 한전 조회 결과와 실물 라벨이 다르면 라벨 사진을 확보해 한전에 확인한 뒤 결제합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/appliance-rebate/products-bundle-ko.webp" width="1280" height="720" alt="세트명과 개별 모델을 구분합니다. 구성품별 라벨과 금액을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>세트 상품명만으로는 개별 기기를 확인하기 어렵습니다.</figcaption>
+</figure>
+
+## ⑤ 세탁기·건조기 세트도 환급 대상인가요?
+
+세탁기와 건조기가 각각 들어 있는 세트라면 판매자에게 **두 제품의 모델명과 라벨**, 거래내역서에 **구성품별 금액**을 표시할 수 있는지 묻습니다. 할인 행사가 붙었다면 최종 거래내역서에 할인 후 금액이 어떻게 표시되는지도 확인합니다.
+
+본체 하나로 세탁과 건조를 하는 일체형이라면 세탁기와 건조기 두 대로 계산하지 말고, 제품에 표시된 품목과 모델명으로 한전 기준을 확인합니다. 세트 중 한 제품만 조회되거나 판매자가 금액을 구분해 주기 어렵다면, 그 상태로 접수할 수 있는지 한전에 확인하고 구매를 결정합니다.
+
+## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://en-ter.co.kr/support/main/main.do">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/appliance-rebate/seikyusyo_denki.webp" alt="" loading="lazy"></span>
@@ -76,7 +98,7 @@ coverAlt: "연한 녹색 배경에 놓인 세탁기 일러스트"
   <span class="product-link-copy"><strong>2025년 으뜸효율 대상 품목표 ↗</strong><span>종료된 으뜸효율 사업의 품목 기준을 확인합니다.</span><span class="product-link-domain">energy.or.kr</span></span>
 </a>
 
-## ⑤ 고효율 가전 환급 시리즈
+## ⑦ 고효율 가전 환급 시리즈
 
 <a class="product-link-preview" href="/articles/high-efficiency-appliance-rebate-eligibility/">
   <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/high-efficiency-appliance-rebate-eligibility.webp" alt="" loading="lazy"></span>

@@ -61,7 +61,51 @@ In the Korea Energy Agency database, select the refrigerator or washer category 
 
 If the suffix does not match or the shop shows a generic label photo, request a photo for the exact option. Ask KEPCO before counting on the subsidy if the database and the unit label differ.
 
-## ④ Official sources
+<figure class="section-illustration">
+  <img src="../../../images/appliance-rebate/products-missing-en.webp" width="1280" height="720" alt="No match in the lookup? Check the maker and full model suffix." loading="lazy" decoding="async">
+  <figcaption>A partial match can refer to a different option.</figcaption>
+</figure>
+
+<figure class="section-illustration">
+  <img src="../../../images/appliance-rebate/products-missing-en.webp" width="1280" height="720" alt="No match in the lookup? Check the maker and full model suffix." loading="lazy" decoding="async">
+  <figcaption>A partial match can refer to a different option.</figcaption>
+</figure>
+
+## ④ What if the exact model number does not show up?
+
+Suppose the listing title says A100 but the checkout option says A100-W. These are illustrative codes. Ask the seller for the full code of the unit they will deliver and a photo of its actual energy label. A result for A100 does not establish eligibility for A100-W.
+
+In the Korea Energy Agency database, select the maker and appliance category and search the shared part of the code if an exact search yields no results. Compare any match with the full checkout option. If the exact code matches but the KEPCO lookup and the label disagree, send KEPCO the label details before buying.
+
+<figure class="section-illustration">
+  <img src="../../../images/appliance-rebate/products-bundle-en.webp" width="1280" height="720" alt="Check each unit in the bundle Ask for itemized prices and labels." loading="lazy" decoding="async">
+  <figcaption>A bundle name can cover multiple appliances.</figcaption>
+</figure>
+
+## ⑤ Can you claim a washer-and-dryer bundle?
+
+For a bundle containing two separate appliances, ask for both model numbers and both labels. Check whether the seller can list the price of each unit on the transaction statement. For a promotional bundle, ask how the discount will appear on the final statement.
+
+For a single washer-dryer combination unit, use the category and model shown on its label. If only one item appears in the lookup or the seller cannot itemize the price, ask KEPCO how it will treat the purchase before you pay.
+
+## ⑥ What if the exact model number does not show up?
+
+Suppose the listing title says A100 but the checkout option says A100-W. These are illustrative codes. Ask the seller for the full code of the unit they will deliver and a photo of its actual energy label. A result for A100 does not establish eligibility for A100-W.
+
+In the Korea Energy Agency database, select the maker and appliance category and search the shared part of the code if an exact search yields no results. Compare any match with the full checkout option. If the exact code matches but the KEPCO lookup and the label disagree, send KEPCO the label details before buying.
+
+<figure class="section-illustration">
+  <img src="../../../images/appliance-rebate/products-bundle-en.webp" width="1280" height="720" alt="Check each unit in the bundle Ask for itemized prices and labels." loading="lazy" decoding="async">
+  <figcaption>A bundle name can cover multiple appliances.</figcaption>
+</figure>
+
+## ⑦ Can you claim a washer-and-dryer bundle?
+
+For a bundle containing two separate appliances, ask for both model numbers and both labels. Check whether the seller can list the price of each unit on the transaction statement. For a promotional bundle, ask how the discount will appear on the final statement.
+
+For a single washer-dryer combination unit, use the category and model shown on its label. If only one item appears in the lookup or the seller cannot itemize the price, ask KEPCO how it will treat the purchase before you pay.
+
+## ⑥ Official sources
 
 <a class="product-link-preview" href="https://en-ter.co.kr/support/main/main.do">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/appliance-rebate/seikyusyo_denki.webp" alt="" loading="lazy"></span>
@@ -78,7 +122,7 @@ If the suffix does not match or the shop shows a generic label photo, request a 
   <span class="product-link-copy"><strong>2025 nationwide rebate product table ↗</strong><span>Review the former rebate’s product rules.</span><span class="product-link-domain">energy.or.kr</span></span>
 </a>
 
-## ⑤ Appliance rebate series
+## ⑦ Appliance rebate series
 
 <a class="product-link-preview" href="/en/articles/high-efficiency-appliance-rebate-eligibility/">
   <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../../images/covers/high-efficiency-appliance-rebate-eligibility.webp" alt="" loading="lazy"></span>

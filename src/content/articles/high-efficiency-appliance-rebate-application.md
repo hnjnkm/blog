@@ -55,9 +55,29 @@ coverAlt: "연한 녹색 배경에 놓인 구매 영수증 일러스트"
 
 예를 들어 부모님이 복지할인 대상이고 자녀 이름으로 냉장고를 샀다면, 자녀가 해당 사업에서 인정하는 가구원 또는 대리인인지부터 확인합니다. 가구원과 대리인 접수는 각각 요건이 있으므로 **대상자·구매자·신청자·예금주가 다를 때** 필요한 증빙을 한전에 문의한 뒤 접수합니다.
 
-제출 후에는 신청 내역에서 접수 여부와 상태를 확인합니다. 보완 요청이 오면 지적된 항목과 기한을 확인해 같은 접수 건에 자료를 다시 올립니다. 접수 상태와 잔여 예산은 확인 당일 공식 접수 화면에 접근할 수 없어 별도로 확인해야 합니다.
+<figure class="section-illustration">
+  <img src="../../images/appliance-rebate/application-mismatch-ko.webp" width="1280" height="720" alt="증빙이 다르면 먼저 대조합니다. 구매자·모델명·결제 금액을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>시간을 줄이려면 제출 전에 서류끼리 맞춰 봅니다.</figcaption>
+</figure>
 
-## ④ 공식 안내
+## ④ 거래내역서와 영수증 정보가 다르면 어떻게 하나요?
+
+가전을 쿠폰으로 할인받았는데 거래내역서에는 할인 전 금액, 카드전표에는 실제 승인 금액이 적힐 수 있습니다. 이 경우 주문 상세에서 할인과 최종 결제 내역을 확인하고, 필요하면 판매자에게 할인 후 제품 금액이 표시된 거래내역서를 요청합니다. 배송비나 설치비가 함께 결제됐다면 제품 금액을 구분할 수 있는 자료도 준비합니다.
+
+거래내역서의 모델명이 실물 명판과 다르다면 먼저 판매자에게 주문 옵션과 실제 배송 모델을 대조해 달라고 요청합니다. 구매자 이름이 다르거나 가족 카드로 결제했다면 해당 결제 방식에 필요한 증빙을 한전에 문의합니다. 서류의 정보는 직접 고치지 말고 판매처에서 정정본을 받습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/appliance-rebate/application-correction-ko.webp" width="1280" height="720" alt="접수한 건에서 보완합니다. 요청 항목과 기한부터 확인합니다." loading="lazy" decoding="async">
+  <figcaption>어떤 파일을 다시 내야 하는지 먼저 확인합니다.</figcaption>
+</figure>
+
+## ⑤ 환급 신청 상태와 보완 요청은 어디서 확인하나요?
+
+한전 사업 사이트에 로그인한 뒤 **신청 내역**에서 접수한 건을 엽니다. 접수번호가 있으면 기록해 두고, 보완 요청이 표시되면 사유와 제출 기한부터 확인합니다. 접수 완료는 신청서를 낸 상태이고, 지원 여부는 심사 결과에서 확인합니다.
+
+예를 들어 제조번호가 흐릿하다는 요청을 받으면 명판 전체를 다시 찍고 번호가 읽히는지 확대해 본 뒤 해당 파일을 교체합니다. 모델명이 누락됐다는 요청이라면 판매처에서 모델명이 포함된 거래내역서를 받아 올립니다. 같은 제품을 다시 신청하기 전에 기존 건에서 보완할 수 있는지 확인합니다.
+
+## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://en-ter.co.kr/support/main/main.do">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/appliance-rebate/seikyusyo_denki.webp" alt="" loading="lazy"></span>
@@ -69,7 +89,7 @@ coverAlt: "연한 녹색 배경에 놓인 구매 영수증 일러스트"
   <span class="product-link-copy"><strong>국회예산정책처 한전 지원사업 자료 ↗</strong><span>한전 지원사업의 증빙과 심사 절차를 확인합니다.</span><span class="product-link-domain">nabo.go.kr</span></span>
 </a>
 
-## ⑤ 고효율 가전 환급 시리즈
+## ⑦ 고효율 가전 환급 시리즈
 
 <a class="product-link-preview" href="/articles/high-efficiency-appliance-rebate-eligibility/">
   <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/high-efficiency-appliance-rebate-eligibility.webp" alt="" loading="lazy"></span>
