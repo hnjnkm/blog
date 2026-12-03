@@ -16,8 +16,8 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 부모님이나 할머니가 혼자 씻거나 화장실에 가기 어려워졌다면, 장기요양등급을 받아 집이나 돌봄기관에서 도움을 받을 수 있습니다. 이 글에서는 장기요양등급이 무엇이고 어떤 서비스를 이용하는 데 쓰이는지부터 살펴봅니다. 가족이 대신 신청하는 방법과 방문조사 준비도 이어서 정리합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/overview.webp" width="1280" height="720" alt="일상생활 · 필요한 도움을 살핍니다. / 돌봄 서비스 · 보험으로 비용을 지원합니다." loading="lazy" decoding="async">
-  <figcaption>돌봄이 얼마나 필요한지 살펴 이용할 수 있는 서비스를 정합니다.</figcaption>
+  <img src="../../images/long-term-care/overview.webp" width="1280" height="720" alt="일상에 어느 정도 도움이 필요한지 평가하고 등급에 따라 돌봄 비용을 지원합니다." loading="lazy" decoding="async">
+  <figcaption>등급에 따라 돌봄 비용을 지원합니다.</figcaption>
 </figure>
 
 ## ① 장기요양등급은 무엇이고 어디에 쓰나요?
@@ -35,8 +35,8 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 이용 가능한 서비스는 등급과 인정서에 적힌 급여 종류에 따라 달라집니다. 서비스를 이용하면 보험이 비용의 일부를 부담하고, 이용자는 적용되는 본인부담금을 냅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/eligibility.webp" width="1280" height="720" alt="65세 이상 · 일상에 도움이 필요합니다. / 65세 미만 · 노인성 질병을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>나이와 일상에서 필요한 도움을 함께 봅니다.</figcaption>
+  <img src="../../images/long-term-care/eligibility.webp" width="1280" height="720" alt="65세 이상은 일상에서 필요한 도움을, 65세 미만은 노인성 질병 여부도 확인합니다." loading="lazy" decoding="async">
+  <figcaption>65세 미만은 노인성 질병도 확인합니다.</figcaption>
 </figure>
 
 ## ② 누가 장기요양등급을 신청할 수 있나요?
@@ -51,8 +51,8 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 공단은 6개월 이상 혼자 일상생활을 하기 어려운지 살핍니다. 병명과 함께 씻기, 화장실 이용, 이동처럼 실제로 도움이 필요한 일을 적어두면 방문조사 때 설명하기 편합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/routes.webp" width="1280" height="720" alt="온라인 · 공단에서 신청합니다. / 방문 · 장기요양운영센터로 갑니다." loading="lazy" decoding="async">
-  <figcaption>공단에 접수하며, 가족은 대리 신청할 수 있습니다.</figcaption>
+  <img src="../../images/long-term-care/routes.webp" width="1280" height="720" alt="국민건강보험공단 홈페이지나 앱 또는 장기요양운영센터에서 신청합니다." loading="lazy" decoding="async">
+  <figcaption>가족도 공단에 대신 신청할 수 있습니다.</figcaption>
 </figure>
 
 ## ③ 가족이 대신 신청하려면 어디로 가나요?
@@ -68,13 +68,13 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 공단 대표전화 **1577-1000**에 어르신의 주소지를 알려주면 담당 운영센터와 접수 경로를 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.longtermcare.or.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험 홈페이지 ↗</strong><span>장기요양인정 신청 메뉴에서 접수를 시작합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/contacts.webp" width="1280" height="720" alt="신청인 · 어르신 정보를 적습니다. / 조사 연락 · 일정을 잡을 번호를 남깁니다." loading="lazy" decoding="async">
-  <figcaption>신청인과 대리인, 일정 연락을 받을 사람을 구분합니다.</figcaption>
+  <img src="../../images/long-term-care/contacts.webp" width="1280" height="720" alt="어르신과 대리인 정보, 방문조사 연락처와 장소, 결과 통지서 수령지를 적습니다." loading="lazy" decoding="async">
+  <figcaption>조사 연락처와 통지서 수령지를 확인합니다.</figcaption>
 </figure>
 
 ## ④ 신청서에는 누구의 연락처와 주소를 쓰나요?
@@ -88,8 +88,8 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 | 결과 통지서 수령지 | 주민등록 주소와 우편물을 받을 주소가 다르다면 접수 시 희망 수령지를 알리고, 공단에 그 주소로 발송되는지 확인합니다. |
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/review.webp" width="1280" height="720" alt="방문조사 · 평소 생활을 설명합니다. / 등급 결과 · 인정서와 이용계획서를 봅니다." loading="lazy" decoding="async">
-  <figcaption>방문조사와 의사소견서를 바탕으로 등급을 판정합니다.</figcaption>
+  <img src="../../images/long-term-care/review.webp" width="1280" height="720" alt="방문조사, 의사소견서 제출, 등급판정 순으로 진행됩니다." loading="lazy" decoding="async">
+  <figcaption>방문조사와 의사소견서로 등급을 판정합니다.</figcaption>
 </figure>
 
 ## ⑤ 접수 뒤 방문조사부터 결과까지 어떻게 진행되나요?
@@ -105,12 +105,12 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 ## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://www.longtermcare.or.kr/npbs/e/b/201/npeb201m01.web?menuId=npe0000000030">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>국민건강보험공단 장기요양인정 안내 ↗</strong><span>신청 자격과 접수 방법을 확인합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.law.go.kr/법령/노인장기요양보험법">
-  <span class="product-link-thumbnail"><img src="../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험법 ↗</strong><span>대리 신청과 등급판정에 관한 근거를 확인합니다.</span><span class="product-link-domain">law.go.kr</span></span>
 </a>
 
