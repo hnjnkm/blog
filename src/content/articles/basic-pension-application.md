@@ -10,14 +10,14 @@ cover: "/images/covers/basic-pension-application.webp"
 shareImage: "/images/og/covers/basic-pension-application.jpg"
 coverStyle: "photo"
 coverAlt: "연보라 배경에 연금 수첩을 든 어르신 일러스트"
-coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
+coverCaption: "기초연금은 어르신의 노후 생활비를 보탭니다."
 ---
 
 기초연금은 만 65세 생일이 있는 달의 전달 1일부터 신청할 수 있습니다. 복지로에서 온라인으로 접수하거나 가까운 주민센터·국민연금공단 지사에 방문하면 됩니다. 부모님 대신 신청할 때 필요한 서류와 방문이 어려울 때 공단의 도움을 받는 방법도 살펴봅니다.
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/pension-timing.webp" width="1280" height="720" alt="만 65세 생일이 속한 달의 전달 1일부터 신청합니다." loading="lazy" decoding="async">
-  <figcaption>생일 날짜보다 생일이 있는 달을 봅니다.</figcaption>
+  <figcaption>만 65세 생일이 있는 달을 기준으로 신청일을 정합니다.</figcaption>
 </figure>
 
 ## ① 기초연금 신청은 언제부터 할 수 있나요?
@@ -28,7 +28,7 @@ coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/pension-online.webp" width="1280" height="720" alt="복지로에서 기초연금을 선택하고, 추가 서류는 접수 이후 제출할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>복지로 웹사이트와 앱에서 신청할 수 있습니다.</figcaption>
+  <figcaption>스마트폰으로도 기초연금 신청서를 낼 수 있습니다.</figcaption>
 </figure>
 
 ## ② 복지로에서 기초연금을 어떻게 신청하나요?
@@ -44,7 +44,7 @@ coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/pension-documents.webp" width="1280" height="720" alt="신분증, 본인 명의 지급 계좌, 배우자 동의서 등 필요한 서류를 준비합니다." loading="lazy" decoding="async">
-  <figcaption>본인 계좌와 가구 상황에 맞는 서류를 챙깁니다.</figcaption>
+  <figcaption>기초연금을 받을 계좌를 준비합니다.</figcaption>
 </figure>
 
 ## ③ 주민센터나 국민연금공단에 갈 때 무엇을 챙기나요?
@@ -60,7 +60,7 @@ coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/pension-proxy.webp" width="1280" height="720" alt="가족은 위임장을 받아 대리 신청할 수 있으며 방문이 어려우면 공단에 찾아뵙는 서비스를 요청할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>부모님의 방문이 어렵다면 공단에 문의합니다.</figcaption>
+  <figcaption>방문이 힘든 어르신은 집에서 신청 도움을 받을 수 있습니다.</figcaption>
 </figure>
 
 ## ④ 부모님 대신 기초연금을 신청할 수 있나요?

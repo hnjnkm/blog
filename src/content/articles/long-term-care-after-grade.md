@@ -10,14 +10,14 @@ cover: "/images/covers/long-term-care-after-grade-consultation.webp"
 shareImage: "/images/og/covers/long-term-care-after-grade-consultation.jpg"
 coverStyle: "photo"
 coverAlt: "상담 창구에서 돌봄 서비스 이용을 상담하는 모습"
-coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
+coverCaption: "돌봄기관 상담은 장기요양등급을 받은 뒤 시작할 수 있습니다."
 ---
 
 부모님이 장기요양등급을 받았다면 인정서에서 이용 가능한 급여를 확인하고 가까운 장기요양기관에 연락합니다. 방문요양과 주야간보호가 각각 어떤 상황에 맞는지 비교하고, 상담할 때 확인할 이용 시간과 월 예상 비용을 정리했습니다.
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/after-documents-guide-illustrated.webp" width="1280" height="720" alt="인정서에서 이용 가능한 급여를, 이용계획서에서 권고 서비스와 월 한도액을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>인정서와 이용계획서를 함께 확인합니다.</figcaption>
+  <figcaption>장기요양등급 결과를 받으면 함께 온 서류 두 장을 확인합니다.</figcaption>
 </figure>
 
 ## ① 등급을 받으면 어떤 서류부터 보나요?
@@ -33,7 +33,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/after-options-illustrated.webp" width="1280" height="720" alt="방문요양 · 요양보호사가 집에 옵니다. / 주야간보호 · 어르신이 기관에 갑니다." loading="lazy" decoding="async">
-  <figcaption>집에서 도움을 받을지 기관에서 지낼지 비교합니다.</figcaption>
+  <figcaption>방문요양은 집에서, 주야간보호는 기관에서 이용합니다.</figcaption>
 </figure>
 
 ## ② 방문요양과 주야간보호 중 무엇이 맞나요?
@@ -48,7 +48,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/after-search-steps-illustrated.webp" width="1280" height="720" alt="가까운 기관을 찾고 전화로 상담한 뒤 이용 일정과 비용을 정합니다." loading="lazy" decoding="async">
-  <figcaption>기관에 전화해 이용 가능 여부를 확인합니다.</figcaption>
+  <figcaption>지역과 서비스 종류를 기준으로 기관을 찾아봅니다.</figcaption>
 </figure>
 
 ## ③ 집 근처 기관은 어떻게 찾고 계약하나요?
@@ -64,7 +64,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/after-cost-illustrated.webp" width="1280" height="720" alt="기관에 이용 요일과 시간, 급여 본인부담금, 식사비 등 별도 비용을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>같은 일정으로 월 예상 비용을 비교합니다.</figcaption>
+  <figcaption>기관에 월 이용료와 별도 비용을 함께 물어봅니다.</figcaption>
 </figure>
 
 ## ④ 상담할 때 시간과 본인부담금은 어떻게 물어보나요?

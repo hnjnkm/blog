@@ -10,14 +10,14 @@ cover: "/images/covers/long-term-care-grade-application-elder.webp"
 shareImage: "/images/og/covers/long-term-care-grade-application-elder.jpg"
 coverStyle: "photo"
 coverAlt: "중앙에 배치한 어르신 일러스트"
-coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
+coverCaption: "일상에 도움이 필요한 어르신을 위한 돌봄 제도가 있습니다."
 ---
 
 부모님이나 할머니가 혼자 씻거나 화장실에 가기 어려워졌다면, 장기요양등급을 받아 집이나 돌봄기관에서 도움을 받을 수 있습니다. 이 글에서는 장기요양등급이 무엇이고 어떤 서비스를 이용하는 데 쓰이는지부터 살펴봅니다. 가족이 대신 신청하는 방법과 방문조사 준비도 이어서 정리합니다.
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/overview-illustrated.webp" width="1280" height="720" alt="일상에 어느 정도 도움이 필요한지 평가하고 등급에 따라 돌봄 비용을 지원합니다." loading="lazy" decoding="async">
-  <figcaption>등급에 따라 돌봄 비용을 지원합니다.</figcaption>
+  <figcaption>가족이 돌봐 온 일상에 장기요양 서비스가 도움을 줄 수 있습니다.</figcaption>
 </figure>
 
 ## ① 장기요양등급은 무엇이고 어디에 쓰나요?
@@ -36,7 +36,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/eligibility-illustrated.webp" width="1280" height="720" alt="65세 이상은 일상에서 필요한 도움을, 65세 미만은 노인성 질병 여부도 확인합니다." loading="lazy" decoding="async">
-  <figcaption>65세 미만은 노인성 질병도 확인합니다.</figcaption>
+  <figcaption>장기요양인정은 연령에 따라 신청 요건이 다릅니다.</figcaption>
 </figure>
 
 ## ② 누가 장기요양등급을 신청할 수 있나요?
@@ -52,7 +52,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/routes-illustrated.webp" width="1280" height="720" alt="국민건강보험공단 홈페이지나 앱 또는 장기요양운영센터에서 신청합니다." loading="lazy" decoding="async">
-  <figcaption>가족도 공단에 대신 신청할 수 있습니다.</figcaption>
+  <figcaption>장기요양인정 신청은 국민건강보험공단에서 받습니다.</figcaption>
 </figure>
 
 ## ③ 가족이 대신 신청하려면 어디로 가나요?
@@ -74,7 +74,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/contacts-illustrated.webp" width="1280" height="720" alt="어르신과 대리인 정보, 방문조사 연락처와 장소, 결과 통지서 수령지를 적습니다." loading="lazy" decoding="async">
-  <figcaption>조사 연락처와 통지서 수령지를 확인합니다.</figcaption>
+  <figcaption>담당자가 연락할 번호와 통지서를 받을 주소를 확인합니다.</figcaption>
 </figure>
 
 ## ④ 신청서에는 누구의 연락처와 주소를 쓰나요?
@@ -89,7 +89,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/review-illustrated.webp" width="1280" height="720" alt="방문조사, 의사소견서 제출, 등급판정 순으로 진행됩니다." loading="lazy" decoding="async">
-  <figcaption>방문조사와 의사소견서로 등급을 판정합니다.</figcaption>
+  <figcaption>접수 뒤 방문조사, 의사소견서 제출, 등급판정이 이어집니다.</figcaption>
 </figure>
 
 ## ⑤ 접수 뒤 방문조사부터 결과까지 어떻게 진행되나요?

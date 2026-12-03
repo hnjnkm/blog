@@ -10,14 +10,14 @@ cover: "/images/covers/senior-living-expense-support.webp"
 shareImage: "/images/og/covers/senior-living-expense-support.jpg"
 coverStyle: "photo"
 coverAlt: "연보라 배경에 고양이와 함께 있는 어르신 일러스트"
-coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니다."
+coverCaption: "혼자 사는 어르신의 생활비를 보태는 제도가 있습니다."
 ---
 
 혼자 사는 부모님의 생활비가 빠듯하다면 기초연금과 기초생활보장 급여를 함께 알아볼 수 있습니다. 두 제도의 신청 기준과 생계비·병원비·월세를 각각 어느 급여에서 지원하는지 정리했습니다. 기초연금을 이미 받고 있다면 주민센터에서 무엇을 확인해야 하는지도 살펴봅니다.
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/senior-benefits-illustrated.webp" width="1280" height="720" alt="혼자 사는 부모님의 기초연금과 기초생활보장 자격을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>기초연금과 기초생활보장 기준을 함께 봅니다.</figcaption>
+  <figcaption>기초연금과 기초생활보장은 생활비를 돕는 기준이 다릅니다.</figcaption>
 </figure>
 
 ## ① 기초연금과 기초생활보장은 어떻게 다른가요?
@@ -33,7 +33,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/senior-expenses-illustrated.webp" width="1280" height="720" alt="생계급여는 기본 생활비, 의료급여는 진료비, 주거급여는 임차료나 집 수리를 지원합니다." loading="lazy" decoding="async">
-  <figcaption>생활비·진료비·주거비를 급여별로 확인합니다.</figcaption>
+  <figcaption>월세 부담은 주거급여 상담에서 확인할 수 있습니다.</figcaption>
 </figure>
 
 ## ② 생활비·병원비·월세는 어떤 급여로 지원하나요?
@@ -48,7 +48,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/senior-pension-illustrated.webp" width="1280" height="720" alt="기초연금 수령액과 다른 소득 및 재산을 함께 확인합니다." loading="lazy" decoding="async">
-  <figcaption>기초연금을 받아도 다른 급여를 신청할 수 있습니다.</figcaption>
+  <figcaption>수급 심사에서는 이미 받는 연금도 확인합니다.</figcaption>
 </figure>
 
 ## ③ 기초연금을 받고 있어도 신청할 수 있나요?
@@ -59,7 +59,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/senior-consultation-illustrated.webp" width="1280" height="720" alt="연금과 재산 및 주거 정보를 메모한 뒤 주소지 주민센터에 문의합니다." loading="lazy" decoding="async">
-  <figcaption>상담할 때 연금액과 주거비를 함께 알립니다.</figcaption>
+  <figcaption>연금액과 보증금, 월세를 정리해 가면 상담이 수월합니다.</figcaption>
 </figure>
 
 ## ④ 가족이 상담 전에 무엇을 준비하면 되나요?

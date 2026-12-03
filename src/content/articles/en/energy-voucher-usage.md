@@ -11,7 +11,7 @@ publishedAt: 2026-12-02
 cover: "/images/covers/energy-voucher-usage.webp"
 coverStyle: "photo"
 coverAlt: "A fuel container and a heater illustrate winter fuel purchases."
-coverCaption: "Eligible households can buy heating oil with the voucher card."
+coverCaption: "The winter voucher helps pay heating bills or buy heating fuel."
 shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 ---
 

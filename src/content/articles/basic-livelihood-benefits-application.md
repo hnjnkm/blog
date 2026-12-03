@@ -10,14 +10,14 @@ cover: "/images/covers/basic-livelihood-benefits-application-center.webp"
 shareImage: "/images/og/covers/basic-livelihood-benefits-application-center.jpg"
 coverStyle: "photo"
 coverAlt: "연보라 배경에 행정복지센터를 나타낸 건물 일러스트"
-coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
+coverCaption: "주민센터는 기초생활보장 급여를 상담하는 곳입니다."
 ---
 
 기초생활수급자 신청을 온라인으로 할 수 있는지는 어떤 급여를 받으려는지에 따라 달라집니다. 생계급여와 의료급여는 주소지 주민센터에서 신청하고, 주거급여는 복지로에서도 접수할 수 있습니다. 부모님 대신 알아보는 가족이 준비할 서류와 접수 뒤 조사 과정도 정리했습니다.
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/basic-apply-routes-v2.webp" width="1280" height="720" alt="생계·의료급여는 주소지 주민센터에서 신청합니다." loading="lazy" decoding="async">
-  <figcaption>받으려는 급여부터 확인합니다.</figcaption>
+  <figcaption>받으려는 급여에 따라 온라인 접수 가능 여부가 달라집니다.</figcaption>
 </figure>
 
 ## ① 기초생활수급자 신청, 온라인으로 가능한가요?
@@ -35,7 +35,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/basic-apply-online-v2.webp" width="1280" height="720" alt="복지로에서 로그인하고 복지급여 신청 메뉴의 주거급여를 선택한 뒤 서류를 첨부합니다." loading="lazy" decoding="async">
-  <figcaption>주거급여는 복지로에서 바로 신청할 수 있습니다.</figcaption>
+  <figcaption>휴대전화에서 주거급여 신청서를 제출할 수 있습니다.</figcaption>
 </figure>
 
 ## ② 복지로에서 주거급여를 어떻게 신청하나요?
@@ -51,7 +51,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/basic-apply-documents-v2.webp" width="1280" height="720" alt="신분증과 주거·소득 자료를 챙기고, 창구에서 신청서와 금융정보 제공동의서를 확인합니다." loading="lazy" decoding="async">
-  <figcaption>가구 상황에 따라 필요한 서류가 달라집니다.</figcaption>
+  <figcaption>방문 신청에는 신분을 확인할 서류가 필요합니다.</figcaption>
 </figure>
 
 ## ③ 주민센터 신청 서류는 무엇이고 가족이 대신 갈 수 있나요?
@@ -67,7 +67,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 
 <figure class="section-illustration">
   <img src="../../images/long-term-care/basic-apply-review-v2.webp" width="1280" height="720" alt="신청 접수 후 가구의 소득과 재산을 조사하고 결과를 통지합니다." loading="lazy" decoding="async">
-  <figcaption>접수 뒤에는 가구 조사와 결과 통지가 이어집니다.</figcaption>
+  <figcaption>신청이 접수되면 가구 상황을 조사합니다.</figcaption>
 </figure>
 
 ## ④ 신청한 뒤에는 무엇을 확인하나요?

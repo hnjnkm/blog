@@ -9,7 +9,7 @@ publishedAt: 2026-12-02
 cover: "/images/covers/energy-voucher-usage.webp"
 coverStyle: "photo"
 coverAlt: "등유통과 기름난로가 나란히 놓인 그림"
-coverCaption: "기름보일러를 쓰는 집은 카드로 등유를 살 수 있습니다."
+coverCaption: "겨울 바우처는 난방요금이나 난방용 연료에 쓸 수 있습니다."
 shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 ---
 
@@ -17,7 +17,7 @@ shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/usage-amount.webp" width="1280" height="720" alt="1인 세대 · 연간 295,200원 / 4인 이상 세대 · 연간 701,300원" loading="lazy" decoding="async">
-  <figcaption>지원금액은 등본에 포함된 세대원 수로 정합니다.</figcaption>
+  <figcaption>가구의 연간 지원금액은 등본상 세대원 수에 따라 달라집니다.</figcaption>
 </figure>
 
 ## ① 우리 집 에너지바우처 지원금액은 얼마인가요?
@@ -35,7 +35,7 @@ shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/usage-method.webp" width="1280" height="720" alt="요금 차감 · 고지서에서 자동 차감 / 국민행복카드 · 가맹점에서 직접 결제" loading="lazy" decoding="async">
-  <figcaption>겨울에는 집에서 쓰는 에너지에 맞춰 방식을 고릅니다.</figcaption>
+  <figcaption>고지서 차감과 카드 결제 중 난방 방식에 맞는 방법을 고릅니다.</figcaption>
 </figure>
 
 ## ② 고지서 차감과 국민행복카드는 어떻게 다른가요?
@@ -51,7 +51,7 @@ shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/usage-deadline.webp" width="1280" height="720" alt="고지서 차감 · 고지서 발행일 기준 / 카드 결제 · 기한 안에 결제" loading="lazy" decoding="async">
-  <figcaption>고지서 차감은 요금이 청구된 날짜가 중요합니다.</figcaption>
+  <figcaption>차감은 고지서 발행일, 카드 사용은 결제일을 기준으로 봅니다.</figcaption>
 </figure>
 
 ## ③ 언제까지 쓸 수 있나요?
@@ -68,7 +68,7 @@ shareImage: "/images/og/covers/energy-voucher-usage.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/usage-balance.webp" width="1280" height="720" alt="복지로 로그인 · 복지지갑으로 이동 / 상세 사용 내역 · 1600-3190" loading="lazy" decoding="async">
-  <figcaption>복지로의 ‘나의 복지지갑’에서 잔액을 확인합니다.</figcaption>
+  <figcaption>잔액은 복지로에서, 상세 사용 내역은 상담센터에서 확인합니다.</figcaption>
 </figure>
 
 ## ④ 에너지바우처 잔액은 어디서 확인하나요?

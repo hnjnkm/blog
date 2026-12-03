@@ -9,7 +9,7 @@ publishedAt: 2026-12-02
 cover: "/images/covers/energy-voucher-application.webp"
 coverStyle: "photo"
 coverAlt: "신청 서류와 행정복지센터 상담 창구를 나란히 그린 그림"
-coverCaption: "집에서 신청하거나 주소지 주민센터를 방문할 수 있습니다."
+coverCaption: "에너지바우처는 온라인이나 행정복지센터에서 신청할 수 있습니다."
 shareImage: "/images/og/covers/energy-voucher-application.jpg"
 ---
 
@@ -17,7 +17,7 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/apply-dates.webp" width="1280" height="720" alt="신청 마감 · 2026년 12월 31일 / 겨울 사용 마감 · 2027년 5월 31일" loading="lazy" decoding="async">
-  <figcaption>신청 기한과 겨울 사용 기한은 다릅니다.</figcaption>
+  <figcaption>신청 접수와 겨울 바우처 사용은 마감일이 다릅니다.</figcaption>
 </figure>
 
 ## ① 에너지바우처는 언제까지 신청하나요?
@@ -26,7 +26,7 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/apply-routes.webp" width="1280" height="720" alt="본인 인증 · 복지로에 로그인합니다. / 접수 확인 · 신청서를 제출합니다." loading="lazy" decoding="async">
-  <figcaption>온라인 신청은 대상자 본인이 진행합니다.</figcaption>
+  <figcaption>복지로에서는 대상자가 직접 신청서를 제출합니다.</figcaption>
 </figure>
 
 ## ② 복지로에서는 어떻게 신청하나요?
@@ -40,7 +40,7 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/apply-documents.webp" width="1280" height="720" alt="신청 창구 · 주소지 행정복지센터 / 요금 차감 · 최근 납부한 고지서" loading="lazy" decoding="async">
-  <figcaption>아파트 관리비로 낸 요금은 관리비 고지서를 챙깁니다.</figcaption>
+  <figcaption>요금 차감을 신청할 때는 최근 납부한 고지서를 준비합니다.</figcaption>
 </figure>
 
 ## ③ 주민센터에 갈 때 무엇을 챙기나요?
@@ -55,7 +55,7 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/apply-proxy.webp" width="1280" height="720" alt="부모님 · 위임장을 작성합니다. / 대리인 · 부모님 주소지로 갑니다." loading="lazy" decoding="async">
-  <figcaption>따로 사는 자녀도 위임받아 신청할 수 있습니다.</figcaption>
+  <figcaption>부모님 대신 접수하려면 부모님의 위임장이 필요합니다.</figcaption>
 </figure>
 
 ## ④ 부모님 대신 신청할 수 있을까요?
@@ -66,7 +66,7 @@ shareImage: "/images/og/covers/energy-voucher-application.jpg"
 
 <figure class="section-illustration">
   <img src="../../images/energy-voucher/apply-changes.webp" width="1280" height="720" alt="작년과 같다면 · 올해 자격을 확인합니다. / 이사했다면 · 새 주소로 신청합니다." loading="lazy" decoding="async">
-  <figcaption>주소나 세대원 수가 바뀌면 신청을 새로 확인합니다.</figcaption>
+  <figcaption>이사했다면 바뀐 주소로 신청 상태를 확인합니다.</figcaption>
 </figure>
 
 ## ⑤ 작년에 받았다면 올해도 신청해야 하나요?
