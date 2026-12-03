@@ -16,7 +16,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 부모님이나 할머니가 혼자 씻거나 화장실에 가기 어려워졌다면, 장기요양등급을 받아 집이나 돌봄기관에서 도움을 받을 수 있습니다. 이 글에서는 장기요양등급이 무엇이고 어떤 서비스를 이용하는 데 쓰이는지부터 살펴봅니다. 가족이 대신 신청하는 방법과 방문조사 준비도 이어서 정리합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/overview.webp" width="1280" height="720" alt="일상에 어느 정도 도움이 필요한지 평가하고 등급에 따라 돌봄 비용을 지원합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/overview-illustrated.webp" width="1280" height="720" alt="일상에 어느 정도 도움이 필요한지 평가하고 등급에 따라 돌봄 비용을 지원합니다." loading="lazy" decoding="async">
   <figcaption>등급에 따라 돌봄 비용을 지원합니다.</figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 이용 가능한 서비스는 등급과 인정서에 적힌 급여 종류에 따라 달라집니다. 서비스를 이용하면 보험이 비용의 일부를 부담하고, 이용자는 적용되는 본인부담금을 냅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/eligibility.webp" width="1280" height="720" alt="65세 이상은 일상에서 필요한 도움을, 65세 미만은 노인성 질병 여부도 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/eligibility-illustrated.webp" width="1280" height="720" alt="65세 이상은 일상에서 필요한 도움을, 65세 미만은 노인성 질병 여부도 확인합니다." loading="lazy" decoding="async">
   <figcaption>65세 미만은 노인성 질병도 확인합니다.</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 공단은 6개월 이상 혼자 일상생활을 하기 어려운지 살핍니다. 병명과 함께 씻기, 화장실 이용, 이동처럼 실제로 도움이 필요한 일을 적어두면 방문조사 때 설명하기 편합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/routes.webp" width="1280" height="720" alt="국민건강보험공단 홈페이지나 앱 또는 장기요양운영센터에서 신청합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/routes-illustrated.webp" width="1280" height="720" alt="국민건강보험공단 홈페이지나 앱 또는 장기요양운영센터에서 신청합니다." loading="lazy" decoding="async">
   <figcaption>가족도 공단에 대신 신청할 수 있습니다.</figcaption>
 </figure>
 
@@ -73,7 +73,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/contacts.webp" width="1280" height="720" alt="어르신과 대리인 정보, 방문조사 연락처와 장소, 결과 통지서 수령지를 적습니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/contacts-illustrated.webp" width="1280" height="720" alt="어르신과 대리인 정보, 방문조사 연락처와 장소, 결과 통지서 수령지를 적습니다." loading="lazy" decoding="async">
   <figcaption>조사 연락처와 통지서 수령지를 확인합니다.</figcaption>
 </figure>
 
@@ -88,7 +88,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 | 결과 통지서 수령지 | 주민등록 주소와 우편물을 받을 주소가 다르다면 접수 시 희망 수령지를 알리고, 공단에 그 주소로 발송되는지 확인합니다. |
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/review.webp" width="1280" height="720" alt="방문조사, 의사소견서 제출, 등급판정 순으로 진행됩니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/review-illustrated.webp" width="1280" height="720" alt="방문조사, 의사소견서 제출, 등급판정 순으로 진행됩니다." loading="lazy" decoding="async">
   <figcaption>방문조사와 의사소견서로 등급을 판정합니다.</figcaption>
 </figure>
 

@@ -16,7 +16,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 부모님이 장기요양등급을 받았다면 인정서에서 이용 가능한 급여를 확인하고 가까운 장기요양기관에 연락합니다. 방문요양과 주야간보호가 각각 어떤 상황에 맞는지 비교하고, 상담할 때 확인할 이용 시간과 월 예상 비용을 정리했습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-documents-guide.webp" width="1280" height="720" alt="인정서에서 이용 가능한 급여를, 이용계획서에서 권고 서비스와 월 한도액을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-documents-guide-illustrated.webp" width="1280" height="720" alt="인정서에서 이용 가능한 급여를, 이용계획서에서 권고 서비스와 월 한도액을 확인합니다." loading="lazy" decoding="async">
   <figcaption>인정서와 이용계획서를 함께 확인합니다.</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 예를 들어 어머니가 월·수·금 오전에 혼자 계신다면, 계획서의 권고 내용을 참고해 그 시간에 가능한 기관을 찾습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-options.webp" width="1280" height="720" alt="방문요양 · 요양보호사가 집에 옵니다. / 주야간보호 · 어르신이 기관에 갑니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-options-illustrated.webp" width="1280" height="720" alt="방문요양 · 요양보호사가 집에 옵니다. / 주야간보호 · 어르신이 기관에 갑니다." loading="lazy" decoding="async">
   <figcaption>집에서 도움을 받을지 기관에서 지낼지 비교합니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 두 가지를 함께 이용하고 싶다면 일정이 겹치지 않는지, 월 한도액 안에서 가능한지 각 기관과 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-search-steps.webp" width="1280" height="720" alt="가까운 기관을 찾고 전화로 상담한 뒤 이용 일정과 비용을 정합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-search-steps-illustrated.webp" width="1280" height="720" alt="가까운 기관을 찾고 전화로 상담한 뒤 이용 일정과 비용을 정합니다." loading="lazy" decoding="async">
   <figcaption>기관에 전화해 이용 가능 여부를 확인합니다.</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/after-cost.webp" width="1280" height="720" alt="기관에 이용 요일과 시간, 급여 본인부담금, 식사비 등 별도 비용을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/after-cost-illustrated.webp" width="1280" height="720" alt="기관에 이용 요일과 시간, 급여 본인부담금, 식사비 등 별도 비용을 확인합니다." loading="lazy" decoding="async">
   <figcaption>같은 일정으로 월 예상 비용을 비교합니다.</figcaption>
 </figure>
 

@@ -16,7 +16,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 혼자 사는 부모님의 생활비가 빠듯하다면 기초연금과 기초생활보장 급여를 함께 알아볼 수 있습니다. 두 제도의 신청 기준과 생계비·병원비·월세를 각각 어느 급여에서 지원하는지 정리했습니다. 기초연금을 이미 받고 있다면 주민센터에서 무엇을 확인해야 하는지도 살펴봅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/senior-benefits.webp" width="1280" height="720" alt="혼자 사는 부모님의 기초연금과 기초생활보장 자격을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/senior-benefits-illustrated.webp" width="1280" height="720" alt="혼자 사는 부모님의 기초연금과 기초생활보장 자격을 확인합니다." loading="lazy" decoding="async">
   <figcaption>기초연금과 기초생활보장 기준을 함께 봅니다.</figcaption>
 </figure>
 
@@ -32,7 +32,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 소득인정액에는 연금이나 근로소득뿐 아니라 재산을 소득으로 환산한 금액도 들어갑니다. 재산을 계산하는 방식과 가구 범위는 제도에 따라 다릅니다. 기초연금은 배우자가 있으면 따로 살아도 부부 기준과 배우자 정보를 확인해야 할 수 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/senior-expenses.webp" width="1280" height="720" alt="생계급여는 기본 생활비, 의료급여는 진료비, 주거급여는 임차료나 집 수리를 지원합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/senior-expenses-illustrated.webp" width="1280" height="720" alt="생계급여는 기본 생활비, 의료급여는 진료비, 주거급여는 임차료나 집 수리를 지원합니다." loading="lazy" decoding="async">
   <figcaption>생활비·진료비·주거비를 급여별로 확인합니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 월세가 가장 부담된다면 상담 때 주거급여도 함께 확인합니다. 세 급여는 선정 기준이 각각 달라 지원 여부가 달라질 수 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/senior-pension.webp" width="1280" height="720" alt="기초연금 수령액과 다른 소득 및 재산을 함께 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/senior-pension-illustrated.webp" width="1280" height="720" alt="기초연금 수령액과 다른 소득 및 재산을 함께 확인합니다." loading="lazy" decoding="async">
   <figcaption>기초연금을 받아도 다른 급여를 신청할 수 있습니다.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 예를 들어 어머니가 기초연금을 받으면서 월세를 내고 있다면, 최근 연금 수령액과 보증금·월세를 알려주고 생계급여와 주거급여를 각각 받을 수 있는지 문의하면 됩니다. 두 제도에서 받는 돈을 단순히 더하기 전에 주민센터에 산정 결과를 확인하는 편이 좋습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/senior-consultation.webp" width="1280" height="720" alt="연금과 재산 및 주거 정보를 메모한 뒤 주소지 주민센터에 문의합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/senior-consultation-illustrated.webp" width="1280" height="720" alt="연금과 재산 및 주거 정보를 메모한 뒤 주소지 주민센터에 문의합니다." loading="lazy" decoding="async">
   <figcaption>상담할 때 연금액과 주거비를 함께 알립니다.</figcaption>
 </figure>
 
