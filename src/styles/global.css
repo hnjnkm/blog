@@ -415,8 +415,7 @@ main {
 .prose .lamp-comparison :is(th, td) { word-break: keep-all; }
 .prose .lamp-comparison :is(th, td):nth-child(2) { white-space: nowrap; }
 .prose .product-purchase { margin-block: 12px 17px; }
-.prose :is(th, td) { padding: .55em .35em; text-align: left; border-bottom: 1px solid var(--divider); }
-.prose th { vertical-align: bottom; }
+.prose :is(th, td) { padding: .55em .35em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--divider); }
 
 @media (width > 900px) {
   .card :is(h2, h3) { line-height: 1.12; }
