@@ -101,7 +101,7 @@ coverCaption: "겨울 아침에는 유리와 창틀이 젖기 쉽습니다."
 
 ## ⑤ 출처
 
-<a class="product-link-preview" href="https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/condensation">
+<a class="product-link-preview" href="https://www.molit.go.kr/USR/policyData/dtl.jsp?id=4099">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/window-condensation/window_nijumado.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>캐나다 천연자원부 창문 결로 안내 ↗</strong><span>유리 표면 온도, 습도와 공기 흐름의 관계를 확인합니다.</span><span class="product-link-domain">natural-resources.canada.ca</span></span>
+  <span class="product-link-copy"><strong>국토교통부 공동주택 결로 줄이기 안내 ↗</strong><span>물기 제거와 환기 등 일상에서 할 수 있는 관리법을 안내합니다.</span><span class="product-link-domain">molit.go.kr</span></span>
 </a>
