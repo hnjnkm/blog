@@ -1,6 +1,7 @@
 import { localePath, type Locale } from './locales';
 
 export const topics = {
+  'window-condensation': { ko: '창문 결로', en: 'Window condensation', ja: '窓の結露', es: 'Condensación en ventanas', 'zh-cn': '窗户结露' },
   'appliance-rebate': { ko: '고효율 가전 환급', en: 'Appliance rebates', ja: '省エネ家電補助', es: 'Ayudas para electrodomésticos', 'zh-cn': '节能家电补贴' },
   'long-term-care': { ko: '장기요양', en: 'Long-term care', ja: '長期介護', es: 'Cuidados de larga duración', 'zh-cn': '长期护理' },
   'bambu-lab-a1': { ko: '뱀부랩', en: 'Bambu Lab', ja: 'Bambu Lab', es: 'Bambu Lab', 'zh-cn': 'Bambu Lab' },
