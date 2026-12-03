@@ -11,6 +11,13 @@ const labels = {
   es: ['Comentarios', 'Nombre', 'Contraseña de edición', 'Comentario', 'Publicar', 'Editar', 'Guardar cambios', 'Cancelar', 'Aún no hay comentarios.', 'No se han podido cargar los comentarios.', 'No se ha podido guardar. Inténtalo de nuevo.', 'La contraseña no coincide.', 'Comentario guardado.'],
 } as const;
 const [title, name, password, body, post, edit, save, cancel, empty, loadError, error, wrong, saved] = labels[locale];
+const editorialNote = {
+  ko: 'juderoom의 글은 AI의 도움을 받아 작성하며, 주제 선정과 내용 검토는 jude가 직접 합니다. 정정할 내용이나 의견, 응원이 있다면 댓글로 남겨주시면 감사하겠습니다.',
+  en: 'AI assists with writing on juderoom. Jude chooses the topics and reviews each article. Comments with corrections, feedback or a word of encouragement are welcome.',
+  'zh-cn': 'juderoom 的文章借助 AI 撰写，选题和内容审核由 jude 亲自负责。欢迎在评论区指出错误、分享意见或留下鼓励。',
+  ja: 'juderoomの記事はAIの補助を受けて執筆し、テーマの選定と内容の確認はjudeが行っています。訂正点やご意見、応援の言葉がありましたら、コメントでお寄せください。',
+  es: 'En juderoom usamos IA como apoyo para redactar. Jude elige los temas y revisa cada artículo. Agradecemos tus correcciones, opiniones y palabras de ánimo en los comentarios.',
+}[locale];
 const nicknames = {
   ko: { button: '랜덤 생성', names: ['느긋한 수달', '꼼꼼한 펭귄', '엉뚱한 여우', '다정한 고래', '부지런한 다람쥐', '호기심 많은 고양이', '산책하는 토끼', '책 읽는 곰', '낮잠 자는 판다', '용감한 참새', '조용한 부엉이', '쾌활한 돌고래'] },
   en: { button: 'Random name', names: ['Easygoing Otter', 'Careful Penguin', 'Curious Fox', 'Gentle Whale', 'Busy Squirrel', 'Playful Cat', 'Wandering Rabbit', 'Bookish Bear', 'Sleepy Panda', 'Brave Sparrow', 'Quiet Owl', 'Cheerful Dolphin'] },
@@ -23,6 +30,7 @@ const nicknames = {
   <section class="comments" aria-labelledby="comments-heading" data-comments={`${api}/comments/${encodeURIComponent(slug)}`}
     data-post={post} data-edit={edit} data-save={save} data-empty={empty} data-load-error={loadError} data-error={error} data-wrong={wrong} data-saved={saved}>
     <h2 id="comments-heading">{title}</h2>
+    <p class="prose editorial-note">{editorialNote}</p>
     <form hidden>
       <div class="comment-fields">
         <div class="comment-field comment-name-field smoothed">
@@ -164,6 +172,7 @@ const nicknames = {
 <style>
   .comments { margin-top: clamp(120px, 18vw, 176px); }
   h2 { margin: 0 0 20px; font-size: 1.25rem; }
+  .editorial-note { margin: 0 0 26px; }
   .comments form { --form-gap: 8px; --button-inset: 4px; }
   .comment-fields { display: grid; gap: var(--form-gap); margin-bottom: var(--form-gap); }
   .comment-input, .comment-field {
