@@ -6,17 +6,17 @@ topic: long-term-care
 category: living
 type: guide
 publishedAt: 2026-12-03
-cover: "/images/covers/basic-livelihood-benefits-application.webp"
-shareImage: "/images/og/covers/basic-livelihood-benefits-application.jpg"
+cover: "/images/covers/basic-livelihood-benefits-application-center.webp"
+shareImage: "/images/og/covers/basic-livelihood-benefits-application-center.jpg"
 coverStyle: "photo"
-coverAlt: "연보라 배경에 놓인 신청 서류 일러스트"
+coverAlt: "연보라 배경에 행정복지센터를 나타낸 건물 일러스트"
 coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 ---
 
 기초생활수급자 신청을 온라인으로 할 수 있는지는 어떤 급여를 받으려는지에 따라 달라집니다. 생계급여와 의료급여는 주소지 주민센터에서 신청하고, 주거급여는 복지로에서도 접수할 수 있습니다. 부모님 대신 알아보는 가족이 준비할 서류와 접수 뒤 조사 과정도 정리했습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/basic-apply-routes.webp" width="1280" height="720" alt="생계·의료급여는 주소지 주민센터에서 신청합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/basic-apply-routes-v2.webp" width="1280" height="720" alt="생계·의료급여는 주소지 주민센터에서 신청합니다." loading="lazy" decoding="async">
   <figcaption>받으려는 급여부터 확인합니다.</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 예를 들어 부모님이 월세와 생활비를 함께 지원받고 싶다면, 주민센터에서 **생계급여와 주거급여를 함께 상담하고 싶다**고 말하면 됩니다. 복지로에서 주거급여만 접수하면 생계급여 신청까지 같이 들어가지는 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/basic-apply-online.webp" width="1280" height="720" alt="복지로에서 로그인하고 복지급여 신청 메뉴의 주거급여를 선택한 뒤 서류를 첨부합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/basic-apply-online-v2.webp" width="1280" height="720" alt="복지로에서 로그인하고 복지급여 신청 메뉴의 주거급여를 선택한 뒤 서류를 첨부합니다." loading="lazy" decoding="async">
   <figcaption>주거급여는 복지로에서 바로 신청할 수 있습니다.</figcaption>
 </figure>
 
@@ -45,12 +45,12 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 제출 후에는 신청 내역에 접수 건이 표시되는지 확인합니다. 모의계산이나 서비스 안내 화면은 자격을 가늠하는 데 쓸 수 있으며, 실제 신청은 신청서를 제출해야 접수됩니다.
 
 <a class="product-link-preview" href="https://www.bokjiro.go.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/smartphone_big_screen_u.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>복지로에서 주거급여 신청하기 ↗</strong><span>로그인 후 복지급여 신청에서 주거급여를 선택합니다.</span><span class="product-link-domain">bokjiro.go.kr</span></span>
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/basic-apply-documents.webp" width="1280" height="720" alt="신분증과 주거·소득 자료를 챙기고, 창구에서 신청서와 금융정보 제공동의서를 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/basic-apply-documents-v2.webp" width="1280" height="720" alt="신분증과 주거·소득 자료를 챙기고, 창구에서 신청서와 금융정보 제공동의서를 확인합니다." loading="lazy" decoding="async">
   <figcaption>가구 상황에 따라 필요한 서류가 달라집니다.</figcaption>
 </figure>
 
@@ -66,7 +66,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 가족 등 관계인도 신청할 수 있습니다. 따로 사는 자녀가 부모님 대신 간다면 부모님 주소지 주민센터에 먼저 전화해 대리인 신분증 외에 가족관계 확인 서류나 위임 관련 서류가 필요한지, 부모님이 직접 서명할 서식이 있는지 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/long-term-care/basic-apply-review.webp" width="1280" height="720" alt="신청 접수 후 가구의 소득과 재산을 조사하고 결과를 통지합니다." loading="lazy" decoding="async">
+  <img src="../../images/long-term-care/basic-apply-review-v2.webp" width="1280" height="720" alt="신청 접수 후 가구의 소득과 재산을 조사하고 결과를 통지합니다." loading="lazy" decoding="async">
   <figcaption>접수 뒤에는 가구 조사와 결과 통지가 이어집니다.</figcaption>
 </figure>
 
@@ -79,12 +79,12 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 ## ⑤ 공식 안내
 
 <a class="product-link-preview" href="https://www.mohw.go.kr/menu.es?mid=a10708010200">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/job_kokuseichousa.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>보건복지부 기초생활보장 절차 ↗</strong><span>신청 서식, 조사와 결정 절차를 확인합니다.</span><span class="product-link-domain">mohw.go.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.gimpo.go.kr/portal/selectBbsNttView.do?bbsNo=525&amp;key=3884&amp;nttNo=984911&amp;pageIndex=1&amp;pageUnit=10&amp;searchCnd=all">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/building_kuyasyo.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>2026년 국민기초생활수급 신청 안내 ↗</strong><span>방문 신청과 복지로로 접수 가능한 급여를 확인합니다.</span><span class="product-link-domain">gimpo.go.kr</span></span>
 </a>
 
@@ -93,4 +93,9 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 <a class="product-link-preview" href="/articles/senior-living-expense-support/">
   <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여의 차이를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+<a class="product-link-preview" href="/articles/basic-pension-application/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/nenkin_techou_obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>5편 · 기초연금 신청 방법 ↗</strong><span>만 65세 신청 시기와 온라인·대리 신청을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
