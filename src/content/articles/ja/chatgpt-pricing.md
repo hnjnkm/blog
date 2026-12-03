@@ -7,7 +7,7 @@ cardSummary: "無料・Go・Plus・Proを比較し、作業に合うプランの
 topic: chatgpt
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-15"
+publishedAt: "2026-11-16"
 cover: "/images/covers/chatgpt-pricing-photo.webp"
 coverAlt: "明るい仕事部屋の白い机に置かれたノートパソコン"
 coverStyle: "photo"

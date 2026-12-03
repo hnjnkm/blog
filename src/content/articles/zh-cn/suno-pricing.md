@@ -7,7 +7,7 @@ cardSummary: "比较 Suno 的价格、生成点数、每月下载上限和商用
 topic: suno
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-16"
+publishedAt: "2026-11-18"
 cover: "/images/covers/suno-pricing-headphones.webp"
 coverAlt: "耳机与投影的黑白照片"
 shareImage: "/images/og/covers/suno-pricing-headphones.jpg"

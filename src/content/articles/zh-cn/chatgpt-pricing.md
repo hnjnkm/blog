@@ -7,7 +7,7 @@ cardSummary: "对比 ChatGPT 四种个人套餐，按工作需要选出适合自
 topic: chatgpt
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-15"
+publishedAt: "2026-11-16"
 cover: "/images/covers/chatgpt-pricing-photo.webp"
 coverAlt: "明亮工作室里白色书桌上的笔记本电脑"
 coverStyle: "photo"

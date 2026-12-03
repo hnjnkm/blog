@@ -7,7 +7,7 @@ cardSummary: "Comparamos cuatro lámparas de escritorio por precio en EE. UU., m
 topic: desk-lamps
 category: "living"
 type: "guide"
-publishedAt: "2026-11-14"
+publishedAt: "2026-11-15"
 cover: "/images/covers/desk-lamp-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/desk-lamp-photo.jpg"

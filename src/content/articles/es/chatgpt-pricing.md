@@ -7,7 +7,7 @@ cardSummary: "Compara los planes de ChatGPT y elige según el trabajo que haces.
 topic: chatgpt
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-15"
+publishedAt: "2026-11-16"
 cover: "/images/covers/chatgpt-pricing-photo.webp"
 coverAlt: "Portátil sobre un escritorio blanco en una habitación luminosa"
 coverStyle: "photo"

@@ -5,7 +5,7 @@ cardSummary: "우리 집 지원금액과 남은 잔액을 확인하고, 난방 �
 topic: energy-voucher
 category: living
 type: guide
-publishedAt: 2026-11-26
+publishedAt: 2026-11-25
 cover: "/images/covers/energy-voucher-usage.webp"
 coverStyle: "photo"
 coverAlt: "등유통과 기름난로가 나란히 놓인 그림"

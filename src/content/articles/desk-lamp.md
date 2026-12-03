@@ -5,7 +5,7 @@ cardSummary: "책상 조명 네 가지를 비교하고, 노트를 펼치는 자�
 topic: desk-lamps
 category: living
 type: guide
-publishedAt: 2026-11-14
+publishedAt: 2026-11-15
 cover: "/images/covers/desk-lamp-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/desk-lamp-photo.jpg"

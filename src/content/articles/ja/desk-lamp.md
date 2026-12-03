@@ -7,7 +7,7 @@ cardSummary: "定番デスクライト4機種を、米国価格、設置方法�
 topic: desk-lamps
 category: "living"
 type: "guide"
-publishedAt: "2026-11-14"
+publishedAt: "2026-11-15"
 cover: "/images/covers/desk-lamp-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/desk-lamp-photo.jpg"

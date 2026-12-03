@@ -7,7 +7,7 @@ cardSummary: "Compara los precios, créditos, límites de descarga y derechos de
 topic: suno
 category: "tech"
 type: "guide"
-publishedAt: "2026-11-16"
+publishedAt: "2026-11-18"
 cover: "/images/covers/suno-pricing-headphones.webp"
 coverAlt: "Fotografía en blanco y negro de unos auriculares y su sombra"
 shareImage: "/images/og/covers/suno-pricing-headphones.jpg"

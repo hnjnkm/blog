@@ -7,7 +7,7 @@ cardSummary: "比较四款台灯在美国的价格、安装方式、调节范围
 topic: desk-lamps
 category: "living"
 type: "guide"
-publishedAt: "2026-11-14"
+publishedAt: "2026-11-15"
 cover: "/images/covers/desk-lamp-photo.webp"
 coverStyle: "photo"
 shareImage: "/images/og/covers/desk-lamp-photo.jpg"
