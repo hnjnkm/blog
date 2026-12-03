@@ -113,3 +113,10 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
   <span class="product-link-thumbnail"><img src="../../images/energy-voucher/syorui_juminhyou.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험법 ↗</strong><span>대리 신청과 등급판정에 관한 근거를 확인합니다.</span><span class="product-link-domain">law.go.kr</span></span>
 </a>
+
+## ⑦ 돌봄·복지 시리즈
+
+<a class="product-link-preview" href="/articles/long-term-care-after-grade/">
+  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>2편 · 장기요양등급 받은 후 할 일 ↗</strong><span>방문요양과 주야간보호 기관을 찾고 계약하는 순서를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
