@@ -38,7 +38,7 @@ coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
 2026년 12월 3일 기준, 배우자가 금융정보 제공에 동의할 때는 모바일 메시지 기능을 이용할 수 있습니다. 임대차계약서처럼 추가로 내야 하는 자료가 있다면, 온라인 접수를 마친 뒤 온라인이나 방문으로 보완할 수 있습니다. 접수 화면과 담당자의 안내에서 어떤 자료를 언제까지 내야 하는지 확인합니다.
 
 <a class="product-link-preview" href="https://www.bokjiro.go.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/keyboard_smartphone.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/smartphone_big_screen_u.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>복지로에서 기초연금 신청하기 ↗</strong><span>복지급여 신청 메뉴에서 기초연금을 선택합니다.</span><span class="product-link-domain">bokjiro.go.kr</span></span>
 </a>
 
@@ -70,35 +70,35 @@ coverCaption: "만 65세 생일이 있는 달부터 거꾸로 셉니다."
 거동이 불편하거나 거리가 멀어 방문하기 어렵다면 국민연금공단 **1355**에 전화해 ‘찾아뵙는 서비스’를 문의할 수 있습니다. 공단 직원이 방문해 상담과 접수를 돕는 방식입니다.
 
 <a class="product-link-preview" href="tel:1355">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/building_nenkin_jimusyo.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/building_nenkin_jimusyo.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>국민연금공단 1355에 전화하기 ↗</strong><span>방문 신청 지원이나 준비 서류를 문의합니다.</span><span class="product-link-domain">1355</span></span>
 </a>
 
 ## ⑤ 공식 안내
 
 <a class="product-link-preview" href="https://nps.or.kr/pbcpgdnc/mainbiz/getOHAG0059M0.do">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/nenkin_techou_obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/nenkin_techou_obaasan.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>국민연금공단 기초연금 안내 ↗</strong><span>신청처와 찾아뵙는 서비스를 확인합니다.</span><span class="product-link-domain">nps.or.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.nps.or.kr/pnsgdnc/nscvrgdata/getOHAE0002M1.do?menuId=MN24000898&amp;pstId=ZZ202600000000001275">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/keyboard_smartphone.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/keyboard_smartphone.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>복지로 기초연금 온라인 신청 개편 안내 ↗</strong><span>배우자 동의와 서류 보완 방법을 확인합니다.</span><span class="product-link-domain">nps.or.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.goheung.go.kr/welfare/contentsView.do?pageId=welfare65">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/chokin_tsuchou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/money_tsuchou_cashcard.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>기초연금 신청 서류 안내 ↗</strong><span>통장 사본과 대리 신청 서류를 확인합니다.</span><span class="product-link-domain">goheung.go.kr</span></span>
 </a>
 
 ## ⑥ 돌봄·복지 시리즈
 
 <a class="product-link-preview" href="/articles/senior-living-expense-support/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/senior-living-expense-support.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 기초생활보장 급여를 비교합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/building_yakuba_machi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-livelihood-benefits-application-center.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>생계·의료·주거급여의 신청 경로를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

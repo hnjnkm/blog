@@ -68,7 +68,7 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 공단 대표전화 **1577-1000**에 어르신의 주소지를 알려주면 담당 운영센터와 접수 경로를 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.longtermcare.or.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/computer_search_kensaku.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험 홈페이지 ↗</strong><span>장기요양인정 신청 메뉴에서 접수를 시작합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
 </a>
 
@@ -105,12 +105,12 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 ## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://www.longtermcare.or.kr/npbs/e/b/201/npeb201m01.web?menuId=npe0000000030">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/envelop_paper.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>국민건강보험공단 장기요양인정 안내 ↗</strong><span>신청 자격과 접수 방법을 확인합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.law.go.kr/법령/노인장기요양보험법">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/document_syorui_pen.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험법 ↗</strong><span>대리 신청과 등급판정에 관한 근거를 확인합니다.</span><span class="product-link-domain">law.go.kr</span></span>
 </a>
 
@@ -119,16 +119,16 @@ coverCaption: "가족이 어르신을 대신해 신청할 수 있습니다."
 현재 읽고 있는 글은 1편입니다.
 
 <a class="product-link-preview" href="/articles/long-term-care-after-grade/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/long-term-care-after-grade-consultation.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>2편 · 장기요양등급 받은 후 할 일 ↗</strong><span>방문요양과 주야간보호를 비교하고 기관을 찾습니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/senior-living-expense-support/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/senior-living-expense-support.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-livelihood-benefits-application-center.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>복지로 온라인 신청이 가능한 급여와 주민센터 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

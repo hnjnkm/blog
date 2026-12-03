@@ -75,47 +75,47 @@ coverCaption: "부모님이 받을 수 있는 생활비 지원을 확인합니�
 난방비가 부담된다면 에너지바우처도 함께 확인할 수 있습니다. 기초생활급여 수급 여부와 세대원 조건을 함께 봅니다.
 
 <a class="product-link-preview" href="/articles/energy-voucher-eligibility/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/energy-voucher-seasons.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>에너지바우처 대상자 확인 ↗</strong><span>난방비 지원을 받을 수 있는 두 조건을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 ## ⑤ 공식 안내
 
 <a class="product-link-preview" href="https://basicpension.mohw.go.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/money_tsuchou_happy_woman.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>보건복지부 기초연금 안내 ↗</strong><span>신청 자격과 신청처를 확인합니다.</span><span class="product-link-domain">basicpension.mohw.go.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.bokjiro.go.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/smartphone_big_screen_u.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>복지로 복지서비스 안내 ↗</strong><span>생계·의료·주거급여를 검색해 지원 내용을 확인합니다.</span><span class="product-link-domain">bokjiro.go.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="tel:129">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/soudan_madoguchi_foreigner.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>보건복지상담센터 129 ↗</strong><span>상담을 통해 주소지 신청 경로를 확인합니다.</span><span class="product-link-domain">129</span></span>
 </a>
 
 ## ⑥ 돌봄·복지 시리즈
 
 <a class="product-link-preview" href="/articles/long-term-care-grade-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/long-term-care-grade-application-elder.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>1편 · 장기요양등급 신청 방법 ↗</strong><span>가족 대리 신청과 방문조사 준비를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/long-term-care-after-grade/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/long-term-care-after-grade-consultation.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>2편 · 장기요양등급 받은 후 할 일 ↗</strong><span>방문요양과 주야간보호를 비교하고 기관을 찾습니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 현재 읽고 있는 글은 3편입니다.
 
 <a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-livelihood-benefits-application-center.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>복지로 온라인 신청이 가능한 급여와 주민센터 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/basic-pension-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/nenkin_techou_obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-pension-application.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>5편 · 기초연금 신청 방법 ↗</strong><span>만 65세 신청 시기와 온라인·대리 신청을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

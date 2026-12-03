@@ -484,6 +484,15 @@ main {
   border-radius: 0;
   clip-path: none;
 }
+.product-link-thumbnail--cover,
+.product-link-thumbnail--illustration {
+  align-self: center;
+  aspect-ratio: 16 / 9;
+  min-height: 0;
+}
+.product-link-thumbnail--cover img,
+.product-link-thumbnail--illustration img { width: 100%; object-fit: contain; }
+.product-link-thumbnail--illustration img { padding: 4px; }
 .product-link-copy { align-self: center; display: grid; gap: 3px; min-width: 0; font-size: .8125rem; color: var(--muted); }
 .product-link-copy strong { color: var(--text); font-size: .9375rem; }
 .product-link-domain, .product-link-preview:hover strong { text-decoration: underline; text-underline-offset: .2em; }

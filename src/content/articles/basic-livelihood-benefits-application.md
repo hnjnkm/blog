@@ -45,7 +45,7 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 제출 후에는 신청 내역에 접수 건이 표시되는지 확인합니다. 모의계산이나 서비스 안내 화면은 자격을 가늠하는 데 쓸 수 있으며, 실제 신청은 신청서를 제출해야 접수됩니다.
 
 <a class="product-link-preview" href="https://www.bokjiro.go.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/smartphone_big_screen_u.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/smartphone_big_screen_u.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>복지로에서 주거급여 신청하기 ↗</strong><span>로그인 후 복지급여 신청에서 주거급여를 선택합니다.</span><span class="product-link-domain">bokjiro.go.kr</span></span>
 </a>
 
@@ -79,23 +79,23 @@ coverCaption: "받으려는 급여에 따라 신청처가 달라집니다."
 ## ⑤ 공식 안내
 
 <a class="product-link-preview" href="https://www.mohw.go.kr/menu.es?mid=a10708010200">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/job_kokuseichousa.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/soudan_uketsuke_madoguchi_sheet.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>보건복지부 기초생활보장 절차 ↗</strong><span>신청 서식, 조사와 결정 절차를 확인합니다.</span><span class="product-link-domain">mohw.go.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.gimpo.go.kr/portal/selectBbsNttView.do?bbsNo=525&amp;key=3884&amp;nttNo=984911&amp;pageIndex=1&amp;pageUnit=10&amp;searchCnd=all">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/building_kuyasyo.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/building_yakuba_machi.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>2026년 국민기초생활수급 신청 안내 ↗</strong><span>방문 신청과 복지로로 접수 가능한 급여를 확인합니다.</span><span class="product-link-domain">gimpo.go.kr</span></span>
 </a>
 
 ## ⑥ 돌봄·복지 시리즈
 
 <a class="product-link-preview" href="/articles/senior-living-expense-support/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/senior-living-expense-support.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여의 차이를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/basic-pension-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/nenkin_techou_obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-pension-application.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>5편 · 기초연금 신청 방법 ↗</strong><span>만 65세 신청 시기와 온라인·대리 신청을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

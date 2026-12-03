@@ -58,7 +58,7 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 일정이 맞는 기관과 상담할 때 인정서와 이용계획서를 준비합니다. 이용 요일과 시간, 첫 이용일, 서비스 범위와 비용을 확인한 뒤 계약서를 작성하고 사본을 받아둡니다.
 
 <a class="product-link-preview" href="https://www.longtermcare.or.kr/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/soudan_madoguchi.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/computer_search_kensaku.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험 홈페이지 ↗</strong><span>장기요양기관 찾기에서 지역과 급여 종류를 선택합니다.</span><span class="product-link-domain">longtermcare.or.kr</span></span>
 </a>
 
@@ -80,25 +80,25 @@ coverCaption: "인정서를 확인한 뒤 돌봄기관에 연락합니다."
 ## ⑤ 공식 안내
 
 <a class="product-link-preview" href="https://www.law.go.kr/법령/노인장기요양보험법/제40조">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/long-term-care/link-cards/dentaku_businesswoman.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>노인장기요양보험법 제40조 ↗</strong><span>재가급여 본인부담금의 기준을 확인합니다.</span><span class="product-link-domain">law.go.kr</span></span>
 </a>
 
 ## ⑥ 돌봄·복지 시리즈
 
 <a class="product-link-preview" href="/articles/long-term-care-grade-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/long-term-care-grade-application-elder.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>1편 · 장기요양등급 신청 방법 ↗</strong><span>가족 대리 신청과 방문조사 준비를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 현재 읽고 있는 글은 2편입니다.
 
 <a class="product-link-preview" href="/articles/senior-living-expense-support/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/obaasan.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/senior-living-expense-support.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>3편 · 혼자 사는 어르신 생활비 지원 ↗</strong><span>기초연금과 생계·의료·주거급여를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
 
 <a class="product-link-preview" href="/articles/basic-livelihood-benefits-application/">
-  <span class="product-link-thumbnail"><img src="../../images/long-term-care/syorui_juminhyou.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/basic-livelihood-benefits-application-center.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>4편 · 기초생활수급자 신청 방법 ↗</strong><span>복지로 온라인 신청이 가능한 급여와 주민센터 서류를 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
