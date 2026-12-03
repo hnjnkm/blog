@@ -495,4 +495,9 @@ main {
 .product-link-thumbnail--illustration img { padding: 4px; }
 .product-link-copy { align-self: center; display: grid; gap: 3px; min-width: 0; font-size: .8125rem; color: var(--muted); }
 .product-link-copy strong { color: var(--text); font-size: .9375rem; }
+.product-link-copy > span:not(.product-link-domain) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .product-link-domain, .product-link-preview:hover strong { text-decoration: underline; text-underline-offset: .2em; }
