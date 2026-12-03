@@ -70,8 +70,6 @@ coverAlt: "연한 녹색 배경에 냉장고 한 대를 배치한 그림"
 
 가구가 신청 대상이고 접수가 열려 있다면, 후보 모델이 한전의 대상 품목인지 확인합니다. 판매 옵션에 적힌 **전체 모델명**, 제품의 **에너지소비효율등급**, 라벨의 **적용기준 시행일**을 공식 기준과 대조합니다. 이름이 비슷해도 옵션별로 모델명이 다를 수 있습니다.
 
-2편에서는 냉장고와 세탁기 모델명을 어디서 찾고, 공식 대상 제품 조회에서 어떤 항목을 비교하는지 다룹니다.
-
 ## ⑥ 공식 안내
 
 <a class="product-link-preview" href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/162247/view">
@@ -97,4 +95,16 @@ coverAlt: "연한 녹색 배경에 냉장고 한 대를 배치한 그림"
 <a class="product-link-preview" href="https://eep.energy.or.kr/pds/view.aspx?cate=1&amp;no=185">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/appliance-rebate/kaden_reizouko_open.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>으뜸효율 가전제품 환급사업 도움말 ↗</strong><span>과거 사업의 동일 제품 중복 지원 기준을 확인합니다.</span><span class="product-link-domain">eep.energy.or.kr</span></span>
+</a>
+
+## ⑦ 고효율 가전 환급 시리즈
+
+<a class="product-link-preview" href="/articles/high-efficiency-appliance-rebate-products/">
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/high-efficiency-appliance-rebate-products.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>2편 · 고효율 가전 환급 대상 제품 조회 ↗</strong><span>모델명과 실제 효율등급 라벨을 확인합니다.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+<a class="product-link-preview" href="/articles/high-efficiency-appliance-rebate-application/">
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../images/covers/high-efficiency-appliance-rebate-application.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>3편 · 고효율 가전 환급 신청 방법 ↗</strong><span>영수증·거래내역서·제품 사진을 준비합니다.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>

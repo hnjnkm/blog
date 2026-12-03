@@ -72,8 +72,6 @@ The 2025 nationwide program barred duplicate support for the same unit if KEPCO 
 
 Once you know your household is eligible and applications are open, compare the full model number and the energy label against KEPCO’s official criteria. Check the rating and the effective date on the label. A different finish or sales option can have a different model code.
 
-Part 2 will cover where to find the exact code on a refrigerator or washing machine and what to compare in the official lookup.
-
 ## ⑥ Official sources
 
 <a class="product-link-preview" href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/162247/view">
@@ -99,4 +97,16 @@ Part 2 will cover where to find the exact code on a refrigerator or washing mach
 <a class="product-link-preview" href="https://eep.energy.or.kr/pds/view.aspx?cate=1&amp;no=185">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/appliance-rebate/kaden_reizouko_open.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Top-efficiency rebate FAQ ↗</strong><span>Review the former rules on duplicate claims.</span><span class="product-link-domain">eep.energy.or.kr</span></span>
+</a>
+
+## ⑦ Appliance rebate series
+
+<a class="product-link-preview" href="/en/articles/high-efficiency-appliance-rebate-products/">
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../../images/covers/high-efficiency-appliance-rebate-products.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 2 · Check a model ↗</strong><span>Find the exact model and verify its energy label.</span><span class="product-link-domain">juderoom.com</span></span>
+</a>
+
+<a class="product-link-preview" href="/en/articles/high-efficiency-appliance-rebate-application/">
+  <span class="product-link-thumbnail product-link-thumbnail--cover"><img src="../../../images/covers/high-efficiency-appliance-rebate-application.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Part 3 · Apply with purchase documents ↗</strong><span>Prepare the receipt, transaction record and product photos.</span><span class="product-link-domain">juderoom.com</span></span>
 </a>
