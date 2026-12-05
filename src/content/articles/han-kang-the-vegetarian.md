@@ -3,6 +3,7 @@ title: "한강 『채식주의자』 책 소개｜줄거리와 세 사람의 시
 description: "한강 소설 『채식주의자』가 어떤 책인지 결말 공개 없이 소개합니다. 영혜가 고기를 끊은 뒤 남편·형부·언니의 시선이 이어지는 이유와 창비 개정판 정보를 살펴봅니다."
 cardSummary: "영혜가 고기를 끊은 뒤, 같은 가족의 이야기가 세 사람의 시선으로 이어집니다. 결말을 밝히지 않고 읽을 지점을 짚었습니다."
 category: living
+topic: books
 type: guide
 publishedAt: 2026-12-05
 cover: "/images/covers/han-kang-the-vegetarian.webp"
