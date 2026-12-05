@@ -1,0 +1,85 @@
+---
+title: "CGV汝矣岛停车｜IFC Mall工作日与周末收费"
+description: "首尔CGV汝矣岛验票后，平日3小时1,500韩元，周末和节假日3小时免费。查看IFC Mall车库入口和停车认证。"
+cardSummary: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-05"
+cover: "/images/covers/cgv-yeouido-parking.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Yeouido (IFC Mall)"
+coverCaption: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
+locale: "zh-cn"
+translationKey: "cgv-yeouido-parking"
+---
+
+首尔IFC Mall的CGV汝矣岛（CGV 여의도）办理观影停车认证后，**平日3小时1,500韩元，周末和节假日3小时免费**。在地下5至7层停车，离场前可用手机电影票或影院自助机认证。
+
+<aside class="review-note smoothed" aria-label="核对日期">
+  <p>已于<time datetime="2026-12-05">2026年12月5日</time>核对官方停车信息。</p>
+</aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-rates-en.webp" alt="验票后的3小时停车费按日期区分。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>验票后的3小时停车费按日期区分。</figcaption>
+</figure>
+
+## ① 停车费与优惠时长
+
+| 项目 | 详情 |
+| --- | --- |
+| 观影优惠 | 平日3小时1,500韩元，周末和节假日3小时免费。 |
+| 超时费用 | 超时后每10分钟1,000韩元。 |
+| 停车地点 | 首尔永登浦区国际金融路10号（국제금융로 10），IFC Mall地下5至7层。 |
+| 认证方式 | 在CGV手机电影票或自助机选择“주차인증”。 |
+
+只使用观影优惠时，停车3小时30分钟，平日是4,500韩元，周末及节假日是3,000韩元。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-entry.webp" alt="停车后前往商场L3层的影院。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>停车后前往商场L3层的影院。</figcaption>
+</figure>
+
+## ② 停车场入口
+
+1号停车场靠Parc.1（파크원），2号停车场靠One Sentinel（원센티널）。坐地铁可从汝矣岛站（여의도역）3号出口方向走地下通道。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-ticket.webp" alt="在手机票或影院自助机上办理认证。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>在手机票或影院自助机上办理认证。</figcaption>
+</figure>
+
+## ③ 如何办理停车认证
+
+打开当天的CGV手机电影票，点击底部“주차인증”（停车认证），核对车辆与认证状态。手机操作不便时，可使用影院自助机。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-time.webp" alt="符合条件的商户优惠可以合并。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>符合条件的商户优惠可以合并。</figcaption>
+</figure>
+
+## ④ 出发前还要确认什么？
+
+CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万、10万、15万韩元分别减免1至5小时。结账时请参与商户登记，并在缴费机核对最终费用。
+
+## ⑤ 官方信息与路线
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0112001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-ticket.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>影院官方信息 ↗</strong>
+    <span>可查看停车信息和放映时间。</span>
+    <span class="product-link-domain">cgv.co.kr</span>
+  </span>
+</a>
+
+<a class="product-link-preview" href="https://m.ifcmallseoul.com/kr/visit/park">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>路线与停车信息 ↗</strong>
+    <span>可查看位置和停车详情。</span>
+    <span class="product-link-domain">ifcmallseoul.com</span>
+  </span>
+</a>

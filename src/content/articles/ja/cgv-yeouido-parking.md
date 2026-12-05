@@ -1,0 +1,85 @@
+---
+title: "CGV汝矣島の駐車場｜IFCモールの平日・土日祝料金"
+description: "ソウル・IFCモールのCGV汝矣島は映画チケット認証で平日3時間1,500ウォン、土日祝は3時間無料です。入口と認証方法を紹介します。"
+cardSummary: "CGV汝矣島の駐車場は平日3時間1,500ウォン、土日祝3時間無料です。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-05"
+cover: "/images/covers/cgv-yeouido-parking.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Yeouido (IFC Mall)"
+coverCaption: "CGV汝矣島の駐車場は平日3時間1,500ウォン、土日祝3時間無料です。"
+locale: "ja"
+translationKey: "cgv-yeouido-parking"
+---
+
+ソウルのIFCモールにあるCGV汝矣島（CGV 여의도）は、映画チケットを認証すると**平日は3時間1,500ウォン、土日祝は3時間無料**です。地下5〜7階に停め、モバイルチケットか映画館の端末で認証します。
+
+<aside class="review-note smoothed" aria-label="駐車案内の確認日">
+  <p><time datetime="2026-12-05">2026年12月5日</time>に公式の駐車案内を確認しました。</p>
+</aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-rates-en.webp" alt="チケット認証後、3時間の料金は平日と土日祝で異なります。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>チケット認証後、3時間の料金は平日と土日祝で異なります。</figcaption>
+</figure>
+
+## ① 駐車料金と割引時間
+
+| 項目 | 内容 |
+| --- | --- |
+| 映画鑑賞時の割引 | 平日3時間1,500ウォン、土日祝3時間無料です。 |
+| 超過料金 | 10分ごとに1,000ウォンです。 |
+| 駐車場 | ソウル市永登浦区国際金融路10（국제금융로 10）、IFCモール地下5〜7階です。 |
+| 認証場所 | チケットまたは端末の「주차인증」を使います。 |
+
+映画の割引だけで3時間30分停めた場合、平日は4,500ウォン、土日祝は3,000ウォンです。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-entry.webp" alt="駐車場から映画館のL3階へ上がります。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>駐車場から映画館のL3階へ上がります。</figcaption>
+</figure>
+
+## ② 駐車場の入口
+
+第1駐車場はパークワン（파크원）側、第2駐車場はワンセンティネル（원센티널）側です。電車の場合は汝矣島駅（여의도역）3番出口方面から地下連絡通路を使えます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-ticket.webp" alt="画面の「주차인증」が駐車認証です。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>画面の「주차인증」が駐車認証です。</figcaption>
+</figure>
+
+## ③ 駐車認証の方法
+
+当日のモバイルチケットの下にある「주차인증」を選び、対象車両を確認します。スマートフォンでできない場合は映画館の端末で認証できます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yeouido-time.webp" alt="対象店舗の割引と合算できます。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>対象店舗の割引と合算できます。</figcaption>
+</figure>
+
+## ④ 出発前に確認したいこと
+
+CGVでは対象店舗の割引と合わせて1日最大5時間と案内しています。IFCモールの購入額による割引は2万・4万・6万・10万・15万ウォンでそれぞれ1〜5時間です。対象店舗で登録し、精算機で最終料金を確認します。
+
+## ⑤ 公式案内とアクセス
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0112001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-ticket.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>映画館の公式案内 ↗</strong>
+    <span>駐車情報と上映時間を確認できます。</span>
+    <span class="product-link-domain">cgv.co.kr</span>
+  </span>
+</a>
+
+<a class="product-link-preview" href="https://m.ifcmallseoul.com/kr/visit/park">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>アクセスと駐車案内 ↗</strong>
+    <span>所在地と駐車情報を確認できます。</span>
+    <span class="product-link-domain">ifcmallseoul.com</span>
+  </span>
+</a>

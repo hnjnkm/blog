@@ -1,0 +1,85 @@
+---
+title: "メガボックス弘大の駐車場｜1時間無料と超過料金"
+description: "ソウルのメガボックス弘大は7階で駐車認証すると最初の1時間が無料で、その後30分ごとに3,000ウォンです。"
+cardSummary: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-05"
+cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Hongdae (Anime)"
+coverCaption: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
+locale: "ja"
+translationKey: "megabox-hongdae-parking"
+---
+
+ソウルのメガボックス弘大（메가박스 홍대）は、**7階のPCでクーポンを登録すると入庫から1時間無料**です。その後は30分ごとに3,000ウォンかかります。
+
+<aside class="review-note smoothed" aria-label="駐車案内の確認日">
+  <p><time datetime="2026-12-05">2026年12月5日</time>に公式の駐車案内を確認しました。</p>
+</aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-rates-en.webp" alt="無料時間は入庫から計算します。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>無料時間は入庫から計算します。</figcaption>
+</figure>
+
+## ① 駐車料金と割引時間
+
+| 項目 | 内容 |
+| --- | --- |
+| 映画鑑賞時の割引 | 登録後、入庫から1時間無料です。 |
+| 超過料金 | 30分ごとに3,000ウォンです。 |
+| 駐車場 | ソウル市麻浦区楊花路147（양화로 147）、アイレックス（아일렉스）地下2〜4階です。 |
+| 認証場所 | 7階の駐車認証PC（주차인증 PC）で登録し、出庫時に精算します。 |
+
+13時30分に入庫し、15時30分に出庫すると、登録済みの場合は6,000ウォンです。16時に出ると9,000ウォンです。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-entry.webp" alt="アイレックスの地下2〜4階に停めます。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>アイレックスの地下2〜4階に停めます。</figcaption>
+</figure>
+
+## ② 駐車場の入口
+
+ナビでは「아일렉스 주차장」か「양화로 147」を検索し、駐車後にエレベーターで7階のロビーへ向かいます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="無料クーポンは7階のPCで登録します。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>無料クーポンは7階のPCで登録します。</figcaption>
+</figure>
+
+## ③ 駐車認証の方法
+
+車両番号と当日の予約情報を用意し、「주차인증 PC」でクーポンを登録します。出庫する前に登録が済んでいることを確認します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-train.webp" alt="電車なら弘大入口駅1番出口を使います。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>電車なら弘大入口駅1番出口を使います。</figcaption>
+</figure>
+
+## ④ 出発前に確認したいこと
+
+指定の代替駐車場は公式案内に記載されていません。別の有料駐車場を使う場合はその料金と映画割引の有無を確認します。徒歩なら弘大入口駅（홍대입구역）1番出口が便利です。
+
+## ⑤ 公式案内とアクセス
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>映画館の公式案内 ↗</strong>
+    <span>駐車情報と上映時間を確認できます。</span>
+    <span class="product-link-domain">megabox.co.kr</span>
+  </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>アクセスと駐車案内 ↗</strong>
+    <span>所在地と駐車情報を確認できます。</span>
+    <span class="product-link-domain">map.naver.com</span>
+  </span>
+</a>

@@ -1,0 +1,85 @@
+---
+title: "Megabox Hongdae Parking: 1 Hour Free and Overage Fees"
+description: "At Megabox Hongdae (Anime), validate at the level 7 PC for one hour free from entry. Overage costs ₩3,000 per 30 minutes. Find the Ilex garage and Exit 1."
+cardSummary: "Megabox Hongdae gives one hour free after validation on level 7, then charges ₩3,000 per 30 minutes."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-05"
+cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Hongdae (Anime)"
+coverCaption: "Megabox Hongdae gives one hour free after validation on level 7, then charges ₩3,000 per 30 minutes."
+locale: "en"
+translationKey: "megabox-hongdae-parking"
+---
+
+Megabox Hongdae (메가박스 홍대) offers **one hour of free parking from entry** when you register the coupon on the **level 7 parking PC**. After that, parking costs **₩3,000 per 30 minutes**. The cinema uses the underground garage of the Ilex building (아일렉스).
+
+<aside class="review-note smoothed" aria-label="Parking check date">
+  <p>We checked the official parking guidance on <time datetime="2026-12-05">December 5, 2026</time>.</p>
+</aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-rates-en.webp" alt="One hour free from entry after validating on level 7; then ₩3,000 per 30 minutes." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>One hour free from entry after validating on level 7; then ₩3,000 per 30 minutes.</figcaption>
+</figure>
+
+## ① Parking rates
+
+| Item | Details |
+| --- | --- |
+| Cinema discount | One hour free from entry after coupon registration. |
+| Overage | ₩3,000 per 30 minutes after the first hour. |
+| Parking location | Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seoul. |
+| Validation | Use the level 7 parking PC (주차인증 PC); settle the balance on exit. |
+
+If you arrive at 1:30 p.m. and leave at 3:30 p.m., the validated total is ₩6,000. Leave at 4 p.m. and it is ₩9,000. Allow for time before the film and getting back to the car.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-entry.webp" alt="The Ilex garage occupies B2–B4." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>The Ilex garage occupies B2–B4.</figcaption>
+</figure>
+
+## ② Which entrance should I use?
+
+Search for 아일렉스 주차장 or 양화로 147. Park on **B2–B4**, then take the lift to the cinema lobby on **level 7**.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="Register the free coupon at the level 7 parking PC." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Register the free coupon at the level 7 parking PC.</figcaption>
+</figure>
+
+## ③ How to validate parking
+
+Have your licence plate number and same-day booking ready. Register the free parking coupon on the level 7 PC and check that it went through before returning to your car. Pay any balance on exit.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hongdae-train.webp" alt="Use Hongik University Station Exit 1 if driving is inconvenient." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Use Hongik University Station Exit 1 if driving is inconvenient.</figcaption>
+</figure>
+
+## ④ What else should I check?
+
+The cinema does not list a designated overflow garage. If you park elsewhere, check that operator’s rate and whether the cinema discount is accepted before entering. On foot, use Hongik University Station Exit 1 (홍대입구역 1번 출구).
+
+## ⑤ Official guidance and directions
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>Official cinema information ↗</strong>
+    <span>Check parking and screenings.</span>
+    <span class="product-link-domain">megabox.co.kr</span>
+  </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy">
+    <strong>Directions and parking information ↗</strong>
+    <span>Check the location and parking details.</span>
+    <span class="product-link-domain">map.naver.com</span>
+  </span>
+</a>
