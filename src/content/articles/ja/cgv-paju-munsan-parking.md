@@ -1,0 +1,80 @@
+---
+title: "CGV坡州文山の駐車場｜入庫から3時間無料・アプリと券売機"
+description: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
+cardSummary: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-paju-munsan-parking.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV坡州文山の駐車場"
+coverCaption: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
+locale: "ja"
+translationKey: "cgv-paju-munsan-parking"
+---
+
+CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-rates-en.webp" width="1280" height="720" alt="認証後は入庫から3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>認証後は入庫から3時間無料です。</figcaption>
+</figure>
+
+## ① 超過料金はいくらですか？
+
+14時に入庫し17時30分に出庫すると、超過30分の料金は1,000ウォンです。
+
+| 項目 | 料金 |
+| --- | --- |
+| 鑑賞後に認証 | 入庫から3時間無料です。 |
+| 超過 | 30分ごとに1,000ウォンです。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="地下1・2階に停め、3階の映画館に向かいます。" loading="lazy" decoding="async">
+  <figcaption>地下1・2階に停め、3階の映画館に向かいます。</figcaption>
+</figure>
+
+## ② 駐車場と映画館は何階ですか？
+
+ナビには「CGV 파주문산」または「방촌로 1719-10」と入力します。建物に着いたら地下駐車場の表示を確認します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-validation.webp" width="1280" height="720" alt="鑑賞後にアプリか券売機で手続きします。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後にアプリか券売機で手続きします。</figcaption>
+</figure>
+
+## ③ いつ認証しますか？
+
+当日のチケットで、出庫前に手続きを済ませます。認証せずに出庫して支払った料金は返金されません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-overflow.webp" width="1280" height="720" alt="2本以上見ても無料時間は3時間までです。" loading="lazy" decoding="async">
+  <figcaption>2本以上見ても無料時間は3時間までです。</figcaption>
+</figure>
+
+## ④ 映画を2本見た場合は？
+
+上映の合間の待ち時間や食事も含めて計算します。駐車台数が限られるため、映画館は公共交通機関を勧めています。別の割引駐車場は案内されていません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="地図では文山邑の住所を確認します。" loading="lazy" decoding="async">
+  <figcaption>地図では文山邑の住所を確認します。</figcaption>
+</figure>
+
+## ⑤ 公式案内と地図
+
+坡州市内のほかのCGVと間違えないよう「방촌로 1719-10」を確認します。上映時刻は公式案内で調べられます。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

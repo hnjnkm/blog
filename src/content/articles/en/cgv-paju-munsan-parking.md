@@ -1,0 +1,80 @@
+---
+title: "CGV Paju Munsan parking｜3 hours free with app or ticket-machine validation"
+description: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
+cardSummary: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-paju-munsan-parking.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Paju Munsan parking"
+coverCaption: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
+locale: "en"
+translationKey: "cgv-paju-munsan-parking"
+---
+
+CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-rates-en.webp" width="1280" height="720" alt="The validated allowance starts when you drive in." loading="lazy" decoding="async">
+  <figcaption>The validated allowance starts when you drive in.</figcaption>
+</figure>
+
+## ① How much is extra time?
+
+Enter at 2 p.m. and leave at 5:30 p.m. and the extra 30 minutes cost ₩1,000 after validation.
+
+| Item | Rate |
+| --- | --- |
+| Validated movie visit | Three hours free from entry. |
+| Extra time | ₩1,000 per 30 minutes. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="Park on B1 or B2 and go to level 3 for the cinema." loading="lazy" decoding="async">
+  <figcaption>Park on B1 or B2 and go to level 3 for the cinema.</figcaption>
+</figure>
+
+## ② Which floor do I park on?
+
+Search for CGV 파주문산 or 1719-10 Bangchon-ro (방촌로 1719-10). Follow the basement parking signs at the building.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-validation.webp" width="1280" height="720" alt="After the film, use the CGV app or a ticket machine." loading="lazy" decoding="async">
+  <figcaption>After the film, use the CGV app or a ticket machine.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+Use your same-day movie ticket before driving out. The branch says it cannot refund a charge already paid on exit without validation.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-overflow.webp" width="1280" height="720" alt="Two or more films still qualify for a maximum of three hours." loading="lazy" decoding="async">
+  <figcaption>Two or more films still qualify for a maximum of three hours.</figcaption>
+</figure>
+
+## ④ Can I stack two movie tickets?
+
+Include any meal or break between screenings in your estimate. Spaces are limited, and the cinema recommends public transport. It lists no separate lot with the discount.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="Check the address before choosing a destination in Paju." loading="lazy" decoding="async">
+  <figcaption>Check the address before choosing a destination in Paju.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+Look for Bangchon-ro in Munsan-eup and check showtimes on the CGV branch page.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

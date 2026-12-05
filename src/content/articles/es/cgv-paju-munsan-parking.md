@@ -1,0 +1,80 @@
+---
+title: "Aparcamiento en CGV Paju Munsan｜3 horas gratis con validación en app o máquina"
+description: "CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra ₩1.000 cada 30 min."
+cardSummary: "CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra ₩1.000 cada 30 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-paju-munsan-parking.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en CGV Paju Munsan"
+coverCaption: "CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra ₩1.000 cada 30 min."
+locale: "es"
+translationKey: "cgv-paju-munsan-parking"
+---
+
+CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra ₩1.000 cada 30 min.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-rates-en.webp" width="1280" height="720" alt="Al validar, las tres horas cuentan desde la entrada del coche." loading="lazy" decoding="async">
+  <figcaption>Al validar, las tres horas cuentan desde la entrada del coche.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta el tiempo adicional?
+
+Entra a las 14:00 y sal a las 17:30. Tras validar, la media hora adicional cuesta 1.000 wones.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Con validación | Tres horas gratis desde la entrada. |
+| Tiempo adicional | 1.000 wones por cada 30 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="Usa B1 o B2 y sube a la tercera planta para ir al cine." loading="lazy" decoding="async">
+  <figcaption>Usa B1 o B2 y sube a la tercera planta para ir al cine.</figcaption>
+</figure>
+
+## ② ¿En qué planta se aparca?
+
+Busca CGV 파주문산 o 방촌로 1719-10. Sigue las señales del aparcamiento subterráneo al llegar.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-validation.webp" width="1280" height="720" alt="Después de la película, usa la app de CGV o la máquina de entradas." loading="lazy" decoding="async">
+  <figcaption>Después de la película, usa la app de CGV o la máquina de entradas.</figcaption>
+</figure>
+
+## ③ ¿Dónde se valida la entrada?
+
+Valida con la entrada de ese día antes de salir. Si pagas sin validar, la sucursal indica que el cargo no es reembolsable.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-overflow.webp" width="1280" height="720" alt="Incluso con dos películas o más, el máximo sigue siendo de tres horas." loading="lazy" decoding="async">
+  <figcaption>Incluso con dos películas o más, el máximo sigue siendo de tres horas.</figcaption>
+</figure>
+
+## ④ ¿Puedo sumar el tiempo de dos películas?
+
+Cuenta las pausas y el tiempo de comer. Hay pocas plazas, y el cine recomienda el transporte público. La sucursal no indica otro aparcamiento con descuento.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="El cine está en Munsan-eup, dentro de Paju." loading="lazy" decoding="async">
+  <figcaption>El cine está en Munsan-eup, dentro de Paju.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+Comprueba que el mapa indique 방촌로 1719-10 y consulta las sesiones en la página de CGV.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
