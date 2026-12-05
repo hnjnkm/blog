@@ -15,7 +15,16 @@ coverCaption: "조예은의 단편 여덟 편을 묶은 두 번째 소설집입�
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
-조예은의 『트로피컬 나이트』는 유치원에서 사라진 아이, 괴물을 거둔 노인, 곰 인형이 된 몽마가 등장하는 단편집입니다. 「할로우 키즈」부터 「푸른 머리칼의 살인마」까지 여덟 편이 실려 있고, 편마다 무서움의 결이 다릅니다. 각 단편이 어떻게 시작하고 어떤 장면을 눈여겨볼 만한지, 결말을 밝히지 않고 소개합니다. 종이책 가격이 궁금하다면 <a href="https://link.coupang.com/a/je6tNXmZk4" rel="sponsored">쿠팡에서 『트로피컬 나이트』 가격 보기</a>로 확인할 수 있습니다.
+조예은의 『트로피컬 나이트』는 유치원에서 사라진 아이, 괴물을 거둔 노인, 곰 인형이 된 몽마가 등장하는 단편집입니다. 「할로우 키즈」부터 「푸른 머리칼의 살인마」까지 여덟 편이 실려 있고, 편마다 무서움의 결이 다릅니다. 각 단편이 어떻게 시작하고 어떤 장면을 눈여겨볼 만한지, 결말을 밝히지 않고 소개합니다.
+
+<a class="product-link-preview" href="https://link.coupang.com/a/je6tNXmZk4" rel="sponsored">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/books/tropical-night-cover.webp" alt="" loading="lazy" decoding="async"></span>
+  <span class="product-link-copy">
+    <strong>쿠팡에서 『트로피컬 나이트』 종이책 가격 보기 ↗</strong>
+    <span>조예은 지음 · 한겨레출판 · 가격과 배송을 확인합니다.</span>
+    <span class="product-link-domain">link.coupang.com</span>
+  </span>
+</a>
 
 <figure class="section-illustration">
   <img src="../../images/books/tropical-night-contents.webp" alt="펼쳐 놓은 책 일러스트" width="1280" height="720" loading="lazy" decoding="async">
