@@ -1,0 +1,80 @@
+---
+title: "Megabox Hwagok parking｜3 hours free from entry and the level 1 exit booth"
+description: "Megabox Hwagok gives 3 hours free from entry if you show your ticket at the level 1 exit booth. Then ₩2,000 per 30 min."
+cardSummary: "Megabox Hwagok gives 3 hours free from entry if you show your ticket at the level 1 exit booth. Then ₩2,000 per 30 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-hwagok-parking.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Hwagok parking"
+coverCaption: "Megabox Hwagok gives 3 hours free from entry if you show your ticket at the level 1 exit booth. Then ₩2,000 per 30 min."
+locale: "en"
+translationKey: "megabox-hwagok-parking"
+---
+
+Megabox Hwagok gives 3 hours free from entry if you show your ticket at the level 1 exit booth. Then ₩2,000 per 30 min.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hwagok-rates-en.webp" width="1280" height="720" alt="Show your movie ticket for three hours free from entry." loading="lazy" decoding="async">
+  <figcaption>Show your movie ticket for three hours free from entry.</figcaption>
+</figure>
+
+## ① How much does extra time cost?
+
+If you enter at 2 p.m. and leave at 5:30 p.m., the extra half hour costs ₩2,000. One movie ticket covers one vehicle.
+
+| Item | Rate |
+| --- | --- |
+| Show a movie ticket on exit | Three hours free from entry. |
+| Extra time | ₩2,000 per 30 minutes. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="Use the basement garage in the Mega Square building." loading="lazy" decoding="async">
+  <figcaption>Use the basement garage in the Mega Square building.</figcaption>
+</figure>
+
+## ② Where do I park?
+
+Navigate to 142 Hwagok-ro (화곡로 142), Gangseo-gu, Seoul. The branch says parking on surrounding roads is prohibited, so follow the building’s parking signs.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hwagok-validation.webp" width="1280" height="720" alt="Show it at the level 1 parking booth as you drive out." loading="lazy" decoding="async">
+  <figcaption>Show it at the level 1 parking booth as you drive out.</figcaption>
+</figure>
+
+## ③ Where do I show the ticket?
+
+The cinema lobby is on level 4. Keep the ticket handy for the exit booth when you return to your car.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hwagok-overflow.webp" width="1280" height="720" alt="For another free allowance, you must leave and wait 30 minutes before driving back in." loading="lazy" decoding="async">
+  <figcaption>For another free allowance, you must leave and wait 30 minutes before driving back in.</figcaption>
+</figure>
+
+## ④ Can I get more free time by seeing two films?
+
+Back-to-back tickets do not extend one continuous stay. The cinema discount cannot be combined with offers from other businesses in the building.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/hwagok-directions.webp" width="1280" height="720" alt="Look for Mega Square at 화곡로 142." loading="lazy" decoding="async">
+  <figcaption>Look for Mega Square at 화곡로 142.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+The branch recommends public transport because the garage is small. It is about a three-minute walk from exit 6 of Hwagok Station (화곡역), Line 5.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
