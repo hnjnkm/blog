@@ -17,7 +17,7 @@ coverCaption: "チャンビが2022年に刊行した韓国語版です。"
 
 ハン・ガンの『菜食主義者』は、恐ろしい夢を見て肉を食べなくなったヨンヘと、その選択を受け入れられない家族の物語です。夫には暮らしを乱す出来事に見えますが、義兄や姉に視点が移ると、同じヨンヘの姿が少しずつ違って見えてきます。結末には触れず、三部のあらすじと花や木の描写をたどります。
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-dinner-table.webp" alt="食卓を囲む家族のイラスト" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>家族が集まる食卓で、ヨンヘの選択をめぐる対立が表に出ます。</figcaption>
 </figure>
@@ -50,7 +50,7 @@ coverCaption: "チャンビが2022年に刊行した韓国語版です。"
 
 家族の食事の場面では、ヨンヘは食べないという意思を何度も示します。誰がその言葉を受け止め、誰が聞き流すのかに目を向けると、食卓で起きていることがよく分かります。
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-trees.webp" alt="緑の木々が集まった森のイラスト" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>後半では、木のように生きたいというヨンヘの思いが見えてきます。</figcaption>
 </figure>

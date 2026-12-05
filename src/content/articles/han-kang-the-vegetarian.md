@@ -17,7 +17,7 @@ coverCaption: "2022년에 새 장정으로 나온 창비 개정판입니다."
 
 한강의 『채식주의자』는 어느 날 고기를 먹지 않겠다고 한 영혜와, 그 결정을 받아들이지 못하는 가족의 이야기입니다. 남편에게는 아내의 갑작스러운 변덕처럼 보이지만, 형부와 언니의 시선으로 옮겨갈수록 같은 일이 다르게 읽힙니다. 결말은 밝히지 않고 세 편이 어떻게 이어지는지, 처음 읽을 때 어디에 눈길을 두면 좋을지 짚어봅니다.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../images/books/the-vegetarian-dinner-table.webp" alt="한 식탁에 둘러앉아 밥을 먹는 가족 일러스트" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>가족이 모인 식탁에서 영혜의 선택을 둘러싼 갈등이 드러납니다.</figcaption>
 </figure>
@@ -50,7 +50,7 @@ coverCaption: "2022년에 새 장정으로 나온 창비 개정판입니다."
 
 가족 식사에서는 영혜가 먹지 않겠다는 말을 여러 번 해야 합니다. 그 말을 받아들이는 사람과 무시하는 사람을 구분해 보면, 고기를 끊는 일이 왜 영혜 혼자 결정할 수 없는 문제처럼 취급되는지 드러납니다.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../images/books/the-vegetarian-trees.webp" alt="초록빛 나무들이 모여 있는 숲 일러스트" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>소설 후반부에는 나무처럼 살고 싶어 하는 영혜의 마음이 드러납니다.</figcaption>
 </figure>

@@ -17,7 +17,7 @@ coverCaption: "图为创批出版社于2022年推出的韩文新版。"
 
 韩江的《素食者》从一个梦写起。英惠在梦见血和肉之后拒绝吃肉，她的丈夫却只顾着担心日常生活被打乱。到了家人聚餐的时候，英惠吃什么成了别人也要插手的事。下面梳理小说的三个部分，并谈谈书中反复出现的花和树，保留结局给读者自己发现。
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-dinner-table.webp" alt="一家人围坐吃饭的插画" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>一家人坐到同一张桌前，英惠的决定引发了正面冲突。</figcaption>
 </figure>
@@ -50,7 +50,7 @@ coverCaption: "图为创批出版社于2022年推出的韩文新版。"
 
 到了餐桌上，英惠一次又一次表示自己不吃。谁把她的话听进去了，谁觉得可以替她决定，这些反应让聚餐有了比吃饭更沉重的意味。
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-trees.webp" alt="一片绿色树林的插画" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>到了小说后半段，英惠越来越向往树的生活。</figcaption>
 </figure>

@@ -17,7 +17,7 @@ coverCaption: "This is Changbi’s 2022 Korean edition."
 
 In Han Kang’s *The Vegetarian*, Yeong-hye stops eating meat after a disturbing dream. Her husband treats the decision as a disruption to their routine, and a family meal turns it into a fight over what she is allowed to refuse. This guide follows the novel’s three parts and looks at what its images of flowers and trees suggest, without giving away the ending.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-dinner-table.webp" alt="Illustration of a family eating together" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>The family meal brings the conflict over Yeong-hye’s choice into the open.</figcaption>
 </figure>
@@ -50,7 +50,7 @@ The immediate trigger is a dream full of blood and meat. It comes to us in fragm
 
 The family meal takes that private experience into public view. Watch who hears her say no, who asks her to explain herself, and who acts as though the matter has already been decided.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-trees.webp" alt="Illustration of a group of green trees" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Trees become increasingly important to Yeong-hye as the novel goes on.</figcaption>
 </figure>

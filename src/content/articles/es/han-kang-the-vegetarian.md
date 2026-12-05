@@ -17,7 +17,7 @@ coverCaption: "Esta es la edición coreana que publicó Changbi en 2022."
 
 En *La vegetariana*, de Han Kang, Yeong-hye deja de comer carne después de una pesadilla. Su marido se preocupa por cómo va a cambiar su vida cotidiana, y una comida familiar acaba poniendo en juego el derecho de Yeong-hye a decidir qué come. Este recorrido por las tres partes de la novela se detiene en sus personajes y en las imágenes de flores y árboles sin revelar el final.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-dinner-table.webp" alt="Ilustración de una familia reunida a la mesa" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>La comida familiar saca a la luz el conflicto en torno a la decisión de Yeong-hye.</figcaption>
 </figure>
@@ -50,7 +50,7 @@ El motivo inmediato es una pesadilla en la que aparecen sangre y carne. El marid
 
 Durante la comida familiar, ella tiene que sostener esa decisión ante todos. Conviene observar quién escucha su negativa, quién le pide explicaciones y quién actúa como si tuviera derecho a decidir por ella.
 
-<figure>
+<figure class="section-illustration">
   <img src="../../../images/books/the-vegetarian-trees.webp" alt="Ilustración de un grupo de árboles verdes" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>En la última parte cobra fuerza el deseo de Yeong-hye de vivir como un árbol.</figcaption>
 </figure>
