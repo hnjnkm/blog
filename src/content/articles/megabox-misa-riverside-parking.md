@@ -1,0 +1,78 @@
+---
+title: "메가박스 미사강변 주차｜입차부터 3시간 무료, 4층 매표소 차량 등록"
+description: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
+cardSummary: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-misa-riverside-parking.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking.jpg"
+coverStyle: "photo"
+coverAlt: "메가박스 미사강변 주차"
+coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
+---
+
+메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/misa-rates-ko.webp" width="1280" height="720" alt="영화를 보고 등록하면 입차부터 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>영화를 보고 등록하면 입차부터 3시간 무료입니다.</figcaption>
+</figure>
+
+## ① 초과 주차비는 얼마인가요?
+
+14시 입차 후 17시 20분에 출차하면 인증 기준 초과 20분에 1,000원입니다.
+
+| 구분 | 주차요금 |
+| --- | --- |
+| 관람 및 차량 등록 | 입차부터 3시간 무료입니다. |
+| 초과 | 10분당 500원입니다. |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/misa-entry.webp" width="1280" height="720" alt="목적지는 미사강변중앙로 218입니다." loading="lazy" decoding="async">
+  <figcaption>목적지는 미사강변중앙로 218입니다.</figcaption>
+</figure>
+
+## ② 내비에는 어떤 주소를 넣나요?
+
+‘메가박스 미사강변’이나 ‘하남시 미사강변중앙로 218’을 검색합니다. 지점 공식 안내에는 차량 진입구나 주차층이 별도로 표시되어 있지 않아 건물 현장 표지로 확인합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/misa-validation.webp" width="1280" height="720" alt="상영관은 5층이고, 주차 등록을 받는 매표소는 4층입니다." loading="lazy" decoding="async">
+  <figcaption>상영관은 5층이고, 주차 등록을 받는 매표소는 4층입니다.</figcaption>
+</figure>
+
+## ③ 상영관 층에서 바로 등록할 수 있나요?
+
+5층 상영관으로 올라가기 전 4층 매표소에 들러 차량번호를 전달합니다. 직원에게 등록이 완료됐는지 확인합니다. 미등록 차량에는 영화 관람 무료 시간이 적용되지 않습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/misa-overflow.webp" width="1280" height="720" alt="5호선 미사역에서 영화관까지 도보 약 300m입니다." loading="lazy" decoding="async">
+  <figcaption>5호선 미사역에서 영화관까지 도보 약 300m입니다.</figcaption>
+</figure>
+
+## ④ 주차 공간이 없을 때는요?
+
+지점은 주차 공간이 적어 대중교통을 권합니다. 할인과 연계되는 외부 주차장은 공식 안내에 명시되어 있지 않으므로, 다른 주차장을 쓰면 현장 요금을 확인합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/misa-directions.webp" width="1280" height="720" alt="‘미사강변(하남종합운동장)’이라는 지점명을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>‘미사강변(하남종합운동장)’이라는 지점명을 확인합니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+하남스타필드점과 별개입니다. 공식 페이지에서 영화 회차를 확인하고 지도에서 미사강변중앙로 218을 확인합니다.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

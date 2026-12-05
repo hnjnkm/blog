@@ -1,0 +1,81 @@
+---
+title: "Aparcamiento en CGV Paju Unjeong｜Hasta 6 horas gratis y acceso por Hall C"
+description: "CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edificio principal de Starfield Village."
+cardSummary: "CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edificio principal de Starfield Village."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-paju-unjeong-parking.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en CGV Paju Unjeong"
+coverCaption: "CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edificio principal de Starfield Village."
+locale: "es"
+translationKey: "cgv-paju-unjeong-parking"
+---
+
+CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edificio principal de Starfield Village.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvunjeong-rates-en.webp" width="1280" height="720" alt="El cine añade dos horas a las cuatro del centro comercial." loading="lazy" decoding="async">
+  <figcaption>El cine añade dos horas a las cuatro del centro comercial.</figcaption>
+</figure>
+
+## ① ¿Cómo se consiguen seis horas gratis?
+
+Si el sistema cuenta 6 horas y 20 minutos, el exceso tras validar cuesta 1.000 wones.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Centro comercial | Cuatro horas gratis. |
+| Con entrada validada | Dos horas adicionales, hasta seis en total. |
+| Exceso | 500 wones por cada 10 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="Usa el Hall C de Village Central, el edificio principal." loading="lazy" decoding="async">
+  <figcaption>Usa el Hall C de Village Central, el edificio principal.</figcaption>
+</figure>
+
+## ② ¿Es lo mismo el edificio C que el Hall C?
+
+Navega a 와석순환로515번길 70. Aparca en B1 o B2 y toma los ascensores 1 a 4 del Hall C hasta la cuarta planta. El edificio C es otro bloque.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvunjeong-validation.webp" width="1280" height="720" alt="Después de la película, usa la máquina del aparcamiento subterráneo." loading="lazy" decoding="async">
+  <figcaption>Después de la película, usa la máquina del aparcamiento subterráneo.</figcaption>
+</figure>
+
+## ③ ¿Dónde valido la entrada?
+
+Valida con la entrada impresa o móvil y confirma que se sumen dos horas antes de salir. Los cargos ya pagados sin validar no se reembolsan.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvunjeong-overflow.webp" width="1280" height="720" alt="Fuera del horario de 10:00 a 22:00 hay accesos distintos para coches y peatones." loading="lazy" decoding="async">
+  <figcaption>Fuera del horario de 10:00 a 22:00 hay accesos distintos para coches y peatones.</figcaption>
+</figure>
+
+## ④ ¿Cómo entro fuera del horario comercial?
+
+En coche, entra por el lado de Village Central Hall C desde una hora antes de la primera sesión. No hay límite de salida. A pie, usa la puerta de la planta 1 entre GATE 2 y 3. Abre una hora antes de la primera sesión y cierra 30 minutos después de la última.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvunjeong-directions.webp" width="1280" height="720" alt="El cine está en Starfield Village Unjeong." loading="lazy" decoding="async">
+  <figcaption>El cine está en Starfield Village Unjeong.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+Consulta la primera y última sesión en la página oficial y verifica la dirección. Hay otros cines con Unjeong en el nombre.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
