@@ -33,13 +33,28 @@ At CGV Icheon (CGV 이천), the barcode on a same-day **paper movie ticket** unl
 
 Arrive at 1:20 p.m. and the validated window runs until 4:20 p.m. The cinema does not specify how it applies the standard rate after that window. Check the kiosk before leaving.
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-kiosks.webp" alt="Payment machines by an underground lift and an outdoor exit" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>If you use the outdoor lot, pay at the machine by its exit.</figcaption>
+</figure>
+
 ## ② Underground and outdoor payment kiosks
 
 Navigate to CGV 이천 or 58 Jungnicheon-ro (중리천로 58), Icheon. The cinema is on level 4. For underground parking, use the machine by the level 4 lifts or at the level 1 exit. The outdoor lot has a machine by its own exit.
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-two-cars.webp" alt="One paper ticket with two vehicles and a marker for additional confirmation" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>One ticket covers one car. For a second car, ask at the level 4 counter.</figcaption>
+</figure>
+
 ## ③ Paper tickets and two cars
 
 Scan the barcode at the bottom of your printed ticket. One ticket covers one vehicle. Ask the level 4 ticket or concessions counter (매표소·매점) about additional validation if you arrive in separate cars.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-directions.webp" alt="Illustrated route and map pin" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>CGV Icheon is on level 4 at 58 Jungnicheon-ro.</figcaption>
+</figure>
 
 ## ④ Official information and directions
 

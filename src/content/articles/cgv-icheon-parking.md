@@ -31,13 +31,28 @@ CGV 이천은 **당일 종이 영화 티켓의 바코드**를 무인정산기에
 
 13시 20분에 입차했다면 무료 한도는 16시 20분까지입니다. 공식 안내에는 할인 인증 후 3시간 초과분에 일반 요금을 어떻게 적용하는지 따로 표시돼 있지 않습니다. 3시간을 넘기면 출차 전 정산기 금액을 확인합니다.
 
+<figure class="section-illustration">
+  <img src="../../images/cinema/icheon-kiosks.webp" alt="지하 엘리베이터와 야외 출구 옆 무인정산기 삽화" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>야외에 주차했다면 야외주차장 출구 앞 정산기를 이용합니다.</figcaption>
+</figure>
+
 ## ② 지하·야외주차장 정산기 위치
 
 주소는 **경기 이천시 중리천로 58(중리동), 4층**입니다. 내비게이션에 CGV 이천이나 중리천로 58을 입력합니다. 지하에 주차했다면 4층 엘리베이터 앞이나 1층 주차장 출구에서 정산합니다. 야외에 댔다면 야외주차장 출구 앞 정산기를 이용합니다.
 
+<figure class="section-illustration">
+  <img src="../../images/cinema/icheon-two-cars.webp" alt="종이 티켓 한 장과 차량 두 대를 그린 안내 삽화" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>티켓 한 장은 차량 한 대에 적용됩니다. 두 대라면 4층 창구에 문의합니다.</figcaption>
+</figure>
+
 ## ③ 종이 티켓과 차량 두 대 인증
 
 당일 종이 티켓 하단의 바코드를 읽힙니다. 휴대전화로만 예매했다면 종이 티켓 발권을 먼저 확인합니다. 티켓 한 장에는 차량 한 대만 적용됩니다. 두 대 이상이면 4층 매표소나 매점에서 추가 인증을 문의합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/icheon-directions.webp" alt="경로와 목적지 핀을 그린 지도 삽화" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>CGV 이천은 중리천로 58 건물 4층에 있습니다.</figcaption>
+</figure>
 
 ## ④ 공식 안내와 길찾기
 

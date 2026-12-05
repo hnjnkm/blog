@@ -33,13 +33,28 @@ translationKey: "cgv-icheon-parking"
 
 例如13:20进场，免费时段到16:20。官方未注明认证后超时如何套用普通费率，建议离场前核对缴费机显示。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-kiosks.webp" alt="地下电梯旁与室外出口处的缴费机示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>停在室外时，请使用室外车场出口前的缴费机。</figcaption>
+</figure>
+
 ## ② 缴费机在哪里？
 
 地址为京畿道利川市中里川路58号（중리천로 58），影院在4楼。停地下时，可在4楼电梯前或1楼出口操作；停室外时，使用室外车场出口的缴费机。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-two-cars.webp" alt="一张纸质电影票与两辆车的示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>一张票对应一辆车。两辆车时，请向4楼柜台咨询。</figcaption>
+</figure>
+
 ## ③ 两辆车如何认证？
 
 扫描当天纸质票底部的条码。一张票对应一辆车，两辆或更多车辆请先向4楼售票处（매표소）或小卖部（매점）咨询。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-directions.webp" alt="标有路线和目的地的示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>CGV利川位于中里川路58号大楼的4楼。</figcaption>
+</figure>
 
 ## ④ 官方信息与路线
 

@@ -33,13 +33,28 @@ translationKey: "cgv-icheon-parking"
 
 13時20分に入庫した場合、16時20分までが無料です。無料時間を超えた場合の計算方法は精算機で確認します。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-kiosks.webp" alt="地下のエレベーター前と屋外出口の精算機のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>屋外駐車場では出口前の精算機を使います。</figcaption>
+</figure>
+
 ## ② 精算機の場所
 
 映画館は京畿道利川市中里川路58（중리천로 58）の4階です。地下駐車場の精算機は4階エレベーター前と1階出口にあります。屋外駐車場では屋外の出口前で精算します。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-two-cars.webp" alt="紙のチケット1枚と車2台のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>チケット1枚につき車1台です。2台の場合は4階の窓口で確認します。</figcaption>
+</figure>
+
 ## ③ 車が2台以上の場合
 
 当日の紙のチケット下部のバーコードを読み取らせます。チケット1枚につき1台です。車が複数の場合は4階のチケット売り場（매표소）か売店（매점）へ相談します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-directions.webp" alt="道順とピンを描いた地図のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>CGV利川は中里川路58の建物の4階にあります。</figcaption>
+</figure>
 
 ## ④ 公式案内と地図
 

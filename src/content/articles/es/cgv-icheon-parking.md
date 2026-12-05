@@ -33,13 +33,28 @@ En CGV Icheon (CGV 이천), escanear la entrada impresa del día permite aparcar
 
 Si entras a las 13:20, el periodo gratuito acaba a las 16:20. El cine no detalla cómo se calcula el exceso tras validar. Comprueba el importe que muestra la máquina antes de salir.
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-kiosks.webp" alt="Ilustración de máquinas junto a un ascensor y a una salida exterior" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Si aparcas fuera, utiliza la máquina situada junto a la salida de esa zona.</figcaption>
+</figure>
+
 ## ② Dónde están las máquinas
 
 El cine está en la cuarta planta de 58 Jungnicheon-ro, Icheon (중리천로 58). Si aparcas bajo techo, usa la máquina junto al ascensor de la cuarta planta o en la salida de la primera. La zona exterior tiene su propia máquina junto a la salida.
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-two-cars.webp" alt="Ilustración de una entrada impresa y dos vehículos" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Cada entrada cubre un coche. Para un segundo coche, consulta el mostrador de la cuarta planta.</figcaption>
+</figure>
+
 ## ③ Cómo validar dos coches
 
 Escanea el código de barras debajo de la entrada impresa. Cada entrada valida un vehículo. Si vais en dos coches, consulta en la taquilla (매표소) o el puesto de comida (매점) de la cuarta planta.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-directions.webp" alt="Ilustración de una ruta con un marcador de destino" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>CGV Icheon está en la cuarta planta de 58 Jungnicheon-ro.</figcaption>
+</figure>
 
 ## ④ Información oficial y mapa
 
