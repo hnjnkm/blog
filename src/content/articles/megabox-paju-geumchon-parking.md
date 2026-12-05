@@ -39,7 +39,7 @@ coverCaption: "4층 매표소 차량 등록 후 입차부터 3시간 무료입�
 
 ## ② 건물 지하 1~2층에 주차합니다.
 
-내비에서 메가박스 파주금촌 또는 **경기 파주시 중앙로 328(금촌동)**을 입력합니다. 영화관이 입점한 건물의 지하 1~2층을 이용하고, 차를 둔 층을 기억해 4층 로비로 올라갑니다.
+내비에서 메가박스 파주금촌 또는 <strong>경기 파주시 중앙로 328(금촌동)</strong>을 입력합니다. 영화관이 입점한 건물의 지하 1~2층을 이용하고, 차를 둔 층을 기억해 4층 로비로 올라갑니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/geumchon-validation.webp" width="1280" height="720" alt="4층 매표소에서 차량번호를 등록합니다." loading="lazy" decoding="async">
