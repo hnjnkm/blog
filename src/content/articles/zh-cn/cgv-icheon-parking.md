@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking.jpg"
+cover: "/images/covers/cgv-icheon-parking-ira.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-ira.jpg"
 coverStyle: "photo"
 coverAlt: "CGV利川停车"
 coverCaption: "CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。"
@@ -20,7 +20,7 @@ translationKey: "cgv-icheon-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-rates-en.webp" width="1280" height="720" alt="CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-rates-en-ira.webp" width="1280" height="720" alt="CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。" loading="lazy" decoding="async">
   <figcaption>CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ translationKey: "cgv-icheon-parking"
 例如13:20进场，免费时段到16:20。官方未注明认证后超时如何套用普通费率，建议离场前核对缴费机显示。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-kiosks.webp" alt="地下电梯旁与室外出口处的缴费机示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-kiosks-ira.webp" alt="停在室外时，请使用室外车场出口前的缴费机。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>停在室外时，请使用室外车场出口前的缴费机。</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ translationKey: "cgv-icheon-parking"
 地址为京畿道利川市中里川路58号（중리천로 58），影院在4楼。停地下时，可在4楼电梯前或1楼出口操作；停室外时，使用室外车场出口的缴费机。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-two-cars.webp" alt="一张纸质电影票与两辆车的示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-two-cars-ira.webp" alt="一张票对应一辆车。两辆车时，请向4楼柜台咨询。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>一张票对应一辆车。两辆车时，请向4楼柜台咨询。</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ translationKey: "cgv-icheon-parking"
 扫描当天纸质票底部的条码。一张票对应一辆车，两辆或更多车辆请先向4楼售票处（매표소）或小卖部（매점）咨询。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-directions.webp" alt="标有路线和目的地的示意图" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-directions-ira.webp" alt="CGV利川位于中里川路58号大楼的4楼。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>CGV利川位于中里川路58号大楼的4楼。</figcaption>
 </figure>
 
@@ -61,11 +61,11 @@ translationKey: "cgv-icheon-parking"
 通过影院页面查看放映时间，离场前通过停车缴费机核对实际金额。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV利川官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图查看CGV利川 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

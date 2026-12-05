@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-ira.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Anseong parking"
 coverCaption: "Use level 1 parking for late screenings at Lotte Cinema Anseong."
@@ -20,7 +20,7 @@ Lotte Cinema Anseong (롯데시네마 안성) says you can exit without parking 
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-rates-en.webp" width="1280" height="720" alt="The branch says you can exit without a payment step." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/anseong-rates-en-ira.webp" width="1280" height="720" alt="The branch says you can exit without a payment step." loading="lazy" decoding="async">
   <figcaption>The branch says you can exit without a payment step.</figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ Lotte Cinema Anseong (롯데시네마 안성) says you can exit without parking 
 The branch gives no separate movie validation window or long-stay terms. If you plan to leave the car for an extended period, check local signs.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-entry.webp" width="1280" height="720" alt="Drive down from the first parking area to reach level 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/anseong-entry-ira.webp" width="1280" height="720" alt="Drive down from the first parking area to reach level 1." loading="lazy" decoding="async">
   <figcaption>Drive down from the first parking area to reach level 1.</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ The branch gives no separate movie validation window or long-stay terms. If you 
 Enter 4478 Seodong-daero (서동대로 4478), Gongdo-eup, Anseong. The first lot you reach on the Lotte Mart drive is on level 2. Continue down the inner ramp to reach level 1.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-late.webp" width="1280" height="720" alt="Lotte Mart closes at 11 p.m.; use level 1 for later screenings." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/anseong-late-ira.webp" width="1280" height="720" alt="Lotte Mart closes at 11 p.m.; use level 1 for later screenings." loading="lazy" decoding="async">
   <figcaption>Lotte Mart closes at 11 p.m.; use level 1 for later screenings.</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ Enter 4478 Seodong-daero (서동대로 4478), Gongdo-eup, Anseong. The first lot
 For screenings that start after 9 p.m., the film may finish after the mart closes at 11 p.m. The cinema recommends level 1 because getting in or out of level 2 can then be inconvenient. The cinema is also on level 1.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-exit.webp" width="1280" height="720" alt="Check the after-hours route before leaving the car upstairs." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/anseong-exit-ira.webp" width="1280" height="720" alt="Check the after-hours route before leaving the car upstairs." loading="lazy" decoding="async">
   <figcaption>Check the after-hours route before leaving the car upstairs.</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ For screenings that start after 9 p.m., the film may finish after the mart close
 The cinema does not list a designated overflow lot. If level 1 is full before a late screening, check how you will reach level 2 after the film with staff or on-site signs.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-directions.webp" width="1280" height="720" alt="Navigate to Lotte Mart Anseong and follow the branch entrance." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/anseong-directions-ira.webp" width="1280" height="720" alt="Navigate to Lotte Mart Anseong and follow the branch entrance." loading="lazy" decoding="async">
   <figcaption>Navigate to Lotte Mart Anseong and follow the branch entrance.</figcaption>
 </figure>
 
@@ -71,11 +71,11 @@ The cinema does not list a designated overflow lot. If level 1 is full before a 
 Check the screening time on the branch page and enter through the Lotte Mart Anseong (롯데마트 안성점) driveway.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking.jpg"
+cover: "/images/covers/cgv-icheon-parking-ira.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-ira.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento de CGV Icheon"
 coverCaption: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
@@ -20,7 +20,7 @@ En CGV Icheon (CGV 이천), escanear la entrada impresa del día permite aparcar
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-rates-en.webp" width="1280" height="720" alt="Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-rates-en-ira.webp" width="1280" height="720" alt="Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras." loading="lazy" decoding="async">
   <figcaption>Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras.</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ En CGV Icheon (CGV 이천), escanear la entrada impresa del día permite aparcar
 Si entras a las 13:20, el periodo gratuito acaba a las 16:20. El cine no detalla cómo se calcula el exceso tras validar. Comprueba el importe que muestra la máquina antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-kiosks.webp" alt="Ilustración de máquinas junto a un ascensor y a una salida exterior" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-kiosks-ira.webp" alt="Si aparcas fuera, utiliza la máquina situada junto a la salida de esa zona." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Si aparcas fuera, utiliza la máquina situada junto a la salida de esa zona.</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ Si entras a las 13:20, el periodo gratuito acaba a las 16:20. El cine no detalla
 El cine está en la cuarta planta de 58 Jungnicheon-ro, Icheon (중리천로 58). Si aparcas bajo techo, usa la máquina junto al ascensor de la cuarta planta o en la salida de la primera. La zona exterior tiene su propia máquina junto a la salida.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-two-cars.webp" alt="Ilustración de una entrada impresa y dos vehículos" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-two-cars-ira.webp" alt="Cada entrada cubre un coche. Para un segundo coche, consulta el mostrador de la cuarta planta." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Cada entrada cubre un coche. Para un segundo coche, consulta el mostrador de la cuarta planta.</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ El cine está en la cuarta planta de 58 Jungnicheon-ro, Icheon (중리천로 58)
 Escanea el código de barras debajo de la entrada impresa. Cada entrada valida un vehículo. Si vais en dos coches, consulta en la taquilla (매표소) o el puesto de comida (매점) de la cuarta planta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-directions.webp" alt="Ilustración de una ruta con un marcador de destino" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-directions-ira.webp" alt="CGV Icheon está en la cuarta planta de 58 Jungnicheon-ro." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>CGV Icheon está en la cuarta planta de 58 Jungnicheon-ro.</figcaption>
 </figure>
 
@@ -61,11 +61,11 @@ Escanea el código de barras debajo de la entrada impresa. Cada entrada valida u
 Consulta las sesiones en la página de CGV y el importe final en la máquina del aparcamiento.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial de CGV Icheon ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver CGV Icheon en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

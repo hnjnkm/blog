@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking.jpg"
+cover: "/images/covers/cgv-icheon-parking-ira.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-ira.jpg"
 coverStyle: "photo"
 coverAlt: "CGV利川の駐車場"
 coverCaption: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
@@ -20,7 +20,7 @@ translationKey: "cgv-icheon-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-rates-en.webp" width="1280" height="720" alt="CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-rates-en-ira.webp" width="1280" height="720" alt="CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。" loading="lazy" decoding="async">
   <figcaption>CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ translationKey: "cgv-icheon-parking"
 13時20分に入庫した場合、16時20分までが無料です。無料時間を超えた場合の計算方法は精算機で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-kiosks.webp" alt="地下のエレベーター前と屋外出口の精算機のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-kiosks-ira.webp" alt="屋外駐車場では出口前の精算機を使います。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>屋外駐車場では出口前の精算機を使います。</figcaption>
 </figure>
 
@@ -43,7 +43,7 @@ translationKey: "cgv-icheon-parking"
 映画館は京畿道利川市中里川路58（중리천로 58）の4階です。地下駐車場の精算機は4階エレベーター前と1階出口にあります。屋外駐車場では屋外の出口前で精算します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-two-cars.webp" alt="紙のチケット1枚と車2台のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-two-cars-ira.webp" alt="チケット1枚につき車1台です。2台の場合は4階の窓口で確認します。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>チケット1枚につき車1台です。2台の場合は4階の窓口で確認します。</figcaption>
 </figure>
 
@@ -52,7 +52,7 @@ translationKey: "cgv-icheon-parking"
 当日の紙のチケット下部のバーコードを読み取らせます。チケット1枚につき1台です。車が複数の場合は4階のチケット売り場（매표소）か売店（매점）へ相談します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-directions.webp" alt="道順とピンを描いた地図のイラスト" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-directions-ira.webp" alt="CGV利川は中里川路58の建物の4階にあります。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>CGV利川は中里川路58の建物の4階にあります。</figcaption>
 </figure>
 
@@ -61,11 +61,11 @@ translationKey: "cgv-icheon-parking"
 上映時間はCGVの公式ページ、駐車料金は精算機の表示で確認できます。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV利川の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図でCGV利川を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

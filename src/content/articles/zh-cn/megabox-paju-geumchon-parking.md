@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-geumchon-parking.webp"
-shareImage: "/images/og/covers/megabox-paju-geumchon-parking.jpg"
+cover: "/images/covers/megabox-paju-geumchon-parking-ira.webp"
+shareImage: "/images/og/covers/megabox-paju-geumchon-parking-ira.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox坡州金村停车"
 coverCaption: "4楼登记后从入场起最多免费3小时。"
@@ -20,7 +20,7 @@ translationKey: "megabox-paju-geumchon-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-rates-en.webp" width="1280" height="720" alt="入场后最多免费3小时，超时每10分钟500韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-rates-en-ira.webp" width="1280" height="720" alt="入场后最多免费3小时，超时每10分钟500韩元。" loading="lazy" decoding="async">
   <figcaption>入场后最多免费3小时，超时每10分钟500韩元。</figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ translationKey: "megabox-paju-geumchon-parking"
 如果13:30进场，免费停车到16:30。完成登记后16:50离场，超出的20分钟收费1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-garage.webp" width="1280" height="720" alt="停在地下1至2层，再上4楼。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-garage-ira.webp" width="1280" height="720" alt="停在地下1至2层，再上4楼。" loading="lazy" decoding="async">
   <figcaption>停在地下1至2层，再上4楼。</figcaption>
 </figure>
 
@@ -44,7 +44,7 @@ translationKey: "megabox-paju-geumchon-parking"
 导航搜索坡州市中央路328号（중앙로 328）。停在影院所在大楼的地下车库，记下楼层，再到4楼大厅。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-validation.webp" width="1280" height="720" alt="请在4楼售票处登记车牌。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-validation-ira.webp" width="1280" height="720" alt="请在4楼售票处登记车牌。" loading="lazy" decoding="async">
   <figcaption>请在4楼售票处登记车牌。</figcaption>
 </figure>
 
@@ -53,7 +53,7 @@ translationKey: "megabox-paju-geumchon-parking"
 到4楼售票处（매표소）登记车牌，备好当天订票信息，回车前核对优惠是否登记成功。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-overflow.webp" width="1280" height="720" alt="附近公共停车场单独收费。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-overflow-ira.webp" width="1280" height="720" alt="附近公共停车场单独收费。" loading="lazy" decoding="async">
   <figcaption>附近公共停车场单独收费。</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ translationKey: "megabox-paju-geumchon-parking"
 地下满位时，影院建议使用附近收费公共停车场。没有指定具体停车场或收费标准，进场前请核对入口标牌。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-directions.webp" width="1280" height="720" alt="金村站1号出口步行约5分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-directions-ira.webp" width="1280" height="720" alt="金村站1号出口步行约5分钟。" loading="lazy" decoding="async">
   <figcaption>金村站1号出口步行约5分钟。</figcaption>
 </figure>
 
@@ -71,11 +71,11 @@ translationKey: "megabox-paju-geumchon-parking"
 乘京义中央线可在金村站（금촌역）下车，从1号出口步行约5分钟。场次和最新停车信息见官方页面。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4132">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EA%B8%88%EC%B4%8C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
