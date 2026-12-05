@@ -16,7 +16,7 @@ coverCaption: "IFC몰 CGV 여의도는 영화 티켓을 인증하면 요일에 �
 CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500원, 주말·공휴일 3시간 무료**입니다. IFC몰 1·2주차장의 지하 5~7층에 주차한 뒤, CGV 모바일 티켓이나 영화관 키오스크에서 인증하면 됩니다. 3시간을 넘길 때 드는 비용과 영화 전후 식사·쇼핑을 할 때 확인할 할인도 정리했습니다.
 
 <aside class="review-note smoothed" aria-label="공식 안내 확인일">
-  <p>공식 안내 확인일 · <time datetime="2026-12-05">2026년 12월 5일</time></p>
+  <p><time datetime="2026-12-05">2026년 12월 5일</time>에 공식 주차 안내를 확인했습니다.</p>
 </aside>
 
 <figure class="section-illustration">
