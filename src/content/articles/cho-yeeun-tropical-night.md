@@ -15,7 +15,12 @@ coverCaption: "조예은의 단편 여덟 편을 묶은 두 번째 소설집입�
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
-조예은의 『트로피컬 나이트』는 유치원에서 사라진 아이, 괴물을 거둔 노인, 곰 인형이 된 몽마가 등장하는 단편집입니다. 「할로우 키즈」부터 「푸른 머리칼의 살인마」까지 여덟 편이 실려 있고, 편마다 무서움의 결이 다릅니다. 각 단편이 어떻게 시작하고 어떤 장면을 눈여겨볼 만한지, 결말을 밝히지 않고 소개합니다.
+조예은의 『트로피컬 나이트』는 유치원에서 사라진 아이, 괴물을 거둔 노인, 곰 인형이 된 몽마가 등장하는 단편집입니다. 「할로우 키즈」부터 「푸른 머리칼의 살인마」까지 여덟 편이 실려 있고, 편마다 무서움의 결이 다릅니다. 각 단편이 어떻게 시작하고 어떤 장면을 눈여겨볼 만한지, 결말을 밝히지 않고 소개합니다. 종이책 가격이 궁금하다면 <a href="https://link.coupang.com/a/je6tNXmZk4" rel="sponsored">쿠팡에서 『트로피컬 나이트』 가격 보기</a>로 확인할 수 있습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-contents.webp" alt="펼쳐 놓은 책 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>서로 다른 여덟 이야기가 한 권에 담겼습니다.</figcaption>
+</figure>
 
 ## ① 『트로피컬 나이트』 목차와 읽는 순서
 
@@ -54,17 +59,32 @@ coverCaption: "조예은의 단편 여덟 편을 묶은 두 번째 소설집입�
 
 괴물의 정체만 쫓다 보면 옥주가 장례식장에서 어떤 죽음들을 지켜봤는지 지나치기 쉽습니다. 옥주가 두려워하는 건 죽음 자체이기도 하지만, 자기 죽음을 알아차릴 사람이 아무도 없을지 모른다는 점이기도 합니다. 그 마음을 알고 나면 낯선 존재에게 자리를 내주는 장면이 다르게 읽힙니다.
 
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-hand.webp" alt="기계 의수 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>사고 현장에서 주운 손이 연주의 두 이야기를 잇습니다.</figcaption>
+</figure>
+
 ## ④ 「릴리의 손」 줄거리｜기억을 잃은 연주와 기계 손
 
 교통사고를 당한 연주는 이름과 나이를 기억하지 못합니다. 사고 현장을 다시 찾았다가 기계 손을 줍고, 손을 고치려고 전자상가에 갑니다. 다른 갈래에서는 연주와 릴리가 시공간의 틈으로 넘어온 이들을 구조하다가 그 틈을 마주합니다.
 
 두 갈래의 사건을 처음부터 한 줄로 꿰려 하면 오히려 읽기가 어려워집니다. 기계 손이 어느 장면에서 등장하는지 기억해두고, 한 사람이 사라진 뒤 다른 사람이 무엇을 할 수 있는지 따라가 보세요. 어떻게 다시 만날 수 있을지 못지않게, 기다리는 동안 어떻게 살아갈지가 오래 남습니다.
 
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-couscous.webp" alt="접시에 담긴 쿠스쿠스 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>유리는 쿠스쿠스를 먹으러 가자던 연우를 떠올립니다.</figcaption>
+</figure>
+
 ## ⑤ 「새해엔 쿠스쿠스」 줄거리｜모로코에서 온 문자
 
 학교를 그만두고 연락을 끊은 유리는 현관문 밖으로 매일 찾아오는 엄마와 실랑이를 벌입니다. 그러던 중 낯선 번호로 모로코에 있다는 문자가 옵니다. 사촌 언니 연우가 보낸 듯한 문자를 보고 유리는 예전에 둘이 쿠스쿠스를 먹으러 가려던 날을 떠올립니다.
 
 모로코는 멀리 떨어진 장소인데, 문자를 본 유리에게 먼저 떠오르는 건 아주 가까웠던 사람입니다. 가족이 유리에게 어떤 말을 했는지, 유리와 연우가 서로에게는 무슨 말을 할 수 있었는지를 살펴보면 쿠스쿠스 한 접시가 왜 제목에 남았는지 짐작할 수 있습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-dust.webp" alt="공기 중 입자를 막는 마스크 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>위험한 먼지바람 이후 수안은 집 밖에 나가지 않습니다.</figcaption>
+</figure>
 
 ## ⑥ 「가장 작은 신」 줄거리｜먼지바람 속에서 찾아온 친구
 
@@ -94,17 +114,32 @@ coverCaption: "조예은의 단편 여덟 편을 묶은 두 번째 소설집입�
 
 사라진 고양이들이 어디에 있는지 알고 싶은 이야기지만, 빈자리를 알아차리는 순간부터 마음이 쓰입니다. 고양이가 소파나 침대의 정해진 자리에 있을 거라고 믿을 정도로, 서로의 하루에 얼마나 깊이 들어와 있었는지도 보입니다.
 
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-door.webp" alt="닫힌 문 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>블루 앞에 열어서는 안 된다는 문이 나타납니다.</figcaption>
+</figure>
+
 ## ⑨ 「푸른 머리칼의 살인마」 줄거리｜블루와 금지된 문
 
 젊은 영주가 죽은 채 발견되고, 그의 아내 블루가 유력한 용의자로 지목됩니다. 태어날 때부터 저주를 받은 블루의 이야기에는 열어선 안 된다는 문이 등장합니다. 살인 사건이 앞에 놓이지만 블루에게 누가 경고하고, 누가 그 경고를 따르라고 하는지가 못지않게 중요합니다.
 
 금지된 방에 관한 옛이야기를 좋아한다면 익숙한 장치가 어떻게 쓰이는지 보는 맛이 있습니다. 읽으면서 블루가 자기 미래를 전해 들을 때와 직접 무엇을 볼지 결정할 때를 비교해 보세요. 같은 예언도 누가 이야기하느냐에 따라 무게가 달라집니다.
 
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-reading.webp" alt="앉아서 책을 읽는 사람 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>가벼운 편부터 골라 읽어도 이야기를 따라갈 수 있습니다.</figcaption>
+</figure>
+
 ## ⑩ 많이 무서운 책인가요?
 
 가볍게 시작하고 싶다면 「나쁜 꿈과 함께」를, 괴물과 사람이 한집에 사는 기묘한 이야기가 궁금하다면 「고기와 석류」를 추천합니다. 실종을 다루는 「할로우 키즈」와 살인이 등장하는 「푸른 머리칼의 살인마」는 분위기가 더 서늘합니다. SF 쪽이 궁금하다면 「릴리의 손」부터 읽어도 좋습니다.
 
 앞선 소설집에서는 어느 편부터 읽을지 궁금하다면, [『칵테일, 러브, 좀비』 수록작 네 편](/articles/cho-yeeun-cocktail-love-zombie/)도 함께 살펴볼 수 있습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/books/tropical-night-shopping.webp" alt="스마트폰으로 쇼핑하는 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>종이책 가격과 출판 정보를 확인할 수 있습니다.</figcaption>
+</figure>
 
 ## ⑪ 『트로피컬 나이트』 종이책과 출판 정보
 
