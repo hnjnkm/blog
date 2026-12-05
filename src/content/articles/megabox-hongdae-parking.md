@@ -6,8 +6,8 @@ category: living
 topic: cinema-parking
 type: guide
 publishedAt: 2026-12-05
-cover: "/images/covers/megabox-hongdae-parking.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
 coverStyle: "photo"
 coverAlt: "팝콘과 영화표를 그린 메가박스 홍대 주차 안내 삽화"
 coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다."
