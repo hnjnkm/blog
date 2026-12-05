@@ -1,0 +1,56 @@
+---
+title: "CGV利川の駐車場｜紙のチケットで最大3時間無料"
+description: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
+cardSummary: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-icheon-parking.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV利川の駐車場"
+coverCaption: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
+locale: "ja"
+translationKey: "cgv-icheon-parking"
+---
+
+韓国のCGV利川（CGV 이천）では、当日の紙の映画チケットのバーコードを精算機にかざすと、入庫から最大3時間無料です。地下と屋外では精算機の位置が異なります。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-rates-en.webp" width="1280" height="720" alt="CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。</figcaption>
+</figure>
+
+## ① 無料時間と料金
+
+| 条件 | 料金 |
+| --- | --- |
+| 映画鑑賞 | 入庫から最大3時間無料です。 |
+| 通常料金 | 最初の30分は1,000ウォン、その後10分ごとに500ウォンです。 |
+
+13時20分に入庫した場合、16時20分までが無料です。無料時間を超えた場合の計算方法は精算機で確認します。
+
+## ② 精算機の場所
+
+映画館は京畿道利川市中里川路58（중리천로 58）の4階です。地下駐車場の精算機は4階エレベーター前と1階出口にあります。屋外駐車場では屋外の出口前で精算します。
+
+## ③ 車が2台以上の場合
+
+当日の紙のチケット下部のバーコードを読み取らせます。チケット1枚につき1台です。車が複数の場合は4階のチケット売り場（매표소）か売店（매점）へ相談します。
+
+## ④ 公式案内と地図
+
+上映時間はCGVの公式ページ、駐車料金は精算機の表示で確認できます。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>CGV利川の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図でCGV利川を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

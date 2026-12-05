@@ -1,0 +1,56 @@
+---
+title: "Aparcamiento de CGV Icheon｜Hasta 3 horas gratis con entrada impresa"
+description: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
+cardSummary: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-icheon-parking.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento de CGV Icheon"
+coverCaption: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
+locale: "es"
+translationKey: "cgv-icheon-parking"
+---
+
+En CGV Icheon (CGV 이천), escanear la entrada impresa del día permite aparcar hasta tres horas gratis desde la entrada del coche. El garaje y el aparcamiento exterior tienen máquinas distintas.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/icheon-rates-en.webp" width="1280" height="720" alt="Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras." loading="lazy" decoding="async">
+  <figcaption>Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras.</figcaption>
+</figure>
+
+## ① Tarifas y tiempo gratuito
+
+| Condición | Tarifa |
+| --- | --- |
+| Con entrada de cine | Hasta tres horas gratis desde la entrada. |
+| Tarifa normal | ₩1.000 los primeros 30 minutos y ₩500 cada 10 minutos adicionales. |
+
+Si entras a las 13:20, el periodo gratuito acaba a las 16:20. El cine no detalla cómo se calcula el exceso tras validar. Comprueba el importe que muestra la máquina antes de salir.
+
+## ② Dónde están las máquinas
+
+El cine está en la cuarta planta de 58 Jungnicheon-ro, Icheon (중리천로 58). Si aparcas bajo techo, usa la máquina junto al ascensor de la cuarta planta o en la salida de la primera. La zona exterior tiene su propia máquina junto a la salida.
+
+## ③ Cómo validar dos coches
+
+Escanea el código de barras debajo de la entrada impresa. Cada entrada valida un vehículo. Si vais en dos coches, consulta en la taquilla (매표소) o el puesto de comida (매점) de la cuarta planta.
+
+## ④ Información oficial y mapa
+
+Consulta las sesiones en la página de CGV y el importe final en la máquina del aparcamiento.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial de CGV Icheon ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver CGV Icheon en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
