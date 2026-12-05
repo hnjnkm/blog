@@ -22,6 +22,12 @@ const topicHeading = topicListing && topics[topicListing.topic][topicListing.loc
 const listing = props.kind === 'listing' ? props : null;
 const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
 const isHome = listing?.section === null;
+const feedArticles = isHome
+  ? [
+      ...articles.filter(({ data }) => data.topic !== 'cinema-parking'),
+      ...articles.filter(({ data }) => data.topic === 'cinema-parking'),
+    ]
+  : articles;
 const popularKeys = ['bambu-lab-a1-mini-review', 'chatgpt-pricing', 'desk-lamp'];
 const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 5) : [];
 const popularLabels = { ko: '인기 있는 글', en: 'Popular', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículos populares' };
@@ -57,7 +63,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
           </div>}
         </section>
       )}
-      <ArticleList articles={articles} locale={listing.locale} />
+      <ArticleList articles={feedArticles} locale={listing.locale} />
       {isHome && <LatestComments articles={articles} locale={listing.locale} />}
     </div>
   </Shell>
