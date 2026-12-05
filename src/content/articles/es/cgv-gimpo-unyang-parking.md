@@ -1,0 +1,80 @@
+---
+title: "Aparcamiento en CGV Gimpo Unyang｜3 horas gratis, planta 7 y regla de reingreso"
+description: "CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cuesta ₩1.500 cada 30 minutos."
+cardSummary: "CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cuesta ₩1.500 cada 30 minutos."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-gimpo-unyang-parking.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en CGV Gimpo Unyang"
+coverCaption: "CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cuesta ₩1.500 cada 30 minutos."
+locale: "es"
+translationKey: "cgv-gimpo-unyang-parking"
+---
+
+CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cuesta ₩1.500 cada 30 minutos.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/unyang-rates-en.webp" width="1280" height="720" alt="El tiempo adicional cuesta 1.500 wones por cada 30 minutos." loading="lazy" decoding="async">
+  <figcaption>El tiempo adicional cuesta 1.500 wones por cada 30 minutos.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta el exceso y cómo se paga?
+
+Una estancia de cuatro horas cuesta 3.000 wones tras aplicar el descuento. Paga con tarjeta en la máquina de salida. No se acepta efectivo.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Entrada del día validada | Tres horas gratis. |
+| Exceso | 1.500 wones por cada 30 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza tiene 90 plazas en los sótanos B1 a B3." loading="lazy" decoding="async">
+  <figcaption>Ace Plaza tiene 90 plazas en los sótanos B1 a B3.</figcaption>
+</figure>
+
+## ② ¿Dónde está el garaje?
+
+Busca 김포한강11로 288-31 en el navegador y sigue las señales del aparcamiento subterráneo.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/unyang-validation.webp" width="1280" height="720" alt="Al salir del ascensor en la planta 7, gira a la izquierda." loading="lazy" decoding="async">
+  <figcaption>Al salir del ascensor en la planta 7, gira a la izquierda.</figcaption>
+</figure>
+
+## ③ ¿Dónde está el equipo de validación?
+
+Valida tu entrada de ese día en el equipo del vestíbulo. Comprueba el descuento antes de volver al coche.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/unyang-overflow.webp" width="1280" height="720" alt="Solo puedes validar una vez al día, aunque vuelvas a entrar." loading="lazy" decoding="async">
+  <figcaption>Solo puedes validar una vez al día, aunque vuelvas a entrar.</figcaption>
+</figure>
+
+## ④ ¿Puedo validar de nuevo si regreso?
+
+Si sales y regresas, no puedes reclamar otro periodo gratis. Tampoco puedes combinar el descuento del cine con el de tiendas del edificio.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/unyang-directions.webp" width="1280" height="720" alt="Confirma que el mapa indique 에이스프라자 en Unyang-dong." loading="lazy" decoding="async">
+  <figcaption>Confirma que el mapa indique 에이스프라자 en Unyang-dong.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+CGV recomienda usar el transporte público. Para cuestiones de salida y pago, la web facilita el contacto de KM Park (케이엠파크).
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
