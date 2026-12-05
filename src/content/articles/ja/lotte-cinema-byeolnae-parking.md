@@ -1,0 +1,85 @@
+---
+title: "ロッテシネマピョルネの駐車場｜3時間無料、1階GATE 2と地上駐車場"
+description: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
+cardSummary: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+coverStyle: "photo"
+coverAlt: "ロッテシネマピョルネの駐車場"
+coverCaption: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
+locale: "ja"
+translationKey: "lotte-cinema-byeolnae-parking"
+---
+
+ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-rates-en.webp" width="1280" height="720" alt="無料の3時間は入庫時刻から数えます。" loading="lazy" decoding="async">
+  <figcaption>無料の3時間は入庫時刻から数えます。</figcaption>
+</figure>
+
+## ① 超過料金はいくらですか？
+
+14時に入庫して17時30分に出庫した場合、認証後の超過料金は1,000ウォンです。
+
+| 項目 | 料金 |
+| --- | --- |
+| 映画鑑賞と登録 | 入庫から最大3時間無料です。 |
+| 超過 | 30分ごとに1,000ウォンです。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="車は地上1〜3階で、映画館は地下2階です。" loading="lazy" decoding="async">
+  <figcaption>車は地上1〜3階で、映画館は地下2階です。</figcaption>
+</figure>
+
+## ② 映画館と同じ地下に停めますか？
+
+ナビには南楊州市「별내중앙로 10」と入力します。アイプレイス1階のGATE 2が車両の出入口です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-validation.webp" width="1280" height="720" alt="地下2階の売店「스위트샵」でスタッフに伝えます。" loading="lazy" decoding="async">
+  <figcaption>地下2階の売店「스위트샵」でスタッフに伝えます。</figcaption>
+</figure>
+
+## ③ どこで車両番号を伝えますか？
+
+出庫前に車両登録を済ませます。認証なしで支払った料金は返金されません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-overflow.webp" width="1280" height="720" alt="同じ建物内の対象店舗と合算できます。" loading="lazy" decoding="async">
+  <figcaption>同じ建物内の対象店舗と合算できます。</figcaption>
+</figure>
+
+## ④ ほかの店の割引と合算できますか？
+
+映画館は最大3時間を提供します。買い物分の適用は各店に確認してください。混雑時には公共交通が案内されています。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-directions.webp" width="1280" height="720" alt="ロッテシネマの住所は「별내중앙로 10」です。" loading="lazy" decoding="async">
+  <figcaption>ロッテシネマの住所は「별내중앙로 10」です。</figcaption>
+</figure>
+
+## ⑤ 公式案内と地図
+
+メガボックスピョルネは「두물로 19」の別の建物です。地図で映画館名と住所を照合します。
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="../megabox-byeolnae-parking/">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>別のピョルネ映画館の駐車案内 ↗</strong><span class="product-link-domain">juderoom.com</span></span>
+</a>

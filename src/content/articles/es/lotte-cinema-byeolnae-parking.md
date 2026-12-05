@@ -1,0 +1,85 @@
+---
+title: "Aparcamiento en Lotte Cinema Byeolnae｜3 horas gratis y acceso por Gate 2"
+description: "Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matrícula. Usa Gate 2 en la planta 1."
+cardSummary: "Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matrícula. Usa Gate 2 en la planta 1."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en Lotte Cinema Byeolnae"
+coverCaption: "Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matrícula. Usa Gate 2 en la planta 1."
+locale: "es"
+translationKey: "lotte-cinema-byeolnae-parking"
+---
+
+Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matrícula. Usa Gate 2 en la planta 1.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-rates-en.webp" width="1280" height="720" alt="Las tres horas empiezan al entrar el coche." loading="lazy" decoding="async">
+  <figcaption>Las tres horas empiezan al entrar el coche.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta el tiempo adicional?
+
+Si entras a las 14:00 y sales a las 17:30, el exceso cuesta 1.000 wones tras registrar el coche.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Sesión y registro | Hasta tres horas gratis desde la entrada. |
+| Exceso | 1.000 wones por cada 30 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="Se aparca en las plantas 1 a 3 y se baja a B2 para ir al cine." loading="lazy" decoding="async">
+  <figcaption>Se aparca en las plantas 1 a 3 y se baja a B2 para ir al cine.</figcaption>
+</figure>
+
+## ② ¿Se aparca bajo tierra?
+
+Navega a 별내중앙로 10, Namyangju. Usa Gate 2 en la planta 1 de iPlace tanto para entrar como para salir.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-validation.webp" width="1280" height="720" alt="Pide el registro en el Sweet Shop de B2." loading="lazy" decoding="async">
+  <figcaption>Pide el registro en el Sweet Shop de B2.</figcaption>
+</figure>
+
+## ③ ¿Dónde se registra la matrícula?
+
+Facilita la matrícula al personal de 스위트샵 antes de salir. No hay reembolso del importe pagado sin registrar el coche.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-overflow.webp" width="1280" height="720" alt="Se pueden combinar los descuentos de comercios del mismo edificio." loading="lazy" decoding="async">
+  <figcaption>Se pueden combinar los descuentos de comercios del mismo edificio.</figcaption>
+</figure>
+
+## ④ ¿Puedo sumar el descuento de una tienda?
+
+El cine da hasta tres horas. Consulta en cada establecimiento qué descuento ofrece. La sucursal recomienda transporte público cuando hay poca disponibilidad.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lb-directions.webp" width="1280" height="720" alt="Este cine está en 별내중앙로 10." loading="lazy" decoding="async">
+  <figcaption>Este cine está en 별내중앙로 10.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+Megabox Byeolnae está en otro edificio, en 두물로 19. Comprueba la marca y la dirección en el mapa.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="../megabox-byeolnae-parking/">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Aparcamiento del otro cine de Byeolnae ↗</strong><span class="product-link-domain">juderoom.com</span></span>
+</a>
