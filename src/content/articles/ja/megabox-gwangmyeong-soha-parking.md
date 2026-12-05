@@ -1,0 +1,80 @@
+---
+title: "メガボックス光明ソハの駐車場｜4時間無料・D14向かいのエレベーター"
+description: "メガボックス光明ソハは映画鑑賞で4時間無料です。入場前に地下1階で登録します。超過は30分ごとに1,000ウォンです。"
+cardSummary: "メガボックス光明ソハは映画鑑賞で4時間無料です。入場前に地下1階で登録します。超過は30分ごとに1,000ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+coverStyle: "photo"
+coverAlt: "メガボックス光明ソハの駐車場"
+coverCaption: "メガボックス光明ソハは映画鑑賞で4時間無料です。入場前に地下1階で登録します。超過は30分ごとに1,000ウォンです。"
+locale: "ja"
+translationKey: "megabox-gwangmyeong-soha-parking"
+---
+
+メガボックス光明ソハは映画鑑賞で4時間無料です。入場前に地下1階で登録します。超過は30分ごとに1,000ウォンです。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-rates-en.webp" width="1280" height="720" alt="映画を見れば4時間無料です。" loading="lazy" decoding="async">
+  <figcaption>映画を見れば4時間無料です。</figcaption>
+</figure>
+
+## ① 超過料金はいくらですか？
+
+割引後、4時間30分駐車した場合は1,000ウォンです。駐車場の精算機で払います。
+
+| 項目 | 料金 |
+| --- | --- |
+| 映画鑑賞 | 4時間無料です。 |
+| 超過 | 30分ごとに1,000ウォンです。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="D14の柱の向かいにエレベーターへの扉があります。" loading="lazy" decoding="async">
+  <figcaption>D14の柱の向かいにエレベーターへの扉があります。</figcaption>
+</figure>
+
+## ② 地下3・4階からはどこへ行きますか？
+
+ナビには「광명 G타워」か「소하로 190」と入力します。地下3・4階からはD14の向かいの扉を通り、エレベーターで地下1階のロビーへ向かいます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-validation.webp" width="1280" height="720" alt="上映室に入る前に地下1階で登録します。" loading="lazy" decoding="async">
+  <figcaption>上映室に入る前に地下1階で登録します。</figcaption>
+</figure>
+
+## ③ いつ駐車登録をしますか？
+
+ロビーのタブレットで「셀프 주차 등록」を選びます。車両番号を控えておくと便利です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="1〜6番スクリーンの出口は地下2階です。" loading="lazy" decoding="async">
+  <figcaption>1〜6番スクリーンの出口は地下2階です。</figcaption>
+</figure>
+
+## ④ 上映後はどの階に出ますか？
+
+入口は地下1階、出口は地下2階です。車に戻るときは駐車階を確認します。割引対象となる予備駐車場は公式案内に記載されていません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="映画館の公式案内で上映時刻を確認できます。" loading="lazy" decoding="async">
+  <figcaption>映画館の公式案内で上映時刻を確認できます。</figcaption>
+</figure>
+
+## ⑤ 公式案内と地図
+
+地図では「소하로 190」を確認します。光明AKプラザ店とは別の映画館です。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

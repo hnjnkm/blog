@@ -1,0 +1,80 @@
+---
+title: "Aparcamiento en Megabox Gwangmyeong Soha｜4 horas gratis y ascensor D14"
+description: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
+cardSummary: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en Megabox Gwangmyeong Soha"
+coverCaption: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
+locale: "es"
+translationKey: "megabox-gwangmyeong-soha-parking"
+---
+
+Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-rates-en.webp" width="1280" height="720" alt="El cine ofrece cuatro horas gratis al ver una película." loading="lazy" decoding="async">
+  <figcaption>El cine ofrece cuatro horas gratis al ver una película.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta el tiempo adicional?
+
+Si validas y aparcas cuatro horas y media, pagas 1.000 wones en la máquina del aparcamiento.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Con entrada de cine | Cuatro horas gratis. |
+| Tiempo adicional | 1.000 wones por cada 30 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="La puerta del ascensor está frente al pilar D14." loading="lazy" decoding="async">
+  <figcaption>La puerta del ascensor está frente al pilar D14.</figcaption>
+</figure>
+
+## ② ¿Qué ascensor se usa desde B3 y B4?
+
+Busca 광명 G타워 o 소하로 190. Si aparcas en B3 o B4, atraviesa la puerta frente a D14 y sube al vestíbulo del cine en B1.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-validation.webp" width="1280" height="720" alt="Haz el registro en B1 antes de entrar en la sala." loading="lazy" decoding="async">
+  <figcaption>Haz el registro en B1 antes de entrar en la sala.</figcaption>
+</figure>
+
+## ③ ¿Cuándo se registra el coche?
+
+Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la matrícula.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="Las salas 1 a 6 tienen su salida en B2." loading="lazy" decoding="async">
+  <figcaption>Las salas 1 a 6 tienen su salida en B2.</figcaption>
+</figure>
+
+## ④ ¿Por qué planta se sale tras la película?
+
+Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejaste el coche. El cine no indica un aparcamiento alternativo con el mismo descuento.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="En la página del cine puedes consultar las sesiones." loading="lazy" decoding="async">
+  <figcaption>En la página del cine puedes consultar las sesiones.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+Comprueba que el mapa indique 소하로 190. Megabox Gwangmyeong AK Plaza está en otro edificio.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

@@ -1,0 +1,80 @@
+---
+title: "Megabox Gwangmyeong Soha parking｜4 hours free, D14 lift and lobby tablet"
+description: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
+cardSummary: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Gwangmyeong Soha parking"
+coverCaption: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
+locale: "en"
+translationKey: "megabox-gwangmyeong-soha-parking"
+---
+
+Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-rates-en.webp" width="1280" height="720" alt="Moviegoers get four hours free." loading="lazy" decoding="async">
+  <figcaption>Moviegoers get four hours free.</figcaption>
+</figure>
+
+## ① What does extra time cost?
+
+With the discount applied, a four-and-a-half-hour stay costs ₩1,000. Pay at the parking payment machine.
+
+| Item | Rate |
+| --- | --- |
+| Movie visit | Four hours free. |
+| Extra time | ₩1,000 per 30 minutes. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="Use the door opposite pillar D14." loading="lazy" decoding="async">
+  <figcaption>Use the door opposite pillar D14.</figcaption>
+</figure>
+
+## ② Which lift serves B3 and B4?
+
+Navigate to Gwangmyeong G Tower (광명 G타워), 190 Soha-ro (소하로 190). From B3 or B4, take the lift behind the door opposite D14 to the cinema lobby on B1.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-validation.webp" width="1280" height="720" alt="Register on the lobby tablet before going into the auditorium." loading="lazy" decoding="async">
+  <figcaption>Register on the lobby tablet before going into the auditorium.</figcaption>
+</figure>
+
+## ③ When do I register?
+
+Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number handy.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="The auditoriums exit onto B2." loading="lazy" decoding="async">
+  <figcaption>The auditoriums exit onto B2.</figcaption>
+</figure>
+
+## ④ Where do I come out after the film?
+
+Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked on before heading to your vehicle. The branch lists no designated overflow lot with the same offer.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="Check the branch page and map before leaving." loading="lazy" decoding="async">
+  <figcaption>Check the branch page and map before leaving.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+Make sure the map pin says 소하로 190. Megabox Gwangmyeong AK Plaza is a separate branch.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
