@@ -1,0 +1,80 @@
+---
+title: "CGVトンベクの駐車場｜最大3時間無料、鑑賞後に精算・20分以内に出庫"
+description: "CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。"
+cardSummary: "CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-dongbaek-parking.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGVトンベクの駐車場"
+coverCaption: "CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。"
+locale: "ja"
+translationKey: "cgv-dongbaek-parking"
+---
+
+CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-rates-en.webp" width="1280" height="720" alt="最大3時間無料とは別に、精算後20分以内に出庫します。" loading="lazy" decoding="async">
+  <figcaption>最大3時間無料とは別に、精算後20分以内に出庫します。</figcaption>
+</figure>
+
+## ① 無料時間と出庫期限はどう違いますか？
+
+17時10分に精算したら17時30分までに出庫します。以降は10分ごとに500ウォンと案内されています。
+
+| 項目 | 条件 |
+| --- | --- |
+| 鑑賞後に認証 | 最大3時間無料です。 |
+| 精算後の出庫 | 20分以内です。以降は10分ごとに500ウォンです。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="ジュネブサンワールドの地下2〜4階です。" loading="lazy" decoding="async">
+  <figcaption>ジュネブサンワールドの地下2〜4階です。</figcaption>
+</figure>
+
+## ② 駐車場はどの階ですか？
+
+ナビで「동백죽전대로 444」を検索します。建物「쥬네브썬월드빌딩」はオジョン交差点近くの湖公園付近です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="鑑賞後に無人精算機で当日のチケットを読み取らせます。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後に無人精算機で当日のチケットを読み取らせます。</figcaption>
+</figure>
+
+## ③ いつチケットを読み取らせますか？
+
+上映前に精算すると映画館の割引は適用されません。用事を済ませ、出庫する前に精算します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-overflow.webp" width="1280" height="720" alt="ほかの店の割引を1回合算して最大5時間です。" loading="lazy" decoding="async">
+  <figcaption>ほかの店の割引を1回合算して最大5時間です。</figcaption>
+</figure>
+
+## ④ ほかの店の割引と合算できますか？
+
+無料時間は店ごとに異なります。食事や買い物をする場合は対象店舗で時間を確認します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="龍仁市「동백죽전대로 444」が目的地です。" loading="lazy" decoding="async">
+  <figcaption>龍仁市「동백죽전대로 444」が目的地です。</figcaption>
+</figure>
+
+## ⑤ 公式案内と地図
+
+休館日もあるため、出発前に公式ページで希望日の上映を確認します。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

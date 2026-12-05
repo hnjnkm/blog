@@ -1,0 +1,80 @@
+---
+title: "Aparcamiento en CGV Dongbaek｜Hasta 3 horas gratis y 20 minutos para salir"
+description: "CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en 20 minutos tras liquidar."
+cardSummary: "CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en 20 minutos tras liquidar."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-dongbaek-parking.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en CGV Dongbaek"
+coverCaption: "CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en 20 minutos tras liquidar."
+locale: "es"
+translationKey: "cgv-dongbaek-parking"
+---
+
+CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en 20 minutos tras liquidar.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-rates-en.webp" width="1280" height="720" alt="Hay hasta tres horas gratis y un plazo de 20 minutos tras liquidar." loading="lazy" decoding="async">
+  <figcaption>Hay hasta tres horas gratis y un plazo de 20 minutos tras liquidar.</figcaption>
+</figure>
+
+## ① ¿Qué diferencia hay entre el tiempo gratis y el plazo de salida?
+
+Si liquidas a las 17:10, sal antes de las 17:30. Después, la sucursal indica 500 wones por cada 10 minutos.
+
+| Concepto | Condición |
+| --- | --- |
+| Validación tras la película | Hasta tres horas gratis. |
+| Salida tras liquidar | 20 minutos. Luego, 500 wones cada 10 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="Usa los sótanos B2 a B4 de Juneve Sunworld." loading="lazy" decoding="async">
+  <figcaption>Usa los sótanos B2 a B4 de Juneve Sunworld.</figcaption>
+</figure>
+
+## ② ¿Dónde aparco?
+
+Busca 동백죽전대로 444. El complejo 쥬네브썬월드빌딩 queda cerca del parque del lago, junto a la intersección 어정삼거리.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="Valida la entrada del día en la máquina después de la película." loading="lazy" decoding="async">
+  <figcaption>Valida la entrada del día en la máquina después de la película.</figcaption>
+</figure>
+
+## ③ ¿Cuándo escaneo la entrada?
+
+Si liquidas antes de ver la película, el descuento no se aplica. Termina tus compras antes de liquidar para poder salir a tiempo.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-overflow.webp" width="1280" height="720" alt="Se puede añadir el descuento de otro comercio una vez, hasta un máximo de cinco horas." loading="lazy" decoding="async">
+  <figcaption>Se puede añadir el descuento de otro comercio una vez, hasta un máximo de cinco horas.</figcaption>
+</figure>
+
+## ④ ¿Se puede sumar el descuento de otra tienda?
+
+El tiempo gratuito varía por comercio. Consulta las condiciones si también vas a comer o comprar.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="La dirección del cine en Yongin es 동백죽전대로 444." loading="lazy" decoding="async">
+  <figcaption>La dirección del cine en Yongin es 동백죽전대로 444.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+Consulta las sesiones en la página oficial antes de ir, en particular si vas un día con posibles cierres.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

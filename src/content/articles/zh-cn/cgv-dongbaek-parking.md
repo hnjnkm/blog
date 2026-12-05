@@ -1,0 +1,80 @@
+---
+title: "CGV 东柏停车｜最多免费3小时，散场后结算并在20分钟内出场"
+description: "CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时。完成结算后20分钟内出场。"
+cardSummary: "CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时。完成结算后20分钟内出场。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-dongbaek-parking.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 东柏停车"
+coverCaption: "CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时。完成结算后20分钟内出场。"
+locale: "zh-cn"
+translationKey: "cgv-dongbaek-parking"
+---
+
+CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时。完成结算后20分钟内出场。
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-rates-en.webp" width="1280" height="720" alt="最多免费3小时，结算后另有20分钟出场期限。" loading="lazy" decoding="async">
+  <figcaption>最多免费3小时，结算后另有20分钟出场期限。</figcaption>
+</figure>
+
+## ① 免费时间和出场期限有什么区别？
+
+例如17:10完成结算，应在17:30之前出场。根据影院公告，之后每10分钟另收500韩元。
+
+| 项目 | 条件 |
+| --- | --- |
+| 观影后验证 | 最多免费3小时。 |
+| 结算后出场 | 20分钟内出场，之后每10分钟500韩元。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="车库位于 Juneve Sunworld 地下2至4层。" loading="lazy" decoding="async">
+  <figcaption>车库位于 Juneve Sunworld 地下2至4层。</figcaption>
+</figure>
+
+## ② 车停在哪一层？
+
+导航输入「동백죽전대로 444」。影院所在的「쥬네브썬월드빌딩」在御井三岔路附近的湖公园旁。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="散场后在自助缴费机扫描当天的电影票。" loading="lazy" decoding="async">
+  <figcaption>散场后在自助缴费机扫描当天的电影票。</figcaption>
+</figure>
+
+## ③ 什么时候扫票？
+
+观影前结算不能使用影院优惠。建议办完楼内其他事情后再结算，方便按时出场。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-overflow.webp" width="1280" height="720" alt="可以与楼内一家商家的优惠合并，最多免费5小时。" loading="lazy" decoding="async">
+  <figcaption>可以与楼内一家商家的优惠合并，最多免费5小时。</figcaption>
+</figure>
+
+## ④ 可以和其他商家的优惠叠加吗？
+
+各店提供的免费时长不同，请向消费的商家确认。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="地址是龙仁市「동백죽전대로 444」。" loading="lazy" decoding="async">
+  <figcaption>地址是龙仁市「동백죽전대로 444」。</figcaption>
+</figure>
+
+## ⑤ 官方信息与导航
+
+出发前在 CGV 官网确认当天是否有场次，并核对地图地址。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

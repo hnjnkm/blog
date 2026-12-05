@@ -1,0 +1,78 @@
+---
+title: "CGV 동백 주차｜최대 3시간 무료, 관람 후 정산과 20분 출차"
+description: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
+cardSummary: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-dongbaek-parking.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 동백 주차"
+coverCaption: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
+---
+
+CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongbaek-rates-ko.webp" width="1280" height="720" alt="최대 3시간 무료와 정산 후 20분 출차는 별도 조건입니다." loading="lazy" decoding="async">
+  <figcaption>최대 3시간 무료와 정산 후 20분 출차는 별도 조건입니다.</figcaption>
+</figure>
+
+## ① 무료 시간과 출차 제한은 어떻게 다른가요?
+
+예를 들어 17시 10분에 정산을 마쳤다면 17시 30분까지 출차합니다. 지점은 이후 10분당 500원 추가요금을 안내합니다.
+
+| 구분 | 조건 |
+| --- | --- |
+| 관람 후 인증 | 최대 3시간 무료입니다. |
+| 정산 후 출차 | 20분 이내이며, 이후 10분당 500원입니다. |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="쥬네브썬월드빌딩 지하 2~4층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>쥬네브썬월드빌딩 지하 2~4층을 이용합니다.</figcaption>
+</figure>
+
+## ② 어디에 주차하나요?
+
+내비에 ‘용인시 기흥구 동백죽전대로 444’를 입력합니다. 지점은 어정삼거리 앞 호수공원 근처의 ‘쥬네브썬월드빌딩’을 안내합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다." loading="lazy" decoding="async">
+  <figcaption>영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다.</figcaption>
+</figure>
+
+## ③ 언제 티켓을 스캔하나요?
+
+관람 전에 먼저 정산하면 무료 혜택이 적용되지 않습니다. 영화가 끝난 뒤 정산하고, 출차 시간 20분을 고려해 건물에서 볼일을 먼저 마칩니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongbaek-overflow.webp" width="1280" height="720" alt="다른 매장 할인과 한 번 합산해 최대 5시간입니다." loading="lazy" decoding="async">
+  <figcaption>다른 매장 할인과 한 번 합산해 최대 5시간입니다.</figcaption>
+</figure>
+
+## ④ 다른 매장과 합산할 수 있나요?
+
+매장마다 제공 시간이 다릅니다. 쇼핑이나 식사도 할 예정이라면 해당 매장에서 적용 시간을 먼저 확인합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="지도에서 동백죽전대로 444를 확인합니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 동백죽전대로 444를 확인합니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+방문하는 날의 회차는 공식 지점 페이지에서 확인합니다. 주차장 안내와 함께 상영 여부를 확인하면 휴점일에 헛걸음하는 일을 줄일 수 있습니다.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

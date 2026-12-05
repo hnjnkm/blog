@@ -1,0 +1,81 @@
+---
+title: "Megabox 白石 Bellacitta 停车｜免费4小时，B503电梯与2层登记"
+description: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
+cardSummary: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox 白石 Bellacitta 停车"
+coverCaption: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
+locale: "zh-cn"
+translationKey: "megabox-baekseok-bellacitta-parking"
+---
+
+Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/bellacitta-rates-en.webp" width="1280" height="720" alt="从车辆首次进场起算，免费4小时。" loading="lazy" decoding="async">
+  <figcaption>从车辆首次进场起算，免费4小时。</figcaption>
+</figure>
+
+## ① 停超时怎么收费？
+
+14:00进场、18:20出场，只用电影优惠时超出20分钟，费用为1,000韩元。
+
+| 项目 | 费用 |
+| --- | --- |
+| 入场前登记 | 进场起免费4小时。 |
+| 超时 | 每10分钟500韩元。 |
+| 叠加楼内商家优惠 | 最多免费10小时。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="走高阳综合客运站对面的 Bellacitta 商场车库入口。" loading="lazy" decoding="async">
+  <figcaption>走高阳综合客运站对面的 Bellacitta 商场车库入口。</figcaption>
+</figure>
+
+## ② 从哪个入口进车场？
+
+导航输入「강송로 33」。停在地下2至4层后，找 B503 柱旁的电梯到商场主楼2层。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/bellacitta-validation.webp" width="1280" height="720" alt="进影厅前，在2层大厅的平板自助登记。" loading="lazy" decoding="async">
+  <figcaption>进影厅前，在2层大厅的平板自助登记。</figcaption>
+</figure>
+
+## ③ 在哪里登记车辆？
+
+提前记下车牌号，在去影厅前完成登记。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/bellacitta-overflow.webp" width="1280" height="720" alt="影厅从2层进入，散场从1层离开。" loading="lazy" decoding="async">
+  <figcaption>影厅从2层进入，散场从1层离开。</figcaption>
+</figure>
+
+## ④ 为什么散场从1层出来？
+
+如果还要吃饭或购物，可向商家确认是否能叠加优惠，累计最多免费10小时。只看电影为4小时。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/bellacitta-directions.webp" width="1280" height="720" alt="影院在 Bellacitta 主楼。" loading="lazy" decoding="async">
+  <figcaption>影院在 Bellacitta 主楼。</figcaption>
+</figure>
+
+## ⑤ 官方信息与导航
+
+核对地图地址「강송로 33」。搭乘地铁可从3号线白石站（백석역）8号出口步行。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
