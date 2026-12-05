@@ -19,6 +19,11 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
   <p>공식 지점 안내 확인일은 <time datetime="2026-12-05">2026년 12월 5일</time>입니다.</p>
 </aside>
 
+<figure class="section-illustration">
+  <img src="../../images/cinema/sihwa-rates.webp" alt="롯데시네마 시화는 입차부터 최대 3시간 무료이며, 영화 관람 차량은 3층 매표소나 매점에서 등록합니다." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>시화점 무료 주차는 입차 시각부터 계산합니다.</figcaption>
+</figure>
+
 ## ① 롯데시네마 시화 주차비와 무료 시간
 
 | 확인할 항목 | 시화(정왕역) 지점 기준 |
