@@ -20,7 +20,7 @@ coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다.
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hongdae-rates.webp" alt="메가박스 홍대는 7층에서 관람 차량을 등록하면 1시간 무료이고, 초과 30분당 3,000원이 부과됩니다." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/hongdae-rates.webp?v=ticket" alt="메가박스 홍대는 7층에서 관람 차량을 등록하면 1시간 무료이고, 초과 30분당 3,000원이 부과됩니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>홍대점은 입차부터 1시간까지 무료 쿠폰이 적용됩니다.</figcaption>
 </figure>
 
@@ -46,7 +46,7 @@ coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다.
 내비게이션에서 **아일렉스 주차장**을 찾거나 **서울 마포구 양화로 147**을 입력합니다. 주차는 같은 건물의 **지하 2~4층**, 영화관 로비와 주차 등록 PC는 **7층**입니다. 주차한 층을 기억해두고 먼저 7층 로비로 올라가면 됩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hongdae-pc.webp" alt="컴퓨터와 무료 쿠폰을 그린 안내 삽화" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/hongdae-pc.webp?v=ticket" alt="컴퓨터와 무료 쿠폰을 그린 안내 삽화" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>7층 주차인증 PC에서 무료 쿠폰을 등록합니다.</figcaption>
 </figure>
 
@@ -68,7 +68,7 @@ coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다.
 ## ⑤ 메가박스 홍대 공식 주차 안내와 길찾기
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/hongdae-pc.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>메가박스 홍대(아니메) 공식 주차 안내 ↗</strong>
     <span>극장정보 탭에서 주차 안내를 보고 상영시간표도 확인합니다.</span>
