@@ -1,0 +1,80 @@
+---
+title: "Aparcamiento en CGV Yangju Okjeong｜3 horas gratis y validación 15 min antes"
+description: "CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7."
+cardSummary: "CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yangju-okjeong-parking.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Aparcamiento en CGV Yangju Okjeong"
+coverCaption: "CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7."
+locale: "es"
+translationKey: "cgv-yangju-okjeong-parking"
+---
+
+CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/okjeong-rates-en.webp" width="1280" height="720" alt="Los espectadores que validan tienen tres horas gratis." loading="lazy" decoding="async">
+  <figcaption>Los espectadores que validan tienen tres horas gratis.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta pasar de tres horas?
+
+Una estancia computada de 3 horas y 40 minutos supone 2.000 wones de exceso.
+
+| Concepto | Tarifa |
+| --- | --- |
+| Con entrada validada | Tres horas gratis. |
+| Tiempo adicional | Primeros 30 minutos por 1.000 wones. Luego, 1.000 wones por 10 minutos. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="El aparcamiento ocupa B1 a B3 de Cinema MD Plaza." loading="lazy" decoding="async">
+  <figcaption>El aparcamiento ocupa B1 a B3 de Cinema MD Plaza.</figcaption>
+</figure>
+
+## ② ¿Dónde se aparca?
+
+Busca 옥정로 200 o 씨네마엠디프라자. Hay 117 plazas y las instalaciones del cine están en las plantas 7 y 8.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/okjeong-validation.webp" width="1280" height="720" alt="La validación se abre 15 minutos antes de la sesión." loading="lazy" decoding="async">
+  <figcaption>La validación se abre 15 minutos antes de la sesión.</figcaption>
+</figure>
+
+## ③ ¿Cuándo se puede validar?
+
+Para una sesión a las 15:00, puedes validar desde las 14:45. Escanea la entrada del día en la máquina de la planta 7 o abre 주차인증 debajo de la entrada móvil.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/okjeong-overflow.webp" width="1280" height="720" alt="Salir en los 15 minutos posteriores a la entrada es gratis." loading="lazy" decoding="async">
+  <figcaption>Salir en los 15 minutos posteriores a la entrada es gratis.</figcaption>
+</figure>
+
+## ④ ¿Qué pasa si solo hago una parada o veo dos películas?
+
+Dos películas o más dan un máximo de tres horas. El descuento no se acumula con el de otras tiendas. La máquina de pago solo acepta tarjetas de crédito.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/okjeong-directions.webp" width="1280" height="720" alt="Comprueba que el destino esté en 옥정로 200." loading="lazy" decoding="async">
+  <figcaption>Comprueba que el destino esté en 옥정로 200.</figcaption>
+</figure>
+
+## ⑤ Información oficial y mapa
+
+El cine recomienda usar transporte público. En su web indica Nice Park (나이스파크) para consultas del aparcamiento.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
