@@ -1,0 +1,80 @@
+---
+title: "ロッテシネマ始興チャンヒョンの駐車場｜3時間無料、Aゲートと鑑賞前の登録"
+description: "ロッテシネマ始興チャンヒョンは映画の前に登録すると3時間無料です。フランドルのAゲート付近から6階へ上がります。"
+cardSummary: "ロッテシネマ始興チャンヒョンは映画の前に登録すると3時間無料です。フランドルのAゲート付近から6階へ上がります。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking.jpg"
+coverStyle: "photo"
+coverAlt: "ロッテシネマ始興チャンヒョンの駐車場"
+coverCaption: "ロッテシネマ始興チャンヒョンは映画の前に登録すると3時間無料です。フランドルのAゲート付近から6階へ上がります。"
+locale: "ja"
+translationKey: "lotte-cinema-siheung-janghyeon-parking"
+---
+
+ロッテシネマ始興チャンヒョンは映画の前に登録すると3時間無料です。フランドルのAゲート付近から6階へ上がります。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/janghyeon-rates-en.webp" width="1280" height="720" alt="鑑賞前の登録で3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>鑑賞前の登録で3時間無料です。</figcaption>
+</figure>
+
+## ① 超過料金はいくらですか？
+
+精算上3時間20分なら2,000ウォンです。無料時間の起算点と端数の扱いは公式案内に記載されていません。
+
+| 項目 | 料金 |
+| --- | --- |
+| 鑑賞前の登録 | 3時間無料です。 |
+| 超過 | 10分ごとに1,000ウォンです。 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="地下駐車場に入ったら右に進みます。" loading="lazy" decoding="async">
+  <figcaption>地下駐車場に入ったら右に進みます。</figcaption>
+</figure>
+
+## ② Aゲートにはどう行きますか？
+
+「장현능곡로 155」か「시흥플랑드르 주차장」をナビで検索します。Aゲート付近に停めてエレベーターで6階へ上がります。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/janghyeon-validation.webp" width="1280" height="720" alt="上映室に入る前に登録を済ませます。" loading="lazy" decoding="async">
+  <figcaption>上映室に入る前に登録を済ませます。</figcaption>
+</figure>
+
+## ③ 映画の前と後、どちらで登録しますか？
+
+6階に着いたら駐車登録の場所を確認します。未登録で支払った駐車料金は返金されません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/janghyeon-overflow.webp" width="1280" height="720" alt="始興ヌンゴク駅からフランドルに入れます。" loading="lazy" decoding="async">
+  <figcaption>始興ヌンゴク駅からフランドルに入れます。</figcaption>
+</figure>
+
+## ④ 駐車場が混んでいたら？
+
+西海線「시흥능곡역」4番出口側の2番ゲートから館内へ入り、エレベーターで6階へ向かいます。映画割引のある別の駐車場は案内されていません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/janghyeon-directions.webp" width="1280" height="720" alt="映画館は始興フランドルの6階です。" loading="lazy" decoding="async">
+  <figcaption>映画館は始興フランドルの6階です。</figcaption>
+</figure>
+
+## ⑤ 公式案内と地図
+
+始興のロッテシネマ・シファとは別の映画館です。地図で「장현능곡로 155」を照合します。
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
