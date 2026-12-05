@@ -20,7 +20,7 @@ CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500�
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeouido-rates.webp" alt="CGV 여의도는 티켓 인증 시 평일 3시간 1,500원, 주말과 공휴일 3시간 무료이며 초과요금은 10분당 1,000원입니다." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/yeouido-rates.webp?v=illustrated" alt="CGV 여의도는 티켓 인증 시 평일 3시간 1,500원, 주말과 공휴일 3시간 무료이며 초과요금은 10분당 1,000원입니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>여의도점은 같은 3시간이라도 요일에 따라 요금이 달라집니다.</figcaption>
 </figure>
 
