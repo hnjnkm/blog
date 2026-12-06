@@ -1,0 +1,84 @@
+---
+title: "CGV Ori parking – 4 hours free and lift 5"
+description: "Validate for four free hours: one standard hour plus three for the film. Extra time is ₩500 per 10 minutes."
+cardSummary: "Validate for four free hours: one standard hour plus three for the film."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-ori-parking.webp"
+shareImage: "/images/og/covers/cgv-ori-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Ori parking"
+coverCaption: "Validate for four free hours: one standard hour plus three for the film."
+locale: "en"
+translationKey: "cgv-ori-parking"
+---
+
+Validate for four free hours: one standard hour plus three for the film. Extra time is ₩500 per 10 minutes.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/ori-rates-en.webp" width="1280" height="720" alt="Validate for four free hours: one standard hour plus three for the film." loading="lazy" decoding="async">
+  <figcaption>Check the parking allowance for your screening.</figcaption>
+</figure>
+
+## ① Parking rates and allowance
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Validate for four free hours: one standard hour plus three for the film.</td></tr>
+    <tr><th scope="row">Overage</th><td>Extra time is ₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use CGV Square B2–B4. Lift 5 is by pillar 60 on B2, 135 on B3 and 93 on B4.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Validate the film ticket at the self-service parking machine in the level 4 cinema lobby before leaving.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 성남시 분당구 탄천상로151번길 20, CGV스퀘어 4층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
+  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+</figure>
+
+## ② From the garage to the cinema
+
+Use CGV Square B2–B4. Lift 5 is by pillar 60 on B2, 135 on B3 and 93 on B4. Lift 5 takes you toward the lobby. Lift 3 goes to the screening exit corridor; follow signs back to the lobby.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
+  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Validate the film ticket at the self-service parking machine in the level 4 cinema lobby before leaving.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
+  <figcaption>Some visits require extra planning.</figcaption>
+</figure>
+
+## ④ Conditions to check before visiting
+
+A validated stay of 4 hours 20 minutes costs ₩1,000. Leaving without validation forfeits the three-hour film credit.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/ori-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
+  <figcaption>Use the map to find the right cinema building.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+From Ori Station (오리역) exit 6, walk about 80 m and cross the road to CGV Square.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0004001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

@@ -1,0 +1,84 @@
+---
+title: "Parking de CGV Gwanggyo – 3 h gratis y entrada fuera de horario"
+description: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía. El cine indica ₩1.000 por cada 10 min y un máximo diario de ₩50.000. Salir en 30 min es gratis."
+cardSummary: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-gwanggyo-parking.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de CGV Gwanggyo"
+coverCaption: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía."
+locale: "es"
+translationKey: "cgv-gwanggyo-parking"
+---
+
+Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía. El cine indica ₩1.000 por cada 10 min y un máximo diario de ₩50.000. Salir en 30 min es gratis.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía." loading="lazy" decoding="async">
+  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+</figure>
+
+## ① Tarifa y tiempo gratuito
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía.</td></tr>
+    <tr><th scope="row">Recargo</th><td>El cine indica ₩1.000 por cada 10 min y un máximo diario de ₩50.000. Salir en 30 min es gratis.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el garaje de Galleria Gwanggyo. El cine no señala una planta reservada.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Tras la película, valida en la app CGV o en un quiosco de la planta 10. El recibo del bar no sirve.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 수원시 영통구 광교호수공원로 320, 갤러리아 광교 10층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
+  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+</figure>
+
+## ② Del garaje al cine
+
+Usa el garaje de Galleria Gwanggyo. El cine no señala una planta reservada.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
+  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+</figure>
+
+## ③ Validación y salida
+
+Tras la película, valida en la app CGV o en un quiosco de la planta 10. El recibo del bar no sirve.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
+  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+</figure>
+
+## ④ Qué conviene comprobar
+
+A la tarifa publicada, 20 min extra cuestan ₩2.000. Las compras válidas pueden sumar dos horas a las tres del cine. A pie y fuera del horario comercial, baja por la escalera entre los grandes almacenes y el centro de convenciones, frente a Elport (엘포트), y entra por B1.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
+  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+</figure>
+
+## ⑤ Información oficial y cómo llegar
+
+En fin de semana, puedes caminar unos 740 m desde la salida 4 de Gwanggyo Jungang (광교중앙역).
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0257001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

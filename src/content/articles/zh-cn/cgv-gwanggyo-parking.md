@@ -1,0 +1,84 @@
+---
+title: "CGV 光教停车｜免费3小时，10层验证与夜间入口"
+description: "当天观影后验证可免费停车3小时。连看两场也不会延长。 每10分钟1,000韩元，每日上限50,000韩元。30分钟内离场免费。"
+cardSummary: "当天观影后验证可免费停车3小时。连看两场也不会延长。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-gwanggyo-parking.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 光教停车"
+coverCaption: "当天观影后验证可免费停车3小时。连看两场也不会延长。"
+locale: "zh-cn"
+translationKey: "cgv-gwanggyo-parking"
+---
+
+当天观影后验证可免费停车3小时。连看两场也不会延长。 每10分钟1,000韩元，每日上限50,000韩元。30分钟内离场免费。
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="当天观影后验证可免费停车3小时。连看两场也不会延长。" loading="lazy" decoding="async">
+  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+</figure>
+
+## ① 停车费与免费时长
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影后验证可免费停车3小时。连看两场也不会延长。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元，每日上限50,000韩元。30分钟内离场免费。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用Galleria光教店停车场。影院没有标明专用停车楼层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>观影后用CGV应用或10层售票机验证。影院小卖部收据不适用。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 수원시 영통구 광교호수공원로 320, 갤러리아 광교 10층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
+  <figcaption>从车库前往影院前先确认动线。</figcaption>
+</figure>
+
+## ② 从停车场到影院
+
+使用Galleria光教店停车场。影院没有标明专用停车楼层。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
+  <figcaption>离场前确认影院的验证方式。</figcaption>
+</figure>
+
+## ③ 登记与离场
+
+观影后用CGV应用或10层售票机验证。影院小卖部收据不适用。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
+  <figcaption>出发前可查阅适用条件。</figcaption>
+</figure>
+
+## ④ 出发前留意的事项
+
+按公示费率超时20分钟为2,000韩元。叠加百货店铺2小时优惠后最多5小时。 商场打烊后步行入场时，从Elport（엘포트）对面、百货与会展中心之间的楼梯下到地下1层入口。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gwanggyo-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
+  <figcaption>在地图上核对影院所在建筑。</figcaption>
+</figure>
+
+## ⑤ 官方信息与路线
+
+周末拥挤时，可从光教中央站（광교중앙역）4号口步行约740米。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0257001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
