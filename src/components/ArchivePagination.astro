@@ -10,18 +10,28 @@ interface Props {
 const { basePath, locale, page, pageCount } = Astro.props.listing;
 const labels = archiveNavigation[locale];
 const first = Math.max(1, Math.min(page - 2, pageCount - 4));
+const compactFirst = Math.max(1, Math.min(page - 1, pageCount - 2));
 const numbers = Array.from({ length: Math.min(5, pageCount) }, (_, index) => first + index);
 const href = (number: number) => sitePath(archivePagePath(basePath, number));
 ---
 {pageCount > 1 && (
   <nav class="archive-pagination" aria-label={labels.label}>
-    {page > 1 && <a class="control smoothed" href={href(page - 1)} rel="prev" aria-label={labels.previous} title={labels.previous}>‹</a>}
+    {page > 1 && <>
+      <a class="control step smoothed" href={href(1)} aria-label={labels.first} title={labels.first}>«</a>
+      <a class="control step smoothed" href={href(page - 1)} rel="prev" aria-label={labels.previous} title={labels.previous}>‹</a>
+    </>}
     {numbers.map((number) => number === page ? (
       <span class="control smoothed current" aria-current="page">
         <span class="sr-only">{labels.page(number)}</span><span aria-hidden="true">{number}</span>
       </span>
-    ) : <a class="control smoothed" href={href(number)} aria-label={labels.page(number)}>{number}</a>)}
-    {page < pageCount && <a class="control smoothed" href={href(page + 1)} rel="next" aria-label={labels.next} title={labels.next}>›</a>}
+    ) : (
+      <a class:list={['control', 'smoothed', { 'wide-only': number < compactFirst || number > compactFirst + 2 }]}
+        href={href(number)} aria-label={labels.page(number)}>{number}</a>
+    ))}
+    {page < pageCount && <>
+      <a class="control step smoothed" href={href(page + 1)} rel="next" aria-label={labels.next} title={labels.next}>›</a>
+      <a class="control step smoothed" href={href(pageCount)} aria-label={labels.last} title={labels.last}>»</a>
+    </>}
   </nav>
 )}
 
@@ -47,9 +57,10 @@ const href = (number: number) => sitePath(archivePagePath(basePath, number));
 
   a.control:hover { background: var(--button-fill); }
   .control.current { background: var(--text); color: var(--page); }
-  .control[rel] { font-size: 1.5rem; line-height: 1; }
+  .step { font-size: 1.5rem; line-height: 1; }
 
   @media (max-width: 480px) {
     .control { min-inline-size: 36px; }
+    .wide-only { display: none; }
   }
 </style>

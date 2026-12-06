@@ -21,8 +21,8 @@ const props = Astro.props;
 const topicListing = props.kind === 'topic' ? props : null;
 const topicHeading = topicListing && topics[topicListing.topic][topicListing.locale];
 const listing = props.kind === 'listing' ? props : null;
-const firstHomePage = listing?.section === null && listing.page === 1;
-const articles = firstHomePage ? await getArticles('latest', listing.locale) : [];
+const isHome = listing?.section === null;
+const articles = isHome ? await getArticles('latest', listing.locale) : [];
 const collection = listing ?? topicListing;
 const withPage = (title: string) => collection && collection.page > 1
   ? `${title} · ${archiveNavigation[collection.locale].page(collection.page)}`
@@ -49,10 +49,8 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
         <h1>{withPage(heading)}</h1>
         {listing.page === 1 && <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>}
       </header>
-    ) : firstHomePage ? <h1 class="sr-only">{siteName()}</h1> : (
-      <header class="listing-heading"><h1>{withPage(heading)}</h1></header>
-    )}
-    <div class:list={[firstHomePage ? 'home-feed' : 'category-feed']}>
+    ) : <h1 class="sr-only">{withPage(siteName())}</h1>}
+    <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
       {popular.length > 0 && (
         <section class="home-popular-carousel" aria-labelledby="popular-heading" data-popular-carousel>
           <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
@@ -66,7 +64,7 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
       )}
       <ArticleList articles={listing.articles} locale={listing.locale} />
       <ArchivePagination listing={listing} />
-      {firstHomePage && <LatestComments articles={articles} locale={listing.locale} />}
+      {isHome && listing.page === 1 && <LatestComments articles={articles} locale={listing.locale} />}
     </div>
   </Shell>
 )}

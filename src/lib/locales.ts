@@ -17,11 +17,11 @@ export const copy = {
 };
 
 export const archiveNavigation = {
-  ko: { label: '목록 페이지', previous: '이전 페이지', next: '다음 페이지', page: (number: number) => `${number}페이지` },
-  en: { label: 'Article list pages', previous: 'Previous page', next: 'Next page', page: (number: number) => `Page ${number}` },
-  'zh-cn': { label: '文章列表分页', previous: '上一页', next: '下一页', page: (number: number) => `第 ${number} 页` },
-  ja: { label: '記事一覧のページ', previous: '前のページ', next: '次のページ', page: (number: number) => `${number}ページ` },
-  es: { label: 'Páginas de la lista de artículos', previous: 'Página anterior', next: 'Página siguiente', page: (number: number) => `Página ${number}` },
+  ko: { label: '목록 페이지', first: '첫 페이지', previous: '이전 페이지', next: '다음 페이지', last: '마지막 페이지', page: (number: number) => `${number}페이지` },
+  en: { label: 'Article list pages', first: 'First page', previous: 'Previous page', next: 'Next page', last: 'Last page', page: (number: number) => `Page ${number}` },
+  'zh-cn': { label: '文章列表分页', first: '第一页', previous: '上一页', next: '下一页', last: '最后一页', page: (number: number) => `第 ${number} 页` },
+  ja: { label: '記事一覧のページ', first: '最初のページ', previous: '前のページ', next: '次のページ', last: '最後のページ', page: (number: number) => `${number}ページ` },
+  es: { label: 'Páginas de la lista de artículos', first: 'Primera página', previous: 'Página anterior', next: 'Página siguiente', last: 'Última página', page: (number: number) => `Página ${number}` },
 };
 
 export function localePath(locale: Locale, path: string) {
