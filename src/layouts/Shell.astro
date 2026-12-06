@@ -11,7 +11,7 @@ import { sections } from '../lib/sections';
 import { infoPageKeys, infoPages } from '../lib/info-pages';
 import '../styles/global.css';
 
-const { title, description, active, article = false, shareImage = "/images/og/site.png", locale, paths, noindex = false } = Astro.props;
+const { title, description, active, article = false, reading = article, shareImage = "/images/og/site.png", locale, paths, noindex = false } = Astro.props;
 const lang = locale as Locale;
 const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
@@ -138,10 +138,10 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About the blog', 'zh-cn': '
         </div>
       </div>
     </header>
-    <main id="main" class:list={{ "article-main": article }}>
+    <main id="main" class:list={{ 'reading-layout': reading }}>
       <slot />
     </main>
-    <footer class="site-footer">
+    <footer class:list={['site-footer', { 'reading-layout': reading }]}>
       <nav aria-label={siteName()} lang="ko">
         {infoPageKeys.map((key) => {
           const path = `/info/${key}/`;
@@ -209,8 +209,6 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About the blog', 'zh-cn': '
 
 <style>
   .site-footer {
-    max-width: calc(var(--content-width) + var(--gutter) * 2);
-    margin-inline: auto;
     padding: 24px var(--gutter) 36px;
     color: var(--muted);
     font-size: 0.875rem;

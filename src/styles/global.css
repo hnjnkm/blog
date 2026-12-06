@@ -226,12 +226,12 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 }
 .menu-actions > button, .card-chip { font-weight: 560; }
 .language-flag { --corner-radius: 2px; width: 24px; height: 16px; object-fit: contain; }
-main {
+main, .site-footer {
   max-width: calc(var(--content-width) + var(--gutter) * 2);
   margin-inline: auto;
-  padding: 0 var(--gutter) 56px;
 }
-.article-main { max-width: calc(var(--reading-width) + var(--gutter) * 2); }
+main { padding: 0 var(--gutter) 56px; }
+.reading-layout { max-width: calc(var(--reading-width) + var(--gutter) * 2); }
 .home-feed { margin-top: clamp(20px, 5vw, 48px); }
 .home-popular-carousel { margin-bottom: clamp(56px, 10vw, 96px); }
 .home-popular-scroll {
