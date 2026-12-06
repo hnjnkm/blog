@@ -206,7 +206,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   margin-top: 4px;
   max-height: 75dvh;
   overflow: auto;
-  padding: 6px 12px;
+  padding: var(--card-inset);
   background: var(--card-surface);
 }
 .menu-panel > nav { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
@@ -216,8 +216,8 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .menu-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  margin-top: 12px;
+  gap: var(--card-inset);
+  margin-top: var(--card-inset);
 }
 .menu-actions > button { width: 100%; white-space: normal; }
 .menu-actions > button, .card-chip { font-weight: 560; }
