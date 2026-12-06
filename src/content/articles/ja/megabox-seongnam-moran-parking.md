@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス城南牡丹の駐車場"
 coverCaption: "9階の窓口で当日の映画券を提示すると入庫から3時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "megabox-seongnam-moran-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/moran-rates-en.webp" width="1280" height="720" alt="9階の窓口で当日の映画券を提示すると入庫から3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>9階の窓口で当日の映画券を提示すると入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "megabox-seongnam-moran-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="牡丹ニーズモール（니즈몰）の駐車場です。" loading="lazy" decoding="async">
+  <figcaption>牡丹ニーズモール（니즈몰）の駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "megabox-seongnam-moran-parking"
 牡丹ニーズモール（니즈몰）の駐車場です。詳しい駐車階は公式案内に記載されていません。 ナビで성남대로 1136と니즈몰を確認します。車に戻る前に窓口で認証します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/moran-validation.webp" width="1280" height="720" alt="9階の窓口で当日の映画券を提示して認証します。" loading="lazy" decoding="async">
+  <figcaption>9階の窓口で当日の映画券を提示して認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "megabox-seongnam-moran-parking"
 9階の窓口で当日の映画券を提示して認証します。駐車料金の支払いはカードのみです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/moran-overflow.webp" width="1280" height="720" alt="14時に入庫すると無料時間は17時までです。" loading="lazy" decoding="async">
+  <figcaption>14時に入庫すると無料時間は17時までです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "megabox-seongnam-moran-parking"
 14時に入庫すると無料時間は17時までです。それ以降に出る場合は窓口で超過料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="모란역の4番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>모란역の4番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>모란역 → 4番出口 → 映画館は9階</td></tr>
+  </tbody>
+</table>
 
 8号線または水仁・盆唐線の牡丹駅（모란역）4番出口を利用します。土日祝は混雑する場合があります。
 
@@ -79,6 +86,6 @@ translationKey: "megabox-seongnam-moran-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/moran-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

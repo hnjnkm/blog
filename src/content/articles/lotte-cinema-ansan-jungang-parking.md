@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 안산중앙 주차"
 coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다."
@@ -19,7 +19,7 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 
 <figure class="section-illustration">
   <img src="../../images/cinema/lotteansan-rates-ko.webp" width="1280" height="720" alt="당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteansan-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteansan-entry.webp" width="1280" height="720" alt="대동조이월드 뒤편으로 진입해 지하 1~2층에 주차하고 엘리베이터로 7층 영화관에 갑니다." loading="lazy" decoding="async">
+  <figcaption>대동조이월드 뒤편으로 진입해 지하 1~2층에 주차하고 엘리베이터로 7층 영화관에 갑니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 대동조이월드 뒤편으로 진입해 지하 1~2층에 주차하고 엘리베이터로 7층 영화관에 갑니다. 내비에는 고잔로 108 또는 ‘롯데시네마 센트럴락’을 입력합니다. NC백화점 A관으로 가는 CGV 안산 주차장과 구분합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteansan-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteansan-validation.webp" width="1280" height="720" alt="지하 1~2층 엘리베이터 홀 무인정산기에서 앱 바로티켓 상단 주차권이나 종이표 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
+  <figcaption>지하 1~2층 엘리베이터 홀 무인정산기에서 앱 바로티켓 상단 주차권이나 종이표 하단 바코드를 읽힙니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 지하 1~2층 엘리베이터 홀 무인정산기에서 앱 바로티켓 상단 주차권이나 종이표 하단 바코드를 읽힙니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="입차부터 4시간 30분을 이용하면 영화 할인 적용 후 1,000원입니다." loading="lazy" decoding="async">
+  <figcaption>입차부터 4시간 30분을 이용하면 영화 할인 적용 후 1,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,19 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 입차부터 4시간 30분을 이용하면 영화 할인 적용 후 1,000원입니다. 지류 주차권 바코드가 출력되지 않았다면 스위트샵에 문의합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteansan-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" width="1280" height="720" alt="중앙역 1번 출구에서 도보 약 370m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>중앙역 1번 출구에서 도보 약 370m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>중앙역 → 1번 출구 → 도보 약 370m</td></tr>
+    <tr><th scope="row">버스</th><td>중앙초등학교 / 센트럴푸르지오 → 버스 11 · 22 · 52 → 도보 약 200m</td></tr>
+  </tbody>
+</table>
 
 지도에서 대동조이월드 7층을 확인합니다. 주차한 층의 정산기에서 할인 적용을 확인한 다음 출차합니다.
 
@@ -77,6 +85,6 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotteansan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

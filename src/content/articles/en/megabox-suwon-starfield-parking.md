@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Suwon Starfield parking"
 coverCaption: "Starfield Suwon parking is free for up to six hours."
@@ -21,7 +21,7 @@ Starfield Suwon parking is free for up to six hours. The six free hours are the 
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megasuwon-rates-en.webp" width="1280" height="720" alt="Starfield Suwon parking is free for up to six hours." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Starfield Suwon parking is free for up to six hours.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Starfield Suwon parking is free for up to six hours. The six free hours are the 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/megasuwon-entry.webp" width="1280" height="720" alt="The main building has parking on B3–B8." loading="lazy" decoding="async">
+  <figcaption>The main building has parking on B3–B8.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Starfield Suwon parking is free for up to six hours. The six free hours are the 
 The main building has parking on B3–B8. If busy, the operator lists Daeyupyeong Park B1–B2 as an alternative. Outside 10 a.m.–10 p.m., enter from the west, on the Hwaseo Station side, and park on B3. Take the E Hall lift to level 7.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/megasuwon-validation.webp" width="1280" height="720" alt="The six free hours are the mall’s standard policy." loading="lazy" decoding="async">
+  <figcaption>The six free hours are the mall’s standard policy.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ The main building has parking on B3–B8. If busy, the operator lists Daeyupyeon
 The six free hours are the mall’s standard policy. The cinema does not list a separate plate validation step.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/megasuwon-overflow.webp" width="1280" height="720" alt="A 6-hour-20-minute stay costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>A 6-hour-20-minute stay costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ The six free hours are the mall’s standard policy. The cinema does not list a 
 A 6-hour-20-minute stay costs ₩1,000. For a late film, allow time to get back to the garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 화서역, exit 4." loading="lazy" decoding="async">
+  <figcaption>It is 5 min on foot from 화서역, exit 4.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>화서역 → Exit 4 → 5 min on foot</td></tr>
+  </tbody>
+</table>
 
 On foot, use east Gate 3 by the rabbit sculpture, then E Hall. Hwaseo Station (화서역) exit 4 is about five minutes away.
 
@@ -84,6 +91,6 @@ On foot, use east Gate 3 by the rabbit sculpture, then E Hall. Hwaseo Station (�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

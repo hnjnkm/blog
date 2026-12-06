@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州云井停车"
 coverCaption: "乐天影院坡州云井仅开放地上停车场。当天观影后验证可免费停车3小时，结算后30分钟内出场。"
@@ -67,20 +67,27 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 如果还有事要办，可在返回车库前再结算。有商场消费优惠时，先确认是否已经合并计入。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unjeong-directions.webp" width="1280" height="720" alt="请核对「청암로17번길 17」。" loading="lazy" decoding="async">
-  <figcaption>请核对「청암로17번길 17」。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="在산내마을 6·8단지站下车。" loading="lazy" decoding="async">
+  <figcaption>在산내마을 6·8단지站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>산내마을 6·8단지 → 步行约200米</td></tr>
+  </tbody>
+</table>
 
 云井还有其他品牌的影院。出发前在乐天影院官方页面查询场次，并核对地图地址。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

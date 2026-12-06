@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Gimpo Hangang New Town parking"
 coverCaption: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
@@ -20,8 +20,8 @@ Viewers get three hours free from arrival. Use the level 10 parking PC even when
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-rates-en.webp" width="1280" height="720" alt="Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-rates-en.webp" width="1280" height="720" alt="Viewers get three hours free from arrival." loading="lazy" decoding="async">
+  <figcaption>Viewers get three hours free from arrival.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Viewers get three hours free from arrival. Use the level 10 parking PC even when
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-entry.webp" width="1280" height="720" alt="Use Doowon Tower (두원타워) parking on B1–B3." loading="lazy" decoding="async">
+  <figcaption>Use Doowon Tower (두원타워) parking on B1–B3.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Viewers get three hours free from arrival. Use the level 10 parking PC even when
 Use Doowon Tower (두원타워) parking on B1–B3. Use 김포한강9로75번길 180. The cinema lists level 8 as its address, but parking validation is on level 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Self-register your vehicle at the parking PC before entering the screens on level 10." loading="lazy" decoding="async">
+  <figcaption>Self-register your vehicle at the parking PC before entering the screens on level 10.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use Doowon Tower (두원타워) parking on B1–B3. Use 김포한강9로75번길
 Self-register your vehicle at the parking PC before entering the screens on level 10. Kiosk bookings still require this step.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10." loading="lazy" decoding="async">
+  <figcaption>A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,19 @@ Self-register your vehicle at the parking PC before entering the screens on leve
 A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10. Immediate re-entry does not renew the allowance.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" width="1280" height="720" alt="Get off at 구래동주민센터입구·계림M스퀘어 on bus 81 · 21." loading="lazy" decoding="async">
+  <figcaption>Get off at 구래동주민센터입구·계림M스퀘어 on bus 81 · 21.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>구래동주민센터입구·계림M스퀘어 → Bus 81 · 21 → 2 min on foot</td></tr>
+    <tr><th scope="row">Bus</th><td>계룡리슈빌·이마트 → Bus 57 → 3 min on foot</td></tr>
+  </tbody>
+</table>
 
 Check that the branch name includes 김포한강신도시. The cinema recommends public transport because the garage is small.
 
@@ -79,6 +87,6 @@ Check that the branch name includes 김포한강신도시. The cinema recommends
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

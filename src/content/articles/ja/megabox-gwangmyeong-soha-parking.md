@@ -67,11 +67,18 @@ translationKey: "megabox-gwangmyeong-soha-parking"
 入口は地下1階、出口は地下2階です。車に戻るときは駐車階を確認します。割引対象となる予備駐車場は公式案内に記載されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="映画館の公式案内で上映時刻を確認できます。" loading="lazy" decoding="async">
-  <figcaption>映画館の公式案内で上映時刻を確認できます。</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="석수역중앙でバス101に乗り換え、광명테크노파크で降ります。" loading="lazy" decoding="async">
+  <figcaption>석수역중앙でバス101に乗り換え、광명테크노파크で降ります。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道＋バス</th><td>석수역중앙 → バス 101 → 광명테크노파크 → 徒歩約1分</td></tr>
+  </tbody>
+</table>
 
 地図では「소하로 190」を確認します。光明AKプラザ店とは別の映画館です。
 

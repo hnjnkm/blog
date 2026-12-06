@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking.jpg"
+cover: "/images/covers/cgv-sopung-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGVソプンの駐車場"
 coverCaption: "当日の映画券があれば曜日に関係なく3時間無料です。CGV売店で10,000ウォン以上購入し、領収書を持参すると1時間追加されます。 他店と合算しても最長4時間無料です。"
@@ -20,8 +20,8 @@ translationKey: "cgv-sopung-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="当日の映画券があれば曜日に関係なく3時間無料です。CGV売店で10,000ウォン以上購入し、領収書を持参すると1時間追加されます。 他店と合算しても最長4時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="当日の映画券があれば曜日に関係なく3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日の映画券があれば曜日に関係なく3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-sopung-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="富川ターミナルソプンの地下駐車場を利用します。" loading="lazy" decoding="async">
+  <figcaption>富川ターミナルソプンの地下駐車場を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-sopung-parking"
 富川ターミナルソプンの地下駐車場を利用します。地下2階の一部規制と地下1・3階の通常運用が告知されています。 ナビは송내대로 239に設定します。地下2階の規制が続いている場合は地下1・3階の案内に従います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="当日の映画券と、対象の売店領収書を保管します。" loading="lazy" decoding="async">
+  <figcaption>当日の映画券と、対象の売店領収書を保管します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-sopung-parking"
 当日の映画券と、対象の売店領収書を保管します。出庫前に映画館で割引の適用場所を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="映画割引のみで3時間30分なら1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>映画割引のみで3時間30分なら1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "cgv-sopung-parking"
 映画割引のみで3時間30分なら1,000ウォンです。売店割引が適用されていれば無料時間内です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-sopung-parking-transit.webp" width="1280" height="720" alt="상동역の1番出口から徒歩約200mです。" loading="lazy" decoding="async">
+  <figcaption>상동역の1番出口から徒歩約200mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>상동역 → 1番出口 → 徒歩約200m</td></tr>
+  </tbody>
+</table>
 
 上洞駅（상동역）1番出口から約200mです。ニューコア営業時間外は出口側の建物入口を使います。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-sopung-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%86%8C%ED%92%8D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sopung-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sopung-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

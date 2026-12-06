@@ -20,8 +20,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
-  <figcaption>先确认观影停车优惠时长。</figcaption>
+  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="验证电影票后，从入场起工作日免费3小时，周末和节假日3小时1,000韩元。" loading="lazy" decoding="async">
+  <figcaption>验证电影票后，从入场起工作日免费3小时，周末和节假日3小时1,000韩元。</figcaption>
 </figure>
 
 ## ① 停车怎么收费？
@@ -38,8 +38,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
-  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="停车楼8层通道接到百货店6层，再上9层进入影院。" loading="lazy" decoding="async">
+  <figcaption>停车楼8层通道接到百货店6层，再上9层进入影院。</figcaption>
 </figure>
 
 ## ② 该停在哪座停车场、哪一层？
@@ -47,8 +47,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 停车楼8层通道接到百货店6层，再上9层进入影院。商场营业时间外，从主楼地下停车场入场并乘影院专用1至4号电梯。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
-  <figcaption>保留电影票便于验证。</figcaption>
+  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="观影后在停车场缴费机扫描电影票条码。" loading="lazy" decoding="async">
+  <figcaption>观影后在停车场缴费机扫描电影票条码。</figcaption>
 </figure>
 
 ## ③ 离场前去哪里验证？
@@ -56,8 +56,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 观影后在停车场缴费机扫描电影票条码。小卖部收据不能叠加，未验证便离场的费用不退。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
-  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="超时每10分钟1,000韩元。" loading="lazy" decoding="async">
+  <figcaption>超时每10分钟1,000韩元。</figcaption>
 </figure>
 
 ## ④ 优惠叠加和例外
@@ -65,11 +65,18 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 超时每10分钟1,000韩元。周六停3小时20分钟并完成验证，总费用为3,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="从죽전역2号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从죽전역2号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 路线与官方信息
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>죽전역 → 2号出口 → 影院在9层</td></tr>
+  </tbody>
+</table>
 
 可走水仁盆唐线竹田站（죽전역）2号口。出发前可在影院页面确认优惠是否变动。
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking.jpg"
+cover: "/images/covers/cgv-ansan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV安山の駐車場"
 coverCaption: "映画券を認証すると3時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "cgv-ansan-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-rates-en.webp" width="1280" height="720" alt="映画券を認証すると3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>映画券を認証すると3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-ansan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="NC百貨店地下2〜5階を利用します。" loading="lazy" decoding="async">
+  <figcaption>NC百貨店地下2〜5階を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-ansan-parking"
 NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナビで광덕대로 194とNC百貨店A館を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="駐車階の精算機で紙の券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>駐車階の精算機で紙の券の下のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 駐車階の精算機で紙の券の下のバーコードを読み取ります。アプリ券はQRを押してバーコードを表示します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="3時間20分なら認証後2,200ウォンです。" loading="lazy" decoding="async">
+  <figcaption>3時間20分なら認証後2,200ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 3時間20分なら認証後2,200ウォンです。百貨店の営業時間外はA館裏口を使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="중앙역の2番出口から徒歩約15分です。" loading="lazy" decoding="async">
+  <figcaption>중앙역の2番出口から徒歩約15分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>중앙역 → 2番出口 → 徒歩約15分</td></tr>
+  </tbody>
+</table>
 
 中央駅（중앙역）2番出口から徒歩約15分です。土日祝は混み合う場合があります。
 
@@ -79,6 +86,6 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvansan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

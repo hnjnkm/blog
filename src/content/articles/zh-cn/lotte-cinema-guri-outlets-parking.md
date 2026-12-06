@@ -67,11 +67,19 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 室外、停车塔、市场及超市停车场均不参加优惠。与奥特莱斯消费优惠叠加，最多免费6小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="小卖部在6层，影厅在7层。周末请留出等候入场的时间。" loading="lazy" decoding="async">
-  <figcaption>小卖部在6层，影厅在7层。周末请留出等候入场的时间。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="从동구릉역4号出口前往影院。" loading="lazy" decoding="async">
+  <figcaption>从동구릉역4号出口前往影院。</figcaption>
 </figure>
 
-## ⑤ 官方信息与公共交通
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>동구릉역 → 4号出口</td></tr>
+    <tr><th scope="row">公交</th><td>동구동행정복지센터 → 公交 96 · 167-1 · 6</td></tr>
+  </tbody>
+</table>
 
 小卖部在6层，影厅在7层。周末请留出等候入场的时间。
 

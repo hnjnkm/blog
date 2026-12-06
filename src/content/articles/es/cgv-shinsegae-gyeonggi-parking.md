@@ -20,8 +20,8 @@ Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000 en fines de semana o festivos." loading="lazy" decoding="async">
+  <figcaption>Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000 en fines de semana o festivos.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="La planta 8 del edificio de parking conecta con la 6 de los grandes almacenes." loading="lazy" decoding="async">
+  <figcaption>La planta 8 del edificio de parking conecta con la 6 de los grandes almacenes.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000
 La planta 8 del edificio de parking conecta con la 6 de los grandes almacenes. Sube hasta la 9. Fuera del horario comercial, usa el sótano del edificio principal y los ascensores 1–4 del cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="Después de ver la película, escanea el código en el cajero del parking." loading="lazy" decoding="async">
+  <figcaption>Después de ver la película, escanea el código en el cajero del parking.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ La planta 8 del edificio de parking conecta con la 6 de los grandes almacenes. S
 Después de ver la película, escanea el código en el cajero del parking. Los recibos del bar no suman tiempo. Si sales sin validar, no hay devolución.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="Cada 10 min adicionales cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Cada 10 min adicionales cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Después de ver la película, escanea el código en el cajero del parking. Los r
 Cada 10 min adicionales cuestan ₩1.000. Un sábado, 3 h 20 min con validación cuestan ₩3.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="Desde 죽전역, salida 2, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 죽전역, salida 2, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>죽전역 → Salida 2 → Cine en la planta 9</td></tr>
+  </tbody>
+</table>
 
 Usa la salida 2 de Jukjeon (죽전역), línea Suin–Bundang. Consulta la ficha del cine para ver si sigue vigente la promoción.
 

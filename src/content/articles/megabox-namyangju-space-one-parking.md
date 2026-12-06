@@ -18,8 +18,8 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
-  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+  <img src="../../images/cinema/spaceone-rates-ko.webp" width="1280" height="720" alt="당일 티켓으로 정산하면 입차 기준 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>당일 티켓으로 정산하면 입차 기준 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 요금은 얼마인가요?
@@ -36,8 +36,8 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
-  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+  <img src="../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="첫 영화 30분 전에 주차장이 열립니다." loading="lazy" decoding="async">
+  <figcaption>첫 영화 30분 전에 주차장이 열립니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
@@ -45,8 +45,8 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 첫 영화 30분 전에 주차장이 열립니다. 주말·공휴일 오전 10시 30분 전에는 SPACE B 근처 지상에 주차한 뒤 SPACE A 4번 게이트로 걸어갑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
-  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+  <img src="../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="관람 후 당일 영화표로 출차 전에 주차장 정산기를 이용합니다." loading="lazy" decoding="async">
+  <figcaption>관람 후 당일 영화표로 출차 전에 주차장 정산기를 이용합니다.</figcaption>
 </figure>
 
 ## ③ 출차 전에 어디서 인증하나요?
@@ -54,8 +54,8 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 관람 후 당일 영화표로 출차 전에 주차장 정산기를 이용합니다. 티켓 한 장당 차량 한 대에 적용되고 3시간 20분을 주차하면 2,000원입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
-  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+  <img src="../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="평일 아울렛 영업시간 밖이나 주말·공휴일 밤 9시 이후에는 지하 M구역의 1번 홀을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>평일 아울렛 영업시간 밖이나 주말·공휴일 밤 9시 이후에는 지하 M구역의 1번 홀을 이용합니다.</figcaption>
 </figure>
 
 ## ④ 할인 합산과 예외
@@ -63,11 +63,18 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 평일 아울렛 영업시간 밖이나 주말·공휴일 밤 9시 이후에는 지하 M구역의 1번 홀을 이용합니다. 현장 주차 유도에 따라 지정 구역이 바뀔 수 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="다산역 2번 출구에서 도보 약 13분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>다산역 2번 출구에서 도보 약 13분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>다산역 → 2번 출구 → 도보 약 13분</td></tr>
+  </tbody>
+</table>
 
 내비에서 다산순환로 50을 확인합니다. 오전 10시 30분부터 밤 9시까지는 아울렛 주차 안내를 따릅니다.
 

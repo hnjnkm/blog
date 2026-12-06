@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking.jpg"
+cover: "/images/covers/cgv-yatap-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yatap parking"
 coverCaption: "Validate after the film for three free hours in the designated above-ground garage."
@@ -21,7 +21,7 @@ Validate after the film for three free hours in the designated above-ground gara
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-rates-en.webp" width="1280" height="720" alt="Validate after the film for three free hours in the designated above-ground garage." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Validate after the film for three free hours in the designated above-ground garage.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Validate after the film for three free hours in the designated above-ground gara
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="Use the above-ground car park at Themapolis." loading="lazy" decoding="async">
+  <figcaption>Use the above-ground car park at Themapolis.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Validate after the film for three free hours in the designated above-ground gara
 Use the above-ground car park at Themapolis. The cinema is on B2, but the underground garage does not qualify. Check the garage signs when you arrive. The level of the cinema does not determine which garage qualifies.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="After watching, choose 주차인증 at the parking kiosk and scan the ticket’s bottom barcode." loading="lazy" decoding="async">
+  <figcaption>After watching, choose 주차인증 at the parking kiosk and scan the ticket’s bottom barcode.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the above-ground car park at Themapolis. The cinema is on B2, but the underg
 After watching, choose 주차인증 at the parking kiosk and scan the ticket’s bottom barcode. On mobile, tap the QR code to reveal the barcode.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="A validated stay of 3 hours 30 minutes costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>A validated stay of 3 hours 30 minutes costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ After watching, choose 주차인증 at the parking kiosk and scan the ticket’s
 A validated stay of 3 hours 30 minutes costs ₩1,000. Advance payment before watching does not apply the discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="Use 야탑역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <figcaption>Use 야탑역, exit 4 for the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>야탑역 → Exit 4</td></tr>
+  </tbody>
+</table>
 
 Use exit 4 of Yatap Station (야탑역) on the Suin–Bundang Line.
 
@@ -79,6 +86,6 @@ Use exit 4 of Yatap Station (야탑역) on the Suin–Bundang Line.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

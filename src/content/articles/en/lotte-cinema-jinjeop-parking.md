@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Jinjeop parking"
 coverCaption: "Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the level 9 Sweet Shop. Then ₩1,000 per 15 min."
@@ -67,20 +67,27 @@ The cinema says the movie-ticket barcode cannot validate parking here. Stop at �
 The cinema lists a walk of about 15 minutes from exit 1 of Onam Station (오남역) on Line 4. It does not list an alternate discounted car park, so check signs before using another garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jinjeop-directions.webp" width="1280" height="720" alt="The cinema is in Raeil Star at 36 Haemilyedang 1-ro." loading="lazy" decoding="async">
-  <figcaption>The cinema is in Raeil Star at 36 Haemilyedang 1-ro.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="It is 15 min on foot from 오남역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 15 min on foot from 오남역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>오남역 → Exit 1 → 15 min on foot</td></tr>
+  </tbody>
+</table>
 
 Use the official page to check showtimes and confirm the building name 래일스타 on the map.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

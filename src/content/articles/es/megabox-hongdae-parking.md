@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Hongdae (Anime)"
 coverCaption: "Megabox Hongdae ofrece una hora gratis con validación en la séptima planta y luego cobra ₩3.000 cada 30 minutos."
@@ -60,11 +60,18 @@ Busca «아일렉스 주차장» o «양화로 147» en el navegador. Tras aparc
 Ten a mano la matrícula y la reserva del día. Usa el ordenador marcado «주차인증 PC» y verifica el registro antes de volver al coche. Paga el exceso al salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-train.webp" alt="En metro, usa la salida 1 de Hongik University." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>En metro, usa la salida 1 de Hongik University.</figcaption>
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="Desde 홍대입구역, salida 1, sigue la señalización del cine." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Desde 홍대입구역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ④ Qué comprobar antes de salir
+## ④ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>홍대입구역 → Salida 1 → Cine en la planta 7</td></tr>
+  </tbody>
+</table>
 
 El cine no indica un garaje alternativo concertado. Si utilizas otro, comprueba el precio y el descuento antes de entrar. Desde la estación Hongik University (홍대입구역), toma la salida 1.
 

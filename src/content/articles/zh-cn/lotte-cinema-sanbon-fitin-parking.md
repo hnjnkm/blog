@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院山本 FITIN 停车"
 coverCaption: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。"
@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sanbonfitin-rates-en.webp" width="1280" height="720" alt="观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="使用FITIN山本店车库。" loading="lazy" decoding="async">
+  <figcaption>使用FITIN山本店车库。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 使用FITIN山本店车库。影院标明地下1至4层设有缴费机。 导航核对번영로 485与FITIN山本店。若未在9层结算，可在停车楼层的电梯旁办理。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。" loading="lazy" decoding="async">
+  <figcaption>在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="如果14点进场，仅用观影优惠可免费停到17点。" loading="lazy" decoding="async">
+  <figcaption>如果14点进场，仅用观影优惠可免费停到17点。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 如果14点进场，仅用观影优惠可免费停到17点。如还要吃饭，请先向商户确认优惠叠加条件。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="从산본역2号出口步行约70米可到达。" loading="lazy" decoding="async">
+  <figcaption>从산본역2号出口步行约70米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>산본역 → 2号出口 → 步行约70米</td></tr>
+  </tbody>
+</table>
 
 从山本站（산본역）2号口向西侧路口走约70米。商场营业时，从1层星巴克旁进楼乘电梯到9层。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

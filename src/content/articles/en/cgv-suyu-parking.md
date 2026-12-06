@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking.jpg"
+cover: "/images/covers/cgv-suyu-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Suyu parking"
 coverCaption: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours."
@@ -21,7 +21,7 @@ Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-rates-en.webp" width="1280" height="720" alt="Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours.
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="The building has 61 parking spaces on B1–B3." loading="lazy" decoding="async">
+  <figcaption>The building has 61 parking spaces on B1–B3.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours.
 The building has 61 parking spaces on B1–B3. The cinema warns that the 61 spaces can be hard to get on weekday afternoons, weekends and holidays. It lists no separate discount lot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="Use the level 1 lobby pay station with a credit card or Samsung Pay." loading="lazy" decoding="async">
+  <figcaption>Use the level 1 lobby pay station with a credit card or Samsung Pay.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ The building has 61 parking spaces on B1–B3. The cinema warns that the 61 spac
 Use the level 1 lobby pay station with a credit card or Samsung Pay. For cash payment, ask at the level 1 concessions counter.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="With the cinema rate, 3 hours 20 minutes costs ₩3,000: ₩2,000 for the first three hours and ₩1,000 for the excess." loading="lazy" decoding="async">
+  <figcaption>With the cinema rate, 3 hours 20 minutes costs ₩3,000: ₩2,000 for the first three hours and ₩1,000 for the excess.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,19 @@ Use the level 1 lobby pay station with a credit card or Samsung Pay. For cash pa
 With the cinema rate, 3 hours 20 minutes costs ₩3,000: ₩2,000 for the first three hours and ₩1,000 for the excess.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="It is 10 min on foot from 수유역, exit 8." loading="lazy" decoding="async">
+  <figcaption>It is 10 min on foot from 수유역, exit 8.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>수유역 → Exit 8 → 10 min on foot</td></tr>
+    <tr><th scope="row">Rail</th><td>쌍문역 → Exit 3 → 10 min on foot</td></tr>
+  </tbody>
+</table>
 
 On Line 4, walk about 10 minutes from Suyu exit 8 toward Uigyo or from Ssangmun exit 3 toward Suyu.
 
@@ -79,6 +87,6 @@ On Line 4, walk about 10 minutes from Suyu exit 8 toward Uigyo or from Ssangmun 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/suyu-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

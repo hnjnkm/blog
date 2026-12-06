@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Paju Unjeong parking"
 coverCaption: "Megabox Paju Unjeong offers 3 hours free from entry after registration at the level 3 ticket counter."
@@ -67,20 +67,27 @@ Give staff the plate number so they can look it up. The screens are on level 4, 
 For a late screening or a stay beyond three hours, check posted exit instructions and fees. The branch lists buses from Yadang Station (야당역) as a transit option.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mbunjeong-directions.webp" width="1280" height="720" alt="This is the Megabox branch at 989 Gyeongui-ro." loading="lazy" decoding="async">
-  <figcaption>This is the Megabox branch at 989 Gyeongui-ro.</figcaption>
+  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="Transfer from rail to bus at 야당역." loading="lazy" decoding="async">
+  <figcaption>Transfer from rail to bus at 야당역.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>야당역 → Bus 10 · 80 · 567</td></tr>
+  </tbody>
+</table>
 
 CGV and Lotte Cinema also have branches called Paju Unjeong. Confirm the address and review showtimes on the Megabox branch page.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

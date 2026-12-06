@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Dongbaek parking"
 coverCaption: "CGV Dongbaek offers up to 3 hours free if you scan the ticket after the film. Exit within 20 minutes of settlement."
@@ -67,20 +67,27 @@ Scan your same-day ticket and settle after watching. Settlement before the scree
 The free time offered varies by shop. Check the terms with the store if you are eating or shopping as well as watching a film.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="Check the street address and screening on the official page." loading="lazy" decoding="async">
-  <figcaption>Check the street address and screening on the official page.</figcaption>
+  <img src="../../../images/cinema/cgv-dongbaek-parking-transit.webp" width="1280" height="720" alt="It is 10 min on foot from 어정역." loading="lazy" decoding="async">
+  <figcaption>It is 10 min on foot from 어정역.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>어정역 → 10 min on foot</td></tr>
+  </tbody>
+</table>
 
 Confirm the branch is at 동백죽전대로 444 and check that a film is scheduled on the day you plan to go.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

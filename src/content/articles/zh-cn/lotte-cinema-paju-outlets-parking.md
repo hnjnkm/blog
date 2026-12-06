@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-outlets-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州乐天奥特莱斯停车"
 coverCaption: "乐天影院坡州乐天奥特莱斯当天观影可免费停车3小时。停车场位于时尚馆B栋地下1至2层。"
@@ -69,20 +69,27 @@ translationKey: "lotte-cinema-paju-outlets-parking"
 如果在奥特莱斯营业时间内出场，也可使用럭셔리빌、스포츠빌、유스컬쳐빌的停车场。看较晚场次时，可优先考虑B栋，进场时确认可用的出口。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/outlets-directions.webp" width="1280" height="720" alt="出发前可以同时确认场次和地址。" loading="lazy" decoding="async">
-  <figcaption>出发前可以同时确认场次和地址。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-outlets-parking-transit.webp" width="1280" height="720" alt="可乘20 · 200 · 2200路，在롯데프리미엄아울렛站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘20 · 200 · 2200路，在롯데프리미엄아울렛站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>롯데프리미엄아울렛 → 公交 20 · 200 · 2200 → 步行约200米</td></tr>
+  </tbody>
+</table>
 
 在乐天影院分店页面查询场次，在地图上核对地址「문발로 284」。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9113">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

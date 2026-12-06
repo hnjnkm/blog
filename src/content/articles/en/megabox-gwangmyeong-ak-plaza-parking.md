@@ -21,7 +21,7 @@ Viewers get four hours free from entry when they show a ticket and register on B
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-rates-en.webp" width="1280" height="720" alt="Viewers get four hours free from entry when they show a ticket and register on B1." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Viewers get four hours free from entry when they show a ticket and register on B1.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Viewers get four hours free from entry when they show a ticket and register on B
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="Use the AK Plaza garage." loading="lazy" decoding="async">
+  <figcaption>Use the AK Plaza garage.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Viewers get four hours free from entry when they show a ticket and register on B
 Use the AK Plaza garage. For a lift, look for UB21/25 on B4, UB19/22 on B5, UB17/20 on B6, UB21/25 on B7 or UB18/21 on B8. Note the level and the UB pillar when you park. Take the lift to the cinema on B1.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="Show the ticket and register your plate at the B1 screen entrance." loading="lazy" decoding="async">
+  <figcaption>Show the ticket and register your plate at the B1 screen entrance.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the AK Plaza garage. For a lift, look for UB21/25 on B4, UB19/22 on B5, UB17
 Show the ticket and register your plate at the B1 screen entrance. Check the balance before driving out if your stay runs long.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="At the mall’s standard rate, 40 extra minutes would cost ₩4,000." loading="lazy" decoding="async">
+  <figcaption>At the mall’s standard rate, 40 extra minutes would cost ₩4,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Show the ticket and register your plate at the B1 screen entrance. Check the bal
 At the mall’s standard rate, 40 extra minutes would cost ₩4,000. The parking office number is 02-3397-8469.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="From 광명역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 광명역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>광명역 → Exit 1 → Cinema on B1</td></tr>
+  </tbody>
+</table>
 
 Select 양지로 17 in navigation. Lotte Cinema Gwangmyeong Outlets is at a different address.
 
@@ -84,6 +91,6 @@ Select 양지로 17 in navigation. Lotte Cinema Gwangmyeong Outlets is at a diff
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

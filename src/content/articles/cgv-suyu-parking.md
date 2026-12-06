@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking.jpg"
+cover: "/images/covers/cgv-suyu-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 수유 주차"
 coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다."
@@ -19,7 +19,7 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 
 <figure class="section-illustration">
   <img src="../../images/cinema/suyu-rates-ko.webp" width="1280" height="720" alt="티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="건물 지하 1~3층에 61면이 있습니다." loading="lazy" decoding="async">
+  <figcaption>건물 지하 1~3층에 61면이 있습니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 건물 지하 1~3층에 61면이 있습니다. 평일 오후나 주말·공휴일에는 61면이 빠르게 찰 수 있다고 지점이 안내합니다. 별도 할인 주차장은 안내에 나와 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다." loading="lazy" decoding="async">
+  <figcaption>1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다. 현금은 1층 매점에 문의합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="영화 할인으로 3시간 20분을 주차하면 3,000원입니다." loading="lazy" decoding="async">
+  <figcaption>영화 할인으로 3시간 20분을 주차하면 3,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,19 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 영화 할인으로 3시간 20분을 주차하면 3,000원입니다. 기본 3시간 요금에 초과 20분 요금을 더합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suyu-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="수유역 8번 출구에서 도보 약 10분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>수유역 8번 출구에서 도보 약 10분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>수유역 → 8번 출구 → 도보 약 10분</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>쌍문역 → 3번 출구 → 도보 약 10분</td></tr>
+  </tbody>
+</table>
 
 4호선 수유역 8번 출구에서는 우이교 방향, 쌍문역 3번 출구에서는 수유역 방향으로 약 10분 걷습니다.
 
@@ -77,6 +85,6 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/suyu-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

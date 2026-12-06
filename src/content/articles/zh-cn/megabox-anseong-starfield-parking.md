@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 安城 Starfield 停车"
 coverCaption: "Starfield安城停车免费，与是否观影无关。"
@@ -21,7 +21,7 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megaanseong-rates-en.webp" width="1280" height="720" alt="Starfield安城停车免费，与是否观影无关。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>Starfield安城停车免费，与是否观影无关。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megaanseong-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/megaanseong-entry.webp" width="1280" height="720" alt="商场营业时间外，驶入主楼地上车库，停在1层1号厅F或G区6至8号柱附近。" loading="lazy" decoding="async">
+  <figcaption>商场营业时间外，驶入主楼地上车库，停在1层1号厅F或G区6至8号柱附近。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 商场营业时间外，驶入主楼地上车库，停在1层1号厅F或G区6至8号柱附近。 乘1层Casamia（까사미아）旁电梯到3层，出口在Aquafield（아쿠아필드）旁。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="车库免费，影院指引未要求验证电影票或购买停车券。" loading="lazy" decoding="async">
+  <figcaption>车库免费，影院指引未要求验证电影票或购买停车券。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 车库免费，影院指引未要求验证电影票或购买停车券。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megaanseong-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/megaanseong-overflow.webp" width="1280" height="720" alt="早场或晚场可按商场10点至22点的营业时段选择进场路线。" loading="lazy" decoding="async">
+  <figcaption>早场或晚场可按商场10点至22点的营业时段选择进场路线。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 早场或晚场可按商场10点至22点的营业时段选择进场路线。周末和节假日车位可能较紧张。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megaanseong-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" width="1280" height="720" alt="可乘17 · 50 · 70路，在스타필드站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘17 · 50 · 70路，在스타필드站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>스타필드 / 용이동삼천리가스 → 公交 17 · 50 · 70 → 步行约5分钟</td></tr>
+  </tbody>
+</table>
 
 导航核对서동대로 3930-39。同一地区的乐天影院安城不在该地址。
 
@@ -84,6 +91,6 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megaanseong-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

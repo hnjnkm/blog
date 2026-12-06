@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema West Suwon parking"
 coverCaption: "Lotte Cinema West Suwon gives 3 hours free when you register four plate digits on the level 10 Sweet Shop tablet."
@@ -67,20 +67,27 @@ Register when you arrive for the film. The branch lists the tablet on level 10, 
 Look for 딜라이트2 주차타워, the building with Nonghyup and Lotteria. The branch lists it for overflow but does not specify its rates or discount terms. Check the posted conditions there.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-directions.webp" width="1280" height="720" alt="The cinema is in Leaders Building at 219 Geumgok-ro." loading="lazy" decoding="async">
-  <figcaption>The cinema is in Leaders Building at 219 Geumgok-ro.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="Get off at 홈플러스 서수원점." loading="lazy" decoding="async">
+  <figcaption>Get off at 홈플러스 서수원점.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>홈플러스 서수원점 → 1 min on foot</td></tr>
+  </tbody>
+</table>
 
 Confirm that the map points to the cinema building or the overflow garage you intend to use.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

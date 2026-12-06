@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 파주운정 주차"
 coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를 조회해 등록하면 입차부터 3시간 무료입니다. 주차장은 영화관 건물 뒤편에 있습니다."
@@ -65,20 +65,27 @@ coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를
 늦은 회차나 3시간이 넘는 일정이라면 현장의 출차 안내와 추가요금을 먼저 확인합니다. 차 없이 방문하는 경우 지점은 경의중앙선 야당역에서 버스로 오는 경로를 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/mbunjeong-directions.webp" width="1280" height="720" alt="경의로 989는 메가박스 파주운정 주소입니다." loading="lazy" decoding="async">
-  <figcaption>경의로 989는 메가박스 파주운정 주소입니다.</figcaption>
+  <img src="../../images/cinema/megabox-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="야당역에서 버스로 갈아탑니다." loading="lazy" decoding="async">
+  <figcaption>야당역에서 버스로 갈아탑니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>야당역 → 버스 10 · 80 · 567</td></tr>
+  </tbody>
+</table>
 
 동일한 파주운정 이름을 쓰는 롯데시네마와 CGV는 다른 건물입니다. 지도에서 경의로 989를 확인하고 공식 지점 페이지에서 회차와 주차 조건을 살펴봅니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

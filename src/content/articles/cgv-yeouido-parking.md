@@ -6,8 +6,8 @@ category: living
 topic: cinema-parking
 type: guide
 publishedAt: 2026-12-05
-cover: "/images/covers/cgv-yeouido-parking.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "빌딩과 영화관을 배치한 CGV 여의도 IFC몰 주차 안내 삽화"
 coverCaption: "IFC몰 CGV 여의도는 영화 티켓을 인증하면 요일에 따라 주차 요금이 달라집니다."
@@ -20,7 +20,7 @@ CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500�
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeouido-rates.webp?v=illustrated" alt="CGV 여의도는 티켓 인증 시 평일 3시간 1,500원, 주말과 공휴일 3시간 무료이며 초과요금은 10분당 1,000원입니다." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/yeouido-rates.webp?v=illustrated" alt="여의도점은 같은 3시간이라도 요일에 따라 요금이 달라집니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>여의도점은 같은 3시간이라도 요일에 따라 요금이 달라집니다.</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500�
 영화 할인만 적용한 상태로 **3시간 30분 주차**하면 초과 30분에 3,000원이 붙습니다. 평일이라면 영화 할인 요금 1,500원을 더해 **4,500원**, 주말·공휴일이라면 **3,000원**입니다. 상영시간에 영화 시작 전 대기와 출차까지 걸리는 시간도 더해두면 예상 요금을 계산하기 쉽습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeouido-entry.webp" alt="엘리베이터와 건물 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/yeouido-entry.webp" alt="주차한 층과 기둥 번호를 기록한 뒤 영화관이 있는 L3층으로 올라갑니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>주차한 층과 기둥 번호를 기록한 뒤 영화관이 있는 L3층으로 올라갑니다.</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500�
 영화관은 IFC몰 **L3층**에 있습니다. 주차장에서 올라갈 때는 엘리베이터의 L3 표기를, 지하철로 갈 때는 여의도역 **3번 출구 방면**의 IFC몰 지하 연결통로를 따라갑니다. CGV는 혼잡 시 대중교통 이용을 권장합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeouido-ticket.webp" alt="휴대전화와 영화를 보는 사람 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/yeouido-ticket.webp" alt="CGV 모바일 티켓에서 주차인증 메뉴를 찾을 수 있습니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>CGV 모바일 티켓에서 주차인증 메뉴를 찾을 수 있습니다.</figcaption>
 </figure>
 
@@ -62,11 +62,18 @@ CGV 앱에서 당일 관람 모바일 티켓을 열고 화면 하단의 <strong>
 IFC몰 주차장 정산기는 출차 요금을 확인하는 곳입니다. 영화 할인을 받을 때는 먼저 CGV 티켓을 인증하고, IFC몰에서 별도로 받은 주차 할인까지 있으면 정산 화면에서 최종 금액을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeouido-time.webp" alt="시간을 보여주는 숫자 시계 일러스트" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>영화와 식사 시간을 더해 주차 할인 한도 안에 들어가는지 확인합니다.</figcaption>
+  <img src="../../images/cinema/cgv-yeouido-parking-transit.webp" alt="여의도역 3번 출구에서 도보 약 10분 거리입니다." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>여의도역 3번 출구에서 도보 약 10분 거리입니다.</figcaption>
 </figure>
 
-## ④ 영화 보고 식사까지 하면 주차 할인은 합산되나요?
+## ④ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>여의도역 → 3번 출구 → 도보 약 10분</td></tr>
+  </tbody>
+</table>
 
 CGV는 IFC몰의 다른 매장 혜택과 합산할 때 **하루 최대 5시간**을 안내합니다. IFC몰의 일반 매장 구매 할인은 2만 원 이상 1시간, 4만 원 이상 2시간, 6만 원 이상 3시간, 10만 원 이상 4시간, 15만 원 이상 5시간입니다. 참여하지 않거나 별도 기준을 쓰는 매장도 있어 **결제할 때 해당 매장의 주차 혜택과 등록 방법**을 확인합니다.
 

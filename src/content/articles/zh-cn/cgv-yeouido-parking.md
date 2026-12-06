@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yeouido (IFC Mall)"
 coverCaption: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
@@ -60,11 +60,18 @@ translationKey: "cgv-yeouido-parking"
 打开当天的CGV手机电影票，点击底部“주차인증”（停车认证），核对车辆与认证状态。手机操作不便时，可使用影院自助机。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-time.webp" alt="符合条件的商户优惠可以合并。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>符合条件的商户优惠可以合并。</figcaption>
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="从여의도역3号出口步行约10分钟可到达。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>从여의도역3号出口步行约10分钟可到达。</figcaption>
 </figure>
 
-## ④ 出发前还要确认什么？
+## ④ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>여의도역 → 3号出口 → 步行约10分钟</td></tr>
+  </tbody>
+</table>
 
 CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万、10万、15万韩元分别减免1至5小时。结账时请参与商户登记，并在缴费机核对最终费用。
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ安山中央の駐車場"
 coverCaption: "当日の映画券で認証すると入庫から4時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteansan-rates-en.webp" width="1280" height="720" alt="当日の映画券で認証すると入庫から4時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>当日の映画券で認証すると入庫から4時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/lotteansan-entry.webp" width="1280" height="720" alt="大同ジョイワールド（대동조이월드）裏から地下1・2階に入り、エレベーターで映画館の7階へ上がります。" loading="lazy" decoding="async">
+  <figcaption>大同ジョイワールド（대동조이월드）裏から地下1・2階に入り、エレベーターで映画館の7階へ上がります。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 大同ジョイワールド（대동조이월드）裏から地下1・2階に入り、エレベーターで映画館の7階へ上がります。 ナビに고잔로 108または롯데시네마 센트럴락を入力します。NC百貨店A館にあるCGVとは駐車場が異なります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/lotteansan-validation.webp" width="1280" height="720" alt="地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。" loading="lazy" decoding="async">
+  <figcaption>地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="認証後に4時間30分停めると1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>認証後に4時間30分停めると1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,19 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 認証後に4時間30分停めると1,000ウォンです。駐車用バーコードが印刷されていない場合は売店（스위트샵）で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" width="1280" height="720" alt="중앙역の1番出口から徒歩約370mです。" loading="lazy" decoding="async">
+  <figcaption>중앙역の1番出口から徒歩約370mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>중앙역 → 1番出口 → 徒歩約370m</td></tr>
+    <tr><th scope="row">バス</th><td>중앙초등학교 / 센트럴푸르지오 → バス 11 · 22 · 52 → 徒歩約200m</td></tr>
+  </tbody>
+</table>
 
 地図で大同ジョイワールド7階を確認します。出庫前に駐車階の精算機で割引の適用を確認します。
 
@@ -79,6 +87,6 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteansan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

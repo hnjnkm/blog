@@ -21,7 +21,7 @@ translationKey: "cgv-ori-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-rates-en.webp" width="1280" height="720" alt="验证电影票后，基础1小时加观影3小时，合计免费4小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>验证电影票后，基础1小时加观影3小时，合计免费4小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "cgv-ori-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="停在CGV Square地下2至4层。" loading="lazy" decoding="async">
+  <figcaption>停在CGV Square地下2至4层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "cgv-ori-parking"
 停在CGV Square地下2至4层。5号电梯分别在地下2层60号柱、3层135号柱、4层93号柱旁。 乘5号电梯可到大厅。若乘3号电梯，会到散场通道，再按照标识前往大厅。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="离场前在4层影院大厅的自助机验证电影票。" loading="lazy" decoding="async">
+  <figcaption>离场前在4层影院大厅的自助机验证电影票。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "cgv-ori-parking"
 离场前在4层影院大厅的自助机验证电影票。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="验证后停车4小时20分钟需付1,000韩元。" loading="lazy" decoding="async">
+  <figcaption>验证后停车4小时20分钟需付1,000韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "cgv-ori-parking"
 验证后停车4小时20分钟需付1,000韩元。未经验证离场则无法享受3小时观影优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="从오리역6号出口步行约80米可到达。" loading="lazy" decoding="async">
+  <figcaption>从오리역6号出口步行约80米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>오리역 → 6号出口 → 步行约80米</td></tr>
+  </tbody>
+</table>
 
 从梧里站（오리역）6号口直走约80米，过人行横道即可找到CGV Square。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-ori-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

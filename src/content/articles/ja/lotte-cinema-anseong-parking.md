@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-ira-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ安城の駐車場"
 coverCaption: "夜の上映ではロッテマート安城店の1階駐車場が便利です。"
@@ -67,20 +67,27 @@ translationKey: "lotte-cinema-anseong-parking"
 指定の代替駐車場は公式案内にありません。夜に2階に停める場合は、上映後に車へ戻る経路を現地で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/anseong-directions-ira.webp" width="1280" height="720" alt="ロッテマート安城店を目印にします。" loading="lazy" decoding="async">
-  <figcaption>ロッテマート安城店を目印にします。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit.webp" width="1280" height="720" alt="평택역でバス70 · 50 · 380に乗り換え、롯데마트 안성점で降ります。" loading="lazy" decoding="async">
+  <figcaption>평택역でバス70 · 50 · 380に乗り換え、롯데마트 안성점で降ります。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道＋バス</th><td>평택역 → バス 70 · 50 · 380 → 롯데마트 안성점</td></tr>
+  </tbody>
+</table>
 
 ロッテマート安城店（롯데마트 안성점）の入口を利用し、最新の上映時間は映画館の公式ページで確認できます。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

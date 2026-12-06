@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV楊州オクチョンの駐車場"
 coverCaption: "CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料です。上映15分前からアプリまたは7階券売機で認証できます。"
@@ -67,20 +67,32 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 映画を2本以上見ても無料は最大3時間で、他店の割引と合算できません。無人精算機はクレジットカードのみです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-directions.webp" width="1280" height="720" alt="地図で楊州市「옥정로 200」を確認します。" loading="lazy" decoding="async">
-  <figcaption>地図で楊州市「옥정로 200」を確認します。</figcaption>
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="e편한세상11단지·옥정중심상가停留所で降ります。案内のバスは77です。" loading="lazy" decoding="async">
+  <figcaption>e편한세상11단지·옥정중심상가停留所で降ります。案内のバスは77です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>e편한세상11단지·옥정중심상가 → バス 77 → 映画館は7階</td></tr>
+  </tbody>
+</table>
 
 映画館は公共交通を勧めています。駐車場の問い合わせ先は公式案内に掲載のナイスパーク（나이스파크）です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4163000000&amp;cmd=searchMetroCenter">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>京畿バス情報 楊州77番 ↗</strong><span class="product-link-domain">gbis.go.kr</span></span>
 </a>

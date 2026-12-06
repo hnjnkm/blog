@@ -20,8 +20,8 @@ Scan a same-day ticket before exit for 4 hours free from entry, including the fi
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="Scan a same-day ticket before exit for 4 hours free from entry, including the first 15 minutes." loading="lazy" decoding="async">
+  <figcaption>Scan a same-day ticket before exit for 4 hours free from entry, including the first 15 minutes.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Scan a same-day ticket before exit for 4 hours free from entry, including the fi
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="The cinema is on P1 level B1 at Famious Mall (파미어스몰)." loading="lazy" decoding="async">
+  <figcaption>The cinema is on P1 level B1 at Famious Mall (파미어스몰).</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Scan a same-day ticket before exit for 4 hours free from entry, including the fi
 The cinema is on P1 level B1 at Famious Mall (파미어스몰). Park on B2–B4; level B5 is reserved for Dears residents and excludes cinema discounts.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Scan the barcode at the underground pay station, before reaching the exit barrier." loading="lazy" decoding="async">
+  <figcaption>Scan the barcode at the underground pay station, before reaching the exit barrier.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ The cinema is on P1 level B1 at Famious Mall (파미어스몰). Park on B2–B4;
 Scan the barcode at the underground pay station, before reaching the exit barrier. Use the machine in C1 or C2 according to where you parked.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="If the main garage is full, use B2 across the street at Famious Mall Building 2 (파미어스몰 2동, C2)." loading="lazy" decoding="async">
+  <figcaption>If the main garage is full, use B2 across the street at Famious Mall Building 2 (파미어스몰 2동, C2).</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ Scan the barcode at the underground pay station, before reaching the exit barrie
 If the main garage is full, use B2 across the street at Famious Mall Building 2 (파미어스몰 2동, C2). Re-entering within one hour of leaving voids the parking discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="Transfer at 판교역 동편 for I_SQUARE.창업주택 on bus 55 · 310 · 누리2." loading="lazy" decoding="async">
+  <figcaption>Transfer at 판교역 동편 for I_SQUARE.창업주택 on bus 55 · 310 · 누리2.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>판교역 동편 → Bus 55 · 310 · 누리2 → I_SQUARE.창업주택 → 3 min on foot</td></tr>
+  </tbody>
+</table>
 
 A 4½-hour stay costs ₩2,500 with only the cinema discount. Shop credits can raise the total to six hours; watching back-to-back films alone still gives four.
 

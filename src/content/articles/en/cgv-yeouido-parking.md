@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yeouido (IFC Mall)"
 coverCaption: "At CGV Yeouido, three hours cost ₩1,500 on weekdays and are free on weekends and public holidays."
@@ -60,11 +60,18 @@ Use garage 1 on the Parc.1 side (파크원) or garage 2 on the One Sentinel side
 Open your same-day mobile ticket and tap **주차인증** (parking validation) at the bottom. Check that the vehicle is yours and that validation went through. Use the cinema kiosk if the app is unavailable.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-time.webp" alt="Check store discounts when staying for a meal after the film." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>Check store discounts when staying for a meal after the film.</figcaption>
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="It is 10 min on foot from 여의도역, exit 3." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>It is 10 min on foot from 여의도역, exit 3.</figcaption>
 </figure>
 
-## ④ What else should I check?
+## ④ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>여의도역 → Exit 3 → 10 min on foot</td></tr>
+  </tbody>
+</table>
 
 CGV lists a daily cap of five hours when combined with eligible store discounts. IFC Mall lists one to five hours for spending thresholds of ₩20,000, ₩40,000, ₩60,000, ₩100,000 and ₩150,000. Ask the store to register its discount and check the final charge at the parking machine.
 

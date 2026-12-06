@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 파주운정 주차"
 coverCaption: "롯데시네마 파주운정은 지상 주차장만 운영합니다. 당일 영화표로 주차 인증하면 3시간 무료이며, 정산 후 30분 안에 출차해야 합니다."
@@ -65,20 +65,27 @@ coverCaption: "롯데시네마 파주운정은 지상 주차장만 운영합니�
 영화가 끝나도 몰 안에서 볼일이 남았다면, 마치고 차로 돌아가기 직전에 정산합니다. 다른 매장 할인과 합산하려면 영수증과 적용 시간을 먼저 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/unjeong-directions.webp" width="1280" height="720" alt="내비에서 청암로17번길 17을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>내비에서 청암로17번길 17을 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="산내마을 6·8단지 정류장에서 내립니다." loading="lazy" decoding="async">
+  <figcaption>산내마을 6·8단지 정류장에서 내립니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>산내마을 6·8단지 → 도보 약 200m</td></tr>
+  </tbody>
+</table>
 
 이 주소는 롯데시네마 파주운정입니다. 같은 운정 지역의 CGV나 메가박스와 혼동하지 않도록 공식 지점 지도와 상영시간을 확인합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

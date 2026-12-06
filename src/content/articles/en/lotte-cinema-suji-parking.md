@@ -67,11 +67,18 @@ At the self-service machine, scan the parking barcode on your paper or mobile ti
 Mall or supermarket purchases can extend free parking to six hours total. If the film is your only stop, allow for the 3½-hour window.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="On busy weekends or holidays, use Seongbok Station (성복역) exit 1 and its connection during mall hours." loading="lazy" decoding="async">
-  <figcaption>On busy weekends or holidays, use Seongbok Station (성복역) exit 1 and its connection during mall hours.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="From 성복역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 성복역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and public transport
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>성복역 → Exit 1 → Cinema on level 5</td></tr>
+  </tbody>
+</table>
 
 On busy weekends or holidays, use Seongbok Station (성복역) exit 1 and its connection during mall hours.
 

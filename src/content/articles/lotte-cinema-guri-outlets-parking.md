@@ -65,11 +65,19 @@ coverCaption: "당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무
 옥외와 타워, 구리유통종합시장 및 마트 주차장은 영화 할인이 적용되지 않습니다. 아울렛 구매분 합산 시 최대 6시간입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/guri-directions.webp" width="1280" height="720" alt="상영관은 7층입니다." loading="lazy" decoding="async">
-  <figcaption>상영관은 7층입니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="동구릉역 4번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>동구릉역 4번 출구에서 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 대중교통
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>동구릉역 → 4번 출구</td></tr>
+    <tr><th scope="row">버스</th><td>동구동행정복지센터 → 버스 96 · 167-1 · 6</td></tr>
+  </tbody>
+</table>
 
 매점은 6층이고 상영관은 7층입니다. 주말에는 주차 대기 시간을 따로 잡아둡니다.
 

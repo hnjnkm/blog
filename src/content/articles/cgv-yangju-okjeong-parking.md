@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 양주옥정 주차"
 coverCaption: "CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상영 15분 전부터 모바일 티켓이나 7층 판매기에서 인증할 수 있습니다."
@@ -65,20 +65,32 @@ CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상�
 입차 후 15분 이내 출차는 무료입니다. 영화 두 편의 무료 시간은 최대 3시간이고 다른 매장 할인과 합산할 수 없습니다. 초과요금은 무인정산소에서 신용카드로만 결제합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/okjeong-directions.webp" width="1280" height="720" alt="지도에서 옥정로 200을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 옥정로 200을 확인합니다.</figcaption>
+  <img src="../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="e편한세상11단지·옥정중심상가 정류장에서 내립니다. 이용 노선은 77번입니다." loading="lazy" decoding="async">
+  <figcaption>e편한세상11단지·옥정중심상가 정류장에서 내립니다. 이용 노선은 77번입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>e편한세상11단지·옥정중심상가 → 버스 77 → 영화관 7층</td></tr>
+  </tbody>
+</table>
 
 지점은 주차장이 협소해 대중교통을 권합니다. 주차장 운영 문의는 공식 안내에 기재된 나이스파크로 연락할 수 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4163000000&amp;cmd=searchMetroCenter">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>경기버스정보 양주시 77번 노선 ↗</strong><span class="product-link-domain">gbis.go.kr</span></span>
 </a>

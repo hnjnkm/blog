@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking.jpg"
+cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Sangbong"
 coverCaption: "Registra la matrícula al acceder a las salas para tener 3 h gratis desde la entrada."
@@ -21,7 +21,7 @@ Registra la matrícula al acceder a las salas para tener 3 h gratis desde la ent
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-rates-en.webp" width="1280" height="720" alt="Registra la matrícula al acceder a las salas para tener 3 h gratis desde la entrada." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Registra la matrícula al acceder a las salas para tener 3 h gratis desde la entrada.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Registra la matrícula al acceder a las salas para tener 3 h gratis desde la ent
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="El garaje mecánico está en B1 de Ansan Building (안산빌딩)." loading="lazy" decoding="async">
+  <figcaption>El garaje mecánico está en B1 de Ansan Building (안산빌딩).</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Registra la matrícula al acceder a las salas para tener 3 h gratis desde la ent
 El garaje mecánico está en B1 de Ansan Building (안산빌딩). Los SUV y RV altos no caben en la torre. Busca 망우로30길 3. El elevador mecánico puede causar esperas tanto para dejar como para recoger el coche.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="Registra la matrícula al entrar en las salas." loading="lazy" decoding="async">
+  <figcaption>Registra la matrícula al entrar en las salas.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ El garaje mecánico está en B1 de Ansan Building (안산빌딩). Los SUV y RV a
 Registra la matrícula al entrar en las salas. Sigue las indicaciones del personal del garaje y paga el saldo con tarjeta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/sangbong-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 20 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Con validación, 3 h 20 min cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,19 @@ Registra la matrícula al entrar en las salas. Sigue las indicaciones del person
 Con validación, 3 h 20 min cuestan ₩1.000. El cine no publica límites concretos de altura, anchura o peso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" width="1280" height="720" alt="Desde 중랑역, salida 3 · 4, sigue hacia el cine." loading="lazy" decoding="async">
+  <figcaption>Desde 중랑역, salida 3 · 4, sigue hacia el cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>중랑역 → Salida 3 · 4</td></tr>
+    <tr><th scope="row">Metro o tren</th><td>상봉역 → Salida 5 · 6 → A unos 20 min a pie</td></tr>
+  </tbody>
+</table>
 
 La ficha indica las salidas 3 y 4 de Jungnang (중랑역). Desde las salidas 5 o 6 de Sangbong hay alrededor de 1,2 km a pie.
 
@@ -79,6 +87,6 @@ La ficha indica las salidas 3 y 4 de Jungnang (중랑역). Desde las salidas 5 o
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sangbong-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Paju Unjeong"
 coverCaption: "Lotte Cinema Paju Unjeong da 3 horas gratis. Usa las plazas sobre rasante y sal dentro de los 30 minutos tras liquidar."
@@ -67,20 +67,27 @@ Las máquinas están en el vestíbulo de la planta 3, el acceso a las salas en l
 Si todavía tienes compras pendientes, liquida antes de volver al coche. Comprueba que se hayan aplicado los descuentos de las tiendas que correspondan.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unjeong-directions.webp" width="1280" height="720" alt="Comprueba que el destino sea 청암로17번길 17." loading="lazy" decoding="async">
-  <figcaption>Comprueba que el destino sea 청암로17번길 17.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="Baja en 산내마을 6·8단지." loading="lazy" decoding="async">
+  <figcaption>Baja en 산내마을 6·8단지.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>산내마을 6·8단지 → A unos 200 m a pie</td></tr>
+  </tbody>
+</table>
 
 Hay otros cines en Unjeong. Consulta los horarios en la página de Lotte Cinema y confirma la dirección.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

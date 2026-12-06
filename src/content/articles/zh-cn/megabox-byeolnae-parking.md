@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 别内停车"
 coverCaption: "Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停车3小时。"
@@ -67,21 +67,28 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 影院推荐该处作为备用，但免费3小时适用于影院楼内车库。请查看公共停车场现场公示的收费条件。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-directions.webp" width="1280" height="720" alt="Megabox 别内位于「두물로 19」。" loading="lazy" decoding="async">
-  <figcaption>Megabox 别内位于「두물로 19」。</figcaption>
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="可乘82A路，在화성프라자站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘82A路，在화성프라자站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>화성프라자 → 公交 82A → 步行约150米</td></tr>
+  </tbody>
+</table>
 
 乐天影院别内在「별내중앙로 10」。两家影院停车和验证流程不同。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

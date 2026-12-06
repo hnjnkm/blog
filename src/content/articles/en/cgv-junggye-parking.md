@@ -20,8 +20,8 @@ Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge wi
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="Use levels 2–4 of Homeplus Junggye." loading="lazy" decoding="async">
+  <figcaption>Use levels 2–4 of Homeplus Junggye.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge wi
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="Use levels 2–4 at Homeplus Junggye (홈플러스 중계점)." loading="lazy" decoding="async">
+  <figcaption>Use levels 2–4 at Homeplus Junggye (홈플러스 중계점).</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge wi
 Set navigation to CGV 중계 or 동일로204가길 12 in Nowon. The free garage in the cinema’s guidance is the one at Homeplus Junggye (홈플러스 중계점).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="You do not have to register your plate in the app or scan your film ticket before exit." loading="lazy" decoding="async">
+  <figcaption>You do not have to register your plate in the app or scan your film ticket before exit.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Set navigation to CGV 중계 or 동일로204가길 12 in Nowon. The free garage 
 You do not have to register your plate in the app or scan your film ticket before exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="The official parking notice gives no free-stay limit or late-night access hours." loading="lazy" decoding="async">
+  <figcaption>The official parking notice gives no free-stay limit or late-night access hours.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,19 @@ You do not have to register your plate in the app or scan your film ticket befor
 The official parking notice gives no free-stay limit or late-night access hours. Ask the cinema when the garage opens if you have an early or late screening.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 하계역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 5 min on foot from 하계역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>하계역 → Exit 1 → 5 min on foot</td></tr>
+    <tr><th scope="row">Rail</th><td>중계역 → Exit 3 → 8 min on foot</td></tr>
+  </tbody>
+</table>
 
 On Line 7, walk about five minutes from Hagye (하계역) exit 1, or about eight minutes from Junggye (중계역) exit 3.
 

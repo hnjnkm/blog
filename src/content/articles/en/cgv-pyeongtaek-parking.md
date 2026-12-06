@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pyeongtaek-parking.webp"
-shareImage: "/images/og/covers/cgv-pyeongtaek-parking.jpg"
+cover: "/images/covers/cgv-pyeongtaek-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-pyeongtaek-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Pyeongtaek parking"
 coverCaption: "During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation. After-hours rates differ."
@@ -20,8 +20,8 @@ During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weeke
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-rates-en.webp" width="1280" height="720" alt="During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation. After-hours rates differ." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-rates-en.webp" width="1280" height="720" alt="During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation." loading="lazy" decoding="async">
+  <figcaption>During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weeke
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-entry.webp" width="1280" height="720" alt="Use levels 3–5 during retail hours." loading="lazy" decoding="async">
+  <figcaption>Use levels 3–5 during retail hours.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weeke
 Use levels 3–5 during retail hours. Outside them, park on level 4 and use the east entrance near the ramp you came up. The cinema is on level 8. When driving in after hours, use the east entrance on level 4 and the indoor lift.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="Validate the ticket at a self-service pay station." loading="lazy" decoding="async">
+  <figcaption>Validate the ticket at a self-service pay station.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use levels 3–5 during retail hours. Outside them, park on level 4 and use the 
 Validate the ticket at a self-service pay station. If the level 3 or 5 exit is closed, go to level 4 and use the exterior garage stairs.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-overflow.webp" width="1280" height="720" alt="Evening cutoffs are 8 p.m. Mon–Thu and Sun, 9 p.m. Fri–Sat and holidays." loading="lazy" decoding="async">
+  <figcaption>Evening cutoffs are 8 p.m. Mon–Thu and Sun, 9 p.m. Fri–Sat and holidays.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Validate the ticket at a self-service pay station. If the level 3 or 5 exit is c
 For exit before 10:30 a.m. or entry after the specified evening cutoff, four hours are free Mon–Fri or ₩1,000 Sat–Sun and holidays. Evening cutoffs are 8 p.m. Mon–Thu and Sun, 9 p.m. Fri–Sat and holidays. A 4-hour-20-minute weekday stay at the retail-hours rate costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" width="1280" height="720" alt="From 평택역, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 평택역, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>평택역 → Cinema on level 8</td></tr>
+  </tbody>
+</table>
 
 Pyeongtaek Station (평택역) on Line 1 connects to the building. On foot after hours, use the lift to the right of Artbox on station level 3.
 
@@ -79,6 +86,6 @@ Pyeongtaek Station (평택역) on Line 1 connects to the building. On foot after
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8F%89%ED%83%9D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvpyeongtaek-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

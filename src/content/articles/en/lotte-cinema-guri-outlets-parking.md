@@ -67,11 +67,19 @@ Scan the parking barcode at the bottom of the paper ticket or the app’s 바로
 The outdoor lot, parking tower, market and supermarket lots are outside the offer. Outlet purchase credits can bring the total to six hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues." loading="lazy" decoding="async">
-  <figcaption>The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="Use 동구릉역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <figcaption>Use 동구릉역, exit 4 for the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and public transport
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>동구릉역 → Exit 4</td></tr>
+    <tr><th scope="row">Bus</th><td>동구동행정복지센터 → Bus 96 · 167-1 · 6</td></tr>
+  </tbody>
+</table>
 
 The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.
 

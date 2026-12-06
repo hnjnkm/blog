@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Byeolnae"
 coverCaption: "Megabox Byeolnae da 3 horas gratis en el garaje del edificio al presentar la entrada del día en la planta 6."
@@ -67,21 +67,28 @@ Las salas están en las plantas 6 y 7, pero el registro se hace en la 6. No se r
 La sucursal lo indica como alternativa. Consulta su tarifa en el acceso. Las tres horas gratis corresponden al garaje del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-directions.webp" width="1280" height="720" alt="Megabox está en 두물로 19." loading="lazy" decoding="async">
-  <figcaption>Megabox está en 두물로 19.</figcaption>
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="Baja en 화성프라자 si tomas el autobús 82A." loading="lazy" decoding="async">
+  <figcaption>Baja en 화성프라자 si tomas el autobús 82A.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>화성프라자 → Autobús 82A → A unos 150 m a pie</td></tr>
+  </tbody>
+</table>
 
 Lotte Cinema Byeolnae está en 별내중앙로 10 y tiene su propio aparcamiento. Verifica la dirección de la entrada que compraste.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -67,11 +67,18 @@ Facilita la matrícula en la taquilla (매표소). Ten a mano la reserva del dí
 Si el garaje se llena, el cine remite a aparcamientos públicos de pago en la zona. No indica uno específico; consulta la tarifa y el horario en la entrada.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-directions-ira.webp" width="1280" height="720" alt="La salida 1 de Geumchon está a unos cinco minutos a pie." loading="lazy" decoding="async">
-  <figcaption>La salida 1 de Geumchon está a unos cinco minutos a pie.</figcaption>
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="Desde 금촌역, salida 1, a unos 5 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 금촌역, salida 1, a unos 5 min a pie.</figcaption>
 </figure>
 
-## ⑤ Desde la estación Geumchon
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>금촌역 → Salida 1 → A unos 5 min a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la estación Geumchon (금촌역), toma la salida 1 de la línea Gyeongui–Jungang. Consulta las sesiones y las condiciones actualizadas en la ficha oficial.
 

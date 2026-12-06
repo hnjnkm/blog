@@ -20,8 +20,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="鑑賞割引で入庫から6時間無料です。" loading="lazy" decoding="async">
+  <figcaption>鑑賞割引で入庫から6時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。" loading="lazy" decoding="async">
+  <figcaption>金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。地下2・3階の柱42・46付近のHALL 4を使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。" loading="lazy" decoding="async">
+  <figcaption>紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。認証後、6時間20分なら1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="公営駐車場は入口を探す目印です。" loading="lazy" decoding="async">
+  <figcaption>公営駐車場は入口を探す目印です。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,18 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 公営駐車場は入口を探す目印です。鑑賞割引を利用する場合は案内された建物地下に停めます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="금정역の2番出口から徒歩約50mです。" loading="lazy" decoding="async">
+  <figcaption>금정역の2番出口から徒歩約50mです。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>금정역 → 2番出口 → 徒歩約50m</td></tr>
+  </tbody>
+</table>
 
 1・4号線の金井駅（금정역）2番出口から道路を渡るとAKプラザ1階に着きます。
 

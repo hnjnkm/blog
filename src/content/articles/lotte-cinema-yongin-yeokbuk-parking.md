@@ -18,8 +18,8 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
-  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+  <img src="../../images/cinema/yeokbuk-rates-ko.webp" width="1280" height="720" alt="당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 요금은 얼마인가요?
@@ -36,8 +36,8 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
-  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+  <img src="../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다." loading="lazy" decoding="async">
+  <figcaption>더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
@@ -45,8 +45,8 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다. HALL 3 엘리베이터를 타면 5층 영화관으로 올라갑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
-  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+  <img src="../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다." loading="lazy" decoding="async">
+  <figcaption>상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다.</figcaption>
 </figure>
 
 ## ③ 출차 전에 어디서 인증하나요?
@@ -54,8 +54,8 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다. 지하 주차장 정산기에서는 영화 할인을 뒤늦게 적용할 수 없습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
-  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+  <img src="../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="등록을 건너뛰면 정상 요금이 부과되고 환불되지 않습니다." loading="lazy" decoding="async">
+  <figcaption>등록을 건너뛰면 정상 요금이 부과되고 환불되지 않습니다.</figcaption>
 </figure>
 
 ## ④ 할인 합산과 예외
@@ -63,11 +63,18 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 등록을 건너뛰면 정상 요금이 부과되고 환불되지 않습니다. 건물 내 무료 한도는 4시간이며 이를 20분 넘기면 1,000원입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="명지대역 1번 출구에서 도보 약 150m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>명지대역 1번 출구에서 도보 약 150m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>명지대역 → 1번 출구 → 도보 약 150m</td></tr>
+  </tbody>
+</table>
 
 에버라인 명지대역 1번 출구에서 명지대학교 방향으로 150m 이동합니다. 도보 방문은 명지대입구 사거리 쪽 1층 입구를 이용합니다.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Seongnam Moran parking"
 coverCaption: "Show your same-day ticket at the level 9 box office for three hours free from arrival."
@@ -21,7 +21,7 @@ Show your same-day ticket at the level 9 box office for three hours free from ar
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/moran-rates-en.webp" width="1280" height="720" alt="Show your same-day ticket at the level 9 box office for three hours free from arrival." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Show your same-day ticket at the level 9 box office for three hours free from arrival.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Show your same-day ticket at the level 9 box office for three hours free from ar
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="Use the Moran Needs Mall garage." loading="lazy" decoding="async">
+  <figcaption>Use the Moran Needs Mall garage.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Show your same-day ticket at the level 9 box office for three hours free from ar
 Use the Moran Needs Mall garage. The cinema does not specify parking levels. Search for 성남대로 1136 and Needs Mall (니즈몰). Validate before returning to your car.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/moran-validation.webp" width="1280" height="720" alt="Show your same-day cinema ticket at the box office on level 9." loading="lazy" decoding="async">
+  <figcaption>Show your same-day cinema ticket at the box office on level 9.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the Moran Needs Mall garage. The cinema does not specify parking levels. Sea
 Show your same-day cinema ticket at the box office on level 9. The official notice says parking payments are card-only.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/moran-overflow.webp" width="1280" height="720" alt="If you arrive at 2 p.m., the film allowance lasts until 5 p.m. Check the excess rate at the box office if you expect to stay longer." loading="lazy" decoding="async">
+  <figcaption>If you arrive at 2 p.m., the film allowance lasts until 5 p.m. Check the excess rate at the box office if you expect to stay longer.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Show your same-day cinema ticket at the box office on level 9. The official noti
 If you arrive at 2 p.m., the film allowance lasts until 5 p.m. Check the excess rate at the box office if you expect to stay longer.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="From 모란역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 모란역, exit 4, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>모란역 → Exit 4 → Cinema on level 9</td></tr>
+  </tbody>
+</table>
 
 Use Moran Station (모란역) exit 4 on line 8 or the Suin–Bundang Line. Weekends and holidays can be busy.
 
@@ -79,6 +86,6 @@ Use Moran Station (모란역) exit 4 on line 8 or the Suin–Bundang Line. Weeke
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/moran-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

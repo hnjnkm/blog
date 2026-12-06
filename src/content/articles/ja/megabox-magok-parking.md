@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking.webp"
-shareImage: "/images/og/covers/megabox-magok-parking.jpg"
+cover: "/images/covers/megabox-magok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス麻谷の駐車場"
 coverCaption: "4階の窓口で認証すると入庫から3時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "megabox-magok-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-rates-en.webp" width="1280" height="720" alt="4階の窓口で認証すると入庫から3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>4階の窓口で認証すると入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "megabox-magok-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="クイーンズパークナイン地下駐車場を利用します。" loading="lazy" decoding="async">
+  <figcaption>クイーンズパークナイン地下駐車場を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "megabox-magok-parking"
 クイーンズパークナイン地下駐車場を利用します。映画館はB棟4階で、指定の駐車階は案内されていません。 ナビで공항대로 247と建物名퀸즈파크나인を確認します。映画館はB棟です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="4階の窓口で認証します。" loading="lazy" decoding="async">
+  <figcaption>4階の窓口で認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "megabox-magok-parking"
 4階の窓口で認証します。超過分は出庫時に無人精算機で支払います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/magok-overflow.webp" width="1280" height="720" alt="入庫から3時間20分の駐車は、認証後1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>入庫から3時間20分の駐車は、認証後1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "megabox-magok-parking"
 入庫から3時間20分の駐車は、認証後1,000ウォンです。別の提携駐車場は案内されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/megabox-magok-parking-transit.webp" width="1280" height="720" alt="발산역の9番出口から徒歩約300mです。" loading="lazy" decoding="async">
+  <figcaption>발산역の9番出口から徒歩約300mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>발산역 → 9番出口 → 徒歩約300m</td></tr>
+  </tbody>
+</table>
 
 公共交通では、鉢山駅（발산역）9番出口側のバス経路を公式案内で確認できます。
 
@@ -79,6 +86,6 @@ translationKey: "megabox-magok-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/magok-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

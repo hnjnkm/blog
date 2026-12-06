@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking.jpg"
+cover: "/images/covers/cgv-yatap-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Yatap"
 coverCaption: "Valida después de la película para tener 3 h gratis en el garaje indicado sobre rasante."
@@ -21,7 +21,7 @@ Valida después de la película para tener 3 h gratis en el garaje indicado sobr
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-rates-en.webp" width="1280" height="720" alt="Valida después de la película para tener 3 h gratis en el garaje indicado sobre rasante." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Valida después de la película para tener 3 h gratis en el garaje indicado sobre rasante.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Valida después de la película para tener 3 h gratis en el garaje indicado sobr
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="Usa el aparcamiento sobre rasante de Themapolis (테마폴리스)." loading="lazy" decoding="async">
+  <figcaption>Usa el aparcamiento sobre rasante de Themapolis (테마폴리스).</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Valida después de la película para tener 3 h gratis en el garaje indicado sobr
 Usa el aparcamiento sobre rasante de Themapolis (테마폴리스). El cine está en B2, pero el garaje subterráneo no tiene descuento. Al entrar, fíjate en las señales del garaje sobre rasante. La planta del cine y el aparcamiento con descuento son cosas distintas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="Tras la sesión, elige 주차인증 en el quiosco y escanea el código al pie de la entrada." loading="lazy" decoding="async">
+  <figcaption>Tras la sesión, elige 주차인증 en el quiosco y escanea el código al pie de la entrada.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa el aparcamiento sobre rasante de Themapolis (테마폴리스). El cine está
 Tras la sesión, elige 주차인증 en el quiosco y escanea el código al pie de la entrada. En el móvil, toca el QR para abrir el código de barras.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 30 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Con validación, 3 h 30 min cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Tras la sesión, elige 주차인증 en el quiosco y escanea el código al pie de
 Con validación, 3 h 30 min cuestan ₩1.000. Si pagas antes de ver la película, no se aplica el descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="Desde 야탑역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
+  <figcaption>Desde 야탑역, salida 4, sigue hacia el cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>야탑역 → Salida 4</td></tr>
+  </tbody>
+</table>
 
 Usa la salida 4 de Yatap (야탑역), línea Suin–Bundang.
 
@@ -79,6 +86,6 @@ Usa la salida 4 de Yatap (야탑역), línea Suin–Bundang.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

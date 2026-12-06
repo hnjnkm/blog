@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックスピョルネの駐車場"
 coverCaption: "メガボックスピョルネの6階で当日の映画チケットを提示すると、建物地下に3時間無料で停められます。"
@@ -67,21 +67,28 @@ translationKey: "megabox-byeolnae-parking"
 公式案内の満車時の選択肢です。3時間無料の対象は映画館の建物地下で、公営駐車場は現地で料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-directions.webp" width="1280" height="720" alt="メガボックスは「두물로 19」です。" loading="lazy" decoding="async">
-  <figcaption>メガボックスは「두물로 19」です。</figcaption>
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="화성프라자停留所で降ります。案内のバスは82Aです。" loading="lazy" decoding="async">
+  <figcaption>화성프라자停留所で降ります。案内のバスは82Aです。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>화성프라자 → バス 82A → 徒歩約150m</td></tr>
+  </tbody>
+</table>
 
 ロッテシネマピョルネは「별내중앙로 10」にあります。予約した映画館の住所を確認します。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

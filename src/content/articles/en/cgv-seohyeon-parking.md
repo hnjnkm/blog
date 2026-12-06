@@ -20,8 +20,8 @@ Validate a same-day cinema ticket for three hours free. The offer applies once p
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seohyeon-rates-en.webp" width="1280" height="720" alt="Validate a same-day cinema ticket for three hours free. The offer applies once per day." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/seohyeon-rates-en.webp" width="1280" height="720" alt="Validate a same-day cinema ticket for three hours free." loading="lazy" decoding="async">
+  <figcaption>Validate a same-day cinema ticket for three hours free.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Validate a same-day cinema ticket for three hours free. The offer applies once p
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seohyeon-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/seohyeon-entry.webp" width="1280" height="720" alt="Set your destination to Vision World Building (비전월드빌딩)." loading="lazy" decoding="async">
+  <figcaption>Set your destination to Vision World Building (비전월드빌딩).</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Validate a same-day cinema ticket for three hours free. The offer applies once p
 Set your destination to Vision World Building (비전월드빌딩). The cinema does not list specific parking floors. Use 서현로180번길 19 rather than the station name alone to locate the cinema building.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seohyeon-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/seohyeon-validation.webp" width="1280" height="720" alt="Use self-service parking validation on your CGV mobile ticket or at a ticket machine." loading="lazy" decoding="async">
+  <figcaption>Use self-service parking validation on your CGV mobile ticket or at a ticket machine.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Set your destination to Vision World Building (비전월드빌딩). The cinema d
 Use self-service parking validation on your CGV mobile ticket or at a ticket machine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="A validated stay of 3 hours 30 minutes costs ₩4,000." loading="lazy" decoding="async">
+  <figcaption>A validated stay of 3 hours 30 minutes costs ₩4,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Use self-service parking validation on your CGV mobile ticket or at a ticket mac
 A validated stay of 3 hours 30 minutes costs ₩4,000. The building caps parking discounts at three hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seohyeon-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 서현역, exit 5." loading="lazy" decoding="async">
+  <figcaption>It is 5 min on foot from 서현역, exit 5.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>서현역 → Exit 5 → 5 min on foot</td></tr>
+  </tbody>
+</table>
 
 Seohyeon Station exit 5 is about five minutes away. The cinema warns that weekends and holidays can be busy.
 
@@ -79,6 +86,6 @@ Seohyeon Station exit 5 is about five minutes away. The cinema warns that weeken
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/seohyeon-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

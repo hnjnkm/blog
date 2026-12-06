@@ -20,8 +20,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="当日鑑賞後の認証で3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日鑑賞後の認証で3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="月・太陽駐車場（달/해주차장）の4〜5.5階を利用します。" loading="lazy" decoding="async">
+  <figcaption>月・太陽駐車場（달/해주차장）の4〜5.5階を利用します。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 月・太陽駐車場（달/해주차장）の4〜5.5階を利用します。モール営業時間外は4階のファッションパーク（패션파크）から入り、6階へ上がります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="鑑賞後にCGVアプリまたは6・7階の券売機で認証します。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後にCGVアプリまたは6・7階の券売機で認証します。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 当日の映画券をアプリまたは券売機で認証します。映画割引のみで3時間20分停めると3,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="2本観ても映画割引は3時間です。" loading="lazy" decoding="async">
+  <figcaption>2本観ても映画割引は3時間です。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,19 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 2本観ても映画割引は3時間です。他店の割引は最長2時間追加できます。深夜回の鑑賞日での認証は翌朝6時前までで、以降は係員に相談します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="용산역から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>용산역から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>용산역 → 映画館は6階</td></tr>
+    <tr><th scope="row">鉄道</th><td>신용산역 → 4番出口 → 徒歩約5分</td></tr>
+  </tbody>
+</table>
 
 1号線の龍山駅（용산역）から直結しています。新龍山駅（신용산역）4番出口からも徒歩約5分です。
 

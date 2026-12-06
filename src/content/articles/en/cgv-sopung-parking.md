@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking.jpg"
+cover: "/images/covers/cgv-sopung-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Sopung parking"
 coverCaption: "A same-day ticket gives three hours free every day. Keep the receipt for a CGV concession purchase of at least ₩10,000 to qualify for one extra hour. Combined discounts are capped at four free hours."
@@ -20,8 +20,8 @@ A same-day ticket gives three hours free every day. Keep the receipt for a CGV c
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="A same-day ticket gives three hours free every day. Keep the receipt for a CGV concession purchase of at least ₩10,000 to qualify for one extra hour. Combined discounts are capped at four free hours." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="A same-day ticket gives three hours free every day." loading="lazy" decoding="async">
+  <figcaption>A same-day ticket gives three hours free every day.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ A same-day ticket gives three hours free every day. Keep the receipt for a CGV c
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="Use the underground garage at Bucheon Terminal Sopung." loading="lazy" decoding="async">
+  <figcaption>Use the underground garage at Bucheon Terminal Sopung.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ A same-day ticket gives three hours free every day. Keep the receipt for a CGV c
 Use the underground garage at Bucheon Terminal Sopung. The cinema announced partial restrictions on B2 with B1 and B3 open. Use 송내대로 239. If the B2 restriction is in effect on your visit, follow garage signs for B1 or B3.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="Keep your same-day ticket and any eligible concessions receipt." loading="lazy" decoding="async">
+  <figcaption>Keep your same-day ticket and any eligible concessions receipt.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the underground garage at Bucheon Terminal Sopung. The cinema announced part
 Keep your same-day ticket and any eligible concessions receipt. Ask the cinema where to apply the discount before driving out.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="With just the film allowance, 3 hours 30 minutes costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>With just the film allowance, 3 hours 30 minutes costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Keep your same-day ticket and any eligible concessions receipt. Ask the cinema w
 With just the film allowance, 3 hours 30 minutes costs ₩1,000. If the concessions hour has been applied, the same stay falls within the allowance.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-sopung-parking-transit.webp" width="1280" height="720" alt="It is 200 m on foot from 상동역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 200 m on foot from 상동역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>상동역 → Exit 1 → 200 m on foot</td></tr>
+  </tbody>
+</table>
 
 It is about 200 m from Sang-dong Station (상동역) exit 1. Outside NewCore hours, use the building door facing that exit.
 
@@ -79,6 +86,6 @@ It is about 200 m from Sang-dong Station (상동역) exit 1. Outside NewCore hou
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%86%8C%ED%92%8D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sopung-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sopung-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

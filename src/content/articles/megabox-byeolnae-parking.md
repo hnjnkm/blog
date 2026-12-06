@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 별내 주차"
 coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화표를 제시하면 건물 지하주차장 3시간 무료입니다."
@@ -65,21 +65,28 @@ coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화�
 뒤편 공영주차장은 지점이 안내하는 대안이지만 영화관 무료 3시간은 건물 지하주차장 등록 조건입니다. 공영주차장 요금은 현장 안내를 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/mb-directions.webp" width="1280" height="720" alt="메가박스 별내의 주소는 두물로 19입니다." loading="lazy" decoding="async">
-  <figcaption>메가박스 별내의 주소는 두물로 19입니다.</figcaption>
+  <img src="../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="화성프라자 정류장에서 내립니다. 이용 노선은 82A번입니다." loading="lazy" decoding="async">
+  <figcaption>화성프라자 정류장에서 내립니다. 이용 노선은 82A번입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>화성프라자 → 버스 82A → 도보 약 150m</td></tr>
+  </tbody>
+</table>
 
 롯데시네마 별내 주차장을 찾는다면 별내중앙로 10 안내를 확인합니다. 두 곳의 주차장이나 인증 절차는 서로 다릅니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

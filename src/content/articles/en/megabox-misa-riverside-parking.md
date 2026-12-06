@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Misa Riverside parking"
 coverCaption: "Megabox Misa Riverside offers 3 hours free from entry after plate registration on level 4. Then ₩500 per 10 minutes."
@@ -67,20 +67,27 @@ Stop at the level 4 ticket counter with your plate number before going up to the
 The branch recommends using transit because parking is limited. If you use another lot, check its own rates. No discounted overflow lot is listed.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/misa-directions.webp" width="1280" height="720" alt="Look for 미사강변(하남종합운동장) on the branch list." loading="lazy" decoding="async">
-  <figcaption>Look for 미사강변(하남종합운동장) on the branch list.</figcaption>
+  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 미사역." loading="lazy" decoding="async">
+  <figcaption>It is 3 min on foot from 미사역.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>미사역 → 3 min on foot</td></tr>
+  </tbody>
+</table>
 
 Megabox Hanam Starfield is a separate cinema. Confirm the map address and select your screening on the official page.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

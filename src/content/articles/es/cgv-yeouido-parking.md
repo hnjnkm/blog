@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yeouido (IFC Mall)"
 coverCaption: "CGV Yeouido ofrece tres horas por ₩1.500 entre semana o gratis los fines de semana y festivos."
@@ -60,11 +60,18 @@ El garaje 1 está del lado de Parc.1 (파크원) y el 2, del lado de One Sentine
 Abre la entrada móvil del día, pulsa «주차인증» al final y comprueba la matrícula. Si no puedes usar el móvil, valida en el quiosco del cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-time.webp" alt="El descuento de las tiendas elegibles puede sumarse." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>El descuento de las tiendas elegibles puede sumarse.</figcaption>
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="Desde 여의도역, salida 3, a unos 10 min a pie." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Desde 여의도역, salida 3, a unos 10 min a pie.</figcaption>
 </figure>
 
-## ④ Qué comprobar antes de salir
+## ④ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>여의도역 → Salida 3 → A unos 10 min a pie</td></tr>
+  </tbody>
+</table>
 
 CGV indica un máximo de cinco horas al combinar descuentos. IFC Mall descuenta entre una y cinco horas por compras de ₩20.000, ₩40.000, ₩60.000, ₩100.000 o ₩150.000. Pide el registro en la tienda y comprueba el total en el cajero del aparcamiento.
 

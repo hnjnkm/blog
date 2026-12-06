@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-yongin-techno-valley-parking.webp"
-shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking.jpg"
+cover: "/images/covers/megabox-yongin-techno-valley-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Yongin Techno Valley parking"
 coverCaption: "Megabox Yongin Techno Valley offers 3 hours free with registration. Weekends and weekday entry from 6 p.m. are free."
@@ -67,20 +67,28 @@ Have your plate number handy and complete registration before you drive out if y
 Check the rates posted at the garage if you expect to stay past your allowance. For a transit alternative, the branch suggests a local bus from Guseong Station (구성역) or Dongbaek Station (동백역).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongintech-directions.webp" width="1280" height="720" alt="Choose Yongin Techno Valley Building A in Cheongdeok-dong." loading="lazy" decoding="async">
-  <figcaption>Choose Yongin Techno Valley Building A in Cheongdeok-dong.</figcaption>
+  <img src="../../../images/cinema/megabox-yongin-techno-valley-parking-transit.webp" width="1280" height="720" alt="Transfer from rail to bus at 구성역." loading="lazy" decoding="async">
+  <figcaption>Transfer from rail to bus at 구성역.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>구성역 → Cinema on B1</td></tr>
+    <tr><th scope="row">Rail + bus</th><td>동백역 → Cinema on B1</td></tr>
+  </tbody>
+</table>
 
 Confirm 구성로 357 in the map app. Use the official branch page to check showtimes and parking terms.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4462">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-yongin-techno-valley-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-yongin-techno-valley-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9A%A9%EC%9D%B8%ED%85%8C%ED%81%AC%EB%85%B8%EB%B0%B8%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-yongin-techno-valley-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-yongin-techno-valley-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

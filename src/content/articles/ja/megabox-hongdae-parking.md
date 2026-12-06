@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Hongdae (Anime)"
 coverCaption: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
@@ -60,11 +60,18 @@ translationKey: "megabox-hongdae-parking"
 車両番号と当日の予約情報を用意し、「주차인증 PC」でクーポンを登録します。出庫する前に登録が済んでいることを確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-train.webp" alt="電車なら弘大入口駅1番出口を使います。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>電車なら弘大入口駅1番出口を使います。</figcaption>
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="홍대입구역の1番出口から映画館のある階へ向かいます。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>홍대입구역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ④ 出発前に確認したいこと
+## ④ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>홍대입구역 → 1番出口 → 映画館は7階</td></tr>
+  </tbody>
+</table>
 
 指定の代替駐車場は公式案内に記載されていません。別の有料駐車場を使う場合はその料金と映画割引の有無を確認します。徒歩なら弘大入口駅（홍대입구역）1番出口が便利です。
 

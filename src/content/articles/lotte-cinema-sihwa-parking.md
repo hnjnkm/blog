@@ -20,7 +20,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sihwa-rates.webp?v=illustrated" alt="롯데시네마 시화는 입차부터 최대 3시간 무료이며, 영화 관람 차량은 3층 매표소나 매점에서 등록합니다." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/sihwa-rates.webp?v=illustrated" alt="시화점 무료 주차는 입차 시각부터 계산합니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>시화점 무료 주차는 입차 시각부터 계산합니다.</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 무료 시간은 **차가 들어간 시각**부터 계산합니다. 예를 들어 오후 1시 40분에 입차했다면 무료 한도는 오후 4시 40분까지입니다. 오후 2시 영화라면 시작 전 20분도 주차 시간에 들어갑니다. 러닝타임이 길거나 영화 뒤에 식사할 예정이라면 출차 예정 시각까지 계산해두면 편합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sihwa-entry.webp" alt="주차장에 들어가는 차 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/sihwa-entry.webp" alt="영화관 주차장으로 들어갈 때는 왼쪽 진입로를 확인합니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>영화관 주차장으로 들어갈 때는 왼쪽 진입로를 확인합니다.</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 도보로 갈 때는 정왕역 **1번 출구**에서 앞 횡단보도를 건너 오른쪽으로 약 50m 이동합니다. 왼쪽 건물로 들어가 엘리베이터를 타고 3층으로 올라가면 됩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sihwa-register.webp" alt="카운터 일러스트" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/sihwa-register.webp" alt="차량 등록은 영화관이 있는 3층에서 합니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>차량 등록은 영화관이 있는 3층에서 합니다.</figcaption>
 </figure>
 
@@ -60,11 +60,18 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 차를 세운 뒤 차량 번호를 확인해두고, 영화표를 준비해 **3층 매표소·매점에서 출차 전에 등록**합니다. 관람 전이나 후에 매표소·매점에 들를 때 등록 가능 여부를 확인하면, 영화가 끝난 뒤 주차장에 갔다가 다시 올라오는 일을 줄일 수 있습니다. 차량을 등록할 때 무료 적용 여부와 예상 출차 시각도 함께 확인하면 됩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sihwa-overflow.webp" alt="차량 운전 일러스트" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>지하가 만차면 영화관이 안내하는 외부주차장을 이용합니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="정왕역 1번 출구에서 도보 약 50m 거리입니다." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>정왕역 1번 출구에서 도보 약 50m 거리입니다.</figcaption>
 </figure>
 
-## ④ 지하가 만차면 외부주차장을 확인합니다.
+## ④ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>정왕역 → 1번 출구 → 도보 약 50m</td></tr>
+  </tbody>
+</table>
 
 롯데시네마 안내에 따르면 외부주차장은 **영화관 건물 반대편, 정왕역 반대쪽의 파리바게뜨가 있는 방향**입니다. T맵이나 카카오내비에서 ‘롯데시네마 시화’를 검색해 외부주차장 위치를 확인할 수 있습니다. 주변 주차장 이름이 비슷하므로 입차 전에 영화관이 안내한 외부주차장이 맞는지 표지판을 봅니다.
 
@@ -82,7 +89,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/sihwa-overflow.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>네이버지도에서 롯데시네마 시화 위치 보기 ↗</strong>
     <span>정왕역과 영화관 주소를 확인합니다.</span>

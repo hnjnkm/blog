@@ -20,8 +20,8 @@ Valida la entrada del día para tener 4 h desde el acceso, incluidos los primero
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min." loading="lazy" decoding="async">
+  <figcaption>Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Valida la entrada del día para tener 4 h desde el acceso, incluidos los primero
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="El cine está en B1 de P1 en Famious Mall (파미어스몰)." loading="lazy" decoding="async">
+  <figcaption>El cine está en B1 de P1 en Famious Mall (파미어스몰).</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Valida la entrada del día para tener 4 h desde el acceso, incluidos los primero
 El cine está en B1 de P1 en Famious Mall (파미어스몰). Aparca en B2–B4; B5 es exclusivo de Dears y queda fuera del descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera." loading="lazy" decoding="async">
+  <figcaption>Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ El cine está en B1 de P1 en Famious Mall (파미어스몰). Aparca en B2–B4; 
 Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera. Valida en C1 o C2, según dónde hayas aparcado.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2), enfrente." loading="lazy" decoding="async">
+  <figcaption>Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2), enfrente.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la
 Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2), enfrente. Si vuelves a entrar en menos de una hora, pierdes el descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택." loading="lazy" decoding="async">
+  <figcaption>Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tren + autobús</th><td>판교역 동편 → Autobús 55 · 310 · 누리2 → I_SQUARE.창업주택 → A unos 3 min a pie</td></tr>
+  </tbody>
+</table>
 
 Una estancia de 4 h 30 min cuesta ₩2.500 con solo el descuento del cine. Las compras pueden ampliar el total a 6 h; ver dos películas no amplía las 4 h.
 

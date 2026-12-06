@@ -20,8 +20,8 @@ translationKey: "megabox-dongtan-station-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="上映前に入口通路で登録すると入庫から4時間の割引が受けられます。" loading="lazy" decoding="async">
+  <figcaption>上映前に入口通路で登録すると入庫から4時間の割引が受けられます。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "megabox-dongtan-station-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="ナビで동탄역 메가박스を検索し、地下2階の商業用駐車場（상가 주차장）に入ります。" loading="lazy" decoding="async">
+  <figcaption>ナビで동탄역 메가박스を検索し、地下2階の商業用駐車場（상가 주차장）に入ります。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "megabox-dongtan-station-parking"
 ナビで동탄역 메가박스を検索し、地下2階の商業用駐車場（상가 주차장）に入ります。集合住宅やオフィステルの駐車場は対象外です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="入場後、上映前に通路（입장로）のノートパソコンで登録します。" loading="lazy" decoding="async">
+  <figcaption>入場後、上映前に通路（입장로）のノートパソコンで登録します。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "megabox-dongtan-station-parking"
 入場後、上映前に通路（입장로）のノートパソコンで登録します。地下2階の精算機では割引登録できません。20分の超過は2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="割引で出庫後、1時間以内の再入庫は対象外です。" loading="lazy" decoding="async">
+  <figcaption>割引で出庫後、1時間以内の再入庫は対象外です。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,18 @@ translationKey: "megabox-dongtan-station-parking"
 割引で出庫後、1時間以内の再入庫は対象外です。2本観る場合は係員に確認し、混雑時はGTX-A東灘駅（동탄역）4番出口を利用できます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="GTX-A 동탄역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>GTX-A 동탄역の4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>GTX-A 동탄역 → 4番出口</td></tr>
+  </tbody>
+</table>
 
 返金や運営に関する問い合わせは駐車場の運営会社1899-7275へ連絡します。
 

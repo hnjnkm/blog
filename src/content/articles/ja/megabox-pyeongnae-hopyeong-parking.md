@@ -21,7 +21,7 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongnae-rates-en.webp" width="1280" height="720" alt="出庫時に紙の映画券で認証すると入庫から3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>出庫時に紙の映画券で認証すると入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="メインシネマタワーの地下駐車場です。" loading="lazy" decoding="async">
+  <figcaption>メインシネマタワーの地下駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 メインシネマタワーの地下駐車場です。公式案内に詳しい階の記載はありません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。 携帯電話で予約した場合も紙の券（지류 티켓）を発券します。予約だけして出庫する場合は窓口で駐車について問い合わせます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="認証後に3時間20分駐車すると1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>認証後に3時間20分駐車すると1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 認証後に3時間20分駐車すると1,000ウォンです。同じ建物の他店の割引とは合算できません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="평내호평역の1番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>평내호평역の1番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>평내호평역 → 1番出口</td></tr>
+  </tbody>
+</table>
 
 京春線の坪内好坪駅（평내호평역）1番出口を利用できます。
 
@@ -79,6 +86,6 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Suwon Nammun"
 coverCaption: "Megabox Suwon Nammun da 3 horas gratis desde la entrada al validar el ticket. El exceso cuesta ₩500 por cada 10 minutos."
@@ -67,20 +67,27 @@ Valida antes de salir con el coche. El cine indica que no reembolsa los cargos p
 El cine ofrece media hora a quienes compran entradas para ese día o una fecha posterior. Si te quedas a ver la película, valida en el puesto de comida para usar el descuento de espectador.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/nammun-directions.webp" width="1280" height="720" alt="El cine está en 행궁로 71." loading="lazy" decoding="async">
-  <figcaption>El cine está en 행궁로 71.</figcaption>
+  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit.webp" width="1280" height="720" alt="Desde 매교역, toma el autobús 20 · 25 · 64 hasta 팔달문." loading="lazy" decoding="async">
+  <figcaption>Desde 매교역, toma el autobús 20 · 25 · 64 hasta 팔달문.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tren + autobús</th><td>매교역 → Autobús 20 · 25 · 64 → 팔달문</td></tr>
+  </tbody>
+</table>
 
 Consulta los horarios en la web del cine. En transporte público, la sucursal indica un trayecto desde la estación Maegyo con transbordo a un autobús hasta Paldalmun (팔달문).
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

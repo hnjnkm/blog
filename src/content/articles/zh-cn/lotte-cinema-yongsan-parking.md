@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院龙山停车"
 coverCaption: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。"
@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-yongsan-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteyongsan-rates-en.webp" width="1280" height="720" alt="当天观影后登记车辆即可免费3小时，连续观影也不会延长。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>当天观影后登记车辆即可免费3小时，连续观影也不会延长。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-yongsan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/lotteyongsan-entry.webp" width="1280" height="720" alt="电子商城6层屋顶停车场离影院最近，车道在主楼GATE 12旁。" loading="lazy" decoding="async">
+  <figcaption>电子商城6层屋顶停车场离影院最近，车道在主楼GATE 12旁。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-yongsan-parking"
 电子商城6层屋顶停车场离影院最近，车道在主楼GATE 12旁。 从屋顶乘影院专用电梯可到4至5层。屋顶停满时，可查看主楼停车场或新楼地下车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="散场后在4层停车登记电脑上登记车牌。" loading="lazy" decoding="async">
+  <figcaption>散场后在4层停车登记电脑上登记车牌。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-yongsan-parking"
 散场后在4层停车登记电脑上登记车牌。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="主楼和地下车库仅在电子商城10点至20点营业时可进场。" loading="lazy" decoding="async">
+  <figcaption>主楼和地下车库仅在电子商城10点至20点营业时可进场。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,19 @@ translationKey: "lotte-cinema-yongsan-parking"
 主楼和地下车库仅在电子商城10点至20点营业时可进场。若14点进场，仅用观影优惠可免费停到17点。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="从용산역3号出口前往影院。" loading="lazy" decoding="async">
+  <figcaption>从용산역3号出口前往影院。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>용산역 → 3号出口</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>신용산역 → 5号出口</td></tr>
+  </tbody>
+</table>
 
 导航搜索롯데시네마 용산 옥상 주차장或청파로 74。它与龙山站I’Park Mall的CGV地址不同。
 
@@ -79,6 +87,6 @@ translationKey: "lotte-cinema-yongsan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

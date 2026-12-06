@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 백석벨라시타 주차"
 coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 입장 전에 차량을 등록하면 입차부터 4시간 무료입니다. 이후 10분당 500원입니다."
@@ -65,20 +65,27 @@ coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 �
 영화 뒤에 쇼핑이나 식사를 하면 매장 할인과 합산해 최대 10시간까지 무료입니다. 영화 관람만으로는 4시간이며 매장 할인을 실제로 받을 수 있는지 각 매장에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/bellacitta-directions.webp" width="1280" height="720" alt="메가박스는 벨라시타 쇼핑몰 본동에 있습니다." loading="lazy" decoding="async">
-  <figcaption>메가박스는 벨라시타 쇼핑몰 본동에 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-baekseok-bellacitta-parking-transit.webp" width="1280" height="720" alt="백석역 8번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>백석역 8번 출구에서 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>백석역 → 8번 출구</td></tr>
+  </tbody>
+</table>
 
 지도에서 ‘강송로 33’을 확인합니다. 지하철로는 3호선 백석역 8번 출구가 공식 안내에 나와 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

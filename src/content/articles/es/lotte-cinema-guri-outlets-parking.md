@@ -67,11 +67,19 @@ Escanea el código de parking al pie del billete impreso o en 바로티켓, en l
 El aparcamiento exterior, la torre y los parkings del mercado y del supermercado quedan fuera del descuento. Las compras en el outlet elevan el máximo a 6 h.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="El bar está en la planta 6 y las salas, en la 7. Deja margen si vas en fin de semana." loading="lazy" decoding="async">
-  <figcaption>El bar está en la planta 6 y las salas, en la 7. Deja margen si vas en fin de semana.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="Desde 동구릉역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
+  <figcaption>Desde 동구릉역, salida 4, sigue hacia el cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y transporte público
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>동구릉역 → Salida 4</td></tr>
+    <tr><th scope="row">Autobús</th><td>동구동행정복지센터 → Autobús 96 · 167-1 · 6</td></tr>
+  </tbody>
+</table>
 
 El bar está en la planta 6 y las salas, en la 7. Deja margen si vas en fin de semana.
 

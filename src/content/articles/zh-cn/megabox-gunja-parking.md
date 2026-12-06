@@ -67,11 +67,18 @@ translationKey: "megabox-gunja-parking"
 繁忙时可能无法入场，存取车也可能耗时30分钟以上。开放时间和车型限制请致电运营方02-3409-5568。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gunja-directions.webp" width="1280" height="720" alt="乘地铁5号线或7号线，从君子站（군자역）7号口朝世宗大学方向步行约3分钟。" loading="lazy" decoding="async">
-  <figcaption>乘地铁5号线或7号线，从君子站（군자역）7号口朝世宗大学方向步行约3分钟。</figcaption>
+  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="从군자역7号出口步行约3分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从군자역7号出口步行约3分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与公共交通
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>군자역 → 7号出口 → 步行约3分钟</td></tr>
+  </tbody>
+</table>
 
 乘地铁5号线或7号线，从君子站（군자역）7号口朝世宗大学方向步行约3分钟。
 

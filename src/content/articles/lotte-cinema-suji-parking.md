@@ -65,11 +65,18 @@ coverCaption: "당일 영화 관람객은 3시간 30분 무료입니다. 주차�
 몰·마트 구매 할인과 합산하면 최대 6시간 무료입니다. 영화만 본 날은 3시간 30분을 기준으로 잡습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suji-directions.webp" width="1280" height="720" alt="성복역 연결통로를 이용할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>성복역 연결통로를 이용할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="성복역 1번 출구에서 5층 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>성복역 1번 출구에서 5층 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 대중교통
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>성복역 → 1번 출구 → 영화관 5층</td></tr>
+  </tbody>
+</table>
 
 주말과 공휴일에 차를 두고 갈 수 있다면 신분당선 성복역 1번 출구 연결통로가 대안입니다. 쇼핑몰 영업 중에 이용합니다.
 

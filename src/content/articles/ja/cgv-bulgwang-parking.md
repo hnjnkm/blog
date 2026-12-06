@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV仏光の駐車場"
 coverCaption: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。"
@@ -21,7 +21,7 @@ translationKey: "cgv-bulgwang-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-rates-en.webp" width="1280" height="720" alt="11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-bulgwang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="パームスクエアのNC百貨店地下3〜8階を利用します。" loading="lazy" decoding="async">
+  <figcaption>パームスクエアのNC百貨店地下3〜8階を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-bulgwang-parking"
 パームスクエアのNC百貨店地下3〜8階を利用します。 ナビは불광로 20に設定します。映画館と駐車券の購入場所はいずれも11階です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。" loading="lazy" decoding="async">
+  <figcaption>11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-bulgwang-parking"
 11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="駐車券を購入して3時間30分停めると合計2,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>駐車券を購入して3時間30分停めると合計2,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "cgv-bulgwang-parking"
 駐車券を購入して3時間30分停めると合計2,000ウォンです。他店の割引を含めても1日3時間までです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" width="1280" height="720" alt="불광역の6番出口から徒歩約50mです。" loading="lazy" decoding="async">
+  <figcaption>불광역の6番出口から徒歩約50mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>불광역 → 6番出口 → 徒歩約50m</td></tr>
+  </tbody>
+</table>
 
 3・6号線の仏光駅（불광역）6番出口から約50mです。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-bulgwang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/bulgwang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

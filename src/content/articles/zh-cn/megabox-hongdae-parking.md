@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Hongdae (Anime)"
 coverCaption: "Megabox弘大在7楼登记后免费1小时，超时每30分钟3,000韩元。"
@@ -60,11 +60,18 @@ translationKey: "megabox-hongdae-parking"
 准备车牌号和当天的订票信息，在“주차인증 PC”登记并确认成功。超出免费时段的费用在离场时支付。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-train.webp" alt="乘地铁可从弘大入口站1号出口前往。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>乘地铁可从弘大入口站1号出口前往。</figcaption>
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="从홍대입구역1号出口前往影院所在楼层。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>从홍대입구역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ④ 出发前还要确认什么？
+## ④ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>홍대입구역 → 1号出口 → 影院在7层</td></tr>
+  </tbody>
+</table>
 
 影院没有公布指定的备用停车场。若停到附近其他车场，请在进场前确认收费和观影优惠。乘地铁可使用弘大入口站（홍대입구역）1号出口。
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking.jpg"
+cover: "/images/covers/cgv-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGVペゴッの駐車場"
 coverCaption: "CGVペゴッは券売機かアプリで映画チケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
@@ -67,20 +67,27 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 合間の食事や待ち時間も含めて計算します。別の駐車場を使う場合は現地料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/baegot-directions.webp" width="1280" height="720" alt="映画館はベニススクエアの7〜8階です。" loading="lazy" decoding="async">
-  <figcaption>映画館はベニススクエアの7〜8階です。</figcaption>
+  <img src="../../../images/cinema/cgv-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。" loading="lazy" decoding="async">
+  <figcaption>오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道＋バス</th><td>오이도역 → バス 99-2 · 62 → 한신휴플러스 → 徒歩約1分</td></tr>
+  </tbody>
+</table>
 
 公共交通ではオイド駅（오이도역）からバスに乗り、ハンシンヒュープラス前で降りる経路が案内されています。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

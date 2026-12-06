@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマピョルネの駐車場"
 coverCaption: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
@@ -67,21 +67,28 @@ translationKey: "lotte-cinema-byeolnae-parking"
 映画館は最大3時間を提供します。買い物分の適用は各店に確認してください。混雑時には公共交通が案内されています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-directions.webp" width="1280" height="720" alt="ロッテシネマの住所は「별내중앙로 10」です。" loading="lazy" decoding="async">
-  <figcaption>ロッテシネマの住所は「별내중앙로 10」です。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="별내역の2番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <figcaption>별내역の2番出口から徒歩約5分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>별내역 → 2番出口 → 徒歩約5分</td></tr>
+  </tbody>
+</table>
 
 メガボックスピョルネは「두물로 19」の別の建物です。地図で映画館名と住所を照合します。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

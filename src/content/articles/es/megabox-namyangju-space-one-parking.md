@@ -20,8 +20,8 @@ Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.00
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="Valida la entrada del día para tener 3 h gratis desde el acceso." loading="lazy" decoding="async">
+  <figcaption>Valida la entrada del día para tener 3 h gratis desde el acceso.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.00
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="El aparcamiento abre 30 min antes de la primera sesión." loading="lazy" decoding="async">
+  <figcaption>El aparcamiento abre 30 min antes de la primera sesión.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.00
 El aparcamiento abre 30 min antes de la primera sesión. En fines de semana y festivos, antes de las 10:30, aparca en superficie cerca de SPACE B y camina a la puerta 4 de SPACE A.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="Tras la película, valida la entrada del día en el cajero antes de salir." loading="lazy" decoding="async">
+  <figcaption>Tras la película, valida la entrada del día en el cajero antes de salir.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ El aparcamiento abre 30 min antes de la primera sesión. En fines de semana y fe
 Tras la película, valida la entrada del día en el cajero antes de salir. Cada entrada cubre un coche. Con validación, 3 h 20 min cuestan ₩2.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="Sigue las indicaciones del personal si cambia la zona." loading="lazy" decoding="async">
+  <figcaption>Sigue las indicaciones del personal si cambia la zona.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Tras la película, valida la entrada del día en el cajero antes de salir. Cada 
 Fuera del horario comercial entre semana, o después de las 21:00 en festivos y fines de semana, usa la zona subterránea M y el vestíbulo 1. Sigue las indicaciones del personal si cambia la zona.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="Desde 다산역, salida 2, a unos 13 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 다산역, salida 2, a unos 13 min a pie.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>다산역 → Salida 2 → A unos 13 min a pie</td></tr>
+  </tbody>
+</table>
 
 Pon 다산순환로 50 en el navegador. Entre las 10:30 y las 21:00, sigue la señalización habitual del outlet.
 

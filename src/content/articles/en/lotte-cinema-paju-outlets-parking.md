@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-outlets-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Paju Lotte Outlets parking"
 coverCaption: "Same-day moviegoers get 3 hours free at Lotte Cinema Paju Lotte Outlets. Park on B1 or B2 in Fashion Ville B."
@@ -69,20 +69,27 @@ The official guide gives the same-day condition. It does not say whether you nee
 The cinema lists Luxury Ville (럭셔리빌), Sports Ville (스포츠빌) and Youth Culture Ville (유스컬쳐빌) for drivers leaving during outlet opening hours. For a late screening, start with Fashion Ville and check the available exit on arrival.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/outlets-directions.webp" width="1280" height="720" alt="Check the screening time and the outlet address before leaving." loading="lazy" decoding="async">
-  <figcaption>Check the screening time and the outlet address before leaving.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-outlets-parking-transit.webp" width="1280" height="720" alt="Get off at 롯데프리미엄아울렛 on bus 20 · 200 · 2200." loading="lazy" decoding="async">
+  <figcaption>Get off at 롯데프리미엄아울렛 on bus 20 · 200 · 2200.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>롯데프리미엄아울렛 → Bus 20 · 200 · 2200 → 200 m on foot</td></tr>
+  </tbody>
+</table>
 
 Use the Lotte Cinema branch page for showtimes and match the map pin to 284 Munbal-ro.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9113">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

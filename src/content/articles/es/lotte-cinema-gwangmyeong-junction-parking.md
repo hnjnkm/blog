@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwangmyeong Junction"
 coverCaption: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis."
@@ -21,7 +21,7 @@ Presenta la entrada del día junto con el ticket del parking para tener 3 h grat
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gmjunction-rates-en.webp" width="1280" height="720" alt="Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Presenta la entrada del día junto con el ticket del parking para tener 3 h grat
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/gmjunction-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de Croangse (크로앙스)." loading="lazy" decoding="async">
+  <figcaption>Usa el garaje subterráneo de Croangse (크로앙스).</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Presenta la entrada del día junto con el ticket del parking para tener 3 h grat
 Usa el garaje subterráneo de Croangse (크로앙스). El cine indica que hay muy pocas plazas. El cine está en la planta 7 de 오리로 970. La sucursal de Gwangmyeong Outlets está en 일직로 17.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/gmjunction-validation.webp" width="1280" height="720" alt="Lleva ambos tickets." loading="lazy" decoding="async">
+  <figcaption>Lleva ambos tickets.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa el garaje subterráneo de Croangse (크로앙스). El cine indica que hay mu
 Lleva ambos tickets. La ficha no especifica mostrador ni cajero, así que confirma el trámite antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 30 min cuestan ₩2.000." loading="lazy" decoding="async">
+  <figcaption>Con validación, 3 h 30 min cuestan ₩2.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Lleva ambos tickets. La ficha no especifica mostrador ni cajero, así que confir
 Con validación, 3 h 30 min cuestan ₩2.000. Si no hay plaza, plantéate el metro; el cine no indica otro garaje con descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="Desde 광명사거리역, salida 10, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 광명사거리역, salida 10, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>광명사거리역 → Salida 10 → Cine en la planta 7</td></tr>
+  </tbody>
+</table>
 
 En la línea 7, usa la salida 10 de Gwangmyeongsageori (광명사거리역). Fuera de horario, gira a la derecha y entra por la segunda puerta de Croangse para tomar el ascensor.
 
@@ -79,6 +86,6 @@ En la línea 7, usa la salida 10 de Gwangmyeongsageori (광명사거리역). Fue
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gmjunction-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

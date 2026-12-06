@@ -18,8 +18,8 @@ coverCaption: "입차부터 4시간 무료입니다. 지하 1층 상영관 입�
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-rates-ko.webp" width="1280" height="720" alt="입차부터 4시간 무료입니다. 지하 1층 상영관 입구에서 티켓을 보여주고 차량을 등록합니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <img src="../../images/cinema/gwangmyeongak-rates-ko.webp" width="1280" height="720" alt="입차부터 4시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>입차부터 4시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "입차부터 4시간 무료입니다. 지하 1층 상영관 입�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="AK플라자 광명점 지하주차장입니다." loading="lazy" decoding="async">
+  <figcaption>AK플라자 광명점 지하주차장입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "입차부터 4시간 무료입니다. 지하 1층 상영관 입�
 AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19·22, 6층 UB17·20, 7층 UB21·25, 8층 UB18·21 근처에서 엘리베이터를 탑니다. 주차할 때 층과 UB 기둥 번호를 같이 기억해둡니다. 영화관 층인 지하 1층을 눌러 이동합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="지하 1층 상영관 입구에서 영화표를 제시하고 차량번호를 등록합니다." loading="lazy" decoding="async">
+  <figcaption>지하 1층 상영관 입구에서 영화표를 제시하고 차량번호를 등록합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19�
 지하 1층 상영관 입구에서 영화표를 제시하고 차량번호를 등록합니다. 주차 시간이 길다면 출차 전에 정산 금액을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="일반 요율이 적용된다는 전제라면 초과 40분은 4,000원입니다." loading="lazy" decoding="async">
+  <figcaption>일반 요율이 적용된다는 전제라면 초과 40분은 4,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19�
 일반 요율이 적용된다는 전제라면 초과 40분은 4,000원입니다. 주차관제실은 02-3397-8469입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="광명역 1번 출구에서 지하 1층 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>광명역 1번 출구에서 지하 1층 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>광명역 → 1번 출구 → 영화관 지하 1층</td></tr>
+  </tbody>
+</table>
 
 롯데시네마 광명아울렛과 주소가 다릅니다. 메가박스는 양지로 17을 확인합니다.
 
@@ -82,6 +89,6 @@ AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/gwangmyeongak-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

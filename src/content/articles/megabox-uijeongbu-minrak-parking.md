@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 의정부민락 주차"
 coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 영화표를 제시하면 입차부터 3시간 무료이며, 이후 30분당 1,500원입니다."
@@ -65,20 +65,28 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
 다른 주차장의 요금은 현장 안내를 확인합니다. 주차 공간이 적어 지점은 대중교통과 도보 이동을 권합니다. 의정부경전철 어룡역 2번 출구에서는 도보 약 1.4km입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/minrak-directions.webp" width="1280" height="720" alt="민락동 메가타워 주소를 지도에서 확인합니다." loading="lazy" decoding="async">
-  <figcaption>민락동 메가타워 주소를 지도에서 확인합니다.</figcaption>
+  <img src="../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="어룡역 2번 출구에서 도보 약 1400m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>어룡역 2번 출구에서 도보 약 1400m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>어룡역 → 2번 출구 → 도보 약 1400m</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>송산역 → 2번 출구 → 도보 약 1600m</td></tr>
+  </tbody>
+</table>
 
 공식 페이지의 극장정보에서 주차를, 상영시간표 탭에서 관람 회차를 확인합니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

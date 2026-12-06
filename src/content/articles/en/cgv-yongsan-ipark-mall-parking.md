@@ -20,8 +20,8 @@ Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="Same-day viewing with validation includes 3 hours free." loading="lazy" decoding="async">
+  <figcaption>Same-day viewing with validation includes 3 hours free.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="Use Moon or Sun parking (달/해주차장), levels 4–5.5." loading="lazy" decoding="async">
+  <figcaption>Use Moon or Sun parking (달/해주차장), levels 4–5.5.</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You
 Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, enter through the level 4 Fashion Park gate (패션파크) and go to the cinema on level 6.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Validate after the film in the CGV app or at a level 6 or 7 ticket machine." loading="lazy" decoding="async">
+  <figcaption>Validate after the film in the CGV app or at a level 6 or 7 ticket machine.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, 
 Validate the same-day ticket in the app or at a ticket machine. With the film discount alone, a 3-hour-20-minute stay costs ₩3,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="Two films still give you only three free hours." loading="lazy" decoding="async">
+  <figcaption>Two films still give you only three free hours.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,19 @@ Validate the same-day ticket in the app or at a ticket machine. With the film di
 Two films still give you only three free hours. Other shop discounts can add up to two hours. For late screenings, you can validate against the screening date until 6 a.m. the next morning; ask staff after that.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="From 용산역, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 용산역, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>용산역 → Cinema on level 6</td></tr>
+    <tr><th scope="row">Rail</th><td>신용산역 → Exit 4 → 5 min on foot</td></tr>
+  </tbody>
+</table>
 
 Yongsan Station (용산역) on Line 1 connects directly to the mall. Exit 4 of Sinyongsan (신용산역) is about five minutes away on foot.
 

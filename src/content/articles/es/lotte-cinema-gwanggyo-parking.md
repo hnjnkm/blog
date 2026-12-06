@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwanggyo"
 coverCaption: "La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte Mall, el máximo es de 7 h 30 min."
@@ -20,8 +20,8 @@ La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte M
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte Mall, el máximo es de 7 h 30 min." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="La entrada del día da 3 h 30 min gratis desde el acceso." loading="lazy" decoding="async">
+  <figcaption>La entrada del día da 3 h 30 min gratis desde el acceso.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte M
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la planta 4." loading="lazy" decoding="async">
+  <figcaption>Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la planta 4.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte M
 Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la planta 4. Para el acceso temprano antes de las 10:30, usa el ascensor central o el de la derecha. A partir de las 10:30 funcionan todos durante el horario del cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="El cajero queda frente al ascensor del cine en B2–B4." loading="lazy" decoding="async">
+  <figcaption>El cajero queda frente al ascensor del cine en B2–B4.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la plant
 El cajero queda frente al ascensor del cine en B2–B4. Escanea el código del billete impreso o abre 주차권 en 바로티켓.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="No hay pago dentro del cine." loading="lazy" decoding="async">
+  <figcaption>No hay pago dentro del cine.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ El cajero queda frente al ascensor del cine en B2–B4. Escanea el código del b
 No hay pago dentro del cine. Si aparcas 4 h con solo el descuento del cine, los 30 minutos extra cuestan ₩1.500.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="Desde 광교중앙역, salida 4, a unos 300 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 광교중앙역, salida 4, a unos 300 m a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>광교중앙역 → Salida 4 → A unos 300 m a pie</td></tr>
+  </tbody>
+</table>
 
 Busca 도청로 10 en el navegador. CGV Gwanggyo está en otro centro comercial, Galleria.
 
@@ -79,6 +86,6 @@ Busca 도청로 10 en el navegador. CGV Gwanggyo está en otro centro comercial,
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

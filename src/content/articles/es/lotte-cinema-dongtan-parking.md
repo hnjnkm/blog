@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Dongtan"
 coverCaption: "Valida la entrada del día para tener 3 h gratis. Con compras en los grandes almacenes, el máximo es de 7 h."
@@ -20,8 +20,8 @@ Valida la entrada del día para tener 3 h gratis. Con compras en los grandes alm
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-rates-en.webp" width="1280" height="720" alt="Valida la entrada del día para tener 3 h gratis. Con compras en los grandes almacenes, el máximo es de 7 h." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <img src="../../../images/cinema/lottedongtan-rates-en.webp" width="1280" height="720" alt="Valida la entrada del día para tener 3 h gratis." loading="lazy" decoding="async">
+  <figcaption>Valida la entrada del día para tener 3 h gratis.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Valida la entrada del día para tener 3 h gratis. Con compras en los grandes alm
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/lottedongtan-entry.webp" width="1280" height="720" alt="Usa el garaje de los grandes almacenes Lotte." loading="lazy" decoding="async">
+  <figcaption>Usa el garaje de los grandes almacenes Lotte.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Valida la entrada del día para tener 3 h gratis. Con compras en los grandes alm
 Usa el garaje de los grandes almacenes Lotte. En B2–B5 hay ascensores en D2 y E2; en B6, usa D2. Las zonas D1–3 y E1–3 quedan cerca del camino al cine. Si las escaleras mecánicas están cerradas, usa un ascensor.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="En el pase de la app, elige 무료주차권/사전할인." loading="lazy" decoding="async">
+  <figcaption>En el pase de la app, elige 무료주차권/사전할인.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa el garaje de los grandes almacenes Lotte. En B2–B5 hay ascensores en D2 y 
 En el pase de la app, elige 무료주차권/사전할인. También puedes escanear el código en el vestíbulo de los ascensores o escaleras de B4–B6.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="No hay cajero en el cine de la planta 7." loading="lazy" decoding="async">
+  <figcaption>No hay cajero en el cine de la planta 7.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ En el pase de la app, elige 무료주차권/사전할인. También puedes escane
 No hay cajero en el cine de la planta 7. Con solo el descuento de cine, 3 h 20 min cuestan ₩2.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" width="1280" height="720" alt="Desde SRT 동탄역, salida 1 · 2, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde SRT 동탄역, salida 1 · 2, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>SRT 동탄역 → Salida 1 · 2 → Cine en la planta 7</td></tr>
+  </tbody>
+</table>
 
 Busca 동탄역로 160. Megabox Dongtan Station tiene otro garaje en 동탄오산로 29.
 
@@ -79,6 +86,6 @@ Busca 동탄역로 160. Megabox Dongtan Station tiene otro garaje en 동탄오�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

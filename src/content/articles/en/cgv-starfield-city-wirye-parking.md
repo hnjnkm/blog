@@ -67,11 +67,19 @@ You can drive out without scanning a movie ticket. After 10 p.m., use cinema lif
 The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes before an earlier screening.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="The cinema lists stops 28532 and 28604 as about one and two minutes away on foot." loading="lazy" decoding="async">
-  <figcaption>The cinema lists stops 28532 and 28604 as about one and two minutes away on foot.</figcaption>
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="Get off at 28532 on bus 31 · 38 · 3217." loading="lazy" decoding="async">
+  <figcaption>Get off at 28532 on bus 31 · 38 · 3217.</figcaption>
 </figure>
 
-## ⑤ Official information and public transport
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>28532 → Bus 31 · 38 · 3217 → 1 min on foot</td></tr>
+    <tr><th scope="row">Bus</th><td>28604 → Bus 송파02 → 2 min on foot</td></tr>
+  </tbody>
+</table>
 
 The cinema lists stops 28532 and 28604 as about one and two minutes away on foot.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking.jpg"
+cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス華谷の駐車場"
 coverCaption: "メガボックス華谷は出庫時に1階ブースで映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに2,000ウォンです。"
@@ -67,20 +67,27 @@ translationKey: "megabox-hwagok-parking"
 車を停めたまま2本見ても時間は延びません。館内他店の駐車割引と合算することもできません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-directions.webp" width="1280" height="720" alt="目的地は「화곡로 142」のメガスクエアです。" loading="lazy" decoding="async">
-  <figcaption>目的地は「화곡로 142」のメガスクエアです。</figcaption>
+  <img src="../../../images/cinema/megabox-hwagok-parking-transit.webp" width="1280" height="720" alt="화곡역の6番出口から徒歩約3分です。" loading="lazy" decoding="async">
+  <figcaption>화곡역の6番出口から徒歩約3分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>화곡역 → 6番出口 → 徒歩約3分</td></tr>
+  </tbody>
+</table>
 
 駐車場が狭いため公共交通が勧められています。地下鉄5号線華谷駅（화곡역）6番出口から徒歩約3分です。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

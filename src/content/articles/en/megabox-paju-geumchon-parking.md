@@ -67,11 +67,18 @@ Have the licence plate and booking details handy at the box office (매표소). 
 The branch points drivers to nearby paid public parking when its garage fills. It does not name a specific lot. Check rate and hours on the entrance sign before parking there.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-directions-ira.webp" width="1280" height="720" alt="Exit 1 of Geumchon Station is about five minutes away on foot." loading="lazy" decoding="async">
-  <figcaption>Exit 1 of Geumchon Station is about five minutes away on foot.</figcaption>
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 금촌역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 5 min on foot from 금촌역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Directions from Geumchon Station
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>금촌역 → Exit 1 → 5 min on foot</td></tr>
+  </tbody>
+</table>
 
 Take Gyeongui–Jungang Line Exit 1 at Geumchon Station (금촌역). Check your screening and the latest parking guidance on the official branch page.
 

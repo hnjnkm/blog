@@ -21,7 +21,7 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-rates-en.webp" width="1280" height="720" alt="在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="使用AK Plaza地下车库。" loading="lazy" decoding="async">
+  <figcaption>使用AK Plaza地下车库。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 使用AK Plaza地下车库。地下4层电梯在UB21、25附近，5层在UB19、22，6层在UB17、20，7层在UB21、25，8层在UB18、21。 记住停车楼层与UB柱号，再乘电梯去地下1层影院。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="在地下1层影厅入口出示电影票并登记车牌。" loading="lazy" decoding="async">
+  <figcaption>在地下1层影厅入口出示电影票并登记车牌。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 在地下1层影厅入口出示电影票并登记车牌。停车时间较长时，离场前先看结算金额。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongak-overflow.webp" width="1280" height="720" alt="按商场普通费率计算，额外40分钟为4,000韩元。" loading="lazy" decoding="async">
+  <figcaption>按商场普通费率计算，额外40分钟为4,000韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 按商场普通费率计算，额外40分钟为4,000韩元。停车管理室电话02-3397-8469。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="从광명역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从광명역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>광명역 → 1号出口 → 影院在地下1层</td></tr>
+  </tbody>
+</table>
 
 乐天影院光明奥特莱斯在另一处地址。前往Megabox请核对양지로 17。
 
@@ -84,6 +91,6 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

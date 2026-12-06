@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGVトンベクの駐車場"
 coverCaption: "CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。"
@@ -67,20 +67,27 @@ CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時�
 無料時間は店ごとに異なります。食事や買い物をする場合は対象店舗で時間を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongbaek-directions.webp" width="1280" height="720" alt="龍仁市「동백죽전대로 444」が目的地です。" loading="lazy" decoding="async">
-  <figcaption>龍仁市「동백죽전대로 444」が目的地です。</figcaption>
+  <img src="../../../images/cinema/cgv-dongbaek-parking-transit.webp" width="1280" height="720" alt="어정역から徒歩約10分です。" loading="lazy" decoding="async">
+  <figcaption>어정역から徒歩約10分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>어정역 → 徒歩約10分</td></tr>
+  </tbody>
+</table>
 
 休館日もあるため、出発前に公式ページで希望日の上映を確認します。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

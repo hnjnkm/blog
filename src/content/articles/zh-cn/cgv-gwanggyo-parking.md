@@ -20,8 +20,8 @@ translationKey: "cgv-gwanggyo-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="当天观影后验证可免费停车3小时。连看两场也不会延长。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="当天观影后验证可免费停车3小时。" loading="lazy" decoding="async">
+  <figcaption>当天观影后验证可免费停车3小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "cgv-gwanggyo-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="使用Galleria光教店停车场。" loading="lazy" decoding="async">
+  <figcaption>使用Galleria光教店停车场。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "cgv-gwanggyo-parking"
 使用Galleria光教店停车场。影院没有标明专用停车楼层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="观影后用CGV应用或10层售票机验证。" loading="lazy" decoding="async">
+  <figcaption>观影后用CGV应用或10层售票机验证。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "cgv-gwanggyo-parking"
 观影后用CGV应用或10层售票机验证。影院小卖部收据不适用。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="按公示费率超时20分钟为2,000韩元。" loading="lazy" decoding="async">
+  <figcaption>按公示费率超时20分钟为2,000韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "cgv-gwanggyo-parking"
 按公示费率超时20分钟为2,000韩元。叠加百货店铺2小时优惠后最多5小时。 商场打烊后步行入场时，从Elport（엘포트）对面、百货与会展中心之间的楼梯下到地下1层入口。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="从광교중앙역4号出口步行约740米可到达。" loading="lazy" decoding="async">
+  <figcaption>从광교중앙역4号出口步行约740米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>광교중앙역 → 4号出口 → 步行约740米</td></tr>
+  </tbody>
+</table>
 
 周末拥挤时，可从光教中央站（광교중앙역）4号口步行约740米。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking.jpg"
+cover: "/images/covers/cgv-suyu-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV水踰の駐車場"
 coverCaption: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。"
@@ -21,7 +21,7 @@ translationKey: "cgv-suyu-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-rates-en.webp" width="1280" height="720" alt="映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-suyu-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="建物の地下1〜3階に61台分あります。" loading="lazy" decoding="async">
+  <figcaption>建物の地下1〜3階に61台分あります。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-suyu-parking"
 建物の地下1〜3階に61台分あります。 平日の午後や土日祝は駐車しにくい場合があると案内されています。別の提携駐車場は案内されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。" loading="lazy" decoding="async">
+  <figcaption>1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-suyu-parking"
 1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。現金は1階の売店に問い合わせます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="映画割引で3時間20分なら、基本2,000ウォンと超過1,000ウォンで合計3,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>映画割引で3時間20分なら、基本2,000ウォンと超過1,000ウォンで合計3,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,19 @@ translationKey: "cgv-suyu-parking"
 映画割引で3時間20分なら、基本2,000ウォンと超過1,000ウォンで合計3,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="수유역の8番出口から徒歩約10分です。" loading="lazy" decoding="async">
+  <figcaption>수유역の8番出口から徒歩約10分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>수유역 → 8番出口 → 徒歩約10分</td></tr>
+    <tr><th scope="row">鉄道</th><td>쌍문역 → 3番出口 → 徒歩約10分</td></tr>
+  </tbody>
+</table>
 
 4号線の水踰駅（수유역）8番出口から牛耳橋方向、または双門駅（쌍문역）3番出口から水踰駅方向へ徒歩約10分です。
 
@@ -79,6 +87,6 @@ translationKey: "cgv-suyu-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/suyu-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

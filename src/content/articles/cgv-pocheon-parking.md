@@ -67,11 +67,18 @@ CGV 포천 주차는 요일과 관계없이 영화 티켓을 차단기에서 인
 CGV는 두 편 이상을 봐도 주차 혜택을 중복 적용할 수 없다고 안내합니다. 두 편 사이 식사나 대기 시간까지 예정이라면 전체 체류 시간으로 주차비를 계산합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pocheon-directions.webp" width="1280" height="720" alt="방문 전에 지점 안내와 지도의 목적지를 확인할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>방문 전에 지점 안내와 지도의 목적지를 확인할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="송우리터미널 정류장에서 내립니다." loading="lazy" decoding="async">
+  <figcaption>송우리터미널 정류장에서 내립니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>송우리터미널 → 도보 약 4분</td></tr>
+  </tbody>
+</table>
 
 CGV 공식 지점 안내에서 주차 조건과 상영시간을 확인합니다. 지도에서는 비슷한 이름의 다른 시설과 구분할 수 있도록 주소를 함께 확인합니다.
 

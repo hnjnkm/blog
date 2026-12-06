@@ -69,11 +69,18 @@ En la barrera, escanea el código de barras de la parte inferior de la entrada e
 Calcula la estancia completa desde que aparcas hasta que sales, incluidas las pausas entre sesiones y el tiempo que pases comiendo.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-directions.webp" width="1280" height="720" alt="La web de CGV recoge los horarios y las condiciones." loading="lazy" decoding="async">
-  <figcaption>La web de CGV recoge los horarios y las condiciones.</figcaption>
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="Baja en 송우리터미널." loading="lazy" decoding="async">
+  <figcaption>Baja en 송우리터미널.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>송우리터미널 → A unos 4 min a pie</td></tr>
+  </tbody>
+</table>
 
 Comprueba la sesión y verifica que el destino del mapa indique 호국로 689.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking.jpg"
+cover: "/images/covers/cgv-sopung-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Sopung"
 coverCaption: "La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10.000, con recibo, añade una hora. El máximo con descuentos combinados es de 4 h gratis."
@@ -20,8 +20,8 @@ La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10.000, con recibo, añade una hora. El máximo con descuentos combinados es de 4 h gratis." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <img src="../../../images/cinema/sopung-rates-en.webp" width="1280" height="720" alt="La entrada del día da 3 h gratis." loading="lazy" decoding="async">
+  <figcaption>La entrada del día da 3 h gratis.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de Bucheon Terminal Sopung." loading="lazy" decoding="async">
+  <figcaption>Usa el garaje subterráneo de Bucheon Terminal Sopung.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10
 Usa el garaje subterráneo de Bucheon Terminal Sopung. El cine avisa de restricciones parciales en B2; B1 y B3 quedan operativas. Usa 송내대로 239. Si sigue vigente la restricción de B2, sigue la señalización hacia B1 o B3.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="Guarda la entrada del día y, si corresponde, el recibo." loading="lazy" decoding="async">
+  <figcaption>Guarda la entrada del día y, si corresponde, el recibo.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa el garaje subterráneo de Bucheon Terminal Sopung. El cine avisa de restricc
 Guarda la entrada del día y, si corresponde, el recibo. Consulta en el cine dónde aplicar el descuento antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="Con solo la entrada, 3 h 30 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Con solo la entrada, 3 h 30 min cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Guarda la entrada del día y, si corresponde, el recibo. Consulta en el cine dó
 Con solo la entrada, 3 h 30 min cuestan ₩1.000. Si aplicaste la hora del bar, esa misma estancia queda cubierta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sopung-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/cgv-sopung-parking-transit.webp" width="1280" height="720" alt="Desde 상동역, salida 1, a unos 200 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 상동역, salida 1, a unos 200 m a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>상동역 → Salida 1 → A unos 200 m a pie</td></tr>
+  </tbody>
+</table>
 
 Hay unos 200 m desde la salida 1 de Sang-dong (상동역). Fuera del horario de NewCore, usa la puerta que da a esa salida.
 
@@ -79,6 +86,6 @@ Hay unos 200 m desde la salida 1 de Sang-dong (상동역). Fuera del horario de 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%86%8C%ED%92%8D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sopung-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sopung-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

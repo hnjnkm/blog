@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 坡州云井停车"
 coverCaption: "CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。影院入口在星空村主楼的 C HALL。"
@@ -67,20 +67,32 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 车辆可在首场前一小时从主楼 C HALL 方向进车库，出场时间不受限。步行请走一层 GATE 2 和 3 之间的专用门，首场前一小时开放，末场结束半小时后关闭。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-directions.webp" width="1280" height="720" alt="影院在星空村云井。" loading="lazy" decoding="async">
-  <figcaption>影院在星空村云井。</figcaption>
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="从운정역1号出口步行约7分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从운정역1号出口步行约7分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>운정역 → 1号出口 → 步行约7分钟</td></tr>
+  </tbody>
+</table>
 
 出发前在分店官网查看首场和末场，在地图核对地址，以免选到云井的其他品牌影院。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://m.starfield.co.kr/unjeong/store/direction?move=subway">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Starfield Village 云井交通指引 ↗</strong><span class="product-link-domain">starfield.co.kr</span></span>
 </a>

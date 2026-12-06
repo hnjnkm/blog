@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 杨州玉井停车"
 coverCaption: "CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15分钟起可在7层售票机或手机票页面验证。"
@@ -67,20 +67,32 @@ CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15�
 看两部及以上也最多免费3小时，楼内其他商家的优惠无法叠加。自助缴费设备仅接受信用卡。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-directions.webp" width="1280" height="720" alt="在地图核对杨州市「옥정로 200」。" loading="lazy" decoding="async">
-  <figcaption>在地图核对杨州市「옥정로 200」。</figcaption>
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="可乘77路，在e편한세상11단지·옥정중심상가站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘77路，在e편한세상11단지·옥정중심상가站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>e편한세상11단지·옥정중심상가 → 公交 77 → 影院在7层</td></tr>
+  </tbody>
+</table>
 
 影院建议优先使用公共交通。停车场运营问题可咨询官网所列的 Nice Park（나이스파크）。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4163000000&amp;cmd=searchMetroCenter">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>京畿公交 杨州77路 ↗</strong><span class="product-link-domain">gbis.go.kr</span></span>
 </a>

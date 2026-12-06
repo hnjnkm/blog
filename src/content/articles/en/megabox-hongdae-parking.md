@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Hongdae (Anime)"
 coverCaption: "Megabox Hongdae gives one hour free after validation on level 7, then charges ₩3,000 per 30 minutes."
@@ -60,11 +60,18 @@ Search for 아일렉스 주차장 or 양화로 147. Park on **B2–B4**, then ta
 Have your licence plate number and same-day booking ready. Register the free parking coupon on the level 7 PC and check that it went through before returning to your car. Pay any balance on exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-train.webp" alt="Use Hongik University Station Exit 1 if driving is inconvenient." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>Use Hongik University Station Exit 1 if driving is inconvenient.</figcaption>
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="From 홍대입구역, exit 1, follow the signs to the cinema." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>From 홍대입구역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ④ What else should I check?
+## ④ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>홍대입구역 → Exit 1 → Cinema on level 7</td></tr>
+  </tbody>
+</table>
 
 The cinema does not list a designated overflow garage. If you park elsewhere, check that operator’s rate and whether the cinema discount is accepted before entering. On foot, use Hongik University Station Exit 1 (홍대입구역 1번 출구).
 

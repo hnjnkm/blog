@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 美沙江边停车"
 coverCaption: "Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时。超时每10分钟500韩元。"
@@ -67,20 +67,27 @@ Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时�
 分店提示车位有限，建议乘公共交通。官方未列出可享受观影优惠的备用停车场，停到其他车场时请查现场收费。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/misa-directions.webp" width="1280" height="720" alt="影院全名为「미사강변(하남종합운동장)」。" loading="lazy" decoding="async">
-  <figcaption>影院全名为「미사강변(하남종합운동장)」。</figcaption>
+  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="从미사역步行约3分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从미사역步行约3分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>미사역 → 步行约3分钟</td></tr>
+  </tbody>
+</table>
 
 这家分店与河南 Starfield 店不同。出发前核对地图地址并查询官方场次。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

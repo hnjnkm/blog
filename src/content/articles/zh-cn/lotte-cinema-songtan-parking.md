@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院松炭停车"
 coverCaption: "乐天影院松炭当天观影，在6层或8层平板登记后可免费停车3小时。车库入口在一层贡茶店一侧。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-songtan-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/songtan-rates-en.webp" width="1280" height="720" alt="当天观影并登记可免费停车3小时。" loading="lazy" decoding="async">
-  <figcaption>当天观影并登记可免费停车3小时。</figcaption>
+  <img src="../../../images/cinema/songtan-rates-en.webp" width="1280" height="720" alt="免费3小时。" loading="lazy" decoding="async">
+  <figcaption>免费3小时。</figcaption>
 </figure>
 
 ## ① 超时怎么计费？
@@ -67,20 +67,27 @@ translationKey: "lotte-cinema-songtan-parking"
 官方列出楼前公共停车场及松炭办事处（송탄출장소）停车场。请以各停车场公示的收费条件为准。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/songtan-directions.webp" width="1280" height="720" alt="目的地位于平泽市。" loading="lazy" decoding="async">
-  <figcaption>目的地位于平泽市。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit.webp" width="1280" height="720" alt="从송탄역换乘1311路公交，到롯데시네마 앞下车。" loading="lazy" decoding="async">
+  <figcaption>从송탄역换乘1311路公交，到롯데시네마 앞下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁换公交</th><td>송탄역 → 公交 1311 → 롯데시네마 앞</td></tr>
+  </tbody>
+</table>
 
 到乐天影院分店页面查询场次，在地图上核对地址「관광특구로 19」。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

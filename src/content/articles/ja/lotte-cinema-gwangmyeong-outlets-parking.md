@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-rates-en.webp" width="1280" height="720" alt="映画鑑賞で入庫から3時間無料です。ロッテモールで10,000ウォン以上購入すると最長5時間です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-rates-en.webp" width="1280" height="720" alt="映画鑑賞で入庫から3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>映画鑑賞で入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-entry.webp" width="1280" height="720" alt="5階の映画館へは地下1階のJ4・K4・L4・M4、地上1・2階のA4〜E4付近が便利です。" loading="lazy" decoding="async">
+  <figcaption>5階の映画館へは地下1階のJ4・K4・L4・M4、地上1・2階のA4〜E4付近が便利です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 5階の映画館へは地下1階のJ4・K4・L4・M4、地上1・2階のA4〜E4付近が便利です。 光明駅周辺にはメガボックスもあります。ロッテシネマに行く場合は일직로 17を検索し、駐車階と柱を覚えておきます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-overflow.webp" width="1280" height="720" alt="映画割引のみで3時間20分なら1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>映画割引のみで3時間20分なら1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 映画割引のみで3時間20分なら1,000ウォンです。10時30分〜21時以外は映画館専用のエレベーターを使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="광명역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>광명역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>광명역 → 1番出口 → 映画館は5階</td></tr>
+  </tbody>
+</table>
 
 光明駅（광명역）1番出口からコストコ向かいのロッテモールへ進みます。閉店後は建物横のトンネル（덕안터널）側に回ります。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

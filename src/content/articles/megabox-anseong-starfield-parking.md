@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 안성스타필드 주차"
 coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다."
@@ -19,7 +19,7 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megaanseong-rates-ko.webp" width="1280" height="720" alt="스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megaanseong-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/megaanseong-entry.webp" width="1280" height="720" alt="쇼핑몰 영업시간 밖에 입차하면 본관 지상 1층 1번 홀 F·G 6~8번 기둥 주변을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>쇼핑몰 영업시간 밖에 입차하면 본관 지상 1층 1번 홀 F·G 6~8번 기둥 주변을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 쇼핑몰 영업시간 밖에 입차하면 본관 지상 1층 1번 홀 F·G 6~8번 기둥 주변을 이용합니다. 영업시간 밖에는 지상 1층 까사미아 옆 엘리베이터를 찾아 3층 아쿠아필드 옆으로 올라갑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다." loading="lazy" decoding="async">
+  <figcaption>무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megaanseong-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/megaanseong-overflow.webp" width="1280" height="720" alt="조조나 심야에는 쇼핑몰 영업시간인 10~22시를 기준으로 입차 동선을 고릅니다." loading="lazy" decoding="async">
+  <figcaption>조조나 심야에는 쇼핑몰 영업시간인 10~22시를 기준으로 입차 동선을 고릅니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 조조나 심야에는 쇼핑몰 영업시간인 10~22시를 기준으로 입차 동선을 고릅니다. 몰은 주말과 공휴일 주차 혼잡을 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megaanseong-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/megabox-anseong-starfield-parking-transit.webp" width="1280" height="720" alt="스타필드 정류장에서 내립니다. 이용 노선은 17 · 50 · 70번입니다." loading="lazy" decoding="async">
+  <figcaption>스타필드 정류장에서 내립니다. 이용 노선은 17 · 50 · 70번입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>스타필드 / 용이동삼천리가스 → 버스 17 · 50 · 70 → 도보 약 5분</td></tr>
+  </tbody>
+</table>
 
 내비에 서동대로 3930-39를 확인합니다. 같은 공도읍에 있는 롯데시네마 안성은 다른 주소입니다.
 
@@ -82,6 +89,6 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megaanseong-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

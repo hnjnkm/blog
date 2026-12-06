@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking.jpg"
+cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 화곡 주차"
 coverCaption: "메가박스 화곡은 출차할 때 1층 주차부스에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 30분당 2,000원입니다."
@@ -65,20 +65,27 @@ coverCaption: "메가박스 화곡은 출차할 때 1층 주차부스에서 영�
 차를 계속 두고 두 편을 보면 무료 시간이 자동으로 늘어나지 않습니다. 같은 건물의 다른 매장 주차 할인과도 합산할 수 없습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hwagok-directions.webp" width="1280" height="720" alt="메가박스는 화곡로 142 메가스퀘어에 있습니다." loading="lazy" decoding="async">
-  <figcaption>메가박스는 화곡로 142 메가스퀘어에 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-hwagok-parking-transit.webp" width="1280" height="720" alt="화곡역 6번 출구에서 도보 약 3분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>화곡역 6번 출구에서 도보 약 3분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>화곡역 → 6번 출구 → 도보 약 3분</td></tr>
+  </tbody>
+</table>
 
 주차장이 매우 협소해 지점은 대중교통을 권합니다. 5호선 화곡역 6번 출구에서 도보 약 3분이며, 공식 지점 페이지에서 상영시간과 주차 조건을 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -20,8 +20,8 @@ translationKey: "cgv-junggye-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="ホームプラス中渓店の2〜4階に無料で駐車できます。" loading="lazy" decoding="async">
+  <figcaption>ホームプラス中渓店の2〜4階に無料で駐車できます。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "cgv-junggye-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="ホームプラス中渓店（홈플러스 중계점）の2〜4階を利用します。" loading="lazy" decoding="async">
+  <figcaption>ホームプラス中渓店（홈플러스 중계점）の2〜4階を利用します。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "cgv-junggye-parking"
 ナビはCGV 중계または동일로204가길 12に設定します。無料駐車の対象はホームプラス中渓店（홈플러스 중계점）です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。" loading="lazy" decoding="async">
+  <figcaption>映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "cgv-junggye-parking"
 映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="公式案内には駐車時間の上限や深夜の出入口の時間が記載されていません。" loading="lazy" decoding="async">
+  <figcaption>公式案内には駐車時間の上限や深夜の出入口の時間が記載されていません。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,19 @@ translationKey: "cgv-junggye-parking"
 公式案内には駐車時間の上限や深夜の出入口の時間が記載されていません。早朝や深夜の回は開場時間を問い合わせます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/junggae-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="하계역の1番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <figcaption>하계역の1番出口から徒歩約5分です。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>하계역 → 1番出口 → 徒歩約5分</td></tr>
+    <tr><th scope="row">鉄道</th><td>중계역 → 3番出口 → 徒歩約8分</td></tr>
+  </tbody>
+</table>
 
 地下鉄7号線の下渓駅（하계역）1番出口から約5分、中渓駅（중계역）3番出口から約8分です。
 

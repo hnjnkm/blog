@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 용산 주차"
 coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다."
@@ -18,8 +18,8 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-rates-ko.webp" width="1280" height="720" alt="당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteyongsan-rates-ko.webp" width="1280" height="720" alt="당일 관람 후 차량을 등록하면 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>당일 관람 후 차량을 등록하면 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteyongsan-entry.webp" width="1280" height="720" alt="전자랜드 6층 옥상주차장이 영화관과 가깝습니다." loading="lazy" decoding="async">
+  <figcaption>전자랜드 6층 옥상주차장이 영화관과 가깝습니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 전자랜드 6층 옥상주차장이 영화관과 가깝습니다. 진입로는 본관 GATE 12 출입구 옆입니다. 옥상에서는 시네마 전용 엘리베이터로 4~5층에 갈 수 있습니다. 옥상이 만차면 전자랜드 본관 또는 신관 지하 주차장을 검토합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다." loading="lazy" decoding="async">
+  <figcaption>영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,19 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다. 14시에 입차했다면 영화 할인만 적용할 때 17시까지입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="용산역 3번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>용산역 3번 출구에서 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>용산역 → 3번 출구</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>신용산역 → 5번 출구</td></tr>
+  </tbody>
+</table>
 
 내비에 ‘롯데시네마 용산 옥상 주차장’ 또는 청파로 74를 입력합니다. 용산역 아이파크몰의 CGV와 주소가 다릅니다.
 
@@ -77,6 +85,6 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotteyongsan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

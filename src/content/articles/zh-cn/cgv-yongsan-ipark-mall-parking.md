@@ -20,8 +20,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
-  <figcaption>先确认观影停车优惠时长。</figcaption>
+  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="当天观影并完成验证可免费停车3小时。" loading="lazy" decoding="async">
+  <figcaption>当天观影并完成验证可免费停车3小时。</figcaption>
 </figure>
 
 ## ① 停车怎么收费？
@@ -38,8 +38,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
-  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="停在月亮或太阳停车场（달/해주차장）的4至5.5层。" loading="lazy" decoding="async">
+  <figcaption>停在月亮或太阳停车场（달/해주차장）的4至5.5层。</figcaption>
 </figure>
 
 ## ② 该停在哪座停车场、哪一层？
@@ -47,8 +47,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 停在月亮或太阳停车场（달/해주차장）的4至5.5层。商场打烊后从4层时尚区（패션파크）入口进入，再上6层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
-  <figcaption>保留电影票便于验证。</figcaption>
+  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="观影后在CGV应用或6、7层售票机验证。" loading="lazy" decoding="async">
+  <figcaption>观影后在CGV应用或6、7层售票机验证。</figcaption>
 </figure>
 
 ## ③ 离场前去哪里验证？
@@ -56,8 +56,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 在应用或售票机验证当天电影票。仅使用观影优惠时，停3小时20分钟需付3,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
-  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="看两部电影仍只享3小时优惠。" loading="lazy" decoding="async">
+  <figcaption>看两部电影仍只享3小时优惠。</figcaption>
 </figure>
 
 ## ④ 优惠叠加和例外
@@ -65,11 +65,19 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 看两部电影仍只享3小时优惠。其他商户优惠最多再加2小时。深夜场可在翌日早上6点前按观影日验证，再晚请咨询工作人员。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="从용산역前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从용산역前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 路线与官方信息
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>용산역 → 影院在6层</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>신용산역 → 4号出口 → 步行约5分钟</td></tr>
+  </tbody>
+</table>
 
 地铁1号线龙山站（용산역）直通商场。新龙山站（신용산역）4号口步行约5分钟。
 

@@ -18,8 +18,8 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
-  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+  <img src="../../images/cinema/yongsan-rates-ko.webp" width="1280" height="720" alt="당일 관람 후 인증하면 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>당일 관람 후 인증하면 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 요금은 얼마인가요?
@@ -36,8 +36,8 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
-  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+  <img src="../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="달·해주차장 4~5.5층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>달·해주차장 4~5.5층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
@@ -45,8 +45,8 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 달·해주차장 4~5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
-  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+  <img src="../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다." loading="lazy" decoding="async">
+  <figcaption>당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다.</figcaption>
 </figure>
 
 ## ③ 출차 전에 어디서 인증하나요?
@@ -54,8 +54,8 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 당일 영화표를 앱 또는 현장 티켓판매기에서 인증합니다. 3시간 20분을 주차하면 영화 할인만 적용했을 때 3,000원입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
-  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+  <img src="../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="두 편을 봐도 영화 할인은 3시간입니다." loading="lazy" decoding="async">
+  <figcaption>두 편을 봐도 영화 할인은 3시간입니다.</figcaption>
 </figure>
 
 ## ④ 할인 합산과 예외
@@ -63,11 +63,19 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 두 편을 봐도 영화 할인은 3시간입니다. 타 매장 할인은 최대 2시간을 더할 수 있습니다. 심야 관람일 인증은 다음 날 오전 6시 전까지 가능하며 이후에는 직원에게 문의합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="용산역에서 6층 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>용산역에서 6층 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>용산역 → 영화관 6층</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>신용산역 → 4번 출구 → 도보 약 5분</td></tr>
+  </tbody>
+</table>
 
 1호선 용산역에서 몰로 연결됩니다. 신용산역 4번 출구에서도 걸어서 약 5분입니다.
 

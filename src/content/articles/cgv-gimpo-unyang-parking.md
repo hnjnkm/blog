@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 김포운양 주차"
 coverCaption: "CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3시간 무료입니다. 이후 30분당 1,500원입니다."
@@ -65,20 +65,27 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
 일정 중 차를 뺐다가 돌아올 때는 두 번째 무료 인증을 받을 수 없습니다. 같은 건물 내 다른 매장의 주차 할인도 CGV 할인과 합산할 수 없습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/unyang-directions.webp" width="1280" height="720" alt="주소에 ‘운양동 에이스프라자’를 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주소에 ‘운양동 에이스프라자’를 확인합니다.</figcaption>
+  <img src="../../images/cinema/cgv-gimpo-unyang-parking-transit.webp" width="1280" height="720" alt="운양역 1 · 2번 출구에서 도보 약 3분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>운양역 1 · 2번 출구에서 도보 약 3분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>운양역 → 1 · 2번 출구 → 도보 약 3분</td></tr>
+  </tbody>
+</table>
 
 지점은 주차장이 협소해 대중교통을 권합니다. 출차와 정산 문의는 공식 안내에 기재된 케이엠파크로 할 수 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

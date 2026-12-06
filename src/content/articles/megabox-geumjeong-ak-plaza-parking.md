@@ -18,8 +18,8 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumjeong-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
-  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+  <img src="../../images/cinema/geumjeong-rates-ko.webp" width="1280" height="720" alt="관람객은 입차부터 6시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>관람객은 입차부터 6시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 요금은 얼마인가요?
@@ -36,8 +36,8 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
-  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+  <img src="../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="금정역 제1공영주차장과 힐스테이트 사이 도로로 들어가 약 50m 앞 왼쪽 오피스텔 주차장 입구를 이용합니다." loading="lazy" decoding="async">
+  <figcaption>금정역 제1공영주차장과 힐스테이트 사이 도로로 들어가 약 50m 앞 왼쪽 오피스텔 주차장 입구를 이용합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
@@ -45,8 +45,8 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 금정역 제1공영주차장과 힐스테이트 사이 도로로 들어가 약 50m 앞 왼쪽 오피스텔 주차장 입구를 이용합니다. 지하 2·3층 42·46번 기둥 주변 HALL 4에서 엘리베이터를 탑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
-  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+  <img src="../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="종이 또는 모바일 영화표의 주차확인 바코드를 출차 전에 사전정산기에서 읽힙니다." loading="lazy" decoding="async">
+  <figcaption>종이 또는 모바일 영화표의 주차확인 바코드를 출차 전에 사전정산기에서 읽힙니다.</figcaption>
 </figure>
 
 ## ③ 출차 전에 어디서 인증하나요?
@@ -54,8 +54,8 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 종이 또는 모바일 영화표의 주차확인 바코드를 출차 전에 사전정산기에서 읽힙니다. 6시간 20분 주차하면 영화 할인 적용 시 1,000원입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
-  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+  <img src="../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="공영주차장은 진입로를 찾는 표지입니다." loading="lazy" decoding="async">
+  <figcaption>공영주차장은 진입로를 찾는 표지입니다.</figcaption>
 </figure>
 
 ## ④ 할인 합산과 예외
@@ -63,11 +63,18 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 공영주차장은 진입로를 찾는 표지입니다. 관람 할인을 받으려면 지점이 안내하는 건물 지하에 주차합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="금정역 2번 출구에서 도보 약 50m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>금정역 2번 출구에서 도보 약 50m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>금정역 → 2번 출구 → 도보 약 50m</td></tr>
+  </tbody>
+</table>
 
 1·4호선 금정역 2번 출구에서 길 건너 AK플라자 1층으로 갈 수 있습니다.
 

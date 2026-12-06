@@ -65,11 +65,18 @@ coverCaption: "메가박스 광명소하는 관람 시 4시간 무료입니다. 
 1~6관 입장로는 지하 1층, 퇴장로는 지하 2층입니다. 출차 전 주차한 층을 확인합니다. 공식 안내에는 만차 시 할인되는 별도 주차장이 명시되어 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/soha-directions.webp" width="1280" height="720" alt="공식 지점 안내에서 주차 동선과 상영시간을 확인할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>공식 지점 안내에서 주차 동선과 상영시간을 확인할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="석수역중앙에서 101번 버스로 광명테크노파크까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>석수역중앙에서 101번 버스로 광명테크노파크까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>석수역중앙 → 버스 101 → 광명테크노파크 → 도보 약 1분</td></tr>
+  </tbody>
+</table>
 
 지도에서 주소가 ‘소하로 190’인지 확인합니다. 메가박스 광명AK플라자와 다른 지점입니다.
 

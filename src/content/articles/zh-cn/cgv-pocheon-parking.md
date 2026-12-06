@@ -69,11 +69,18 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
 如果中间要吃饭或等下一场，把这段时间也计入停车总时长，提前估算可能产生的费用。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-directions.webp" width="1280" height="720" alt="出发前可以核对场次和停车条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可以核对场次和停车条件。</figcaption>
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="在송우리터미널站下车。" loading="lazy" decoding="async">
+  <figcaption>在송우리터미널站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>송우리터미널 → 步行约4分钟</td></tr>
+  </tbody>
+</table>
 
 在 CGV 官网查看场次。在地图选择目的地时，核对地址是否为「호국로 689」。
 

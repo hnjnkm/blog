@@ -67,11 +67,18 @@ Muestra la entrada del día al pagar. Si entras a las 14:00 y sales a las 17:30,
 Cuando hay mucha demanda, pueden cerrar el acceso y la maniobra puede superar los 30 minutos. Consulta horarios y acceso con el operador en el 02-3409-5568.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gunja-directions.webp" width="1280" height="720" alt="Desde la salida 7 de Gunja (군자역), líneas 5 y 7, hay unos tres minutos a pie hacia la Universidad Sejong." loading="lazy" decoding="async">
-  <figcaption>Desde la salida 7 de Gunja (군자역), líneas 5 y 7, hay unos tres minutos a pie hacia la Universidad Sejong.</figcaption>
+  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="Desde 군자역, salida 7, a unos 3 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 군자역, salida 7, a unos 3 min a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y transporte público
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>군자역 → Salida 7 → A unos 3 min a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la salida 7 de Gunja (군자역), líneas 5 y 7, hay unos tres minutos a pie hacia la Universidad Sejong.
 

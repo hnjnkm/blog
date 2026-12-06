@@ -19,7 +19,7 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 
 <figure class="section-illustration">
   <img src="../../images/cinema/hanammisa-rates-ko.webp" width="1280" height="720" alt="지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="현대지식산업센터 2차의 지하주차장입니다." loading="lazy" decoding="async">
+  <figcaption>현대지식산업센터 2차의 지하주차장입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 현대지식산업센터 2차의 지하주차장입니다. 영화관은 C동 지하 1층입니다. 내비에서는 ‘하남미사’와 함께 미사대로 520을 확인합니다. 건물에 도착하면 C동 표지를 따라 엘리베이터나 에스컬레이터로 지하 1층으로 갑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hanammisa-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다." loading="lazy" decoding="async">
+  <figcaption>공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다. 출차 전에 영화관에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="무료 시간보다 30분 더 주차하면 1,500원입니다." loading="lazy" decoding="async">
+  <figcaption>무료 시간보다 30분 더 주차하면 1,500원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 무료 시간보다 30분 더 주차하면 1,500원입니다. 공식 안내에서 별도 제휴 주차장은 확인되지 않아 다른 주차장을 이용하면 현장 요금을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hanammisa-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="하남풍산역 1번 출구에서 지하 1층 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>하남풍산역 1번 출구에서 지하 1층 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>하남풍산역 → 1번 출구 → 영화관 지하 1층</td></tr>
+  </tbody>
+</table>
 
 지하철 5호선 하남풍산역 1번 출구를 이용할 수 있습니다.
 
@@ -77,6 +84,6 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/hanammisa-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

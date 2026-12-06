@@ -19,7 +19,7 @@ coverCaption: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4�
 
 <figure class="section-illustration">
   <img src="../../images/cinema/ori-rates-ko.webp" width="1280" height="720" alt="인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/ori-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/ori-entry.webp" width="1280" height="720" alt="CGV스퀘어 지하 2~4층입니다." loading="lazy" decoding="async">
+  <figcaption>CGV스퀘어 지하 2~4층입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4�
 CGV스퀘어 지하 2~4층입니다. 지하 2층 60번, 3층 135번, 4층 93번 기둥 앞이 5호기입니다. 5호기가 로비로 가는 동선입니다. 3호기를 탔다면 퇴장로에 내리므로 로비 방향 표지를 따릅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/ori-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/ori-validation.webp" width="1280" height="720" alt="출차 전에 4층 영화관 로비 무인정산기에서 영화 티켓을 인증합니다." loading="lazy" decoding="async">
+  <figcaption>출차 전에 4층 영화관 로비 무인정산기에서 영화 티켓을 인증합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ CGV스퀘어 지하 2~4층입니다. 지하 2층 60번, 3층 135번, 4층 93번 
 출차 전에 4층 영화관 로비 무인정산기에서 영화 티켓을 인증합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="할인 적용 후 4시간 20분을 주차하면 1,000원입니다." loading="lazy" decoding="async">
+  <figcaption>할인 적용 후 4시간 20분을 주차하면 1,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ CGV스퀘어 지하 2~4층입니다. 지하 2층 60번, 3층 135번, 4층 93번 
 할인 적용 후 4시간 20분을 주차하면 1,000원입니다. 인증 없이 나가면 영화 할인은 적용되지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/ori-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="오리역 6번 출구에서 도보 약 80m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>오리역 6번 출구에서 도보 약 80m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>오리역 → 6번 출구 → 도보 약 80m</td></tr>
+  </tbody>
+</table>
 
 수인분당선 오리역 6번 출구에서 약 80m 직진해 횡단보도를 건너면 CGV스퀘어입니다.
 
@@ -77,6 +84,6 @@ CGV스퀘어 지하 2~4층입니다. 지하 2층 60번, 3층 135번, 4층 93번 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

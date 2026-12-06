@@ -67,11 +67,18 @@ translationKey: "megabox-paju-geumchon-parking"
 地下满位时，影院建议使用附近收费公共停车场。没有指定具体停车场或收费标准，进场前请核对入口标牌。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-directions-ira.webp" width="1280" height="720" alt="金村站1号出口步行约5分钟。" loading="lazy" decoding="async">
-  <figcaption>金村站1号出口步行约5分钟。</figcaption>
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="从금촌역1号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从금촌역1号出口步行约5分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 从金村站出发
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>금촌역 → 1号出口 → 步行约5分钟</td></tr>
+  </tbody>
+</table>
 
 乘京义中央线可在金村站（금촌역）下车，从1号出口步行约5分钟。场次和最新停车信息见官方页面。
 

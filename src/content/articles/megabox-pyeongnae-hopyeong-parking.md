@@ -19,7 +19,7 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 
 <figure class="section-illustration">
   <img src="../../images/cinema/pyeongnae-rates-ko.webp" width="1280" height="720" alt="출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="영화관이 있는 메인시네마타워 지하주차장입니다." loading="lazy" decoding="async">
+  <figcaption>영화관이 있는 메인시네마타워 지하주차장입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 영화관이 있는 메인시네마타워 지하주차장입니다. 세부 층은 공식 안내에 표시되어 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
+  <figcaption>키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다. 모바일로 예매했다면 영화관에서 ‘지류 티켓’을 먼저 발권합니다. 영화표 예매만 하고 나갈 때는 매표소에 주차를 문의합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="3시간 20분을 주차하면 인증 후 1,000원입니다." loading="lazy" decoding="async">
+  <figcaption>3시간 20분을 주차하면 인증 후 1,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 3시간 20분을 주차하면 인증 후 1,000원입니다. 건물 내 다른 점포 할인과 중복 적용할 수 없습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongnae-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="평내호평역 1번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>평내호평역 1번 출구에서 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>평내호평역 → 1번 출구</td></tr>
+  </tbody>
+</table>
 
 경춘선 평내호평역 1번 출구가 지점에서 안내하는 도보 경로입니다.
 
@@ -77,6 +84,6 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/pyeongnae-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

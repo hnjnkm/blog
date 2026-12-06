@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光教停车"
 coverCaption: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。"
@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="停在乐天商场地下2至4层C4至C6号柱附近，乘影院电梯到4层。" loading="lazy" decoding="async">
+  <figcaption>停在乐天商场地下2至4层C4至C6号柱附近，乘影院电梯到4层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 停在乐天商场地下2至4层C4至C6号柱附近，乘影院电梯到4层。 10点30分前按早场指引走中央或右侧电梯；10点30分后影院营业期间可使用所有电梯。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。" loading="lazy" decoding="async">
+  <figcaption>在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="影院内不能结算。" loading="lazy" decoding="async">
+  <figcaption>影院内不能结算。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 影院内不能结算。仅用观影优惠停4小时，额外30分钟需付1,500韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="从광교중앙역4号出口步行约300米可到达。" loading="lazy" decoding="async">
+  <figcaption>从광교중앙역4号出口步行约300米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>광교중앙역 → 4号出口 → 步行约300米</td></tr>
+  </tbody>
+</table>
 
 这里是도청로 10的乐天商场，与Galleria内的CGV光教不同。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

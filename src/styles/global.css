@@ -412,8 +412,8 @@ main {
 .prose .source-chip:hover { background: var(--button-hover); }
 .prose table { width: 100%; border-collapse: collapse; font-size: .875rem; }
 .prose :is(table, :has(> table:last-child)) + p { margin-block-start: 1lh; }
-.prose .cinema-parking-summary th:first-child { width: 24%; min-width: 6em; }
-.prose .cinema-parking-summary tbody th { font-weight: inherit; }
+.prose :is(.cinema-parking-summary, .cinema-transit-guide) th:first-child { width: 24%; min-width: 6em; }
+.prose :is(.cinema-parking-summary, .cinema-transit-guide) tbody th { font-weight: inherit; }
 .prose .lamp-comparison :is(th, td) { word-break: keep-all; }
 .prose .lamp-comparison :is(th, td):nth-child(2) { white-space: nowrap; }
 .prose .product-purchase { margin-block: 12px 17px; }

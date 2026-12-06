@@ -67,11 +67,19 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 屋外や立体駐車場、市場・スーパーの駐車場は対象外です。アウトレットの買い物分を合算すると最長6時間です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。" loading="lazy" decoding="async">
-  <figcaption>売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="동구릉역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>동구릉역の4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内と公共交通
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>동구릉역 → 4番出口</td></tr>
+    <tr><th scope="row">バス</th><td>동구동행정복지센터 → バス 96 · 167-1 · 6</td></tr>
+  </tbody>
+</table>
 
 売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。
 

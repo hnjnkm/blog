@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-ira-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 안성 주차"
 coverCaption: "롯데마트 안성점 주차장은 정산 없이 출차하며 심야 관람에는 1층을 권장합니다."
@@ -65,20 +65,27 @@ coverCaption: "롯데마트 안성점 주차장은 정산 없이 출차하며 �
 CGV나 다른 지점처럼 별도 주차 인증을 찾기 전에 안성점 안내에 따라 출차하면 됩니다. 공식 안내에는 지정 외부주차장이 표시돼 있지 않아, 1층이 만차이면서 심야 회차를 본다면 2층에서 상영 종료 후 차량을 찾는 동선을 현장에서 먼저 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/anseong-directions-ira.webp" width="1280" height="720" alt="롯데마트 안성점 주소로 검색하면 주차장 진입로를 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>롯데마트 안성점 주소로 검색하면 주차장 진입로를 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-anseong-parking-transit.webp" width="1280" height="720" alt="평택역에서 70 · 50 · 380번 버스로 롯데마트 안성점까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>평택역에서 70 · 50 · 380번 버스로 롯데마트 안성점까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>평택역 → 버스 70 · 50 · 380 → 롯데마트 안성점</td></tr>
+  </tbody>
+</table>
 
 주소와 상영 시간을 먼저 확인하고, 늦은 회차라면 1층 주차장까지 이어지는 경사로를 확인해두면 좋습니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 议政府民乐停车"
 coverCaption: "Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小时。超时每30分钟1,500韩元。"
@@ -67,20 +67,28 @@ Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小�
 其他停车场请查现场价格。也可以乘议政府轻轨到鱼龙站（어룡역），从2号出口步行约1.4公里。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-directions.webp" width="1280" height="720" alt="导航到民乐洞 Megatower。" loading="lazy" decoding="async">
-  <figcaption>导航到民乐洞 Megatower。</figcaption>
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="从어룡역2号出口步行约1400米可到达。" loading="lazy" decoding="async">
+  <figcaption>从어룡역2号出口步行约1400米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>어룡역 → 2号出口 → 步行约1400米</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>송산역 → 2号出口 → 步行约1600米</td></tr>
+  </tbody>
+</table>
 
 在影院官网的「극장정보」查看停车条件，在「상영시간표」查看场次。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

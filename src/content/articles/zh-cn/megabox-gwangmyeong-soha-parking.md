@@ -67,11 +67,18 @@ Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅�
 影厅入口在地下1层，散场走到地下2层。取车前核对停车楼层。影院没有公布满位时可享受同样优惠的备用停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="官方分店页面可查询场次。" loading="lazy" decoding="async">
-  <figcaption>官方分店页面可查询场次。</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="从석수역중앙换乘101路公交，到광명테크노파크下车。" loading="lazy" decoding="async">
+  <figcaption>从석수역중앙换乘101路公交，到광명테크노파크下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁换公交</th><td>석수역중앙 → 公交 101 → 광명테크노파크 → 步行约1分钟</td></tr>
+  </tbody>
+</table>
 
 地图地址请核对「소하로 190」。Megabox 光明AK Plaza 是另一家分店。
 

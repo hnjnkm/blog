@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking.jpg"
+cover: "/images/covers/cgv-ansan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Ansan parking"
 coverCaption: "Validate the cinema ticket for three hours free."
@@ -21,7 +21,7 @@ Validate the cinema ticket for three hours free. Before exit, scan the paper tic
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-rates-en.webp" width="1280" height="720" alt="Validate the cinema ticket for three hours free." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Validate the cinema ticket for three hours free.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Validate the cinema ticket for three hours free. Before exit, scan the paper tic
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="Use B2–B5 of NC Department Store." loading="lazy" decoding="async">
+  <figcaption>Use B2–B5 of NC Department Store.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Validate the cinema ticket for three hours free. Before exit, scan the paper tic
 Use B2–B5 of NC Department Store. The cinema is on level 6 of Building A. Navigate to 광덕대로 194 and check signs for NC Building A.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Before exit, scan the paper ticket barcode at the machine on your parking level." loading="lazy" decoding="async">
+  <figcaption>Before exit, scan the paper ticket barcode at the machine on your parking level.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use B2–B5 of NC Department Store. The cinema is on level 6 of Building A. Navi
 Before exit, scan the paper ticket barcode at the machine on your parking level. On the CGV app ticket, tap the QR to reveal the barcode.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="A validated stay of 3 hours 20 minutes costs ₩2,200." loading="lazy" decoding="async">
+  <figcaption>A validated stay of 3 hours 20 minutes costs ₩2,200.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Before exit, scan the paper ticket barcode at the machine on your parking level.
 A validated stay of 3 hours 20 minutes costs ₩2,200. After store hours, use the rear door of Building A.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="It is 15 min on foot from 중앙역, exit 2." loading="lazy" decoding="async">
+  <figcaption>It is 15 min on foot from 중앙역, exit 2.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>중앙역 → Exit 2 → 15 min on foot</td></tr>
+  </tbody>
+</table>
 
 Jungang Station (중앙역) exit 2 is about 15 minutes away on foot. The garage can be busy on weekends and holidays.
 
@@ -79,6 +86,6 @@ Jungang Station (중앙역) exit 2 is about 15 minutes away on foot. The garage 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvansan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

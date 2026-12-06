@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 경기광주 주차"
 coverCaption: "CGV 경기광주는 2층 무인정산기에서 티켓을 인증하면 영화 관람 시 3시간 무료입니다. 초과요금은 10분당 1,000원입니다."
@@ -65,25 +65,32 @@ CGV 경기광주는 2층 무인정산기에서 티켓을 인증하면 영화 관
 CGV는 주변 공영주차장 이용을 안내합니다. 경안시장 공영주차장은 별도 운영되는 주차장이므로 영화관 할인 적용을 전제로 이용하지 말고 현장 요금을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/ggwangju-directions.webp" width="1280" height="720" alt="정확한 목적지는 경기 광주시 중앙로 89-6입니다." loading="lazy" decoding="async">
-  <figcaption>정확한 목적지는 경기 광주시 중앙로 89-6입니다.</figcaption>
+  <img src="../../images/cinema/cgv-gyeonggi-gwangju-parking-transit.webp" width="1280" height="720" alt="경기광주역에서 20번 버스로 광주시축협까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>경기광주역에서 20번 버스로 광주시축협까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>경기광주역 → 버스 20 → 광주시축협</td></tr>
+  </tbody>
+</table>
 
 지점 공식 페이지의 주차 안내와 상영시간을 확인합니다. 지도 검색에서 광주광역시 지점과 구별하려면 주소에 ‘경기도 광주시’를 함께 입력합니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>광주시 공영주차장 안내 ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

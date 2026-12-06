@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス平沢ビジョンの駐車場"
 coverCaption: "窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。"
@@ -20,8 +20,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-rates-en.webp" width="1280" height="720" alt="窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-rates-en.webp" width="1280" height="720" alt="窓口の端末で登録すると入庫から4時間無料です。" loading="lazy" decoding="async">
+  <figcaption>窓口の端末で登録すると入庫から4時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="ニューコアが10時30分に開くまでは向かいのアシュリーの建物へ、開店後はニューコア地下2〜6階へ駐車します。" loading="lazy" decoding="async">
+  <figcaption>ニューコアが10時30分に開くまでは向かいのアシュリーの建物へ、開店後はニューコア地下2〜6階へ駐車します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 ニューコアが10時30分に開くまでは向かいのアシュリーの建物へ、開店後はニューコア地下2〜6階へ駐車します。 朝の上映では到着時刻を確認します。ニューコア開店前の指定先は向かいのアシュリーの建物です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="10階の窓口端末で登録します。" loading="lazy" decoding="async">
+  <figcaption>10階の窓口端末で登録します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 10階の窓口端末で登録します。映画券のバーコードでは割引できません。超過分は駐車場の精算機でカード払いです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="映画割引のみで4時間20分停めると2,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>映画割引のみで4時間20分停めると2,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 映画割引のみで4時間20分停めると2,000ウォンです。駐車精算機はカード専用です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="뉴코아 백화점停留所で降ります。案内のバスは91 · 98 · 1311です。" loading="lazy" decoding="async">
+  <figcaption>뉴코아 백화점停留所で降ります。案内のバスは91 · 98 · 1311です。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>뉴코아 백화점 → バス 91 · 98 · 1311 → 徒歩約500m</td></tr>
+  </tbody>
+</table>
 
 映画館は경기대로 279、ニューコアアウトレット10階です。駐車後に窓口の登録端末を探します。
 
@@ -79,6 +86,6 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking.webp"
-shareImage: "/images/og/covers/megabox-magok-parking.jpg"
+cover: "/images/covers/megabox-magok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Magok parking"
 coverCaption: "Validate at the level 4 box office for three hours free from arrival."
@@ -21,7 +21,7 @@ Validate at the level 4 box office for three hours free from arrival. Pay ₩500
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-rates-en.webp" width="1280" height="720" alt="Validate at the level 4 box office for three hours free from arrival." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Validate at the level 4 box office for three hours free from arrival.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Validate at the level 4 box office for three hours free from arrival. Pay ₩500
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="Use the Queens Park Nine underground garage." loading="lazy" decoding="async">
+  <figcaption>Use the Queens Park Nine underground garage.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Validate at the level 4 box office for three hours free from arrival. Pay ₩500
 Use the Queens Park Nine underground garage. The cinema is on level 4 of Building B; the notice gives no specific parking level. Check the address 공항대로 247 and the building name 퀸즈파크나인 in navigation. Follow the signs to Building B for the cinema.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="Ask for parking validation at the level 4 box office, then settle any balance at the exit machine." loading="lazy" decoding="async">
+  <figcaption>Ask for parking validation at the level 4 box office, then settle any balance at the exit machine.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the Queens Park Nine underground garage. The cinema is on level 4 of Buildin
 Ask for parking validation at the level 4 box office, then settle any balance at the exit machine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/magok-overflow.webp" width="1280" height="720" alt="With validation, 3 hours 20 minutes from arrival costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>With validation, 3 hours 20 minutes from arrival costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Ask for parking validation at the level 4 box office, then settle any balance at
 With validation, 3 hours 20 minutes from arrival costs ₩1,000. The branch lists no separate lot with the same discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-magok-parking-transit.webp" width="1280" height="720" alt="It is 300 m on foot from 발산역, exit 9." loading="lazy" decoding="async">
+  <figcaption>It is 300 m on foot from 발산역, exit 9.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>발산역 → Exit 9 → 300 m on foot</td></tr>
+  </tbody>
+</table>
 
 For public transport, check the cinema’s bus directions for Balsan Station (발산역) exit 9.
 
@@ -79,6 +86,6 @@ For public transport, check the cinema’s bus directions for Balsan Station (�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/magok-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

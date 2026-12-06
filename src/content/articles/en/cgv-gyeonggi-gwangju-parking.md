@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gyeonggi Gwangju parking"
 coverCaption: "CGV Gyeonggi Gwangju offers 3 hours free after ticket validation on level 2. Extra time costs ₩1,000 per 10 minutes."
@@ -67,25 +67,32 @@ Scan the barcode at the bottom of a printed ticket or the QR code on your mobile
 CGV suggests nearby public parking if the basement is full. Search 경안시장 공영주차장 and check that lot’s posted rates separately.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ggwangju-directions.webp" width="1280" height="720" alt="Check the province and street address when choosing the map pin." loading="lazy" decoding="async">
-  <figcaption>Check the province and street address when choosing the map pin.</figcaption>
+  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit.webp" width="1280" height="720" alt="Transfer at 경기광주역 for 광주시축협 on bus 20." loading="lazy" decoding="async">
+  <figcaption>Transfer at 경기광주역 for 광주시축협 on bus 20.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>경기광주역 → Bus 20 → 광주시축협</td></tr>
+  </tbody>
+</table>
 
 This branch is in Gwangju-si, Gyeonggi-do. Check the branch page for showtimes and parking terms.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Gwangju city public parking list ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

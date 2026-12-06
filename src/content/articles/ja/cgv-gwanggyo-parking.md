@@ -20,8 +20,8 @@ translationKey: "cgv-gwanggyo-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="当日鑑賞後の認証で3時間無料です。2本観ても延長されません。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-rates-en.webp" width="1280" height="720" alt="当日鑑賞後の認証で3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日鑑賞後の認証で3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-gwanggyo-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-entry.webp" width="1280" height="720" alt="ギャラリア光教店の駐車場を使います。" loading="lazy" decoding="async">
+  <figcaption>ギャラリア光教店の駐車場を使います。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-gwanggyo-parking"
 ギャラリア光教店の駐車場を使います。映画館の指定階は案内されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="鑑賞後、10階の券売機かCGVアプリで認証します。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後、10階の券売機かCGVアプリで認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-gwanggyo-parking"
 鑑賞後、10階の券売機かCGVアプリで認証します。売店のレシートは使えません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/gwanggyo-overflow.webp" width="1280" height="720" alt="20分超過すると2,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>20分超過すると2,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "cgv-gwanggyo-parking"
 20分超過すると2,000ウォンです。百貨店で対象の利用があれば2時間分を追加でき、最長5時間です。 営業時間外に徒歩で入る場合は、エルポート（엘포트）の向かいで百貨店とコンベンションセンターの間の階段を下り、地下1階から入ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwanggyo-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="광교중앙역の4番出口から徒歩約740mです。" loading="lazy" decoding="async">
+  <figcaption>광교중앙역の4番出口から徒歩約740mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>광교중앙역 → 4番出口 → 徒歩約740m</td></tr>
+  </tbody>
+</table>
 
 週末は光教中央駅（광교중앙역）4番出口から約740m歩く方法もあります。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院西水原停车"
 coverCaption: "乐天影院西水原当天观影时，在10层小卖部平板输入车牌4位数字，可免费停车3小时。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-west-suwon-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-rates-en.webp" width="1280" height="720" alt="当天观影并登记可免费停车3小时。" loading="lazy" decoding="async">
-  <figcaption>当天观影并登记可免费停车3小时。</figcaption>
+  <img src="../../../images/cinema/seosuwon-rates-en.webp" width="1280" height="720" alt="免费3小时。" loading="lazy" decoding="async">
+  <figcaption>免费3小时。</figcaption>
 </figure>
 
 ## ① 超时怎么收费？
@@ -67,20 +67,27 @@ translationKey: "lotte-cinema-west-suwon-parking"
 导航可搜索「딜라이트2 주차타워」，即有农协和 Lotteria 的大楼。官方未注明该处的停车费及优惠，请查看现场公示。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-directions.webp" width="1280" height="720" alt="影院位于「금곡로 219」的 Leaders Building。" loading="lazy" decoding="async">
-  <figcaption>影院位于「금곡로 219」的 Leaders Building。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="在홈플러스 서수원점站下车。" loading="lazy" decoding="async">
+  <figcaption>在홈플러스 서수원점站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>홈플러스 서수원점 → 步行约1分钟</td></tr>
+  </tbody>
+</table>
 
 地图上请区分影院大楼和备用停车塔，场次则以影院官网为准。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 산본피트인 주차"
 coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인 매장 구매 혜택을 조건에 따라 합산할 수 있습니다."
@@ -18,8 +18,8 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sanbonfitin-rates-ko.webp" width="1280" height="720" alt="영화 관람 시 입차부터 3시간 무료입니다. 피트인 매장 구매 혜택을 조건에 따라 합산할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <img src="../../images/cinema/sanbonfitin-rates-ko.webp" width="1280" height="720" alt="영화 관람 시 입차부터 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>영화 관람 시 입차부터 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="피트인 산본점 건물 주차장입니다." loading="lazy" decoding="async">
+  <figcaption>피트인 산본점 건물 주차장입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 피트인 산본점 건물 주차장입니다. 지점 안내는 지하 1~4층의 정산기 위치를 안내합니다. 피트인 산본점과 번영로 485를 함께 확인합니다. 9층 영화관에서 정산하지 못했다면 주차층 엘리베이터 옆 정산기를 찾습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="9층 엔제리너스 옆이나 지하 1~4층 엘리베이터 옆 무인정산기에서 사전 정산합니다." loading="lazy" decoding="async">
+  <figcaption>9층 엔제리너스 옆이나 지하 1~4층 엘리베이터 옆 무인정산기에서 사전 정산합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 9층 엔제리너스 옆이나 지하 1~4층 엘리베이터 옆 무인정산기에서 사전 정산합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="14시에 입차했다면 영화 할인만 적용할 때 17시까지가 무료 구간입니다." loading="lazy" decoding="async">
+  <figcaption>14시에 입차했다면 영화 할인만 적용할 때 17시까지가 무료 구간입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 14시에 입차했다면 영화 할인만 적용할 때 17시까지가 무료 구간입니다. 식사로 더 머물 예정이면 이용 매장의 합산 조건을 먼저 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sanbonfitin-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="산본역 2번 출구에서 도보 약 70m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>산본역 2번 출구에서 도보 약 70m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>산본역 → 2번 출구 → 도보 약 70m</td></tr>
+  </tbody>
+</table>
 
 산본역 2번 출구에서 서부사거리 쪽으로 약 70m 걷습니다. 몰 영업 중에는 건너편 1층 스타벅스 옆 출입구에서 9층으로 이동합니다.
 
@@ -77,6 +84,6 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/sanbonfitin-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

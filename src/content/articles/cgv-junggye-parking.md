@@ -18,8 +18,8 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/junggae-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
-  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+  <img src="../../images/cinema/junggae-rates-ko.webp" width="1280" height="720" alt="홈플러스 중계점 2~4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>홈플러스 중계점 2~4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다.</figcaption>
 </figure>
 
 ## ① 요금은 얼마인가요?
@@ -36,8 +36,8 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
-  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+  <img src="../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="홈플러스 중계점 2~4층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>홈플러스 중계점 2~4층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
@@ -45,8 +45,8 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 내비에 ‘CGV 중계’나 ‘서울 노원구 동일로204가길 12’를 입력합니다. 영화관 안내에서 무료로 지정한 곳은 홈플러스 중계점 주차장입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
-  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+  <img src="../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="영화표나 앱으로 차량을 등록할 필요가 없습니다." loading="lazy" decoding="async">
+  <figcaption>영화표나 앱으로 차량을 등록할 필요가 없습니다.</figcaption>
 </figure>
 
 ## ③ 출차 전에 어디서 인증하나요?
@@ -54,8 +54,8 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 영화표나 앱으로 차량을 등록할 필요가 없습니다. 입출차 때 주차 인증 절차를 따로 요구하지 않는다고 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
-  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+  <img src="../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="공식 주차 안내에는 무료 시간의 상한이나 심야 주차장 출입 시간이 별도로 표시돼 있지 않습니다." loading="lazy" decoding="async">
+  <figcaption>공식 주차 안내에는 무료 시간의 상한이나 심야 주차장 출입 시간이 별도로 표시돼 있지 않습니다.</figcaption>
 </figure>
 
 ## ④ 할인 합산과 예외
@@ -63,11 +63,19 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 공식 주차 안내에는 무료 시간의 상한이나 심야 주차장 출입 시간이 별도로 표시돼 있지 않습니다. 이른 회차나 심야 영화를 볼 때는 지점에 개방 시간을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/junggae-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="하계역 1번 출구에서 도보 약 5분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>하계역 1번 출구에서 도보 약 5분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>하계역 → 1번 출구 → 도보 약 5분</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>중계역 → 3번 출구 → 도보 약 8분</td></tr>
+  </tbody>
+</table>
 
 7호선 하계역 1번 출구에서 약 5분, 중계역 3번 출구에서 약 8분입니다.
 

@@ -21,7 +21,7 @@ Validate for four free hours: one standard hour plus three for the film. Extra t
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-rates-en.webp" width="1280" height="720" alt="Validate for four free hours: one standard hour plus three for the film." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Validate for four free hours: one standard hour plus three for the film.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Validate for four free hours: one standard hour plus three for the film. Extra t
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="Use CGV Square B2–B4." loading="lazy" decoding="async">
+  <figcaption>Use CGV Square B2–B4.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Validate for four free hours: one standard hour plus three for the film. Extra t
 Use CGV Square B2–B4. Lift 5 is by pillar 60 on B2, 135 on B3 and 93 on B4. Lift 5 takes you toward the lobby. Lift 3 goes to the screening exit corridor; follow signs back to the lobby.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="Validate the film ticket at the self-service parking machine in the level 4 cinema lobby before leaving." loading="lazy" decoding="async">
+  <figcaption>Validate the film ticket at the self-service parking machine in the level 4 cinema lobby before leaving.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use CGV Square B2–B4. Lift 5 is by pillar 60 on B2, 135 on B3 and 93 on B4. Li
 Validate the film ticket at the self-service parking machine in the level 4 cinema lobby before leaving.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="A validated stay of 4 hours 20 minutes costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>A validated stay of 4 hours 20 minutes costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Validate the film ticket at the self-service parking machine in the level 4 cine
 A validated stay of 4 hours 20 minutes costs ₩1,000. Leaving without validation forfeits the three-hour film credit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="It is 80 m on foot from 오리역, exit 6." loading="lazy" decoding="async">
+  <figcaption>It is 80 m on foot from 오리역, exit 6.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>오리역 → Exit 6 → 80 m on foot</td></tr>
+  </tbody>
+</table>
 
 From Ori Station (오리역) exit 6, walk about 80 m and cross the road to CGV Square.
 
@@ -79,6 +86,6 @@ From Ori Station (오리역) exit 6, walk about 80 m and cross the road to CGV S
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

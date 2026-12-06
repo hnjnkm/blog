@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Paju Munsan"
 coverCaption: "CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra ₩1.000 cada 30 min."
@@ -67,20 +67,27 @@ Valida con la entrada de ese día antes de salir. Si pagas sin validar, la sucur
 Cuenta las pausas y el tiempo de comer. Hay pocas plazas, y el cine recomienda el transporte público. La sucursal no indica otro aparcamiento con descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="El cine está en Munsan-eup, dentro de Paju." loading="lazy" decoding="async">
-  <figcaption>El cine está en Munsan-eup, dentro de Paju.</figcaption>
+  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="Desde 문산역, salida 1, a unos 1–3 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 문산역, salida 1, a unos 1–3 min a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>문산역 → Salida 1 → A unos 1–3 min a pie</td></tr>
+  </tbody>
+</table>
 
 Comprueba que el mapa indique 방촌로 1719-10 y consulta las sesiones en la página de CGV.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

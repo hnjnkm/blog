@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院别内停车"
 coverCaption: "乐天影院别内在小卖部登记车牌后，从进场起免费3小时。车辆从一层 GATE 2 进出。"
@@ -67,21 +67,28 @@ translationKey: "lotte-cinema-byeolnae-parking"
 影院提供最多3小时，额外优惠以各店说明为准。车位紧张时，影院建议乘坐公共交通。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-directions.webp" width="1280" height="720" alt="乐天影院地址为「별내중앙로 10」。" loading="lazy" decoding="async">
-  <figcaption>乐天影院地址为「별내중앙로 10」。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="从별내역2号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从별내역2号出口步行约5分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>별내역 → 2号出口 → 步行约5分钟</td></tr>
+  </tbody>
+</table>
 
 Megabox 别内在「두물로 19」，是另一栋楼。导航前核对影院品牌和地址。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

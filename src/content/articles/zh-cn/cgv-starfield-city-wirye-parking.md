@@ -67,11 +67,19 @@ translationKey: "cgv-starfield-city-wirye-parking"
 商场正门与停车场自动门通常在8点30分开放。如果有更早的场次，提前30分钟开门。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="从28532号公交站步行约1分钟，从28604号站约2分钟。" loading="lazy" decoding="async">
-  <figcaption>从28532号公交站步行约1分钟，从28604号站约2分钟。</figcaption>
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="可乘31 · 38 · 3217路，在28532站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘31 · 38 · 3217路，在28532站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与公共交通
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>28532 → 公交 31 · 38 · 3217 → 步行约1分钟</td></tr>
+    <tr><th scope="row">公交</th><td>28604 → 公交 송파02 → 步行约2分钟</td></tr>
+  </tbody>
+</table>
 
 从28532号公交站步行约1分钟，从28604号站约2分钟。
 

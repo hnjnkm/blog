@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/pangyo-rates-en.webp" width="1280" height="720" alt="当日の映画券で事前精算すると入庫から4時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日の映画券で事前精算すると入庫から4時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="映画館はパミアーズモール（파미어스몰）P1地下1階にあります。" loading="lazy" decoding="async">
+  <figcaption>映画館はパミアーズモール（파미어스몰）P1地下1階にあります。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 映画館はパミアーズモール（파미어스몰）P1地下1階にあります。地下2〜4階に駐車し、Dears専用の地下5階は避けます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。C1とC2では停めた建物側の精算機を使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="満車のときは向かいの2棟（파미어스몰 2동、C2）地下2階を使えます。" loading="lazy" decoding="async">
+  <figcaption>満車のときは向かいの2棟（파미어스몰 2동、C2）地下2階を使えます。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-pangyo-parking"
 満車のときは向かいの2棟（파미어스몰 2동、C2）地下2階を使えます。出庫後1時間以内の再入庫は割引対象外です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pangyo-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。" loading="lazy" decoding="async">
+  <figcaption>판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道＋バス</th><td>판교역 동편 → バス 55 · 310 · 누리2 → I_SQUARE.창업주택 → 徒歩約3分</td></tr>
+  </tbody>
+</table>
 
 映画割引のみで4時間30分なら2,500ウォンです。他店と合算して最長6時間、映画の連続鑑賞だけでは4時間です。
 

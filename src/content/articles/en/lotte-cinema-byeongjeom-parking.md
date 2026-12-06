@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Byeongjeom parking"
 coverCaption: "Lotte Cinema Byeongjeom offers 3.5 hours free after level 8 registration. Taean Plaza no longer participates."
@@ -67,20 +67,27 @@ Settle or register in advance on the tablet. If you leave without doing so, park
 The branch lists ₩700 per 10 minutes for this case. A 30-minute stay after re-entry would cost ₩2,100 under that rule.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-directions.webp" width="1280" height="720" alt="Find Cine Charmant at 1052 Hyohaeng-ro." loading="lazy" decoding="async">
-  <figcaption>Find Cine Charmant at 1052 Hyohaeng-ro.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit.webp" width="1280" height="720" alt="Transfer at 병점역 for 롯데시네마 on bus 7 · 8 · 27." loading="lazy" decoding="async">
+  <figcaption>Transfer at 병점역 for 롯데시네마 on bus 7 · 8 · 27.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>병점역 → Bus 7 · 8 · 27 → 롯데시네마 → Cinema on level 8</td></tr>
+  </tbody>
+</table>
 
 Use the official branch page for current parking conditions and showtimes, particularly if an older listing still mentions Taean Plaza.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

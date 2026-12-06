@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 水原南门停车"
 coverCaption: "Megabox 水原南门在小卖部出示电影票并登记后，从入场起免费停车3小时，超时每10分钟500韩元。"
@@ -67,20 +67,27 @@ Megabox 水原南门在小卖部出示电影票并登记后，从入场起免费
 到店购买当天或之后的电影票，官方列出30分钟免费时长。留下观影的话，在小卖部登记观影优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/nammun-directions.webp" width="1280" height="720" alt="导航地址为「행궁로 71」。" loading="lazy" decoding="async">
-  <figcaption>导航地址为「행궁로 71」。</figcaption>
+  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit.webp" width="1280" height="720" alt="从매교역换乘20 · 25 · 64路公交，到팔달문下车。" loading="lazy" decoding="async">
+  <figcaption>从매교역换乘20 · 25 · 64路公交，到팔달문下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁换公交</th><td>매교역 → 公交 20 · 25 · 64 → 팔달문</td></tr>
+  </tbody>
+</table>
 
 在影院官方网站查看场次。如果乘公共交通，可在梅桥站转乘公交，在八达门（팔달문）下车。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

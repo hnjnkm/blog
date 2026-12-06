@@ -69,11 +69,18 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
 連続で映画を見る場合は、上映時間だけでなく、間の待ち時間や食事の時間も含めて駐車時間を見積もります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-directions.webp" width="1280" height="720" alt="上映時刻と駐車条件は公式案内で確認できます。" loading="lazy" decoding="async">
-  <figcaption>上映時刻と駐車条件は公式案内で確認できます。</figcaption>
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="송우리터미널停留所で降ります。" loading="lazy" decoding="async">
+  <figcaption>송우리터미널停留所で降ります。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>송우리터미널 → 徒歩約4分</td></tr>
+  </tbody>
+</table>
 
 目的地を選ぶときは、地図に表示される住所が「호국로 689」か確認します。
 

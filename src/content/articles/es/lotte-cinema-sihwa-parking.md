@@ -60,11 +60,18 @@ El carril junto a Lotteria (롯데리아) lleva al cine. La entrada de la derech
 Ten a mano la entrada y la matrícula. Pide que registren el coche en la taquilla o en el puesto de comida y confirma cuándo acaba la gratuidad.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-overflow.webp" alt="Si el garaje está lleno, busca el estacionamiento exterior indicado." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>Si el garaje está lleno, busca el estacionamiento exterior indicado.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="Desde 정왕역, salida 1, a unos 50 m a pie." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Desde 정왕역, salida 1, a unos 50 m a pie.</figcaption>
 </figure>
 
-## ④ Qué comprobar antes de salir
+## ④ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>정왕역 → Salida 1 → A unos 50 m a pie</td></tr>
+  </tbody>
+</table>
 
 Está en el lado opuesto a la estación, hacia Paris Baguette (파리바게뜨). Busca 롯데시네마 시화 en Tmap o Kakao Navi e indica al personal dónde aparcaste para confirmar el descuento y el exceso.
 
@@ -80,7 +87,7 @@ Está en el lado opuesto a la estación, hacia Paris Baguette (파리바게뜨).
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sihwa-overflow.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Cómo llegar y dónde aparcar ↗</strong>
     <span>Consulta la ubicación y las opciones de aparcamiento.</span>

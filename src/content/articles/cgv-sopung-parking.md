@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking.jpg"
+cover: "/images/covers/cgv-sopung-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 소풍 주차"
 coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다."
@@ -18,8 +18,8 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sopung-rates-ko.webp" width="1280" height="720" alt="당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <img src="../../images/cinema/sopung-rates-ko.webp" width="1280" height="720" alt="당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다." loading="lazy" decoding="async">
+  <figcaption>당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/sopung-entry.webp" width="1280" height="720" alt="부천터미널소풍 지하주차장을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>부천터미널소풍 지하주차장을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 부천터미널소풍 지하주차장을 이용합니다. 지점은 지하 2층 일부 통제와 지하 1·3층 정상 운영을 공지했습니다. 내비에 송내대로 239를 찾습니다. 지하 2층 통제 공지가 적용되는 날에는 지하 1층 또는 3층 안내를 따릅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="당일 티켓을 준비합니다." loading="lazy" decoding="async">
+  <figcaption>당일 티켓을 준비합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 당일 티켓을 준비합니다. 매점 할인도 받으려면 영수증을 보관하고 출차 전 적용 위치를 극장에 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/sopung-overflow.webp" width="1280" height="720" alt="영화 할인만 적용해 3시간 30분을 주차하면 1,000원입니다." loading="lazy" decoding="async">
+  <figcaption>영화 할인만 적용해 3시간 30분을 주차하면 1,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 영화 할인만 적용해 3시간 30분을 주차하면 1,000원입니다. 매점의 추가 1시간을 실제로 적용했다면 같은 체류 시간은 무료 구간입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sopung-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/cgv-sopung-parking-transit.webp" width="1280" height="720" alt="상동역 1번 출구에서 도보 약 200m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>상동역 1번 출구에서 도보 약 200m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>상동역 → 1번 출구 → 도보 약 200m</td></tr>
+  </tbody>
+</table>
 
 상동역 1번 출구에서 약 200m입니다. 뉴코아 영업시간 밖에는 상동역 1번 출구 방향 건물 출입문을 이용합니다.
 
@@ -77,6 +84,6 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%86%8C%ED%92%8D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/sopung-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-sopung-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

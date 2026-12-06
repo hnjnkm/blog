@@ -67,11 +67,19 @@ Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensore
 La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos." loading="lazy" decoding="async">
-  <figcaption>Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos.</figcaption>
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="Baja en 28532 si tomas el autobús 31 · 38 · 3217." loading="lazy" decoding="async">
+  <figcaption>Baja en 28532 si tomas el autobús 31 · 38 · 3217.</figcaption>
 </figure>
 
-## ⑤ Información oficial y transporte público
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>28532 → Autobús 31 · 38 · 3217 → A unos 1 min a pie</td></tr>
+    <tr><th scope="row">Autobús</th><td>28604 → Autobús 송파02 → A unos 2 min a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos.
 

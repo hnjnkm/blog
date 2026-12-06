@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 파주문산 주차"
 coverCaption: "CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 입차부터 3시간 무료입니다. 이후 30분당 1,000원입니다."
@@ -65,20 +65,27 @@ CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 �
 상영 사이 대기와 식사 시간까지 합쳐 주차 시간을 계산합니다. 지점은 주차 공간이 적어 대중교통을 권장하며 별도 할인 주차장을 안내하지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="목적지가 문산읍 방촌로인지 확인합니다." loading="lazy" decoding="async">
-  <figcaption>목적지가 문산읍 방촌로인지 확인합니다.</figcaption>
+  <img src="../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="문산역 1번 출구에서 도보 약 1–3분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>문산역 1번 출구에서 도보 약 1–3분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>문산역 → 1번 출구 → 도보 약 1–3분</td></tr>
+  </tbody>
+</table>
 
 같은 파주에 있는 다른 CGV와 혼동하지 않도록 주소를 확인하고, 공식 지점 안내에서 상영시간과 주차 조건을 살펴봅니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

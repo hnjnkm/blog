@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 미사강변 주차"
 coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
@@ -65,20 +65,27 @@ coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를
 지점은 주차 공간이 적어 대중교통을 권합니다. 할인과 연계되는 외부 주차장은 공식 안내에 명시되어 있지 않으므로, 다른 주차장을 쓰면 현장 요금을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/misa-directions.webp" width="1280" height="720" alt="‘미사강변(하남종합운동장)’이라는 지점명을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>‘미사강변(하남종합운동장)’이라는 지점명을 확인합니다.</figcaption>
+  <img src="../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="미사역에서 도보 약 3분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>미사역에서 도보 약 3분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>미사역 → 도보 약 3분</td></tr>
+  </tbody>
+</table>
 
 하남스타필드점과 별개입니다. 공식 페이지에서 영화 회차를 확인하고 지도에서 미사강변중앙로 218을 확인합니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

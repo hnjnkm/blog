@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking.jpg"
+cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 禾谷停车"
 coverCaption: "Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费停车3小时。超时每30分钟2,000韩元。"
@@ -67,20 +67,27 @@ Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费
 一直停着连看两场，免费时长不会自动增加。影院优惠也不能和同楼其他商家的停车优惠叠加。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-directions.webp" width="1280" height="720" alt="影院位于「화곡로 142」的 Mega Square。" loading="lazy" decoding="async">
-  <figcaption>影院位于「화곡로 142」的 Mega Square。</figcaption>
+  <img src="../../../images/cinema/megabox-hwagok-parking-transit.webp" width="1280" height="720" alt="从화곡역6号出口步行约3分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从화곡역6号出口步行约3分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>화곡역 → 6号出口 → 步行约3分钟</td></tr>
+  </tbody>
+</table>
 
 官方提示车库较小，建议乘公共交通。地铁5号线禾谷站（화곡역）6号出口步行约3分钟。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

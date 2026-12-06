@@ -67,11 +67,18 @@ translationKey: "lotte-cinema-suji-parking"
 モールやマートの買い物分を合算すると最長6時間無料です。映画だけなら3時間30分を目安にします。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。" loading="lazy" decoding="async">
-  <figcaption>週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="성복역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>성복역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内と公共交通
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>성복역 → 1番出口 → 映画館は5階</td></tr>
+  </tbody>
+</table>
 
 週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。
 

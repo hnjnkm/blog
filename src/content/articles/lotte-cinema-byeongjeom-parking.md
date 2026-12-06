@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 병점 주차"
 coverCaption: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 당일 관람 시 3시간 30분 무료입니다. 태안프라자 제휴 주차는 종료됐습니다."
@@ -65,20 +65,27 @@ coverCaption: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 �
 이 경우 10분당 700원입니다. 재입차 후 30분을 주차했다면 해당 요율로 2,100원입니다. 이 요율은 공식 안내에서 재입차 조건에 붙어 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/byeongjeom-directions.webp" width="1280" height="720" alt="목적지는 효행로 1052 씨네샤르망입니다." loading="lazy" decoding="async">
-  <figcaption>목적지는 효행로 1052 씨네샤르망입니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-byeongjeom-parking-transit.webp" width="1280" height="720" alt="병점역에서 7 · 8 · 27번 버스로 롯데시네마까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>병점역에서 7 · 8 · 27번 버스로 롯데시네마까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>병점역 → 버스 7 · 8 · 27 → 롯데시네마 → 영화관 8층</td></tr>
+  </tbody>
+</table>
 
 영화관 위치와 주차 조건을 공식 페이지에서 확인합니다. 태안프라자 이름이 예전 안내에 남아 있더라도 영화관 할인은 현재 씨네샤르망 주차 안내를 기준으로 확인합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

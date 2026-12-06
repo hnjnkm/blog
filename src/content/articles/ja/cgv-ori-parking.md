@@ -21,7 +21,7 @@ translationKey: "cgv-ori-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-rates-en.webp" width="1280" height="720" alt="認証すると基本1時間と映画割引3時間を合わせて4時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>認証すると基本1時間と映画割引3時間を合わせて4時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-ori-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="CGVスクエア地下2〜4階です。" loading="lazy" decoding="async">
+  <figcaption>CGVスクエア地下2〜4階です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-ori-parking"
 CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱135、4階の柱93の前にあります。 ロビーへは5号機が便利です。3号機で降りると退場通路に出るので、案内表示に沿ってロビーへ向かいます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。" loading="lazy" decoding="async">
+  <figcaption>出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="認証後に4時間20分停めると1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>認証後に4時間20分停めると1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 認証後に4時間20分停めると1,000ウォンです。認証なしで出庫すると映画割引が適用されません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="오리역の6番出口から徒歩約80mです。" loading="lazy" decoding="async">
+  <figcaption>오리역の6番出口から徒歩約80mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>오리역 → 6番出口 → 徒歩約80m</td></tr>
+  </tbody>
+</table>
 
 梧里駅（오리역）6番出口から約80m直進して横断歩道を渡ります。
 
@@ -79,6 +86,6 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gayang parking"
 coverCaption: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five."
@@ -20,8 +20,8 @@ Register your plate at the level 4 concessions counter for three hours free from
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-rates-en.webp" width="1280" height="720" alt="Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/gayang-rates-en.webp" width="1280" height="720" alt="Register your plate at the level 4 concessions counter for three hours free from entry." loading="lazy" decoding="async">
+  <figcaption>Register your plate at the level 4 concessions counter for three hours free from entry.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Register your plate at the level 4 concessions counter for three hours free from
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/gayang-entry.webp" width="1280" height="720" alt="Use Geumbu Tower parking." loading="lazy" decoding="async">
+  <figcaption>Use Geumbu Tower parking.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Register your plate at the level 4 concessions counter for three hours free from
 Use Geumbu Tower parking. From Sangam, the official route turns into the lane right of Gayang Station exit 8 and loops back to the garage. Navigate to 양천로 476 and confirm 금부타워. From Magok, the garage is on the right about 1 km after Yangcheon Hyanggyo Station.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="Register on level 4." loading="lazy" decoding="async">
+  <figcaption>Register on level 4.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use Geumbu Tower parking. From Sangam, the official route turns into the lane ri
 Register on level 4. Pay any balance with a credit card at the level 1 exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone." loading="lazy" decoding="async">
+  <figcaption>A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Register on level 4. Pay any balance with a credit card at the level 1 exit.
 A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone. The cinema does not refund parking paid without validation.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" width="1280" height="720" alt="It is 50 m on foot from 가양역, exit 9." loading="lazy" decoding="async">
+  <figcaption>It is 50 m on foot from 가양역, exit 9.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>가양역 → Exit 9 → 50 m on foot</td></tr>
+  </tbody>
+</table>
 
 From Gayang Station (가양역) exit 9 on Line 9, walk about 50 m and enter the building on the left.
 
@@ -79,6 +86,6 @@ From Gayang Station (가양역) exit 9 on Line 9, walk about 50 m and enter the 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

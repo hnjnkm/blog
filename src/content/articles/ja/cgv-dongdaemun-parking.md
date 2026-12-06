@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV東大門の駐車場"
 coverCaption: "基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。"
@@ -20,8 +20,8 @@ translationKey: "cgv-dongdaemun-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="基本の30分と映画認証の2時間30分で、計3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>基本の30分と映画認証の2時間30分で、計3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-dongdaemun-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="現代シティアウトレット地下3〜6階を利用します。" loading="lazy" decoding="async">
+  <figcaption>現代シティアウトレット地下3〜6階を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-dongdaemun-parking"
 現代シティアウトレット地下3〜6階を利用します。22時30分以降に出庫する場合は地下3・4階に停めます。 地下では9・10号機を利用します。地下5・6階は22時30分に閉鎖されるため、遅い上映なら地下3・4階を選びます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-dongdaemun-parking"
 鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="映画割引のみで3時間20分なら1,600ウォンです。" loading="lazy" decoding="async">
+  <figcaption>映画割引のみで3時間20分なら1,600ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,19 @@ translationKey: "cgv-dongdaemun-parking"
 映画割引のみで3時間20分なら1,600ウォンです。映画を2本観ても基本時間込みで3時間までです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" width="1280" height="720" alt="동대문역の8番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <figcaption>동대문역の8番出口から徒歩約5分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>동대문역 → 8番出口 → 徒歩約5分</td></tr>
+    <tr><th scope="row">鉄道</th><td>동대문역사문화공원역 → 14番出口 → 徒歩約6分</td></tr>
+  </tbody>
+</table>
 
 東大門駅（동대문역）8番出口から約5分、東大門歴史文化公園駅14番出口から約6分です。
 
@@ -79,6 +87,6 @@ translationKey: "cgv-dongdaemun-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%8C%80%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/dongdaemun-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

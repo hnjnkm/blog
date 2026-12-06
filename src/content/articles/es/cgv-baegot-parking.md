@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking.jpg"
+cover: "/images/covers/cgv-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Baegot"
 coverCaption: "CGV Baegot da 3 horas gratis con validación en la máquina o en la app. Después cobra ₩1.000 cada 10 minutos."
@@ -67,20 +67,27 @@ Para papel, escanea el código de barras inferior en la opción 주차인증 de 
 Incluye la espera o la comida entre sesiones al calcular tu estancia. Si utilizas otro aparcamiento, comprueba sus propias tarifas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/baegot-directions.webp" width="1280" height="720" alt="El cine está en las plantas 7 y 8 de Venice Square." loading="lazy" decoding="async">
-  <figcaption>El cine está en las plantas 7 y 8 de Venice Square.</figcaption>
+  <img src="../../../images/cinema/cgv-baegot-parking-transit.webp" width="1280" height="720" alt="Desde 오이도역, toma el autobús 99-2 · 62 hasta 한신휴플러스." loading="lazy" decoding="async">
+  <figcaption>Desde 오이도역, toma el autobús 99-2 · 62 hasta 한신휴플러스.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tren + autobús</th><td>오이도역 → Autobús 99-2 · 62 → 한신휴플러스 → A unos 1 min a pie</td></tr>
+  </tbody>
+</table>
 
 En transporte público, la sucursal indica un autobús desde Oido (오이도역) hasta Hanshin Hue Plus, con un paseo posterior hacia Lotte Mart.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

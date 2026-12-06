@@ -20,8 +20,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
-  <figcaption>先确认观影停车优惠时长。</figcaption>
+  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="验证当天电影票可从入场起免费3小时。" loading="lazy" decoding="async">
+  <figcaption>验证当天电影票可从入场起免费3小时。</figcaption>
 </figure>
 
 ## ① 停车怎么收费？
@@ -38,8 +38,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
-  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="停车场在首场电影开场前30分钟开放。" loading="lazy" decoding="async">
+  <figcaption>停车场在首场电影开场前30分钟开放。</figcaption>
 </figure>
 
 ## ② 该停在哪座停车场、哪一层？
@@ -47,8 +47,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 停车场在首场电影开场前30分钟开放。周末与节假日10点30分前，请停SPACE B附近的地面停车区，再走到SPACE A的4号门。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
-  <figcaption>保留电影票便于验证。</figcaption>
+  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="观影后、离场前在停车缴费机验证当天电影票，一票限一辆车。" loading="lazy" decoding="async">
+  <figcaption>观影后、离场前在停车缴费机验证当天电影票，一票限一辆车。</figcaption>
 </figure>
 
 ## ③ 离场前去哪里验证？
@@ -56,8 +56,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 观影后、离场前在停车缴费机验证当天电影票，一票限一辆车。验证后停3小时20分钟需付2,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
-  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。" loading="lazy" decoding="async">
+  <figcaption>平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。</figcaption>
 </figure>
 
 ## ④ 优惠叠加和例外
@@ -65,11 +65,18 @@ translationKey: "megabox-namyangju-space-one-parking"
 平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。现场有调整时请按引导停车。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="从다산역2号出口步行约13分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从다산역2号出口步行约13分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 路线与官方信息
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>다산역 → 2号出口 → 步行约13分钟</td></tr>
+  </tbody>
+</table>
 
 导航核对다산순환로 50。10点30分至21点按奥特莱斯的常规停车指引行驶。
 

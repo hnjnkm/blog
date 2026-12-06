@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Siheung Jeongwang"
 coverCaption: "Megabox Siheung Jeongwang da 3 horas gratis al validar en la décima planta. Después cobra ₩1.000 por cada 10 minutos."
@@ -67,20 +67,27 @@ Las salas y el puesto de comida también están en esa planta. Valida antes de r
 La entrada del cine da tres horas. Consulta los requisitos en la tienda y comprueba que se haya registrado el descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jeongwang-directions.webp" width="1280" height="720" alt="El cine está en la planta 10 de Seongdam Square." loading="lazy" decoding="async">
-  <figcaption>El cine está en la planta 10 de Seongdam Square.</figcaption>
+  <img src="../../../images/cinema/megabox-siheung-jeongwang-parking-transit.webp" width="1280" height="720" alt="Desde 정왕역, salida 1, a unos 700 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 정왕역, salida 1, a unos 700 m a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>정왕역 → Salida 1 → A unos 700 m a pie</td></tr>
+  </tbody>
+</table>
 
 Consulta las condiciones en la web oficial. La salida 1 de la estación Jeongwang (정왕역) queda a unos 700 metros a pie.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

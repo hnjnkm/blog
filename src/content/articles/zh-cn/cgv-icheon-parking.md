@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira.jpg"
+cover: "/images/covers/cgv-icheon-parking-ira-editorial.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-ira-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV利川停车"
 coverCaption: "CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。"
@@ -58,20 +58,27 @@ translationKey: "cgv-icheon-parking"
 扫描当天纸质票底部的条码。一张票对应一辆车，两辆或更多车辆请先向4楼售票处（매표소）或小卖部（매점）咨询。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-directions-ira.webp" alt="CGV利川位于中里川路58号大楼的4楼。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>CGV利川位于中里川路58号大楼的4楼。</figcaption>
+  <img src="../../../images/cinema/cgv-icheon-parking-transit.webp" alt="可乘23 · 23-1路，在명동타운站下车。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>可乘23 · 23-1路，在명동타운站下车。</figcaption>
 </figure>
 
-## ④ 官方信息与路线
+## ④ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>명동타운 → 公交 23 · 23-1</td></tr>
+  </tbody>
+</table>
 
 通过影院页面查看放映时间，离场前通过停车缴费机核对实际金额。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV利川官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图查看CGV利川 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

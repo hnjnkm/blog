@@ -20,8 +20,8 @@ Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="La entrada del día da 3 h gratis al validarla." loading="lazy" decoding="async">
+  <figcaption>La entrada del día da 3 h gratis al validarla.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5." loading="lazy" decoding="async">
+  <figcaption>Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y
 Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5. Fuera del horario comercial, entra por Fashion Park (패션파크) en la planta 4 y sube a la 6.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7." loading="lazy" decoding="async">
+  <figcaption>Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5. 
 Valida la entrada del día en la app o en un quiosco. Con solo el descuento del cine, 3 h 20 min cuestan ₩3.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="Ver dos películas sigue dando 3 h gratis." loading="lazy" decoding="async">
+  <figcaption>Ver dos películas sigue dando 3 h gratis.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,19 @@ Valida la entrada del día en la app o en un quiosco. Con solo el descuento del 
 Ver dos películas sigue dando 3 h gratis. Los comercios pueden añadir hasta 2 h. Para sesiones nocturnas, valida con la fecha de la película antes de las 6:00 del día siguiente; después, consulta al personal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="Desde 용산역, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 용산역, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>용산역 → Cine en la planta 6</td></tr>
+    <tr><th scope="row">Metro o tren</th><td>신용산역 → Salida 4 → A unos 5 min a pie</td></tr>
+  </tbody>
+</table>
 
 La estación Yongsan (용산역), línea 1, conecta directamente. Desde la salida 4 de Sinyongsan (신용산역) son unos cinco minutos a pie.
 

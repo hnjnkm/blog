@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 별내 주차"
 coverCaption: "롯데시네마 별내는 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 아이플레이스 1층 GATE 2로 차량이 드나듭니다."
@@ -65,21 +65,28 @@ coverCaption: "롯데시네마 별내는 매점에서 차량번호를 등록하�
 영화관에서 제공하는 시간은 최대 3시간입니다. 식사나 쇼핑도 한다면 각 매장에 무료 시간과 합산 조건을 확인합니다. 주차 공간이 적어 지점은 대중교통을 권장합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lb-directions.webp" width="1280" height="720" alt="롯데시네마 별내는 별내중앙로 10에 있습니다." loading="lazy" decoding="async">
-  <figcaption>롯데시네마 별내는 별내중앙로 10에 있습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="별내역 2번 출구에서 도보 약 5분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>별내역 2번 출구에서 도보 약 5분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>별내역 → 2번 출구 → 도보 약 5분</td></tr>
+  </tbody>
+</table>
 
 메가박스 별내는 두물로 19의 다른 건물입니다. 예매한 브랜드와 주소를 함께 확인합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

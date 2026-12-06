@@ -65,11 +65,19 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
 오전 10시 전에는 보통 오전 8시 30분에 정문과 주차장 자동문을 엽니다. 그보다 빠른 회차가 있으면 상영 30분 전에 엽니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="버스 정류장에서 도보로 이동할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>버스 정류장에서 도보로 이동할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="28532 정류장에서 내립니다. 이용 노선은 31 · 38 · 3217번입니다." loading="lazy" decoding="async">
+  <figcaption>28532 정류장에서 내립니다. 이용 노선은 31 · 38 · 3217번입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 대중교통
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">버스</th><td>28532 → 버스 31 · 38 · 3217 → 도보 약 1분</td></tr>
+    <tr><th scope="row">버스</th><td>28604 → 버스 송파02 → 도보 약 2분</td></tr>
+  </tbody>
+</table>
 
 도보로 갈 때는 버스정류장 28532에서 약 1분, 28604에서 약 2분입니다.
 

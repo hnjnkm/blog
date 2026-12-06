@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス白石ベラシタの駐車場"
 coverCaption: "メガボックス白石ベラシタは2階ロビーで登録すると入庫から4時間無料です。超過は10分ごとに500ウォンです。"
@@ -67,20 +67,27 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 映画だけなら4時間無料です。映画後に食事や買い物をする場合は対象店舗の割引を合算して最大10時間まで無料になります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-directions.webp" width="1280" height="720" alt="ベラシタ本館が目的地です。" loading="lazy" decoding="async">
-  <figcaption>ベラシタ本館が目的地です。</figcaption>
+  <img src="../../../images/cinema/megabox-baekseok-bellacitta-parking-transit.webp" width="1280" height="720" alt="백석역の8番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>백석역の8番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>백석역 → 8番出口</td></tr>
+  </tbody>
+</table>
 
 地図で「강송로 33」を確認します。地下鉄の場合は3号線の白石駅（백석역）8番出口を利用できます。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

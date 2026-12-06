@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking.jpg"
+cover: "/images/covers/cgv-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Baegot 停车"
 coverCaption: "CGV Baegot 在售票机或App验证电影票后可免费停车3小时。超时每10分钟1,000韩元。"
@@ -67,20 +67,27 @@ CGV Baegot 在售票机或App验证电影票后可免费停车3小时。超时�
 估算时间时请算上两场之间的用餐和等候时间。影院没有公布优惠备用停车场，使用其他车库时请核对现场价格。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/baegot-directions.webp" width="1280" height="720" alt="影院在威尼斯广场7至8层。" loading="lazy" decoding="async">
-  <figcaption>影院在威尼斯广场7至8层。</figcaption>
+  <img src="../../../images/cinema/cgv-baegot-parking-transit.webp" width="1280" height="720" alt="从오이도역换乘99-2 · 62路公交，到한신휴플러스下车。" loading="lazy" decoding="async">
+  <figcaption>从오이도역换乘99-2 · 62路公交，到한신휴플러스下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁换公交</th><td>오이도역 → 公交 99-2 · 62 → 한신휴플러스 → 步行约1分钟</td></tr>
+  </tbody>
+</table>
 
 乘公共交通可从乌耳岛站（오이도역）换乘公交，在 Hanshin Hue Plus 前下车，再往乐天玛特方向走。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

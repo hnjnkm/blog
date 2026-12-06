@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 송탄 주차"
 coverCaption: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태블릿에서 차량을 등록하면 3시간 무료입니다. 지하 주차장 입구는 1층 공차 매장 쪽입니다."
@@ -65,20 +65,27 @@ coverCaption: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태�
 지점은 건물 앞 공용주차장과 송탄출장소 주차장을 안내합니다. 외부 주차장에 영화관 할인이 적용된다는 안내는 없으므로 각 주차장 요금은 현장에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/songtan-directions.webp" width="1280" height="720" alt="송탄점은 평택시 관광특구로 19에 있습니다." loading="lazy" decoding="async">
-  <figcaption>송탄점은 평택시 관광특구로 19에 있습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-songtan-parking-transit.webp" width="1280" height="720" alt="송탄역에서 1311번 버스로 롯데시네마 앞까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>송탄역에서 1311번 버스로 롯데시네마 앞까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>송탄역 → 버스 1311 → 롯데시네마 앞</td></tr>
+  </tbody>
+</table>
 
 공식 페이지에서 상영시간과 주차 안내를 확인합니다. 지도에서 목적지를 고를 때 도로명주소를 함께 확인하면 됩니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

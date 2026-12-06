@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Paju Unjeong parking"
 coverCaption: "CGV Paju Unjeong offers up to 6 hours free after ticket validation. Use Hall C in Starfield Village’s main building."
@@ -67,20 +67,32 @@ Use the mobile or paper movie ticket to claim the extra two hours. Check that th
 Drivers can enter towards Village Central Hall C from one hour before the first screening. There is no exit time restriction. Pedestrians use the dedicated level 1 door between Gates 2 and 3. It opens one hour before the first film and closes 30 minutes after the last film ends.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-directions.webp" width="1280" height="720" alt="The cinema is at Starfield Village Unjeong." loading="lazy" decoding="async">
-  <figcaption>The cinema is at Starfield Village Unjeong.</figcaption>
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="It is 7 min on foot from 운정역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 7 min on foot from 운정역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>운정역 → Exit 1 → 7 min on foot</td></tr>
+  </tbody>
+</table>
 
 Check the first and final screening on the branch page. Confirm the street address when choosing among the cinemas named Unjeong.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://m.starfield.co.kr/unjeong/store/direction?move=subway">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Starfield Village Unjeong transport ↗</strong><span class="product-link-domain">starfield.co.kr</span></span>
 </a>

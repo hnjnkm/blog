@@ -20,8 +20,8 @@ Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The 
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/giheung-rates-en.webp" width="1280" height="720" alt="Same-day viewers get 3 hours free when they register." loading="lazy" decoding="async">
+  <figcaption>Same-day viewers get 3 hours free when they register.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="Use the AK&amp; Giheung garage (AK&amp;기흥), level B2, zones A–E." loading="lazy" decoding="async">
+  <figcaption>Use the AK&amp; Giheung garage (AK&amp;기흥), level B2, zones A–E.</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The 
 Use the AK& Giheung garage (AK&기흥), level B2, zones A–E. The lift by pillars C5–C6 goes to the cinema on level 5.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Enter the last four digits of your plate on the entrance tablet and apply the discount code." loading="lazy" decoding="async">
+  <figcaption>Enter the last four digits of your plate on the entrance tablet and apply the discount code.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Use the AK& Giheung garage (AK&기흥), level B2, zones A–E. The lift by pilla
 Enter the last four digits of your plate on the entrance tablet and apply the discount code. With the cinema discount alone, 3 h 20 min costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/giheung-overflow.webp" width="1280" height="720" alt="Combine shopping credits for up to 5 h 30 min free in a day." loading="lazy" decoding="async">
+  <figcaption>Combine shopping credits for up to 5 h 30 min free in a day.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ Enter the last four digits of your plate on the entrance tablet and apply the di
 Combine shopping credits for up to 5 h 30 min free in a day. Leaving and returning or seeing two films does not extend that daily cap.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="From 기흥역, exit 3 · 4, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 기흥역, exit 3 · 4, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>기흥역 → Exit 3 · 4 → Cinema on level 5</td></tr>
+  </tbody>
+</table>
 
 The station park-and-ride (환승주차장) is a separate garage. Use 기흥역로 63 and AK&기흥 to identify the right location.
 

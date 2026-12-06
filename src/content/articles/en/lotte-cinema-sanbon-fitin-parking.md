@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sanbon FITIN parking"
 coverCaption: "Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time."
@@ -20,8 +20,8 @@ Moviegoers get three hours free from arrival. Eligible FITIN purchases can add t
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-rates-en.webp" width="1280" height="720" alt="Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-rates-en.webp" width="1280" height="720" alt="Moviegoers get three hours free from arrival." loading="lazy" decoding="async">
+  <figcaption>Moviegoers get three hours free from arrival.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Moviegoers get three hours free from arrival. Eligible FITIN purchases can add t
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-entry.webp" width="1280" height="720" alt="Use the FITIN Sanbon garage." loading="lazy" decoding="async">
+  <figcaption>Use the FITIN Sanbon garage.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Moviegoers get three hours free from arrival. Eligible FITIN purchases can add t
 Use the FITIN Sanbon garage. The branch lists pay stations on B1–B4. Check 번영로 485 and FITIN Sanbon in navigation. If you miss the machine on level 9, use the one by the lift on your parking level.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4." loading="lazy" decoding="async">
+  <figcaption>Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use the FITIN Sanbon garage. The branch lists pay stations on B1–B4. Check 번
 Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the shop about combining discounts if you plan to stay for a meal." loading="lazy" decoding="async">
+  <figcaption>If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the shop about combining discounts if you plan to stay for a meal.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1
 If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the shop about combining discounts if you plan to stay for a meal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="It is 70 m on foot from 산본역, exit 2." loading="lazy" decoding="async">
+  <figcaption>It is 70 m on foot from 산본역, exit 2.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>산본역 → Exit 2 → 70 m on foot</td></tr>
+  </tbody>
+</table>
 
 Walk about 70 m from Sanbon Station (산본역) exit 2 toward the west junction. During mall hours, use the entrance beside Starbucks on level 1 and take the lift to level 9.
 
@@ -79,6 +86,6 @@ Walk about 70 m from Sanbon Station (산본역) exit 2 toward the west junction.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

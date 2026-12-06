@@ -20,8 +20,8 @@ Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/giheung-rates-en.webp" width="1280" height="720" alt="Con entrada del día y registro tienes 3 h gratis." loading="lazy" decoding="async">
+  <figcaption>Con entrada del día y registro tienes 3 h gratis.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="Aparca en B2 de AK&amp; Giheung (AK&amp;기흥), zonas A–E." loading="lazy" decoding="async">
+  <figcaption>Aparca en B2 de AK&amp; Giheung (AK&amp;기흥), zonas A–E.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩
 Aparca en B2 de AK& Giheung (AK&기흥), zonas A–E. El ascensor junto a las columnas C5–C6 lleva al cine en la planta 5.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a las salas y aplica el código." loading="lazy" decoding="async">
+  <figcaption>Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a las salas y aplica el código.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ Aparca en B2 de AK& Giheung (AK&기흥), zonas A–E. El ascensor junto a las co
 Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a las salas y aplica el código. Con solo el descuento del cine, 3 h 20 min cuestan ₩2.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/giheung-overflow.webp" width="1280" height="720" alt="Las compras elevan la gratuidad diaria a 5 h 30 min." loading="lazy" decoding="async">
+  <figcaption>Las compras elevan la gratuidad diaria a 5 h 30 min.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a 
 Las compras elevan la gratuidad diaria a 5 h 30 min. Salir y volver a entrar o ver dos películas no aumenta ese límite.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/giheung-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="Desde 기흥역, salida 3 · 4, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 기흥역, salida 3 · 4, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>기흥역 → Salida 3 · 4 → Cine en la planta 5</td></tr>
+  </tbody>
+</table>
 
 El aparcamiento disuasorio (환승주차장) es distinto. Para encontrar el correcto, comprueba 기흥역로 63 y AK&기흥.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking.jpg"
+cover: "/images/covers/cgv-cheonho-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV千戸の駐車場"
 coverCaption: "CGV千戸は鑑賞後に4階のQRコードから割引決済すると3時間3,000ウォンです。超過は10分ごとに1,000ウォンです。"
@@ -67,20 +67,27 @@ CGV千戸は鑑賞後に4階のQRコードから割引決済すると3時間3,00
 鑑賞回数を増やしても割引は重複しません。ホームプラスや館内の他店の駐車サービスと合算することもできません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-directions.webp" width="1280" height="720" alt="「양재대로 1571」のホームプラスの建物が目的地です。" loading="lazy" decoding="async">
-  <figcaption>「양재대로 1571」のホームプラスの建物が目的地です。</figcaption>
+  <img src="../../../images/cinema/cgv-cheonho-parking-transit.webp" width="1280" height="720" alt="굽은다리역の1番出口から徒歩約1分です。" loading="lazy" decoding="async">
+  <figcaption>굽은다리역の1番出口から徒歩約1分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>굽은다리역 → 1番出口 → 徒歩約1分</td></tr>
+  </tbody>
+</table>
 
 駐車スペースが限られています。地下鉄5号線のクブンダリ駅（굽은다리역）1番出口から徒歩約1分です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

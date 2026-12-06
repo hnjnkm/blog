@@ -67,11 +67,19 @@ translationKey: "cgv-starfield-city-wirye-parking"
 正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="バス停28532から徒歩約1分、28604から約2分です。" loading="lazy" decoding="async">
-  <figcaption>バス停28532から徒歩約1分、28604から約2分です。</figcaption>
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="28532停留所で降ります。案内のバスは31 · 38 · 3217です。" loading="lazy" decoding="async">
+  <figcaption>28532停留所で降ります。案内のバスは31 · 38 · 3217です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と公共交通
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>28532 → バス 31 · 38 · 3217 → 徒歩約1分</td></tr>
+    <tr><th scope="row">バス</th><td>28604 → バス 송파02 → 徒歩約2分</td></tr>
+  </tbody>
+</table>
 
 バス停28532から徒歩約1分、28604から約2分です。
 

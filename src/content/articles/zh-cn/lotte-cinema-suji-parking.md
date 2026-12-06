@@ -67,11 +67,18 @@ translationKey: "lotte-cinema-suji-parking"
 与商场或超市消费优惠合计，最多免费6小时。仅观影的免费额度为3小时30分钟。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="周末和节假日可改乘新盆唐线。在商场营业时间内，可从星福站（성복역）1号口走连通道。" loading="lazy" decoding="async">
-  <figcaption>周末和节假日可改乘新盆唐线。在商场营业时间内，可从星福站（성복역）1号口走连通道。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="从성복역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从성복역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 官方信息与公共交通
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>성복역 → 1号出口 → 影院在5层</td></tr>
+  </tbody>
+</table>
 
 周末和节假日可改乘新盆唐线。在商场营业时间内，可从星福站（성복역）1号口走连通道。
 

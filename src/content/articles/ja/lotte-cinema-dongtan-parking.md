@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ東灘の駐車場"
 coverCaption: "当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-dongtan-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-rates-en.webp" width="1280" height="720" alt="当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/lottedongtan-rates-en.webp" width="1280" height="720" alt="当日の映画券を認証すると3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日の映画券を認証すると3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-dongtan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/lottedongtan-entry.webp" width="1280" height="720" alt="ロッテ百貨店の地下駐車場です。" loading="lazy" decoding="async">
+  <figcaption>ロッテ百貨店の地下駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-dongtan-parking"
 ロッテ百貨店の地下駐車場です。地下2〜5階はD2またはE2、地下6階はD2のエレベーターを使います。 映画館へはD1〜3またはE1〜3の区画が便利です。エスカレーターが使えない時間はエレベーターを利用します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="アプリの駐車券で무료주차권/사전할인を選びます。" loading="lazy" decoding="async">
+  <figcaption>アプリの駐車券で무료주차권/사전할인を選びます。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-dongtan-parking"
 アプリの駐車券で무료주차권/사전할인を選びます。現地では地下4〜6階のエレベーター・エスカレーター付近で券のバーコードを読み取ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="映画館のある7階に精算機はありません。" loading="lazy" decoding="async">
+  <figcaption>映画館のある7階に精算機はありません。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-dongtan-parking"
 映画館のある7階に精算機はありません。映画割引のみで3時間20分なら2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" width="1280" height="720" alt="SRT 동탄역の1 · 2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>SRT 동탄역の1 · 2番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>SRT 동탄역 → 1 · 2番出口 → 映画館は7階</td></tr>
+  </tbody>
+</table>
 
 ナビで동탄역로 160を確認します。メガボックス東灘駅は동탄오산로 29の別の駐車場です。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-dongtan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

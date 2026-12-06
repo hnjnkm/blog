@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 东大门停车"
 coverCaption: "基础免费30分钟，观影验证再加2小时30分钟，合计3小时。 叠加现代城市奥特莱斯优惠最多4小时。"
@@ -20,8 +20,8 @@ translationKey: "cgv-dongdaemun-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="基础免费30分钟，观影验证再加2小时30分钟，合计3小时。 叠加现代城市奥特莱斯优惠最多4小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="基础免费30分钟，观影验证再加2小时30分钟，合计3小时。" loading="lazy" decoding="async">
+  <figcaption>基础免费30分钟，观影验证再加2小时30分钟，合计3小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "cgv-dongdaemun-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="使用现代城市奥特莱斯地下3至6层。" loading="lazy" decoding="async">
+  <figcaption>使用现代城市奥特莱斯地下3至6层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "cgv-dongdaemun-parking"
 使用现代城市奥特莱斯地下3至6层。22点30分后离场请停在地下3或4层。 地下车库乘9号或10号电梯。地下5、6层22点30分关闭，晚场请一开始就停地下3或4层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="散场后在售票机或10层电梯前的自助机验证。" loading="lazy" decoding="async">
+  <figcaption>散场后在售票机或10层电梯前的自助机验证。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "cgv-dongdaemun-parking"
 散场后在售票机或10层电梯前的自助机验证。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="仅用观影优惠停3小时20分钟需付1,600韩元。" loading="lazy" decoding="async">
+  <figcaption>仅用观影优惠停3小时20分钟需付1,600韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,19 @@ translationKey: "cgv-dongdaemun-parking"
 仅用观影优惠停3小时20分钟需付1,600韩元。即使看两场，基础时间与观影优惠合计仍为3小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" width="1280" height="720" alt="从동대문역8号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从동대문역8号出口步行约5分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>동대문역 → 8号出口 → 步行约5分钟</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>동대문역사문화공원역 → 14号出口 → 步行约6分钟</td></tr>
+  </tbody>
+</table>
 
 从东大门站（동대문역）8号口约5分钟，东大门历史文化公园站14号口约6分钟。
 
@@ -79,6 +87,6 @@ translationKey: "cgv-dongdaemun-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%8C%80%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/dongdaemun-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

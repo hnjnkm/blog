@@ -67,11 +67,18 @@ Escanea el código de parking de la entrada física o móvil en el cajero. Compr
 Al combinarlo con compras del centro comercial o del supermercado, el máximo es de 6 horas. Si solo vas al cine, cuenta con 3 h 30 min.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial." loading="lazy" decoding="async">
-  <figcaption>En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="Desde 성복역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 성복역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y transporte público
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>성복역 → Salida 1 → Cine en la planta 5</td></tr>
+  </tbody>
+</table>
 
 En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial.
 

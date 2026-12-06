@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 坡州文山停车"
 coverCaption: "CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费停车3小时。超时每30分钟1,000韩元。"
@@ -67,20 +67,27 @@ CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费�
 估算停车时长时要算上候场和用餐时间。官方提示车位有限并建议乘坐公共交通，未列出可享受折扣的备用车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-directions.webp" width="1280" height="720" alt="核对地址是否为文山邑。" loading="lazy" decoding="async">
-  <figcaption>核对地址是否为文山邑。</figcaption>
+  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="从문산역1号出口步行约1–3分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从문산역1号出口步行约1–3分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>문산역 → 1号出口 → 步行约1–3分钟</td></tr>
+  </tbody>
+</table>
 
 地图选点时核对「방촌로 1719-10」，以免开到坡州的其他CGV。场次可在分店官网查询。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -60,11 +60,18 @@ translationKey: "lotte-cinema-sihwa-parking"
 映画のチケットと車両番号を用意し、チケット売り場か売店で出庫前に登録します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-overflow.webp" alt="満車時は指定の屋外駐車場を確認します。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>満車時は指定の屋外駐車場を確認します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="정왕역の1番出口から徒歩約50mです。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>정왕역の1番出口から徒歩約50mです。</figcaption>
 </figure>
 
-## ④ 出発前に確認したいこと
+## ④ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>정왕역 → 1番出口 → 徒歩約50m</td></tr>
+  </tbody>
+</table>
 
 屋外駐車場は正往駅と反対側のパリバゲット（파리바게뜨）方面です。Tmapやカカオナビで「롯데시네마 시화」を検索し、登録時に駐車した場所と適用料金を確認します。
 
@@ -80,7 +87,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sihwa-overflow.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>アクセスと駐車案内 ↗</strong>
     <span>所在地と駐車情報を確認できます。</span>

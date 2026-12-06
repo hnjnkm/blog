@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwanggyo parking"
 coverCaption: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits."
@@ -21,7 +21,7 @@ Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte 
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4." loading="lazy" decoding="async">
+  <figcaption>Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte 
 Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4. For published early access before 10:30 a.m., use the central or right-hand lift. All lifts are available after 10:30 a.m. during cinema hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="Use the parking pay station facing the cinema lift on B2–B4." loading="lazy" decoding="async">
+  <figcaption>Use the parking pay station facing the cinema lift on B2–B4.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4. 
 Use the parking pay station facing the cinema lift on B2–B4. Scan the paper ticket’s parking barcode or open 주차권 in 바로티켓.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="The pay stations are in the garage." loading="lazy" decoding="async">
+  <figcaption>The pay stations are in the garage.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Use the parking pay station facing the cinema lift on B2–B4. Scan the paper ti
 The pay stations are in the garage. A four-hour stay on the film allowance alone costs ₩1,500 for the extra 30 minutes.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="It is 300 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
+  <figcaption>It is 300 m on foot from 광교중앙역, exit 4.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>광교중앙역 → Exit 4 → 300 m on foot</td></tr>
+  </tbody>
+</table>
 
 This is the Lotte Mall cinema at 도청로 10. The CGV Gwanggyo cinema is at Galleria.
 
@@ -79,6 +86,6 @@ This is the Lotte Mall cinema at 도청로 10. The CGV Gwanggyo cinema is at Gal
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

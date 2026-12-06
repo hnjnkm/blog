@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 시흥배곧 주차"
 coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다."
@@ -19,7 +19,7 @@ coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megabaegot-rates-ko.webp" width="1280" height="720" alt="7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabaegot-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/megabaegot-entry.webp" width="1280" height="720" alt="M플러스빌딩 지하 1·2층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>M플러스빌딩 지하 1·2층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준
 M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스스퀘어, 메가박스는 M플러스빌딩입니다. 내비에서 배곧3로 96을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다." loading="lazy" decoding="async">
+  <figcaption>7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="입차부터 3시간 20분을 주차하면 인증 후 1,000원입니다." loading="lazy" decoding="async">
+  <figcaption>입차부터 3시간 20분을 주차하면 인증 후 1,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 입차부터 3시간 20분을 주차하면 인증 후 1,000원입니다. 건물 주차 공간이 협소해 지점은 대중교통을 권장합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabaegot-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/megabox-siheung-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역 1번 출구에서 도보 약 1500m 거리입니다." loading="lazy" decoding="async">
+  <figcaption>오이도역 1번 출구에서 도보 약 1500m 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>오이도역 → 1번 출구 → 도보 약 1500m</td></tr>
+  </tbody>
+</table>
 
 오이도역 1번 출구에서 영화관까지 공식 안내의 도보 거리는 약 1.5km입니다.
 
@@ -77,6 +84,6 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabaegot-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-siheung-baegot-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

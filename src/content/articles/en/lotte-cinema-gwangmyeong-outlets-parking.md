@@ -20,8 +20,8 @@ Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-rates-en.webp" width="1280" height="720" alt="Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall can extend the total to five hours." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-rates-en.webp" width="1280" height="720" alt="Viewers get three hours from entry." loading="lazy" decoding="async">
+  <figcaption>Viewers get three hours from entry.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-entry.webp" width="1280" height="720" alt="For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on levels 1 and 2." loading="lazy" decoding="async">
+  <figcaption>For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on levels 1 and 2.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall
 For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on levels 1 and 2. There is also a Megabox near Gwangmyeong Station. For Lotte Cinema, use 일직로 17 and note the level and pillar where you park.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app." loading="lazy" decoding="async">
+  <figcaption>At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on l
 At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/gwangmyeongout-overflow.webp" width="1280" height="720" alt="A 3-hour-20-minute stay costs ₩1,000 on the film discount alone." loading="lazy" decoding="async">
+  <figcaption>A 3-hour-20-minute stay costs ₩1,000 on the film discount alone.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ At a pay station beside a lift on B1–2, scan the paper ticket barcode or find 
 A 3-hour-20-minute stay costs ₩1,000 on the film discount alone. Outside 10:30 a.m.–9 p.m., use the dedicated cinema lift.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="From 광명역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 광명역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>광명역 → Exit 1 → Cinema on level 5</td></tr>
+  </tbody>
+</table>
 
 From Gwangmyeong Station (광명역) exit 1, head to Lotte Mall opposite Costco. When closed, look for the lift at the side facing Deogan Tunnel (덕안터널).
 
@@ -79,6 +86,6 @@ From Gwangmyeong Station (광명역) exit 1, head to Lotte Mall opposite Costco.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

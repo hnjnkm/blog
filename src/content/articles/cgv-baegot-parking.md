@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking.jpg"
+cover: "/images/covers/cgv-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 배곧 주차"
 coverCaption: "CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무료입니다. 이후 10분당 1,000원입니다."
@@ -65,20 +65,27 @@ CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무
 두 영화 사이의 대기나 식사 시간을 포함해 계산합니다. 지점 안내에 별도 할인 주차장이 명시되어 있지 않으므로 다른 곳에 주차할 때는 현장 요금을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/baegot-directions.webp" width="1280" height="720" alt="CGV 배곧은 베니스스퀘어 7~8층에 있습니다." loading="lazy" decoding="async">
-  <figcaption>CGV 배곧은 베니스스퀘어 7~8층에 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역에서 99-2 · 62번 버스로 한신휴플러스까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>오이도역에서 99-2 · 62번 버스로 한신휴플러스까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>오이도역 → 버스 99-2 · 62 → 한신휴플러스 → 도보 약 1분</td></tr>
+  </tbody>
+</table>
 
 대중교통은 오이도역에서 버스로 갈아타고 한신휴플러스 앞에서 내려 롯데마트 방면으로 걷는 경로가 안내되어 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Siheung Janghyeon parking"
 coverCaption: "Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the film. Park near Flandre Gate A."
@@ -67,20 +67,27 @@ On arrival at the level 6 cinema, find the parking registration point before ent
 The official guide takes you through Gate 2 by exit 4 of 시흥능곡역 on the Seohae Line, then via the Flandre lifts to level 6. The branch lists no discounted overflow lot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/janghyeon-directions.webp" width="1280" height="720" alt="The cinema is on level 6 of Siheung Flandre." loading="lazy" decoding="async">
-  <figcaption>The cinema is on level 6 of Siheung Flandre.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-siheung-janghyeon-parking-transit.webp" width="1280" height="720" alt="From 시흥능곡역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 시흥능곡역, exit 4, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>시흥능곡역 → Exit 4 → Gate 2</td></tr>
+  </tbody>
+</table>
 
 Confirm 장현능곡로 155 on the map. Lotte Cinema Sihwa is a different branch.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

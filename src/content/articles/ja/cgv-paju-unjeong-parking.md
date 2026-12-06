@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV坡州ウンジョンの駐車場"
 coverCaption: "CGV坡州ウンジョンは地下の精算機でチケットを認証すると最大6時間無料です。映画館へはメイン棟のC HALLを使います。"
@@ -67,20 +67,32 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 車は最初の上映の1時間前からC HALL方面の駐車場へ入れます。出庫時間の制限はありません。徒歩では1階GATE 2と3の間の専用入口へ向かいます。最初の上映の1時間前に開き、最終上映終了の30分後に閉まります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-directions.webp" width="1280" height="720" alt="映画館はスターフィールドヴィレッジにあります。" loading="lazy" decoding="async">
-  <figcaption>映画館はスターフィールドヴィレッジにあります。</figcaption>
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="운정역の1番出口から徒歩約7分です。" loading="lazy" decoding="async">
+  <figcaption>운정역の1番出口から徒歩約7分です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>운정역 → 1番出口 → 徒歩約7分</td></tr>
+  </tbody>
+</table>
 
 出発前に最初と最後の上映時刻を公式ページで確認します。ウンジョンの別の映画館と間違えないよう住所も照合します。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://m.starfield.co.kr/unjeong/store/direction?move=subway">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>スターフィールドビレッジ雲井の交通案内 ↗</strong><span class="product-link-domain">starfield.co.kr</span></span>
 </a>

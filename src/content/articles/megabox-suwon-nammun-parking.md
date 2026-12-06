@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 수원남문 주차"
 coverCaption: "메가박스 수원남문은 매점에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 10분당 500원이며 행운주차장도 이용할 수 있습니다."
@@ -65,20 +65,27 @@ coverCaption: "메가박스 수원남문은 매점에서 영화표를 제시하�
 당일 또는 이후 날짜의 티켓을 사러 잠깐 방문할 때는 30분 무료 조건이 적용됩니다. 영화까지 보는 경우에는 매점에서 관람객 혜택을 등록합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/nammun-directions.webp" width="1280" height="720" alt="행궁로 71을 검색하면 영화관 건물로 안내됩니다." loading="lazy" decoding="async">
-  <figcaption>행궁로 71을 검색하면 영화관 건물로 안내됩니다.</figcaption>
+  <img src="../../images/cinema/megabox-suwon-nammun-parking-transit.webp" width="1280" height="720" alt="매교역에서 20 · 25 · 64번 버스로 팔달문까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>매교역에서 20 · 25 · 64번 버스로 팔달문까지 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">철도 + 버스</th><td>매교역 → 버스 20 · 25 · 64 → 팔달문</td></tr>
+  </tbody>
+</table>
 
 공식 극장정보에서 주차 조건을 확인합니다. 차 없이 가려면 매교역에서 버스로 갈아타고 팔달문 정류장에 내리는 경로를 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

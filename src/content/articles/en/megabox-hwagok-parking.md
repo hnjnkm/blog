@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking.jpg"
+cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Hwagok parking"
 coverCaption: "Megabox Hwagok gives 3 hours free from entry if you show your ticket at the level 1 exit booth. Then ₩2,000 per 30 min."
@@ -67,20 +67,27 @@ The cinema lobby is on level 4. Keep the ticket handy for the exit booth when yo
 Back-to-back tickets do not extend one continuous stay. The cinema discount cannot be combined with offers from other businesses in the building.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-directions.webp" width="1280" height="720" alt="Look for Mega Square at 화곡로 142." loading="lazy" decoding="async">
-  <figcaption>Look for Mega Square at 화곡로 142.</figcaption>
+  <img src="../../../images/cinema/megabox-hwagok-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 화곡역, exit 6." loading="lazy" decoding="async">
+  <figcaption>It is 3 min on foot from 화곡역, exit 6.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>화곡역 → Exit 6 → 3 min on foot</td></tr>
+  </tbody>
+</table>
 
 The branch recommends public transport because the garage is small. It is about a three-minute walk from exit 6 of Hwagok Station (화곡역), Line 5.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

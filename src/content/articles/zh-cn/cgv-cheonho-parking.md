@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking.jpg"
+cover: "/images/covers/cgv-cheonho-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 千户停车"
 coverCaption: "CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。超时每10分钟1,000韩元。"
@@ -67,20 +67,27 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 多看一场也不能再加一次。影院优惠不能与 Homeplus 或楼内其他商家优惠叠加。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-directions.webp" width="1280" height="720" alt="目的地是「양재대로 1571」的 Homeplus 大楼。" loading="lazy" decoding="async">
-  <figcaption>目的地是「양재대로 1571」的 Homeplus 大楼。</figcaption>
+  <img src="../../../images/cinema/cgv-cheonho-parking-transit.webp" width="1280" height="720" alt="从굽은다리역1号出口步行约1分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从굽은다리역1号出口步行约1分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>굽은다리역 → 1号出口 → 步行约1分钟</td></tr>
+  </tbody>
+</table>
 
 车位紧张时可乘地铁5号线，从굽은다리역 1号出口步行约1分钟。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

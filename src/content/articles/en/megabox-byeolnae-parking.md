@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Byeolnae parking"
 coverCaption: "Megabox Byeolnae gives 3 hours free in the basement garage if you show your same-day ticket on level 6."
@@ -67,21 +67,28 @@ Screens are on levels 6 and 7, but the parking registration desk is on level 6. 
 The branch lists it as a fallback. Check its own posted rates, since the cinema’s three free hours are for the building’s basement garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-directions.webp" width="1280" height="720" alt="Megabox is the cinema at 두물로 19." loading="lazy" decoding="async">
-  <figcaption>Megabox is the cinema at 두물로 19.</figcaption>
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="Get off at 화성프라자 on bus 82A." loading="lazy" decoding="async">
+  <figcaption>Get off at 화성프라자 on bus 82A.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>화성프라자 → Bus 82A → 150 m on foot</td></tr>
+  </tbody>
+</table>
 
 Lotte Cinema Byeolnae is on a different street, at 별내중앙로 10. The two branches have different parking arrangements.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

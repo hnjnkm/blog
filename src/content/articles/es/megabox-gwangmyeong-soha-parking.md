@@ -67,11 +67,18 @@ Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la 
 Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejaste el coche. El cine no indica un aparcamiento alternativo con el mismo descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="En la página del cine puedes consultar las sesiones." loading="lazy" decoding="async">
-  <figcaption>En la página del cine puedes consultar las sesiones.</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크." loading="lazy" decoding="async">
+  <figcaption>Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Tren + autobús</th><td>석수역중앙 → Autobús 101 → 광명테크노파크 → A unos 1 min a pie</td></tr>
+  </tbody>
+</table>
 
 Comprueba que el mapa indique 소하로 190. Megabox Gwangmyeong AK Plaza está en otro edificio.
 

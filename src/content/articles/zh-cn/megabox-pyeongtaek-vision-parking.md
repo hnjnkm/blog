@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 平泽 Vision 停车"
 coverCaption: "在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。"
@@ -20,8 +20,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-rates-en.webp" width="1280" height="720" alt="在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-rates-en.webp" width="1280" height="720" alt="在售票处平板登记后，从入场起免费4小时。" loading="lazy" decoding="async">
+  <figcaption>在售票处平板登记后，从入场起免费4小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCore地下2至6层。" loading="lazy" decoding="async">
+  <figcaption>NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCore地下2至6层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCore地下2至6层。 赶早场时先看抵达时间。NewCore开门前，影院指定的停车选择是对面的Ashley大楼。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="在10层售票处平板登记。" loading="lazy" decoding="async">
+  <figcaption>在10层售票处平板登记。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
 在10层售票处平板登记。电影票条码不能验证优惠，超时费用在车库缴费机刷卡支付。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="仅用观影优惠停4小时20分钟需付2,000韩元，车库缴费机只收银行卡。" loading="lazy" decoding="async">
+  <figcaption>仅用观影优惠停4小时20分钟需付2,000韩元，车库缴费机只收银行卡。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
 仅用观影优惠停4小时20分钟需付2,000韩元，车库缴费机只收银行卡。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="可乘91 · 98 · 1311路，在뉴코아 백화점站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘91 · 98 · 1311路，在뉴코아 백화점站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>뉴코아 백화점 → 公交 91 · 98 · 1311 → 步行约500米</td></tr>
+  </tbody>
+</table>
 
 影院在경기대로 279的NewCore奥特莱斯10层。停车后上楼找登记平板。
 
@@ -79,6 +86,6 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

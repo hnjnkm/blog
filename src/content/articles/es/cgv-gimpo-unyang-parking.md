@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Gimpo Unyang"
 coverCaption: "CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cuesta ₩1.500 cada 30 minutos."
@@ -67,20 +67,27 @@ Valida tu entrada de ese día en el equipo del vestíbulo. Comprueba el descuent
 Si sales y regresas, no puedes reclamar otro periodo gratis. Tampoco puedes combinar el descuento del cine con el de tiendas del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-directions.webp" width="1280" height="720" alt="Confirma que el mapa indique 에이스프라자 en Unyang-dong." loading="lazy" decoding="async">
-  <figcaption>Confirma que el mapa indique 에이스프라자 en Unyang-dong.</figcaption>
+  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit.webp" width="1280" height="720" alt="Desde 운양역, salida 1 · 2, a unos 3 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 운양역, salida 1 · 2, a unos 3 min a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>운양역 → Salida 1 · 2 → A unos 3 min a pie</td></tr>
+  </tbody>
+</table>
 
 CGV recomienda usar el transporte público. Para cuestiones de salida y pago, la web facilita el contacto de KM Park (케이엠파크).
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

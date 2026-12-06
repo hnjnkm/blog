@@ -69,11 +69,18 @@ Scan the bottom barcode on a paper ticket or the top QR code on a mobile ticket 
 CGV applies the offer once even if you see two or more films. Allow for the gap between screenings and any meal when estimating how long the car will be there.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-directions.webp" width="1280" height="720" alt="The official page lists current showtimes and parking terms." loading="lazy" decoding="async">
-  <figcaption>The official page lists current showtimes and parking terms.</figcaption>
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="Get off at 송우리터미널." loading="lazy" decoding="async">
+  <figcaption>Get off at 송우리터미널.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Bus</th><td>송우리터미널 → 4 min on foot</td></tr>
+  </tbody>
+</table>
 
 Check your screening on CGV’s site and match the map destination to 689 Hoguk-ro.
 

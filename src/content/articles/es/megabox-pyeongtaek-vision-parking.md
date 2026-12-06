@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Pyeongtaek Vision"
 coverCaption: "Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley."
@@ -21,7 +21,7 @@ Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acces
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongtaekvision-rates-en.webp" width="1280" height="720" alt="Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acces
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="Antes de que NewCore abra a las 10:30, usa el garaje del edificio Ashley, enfrente." loading="lazy" decoding="async">
+  <figcaption>Antes de que NewCore abra a las 10:30, usa el garaje del edificio Ashley, enfrente.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acces
 Antes de que NewCore abra a las 10:30, usa el garaje del edificio Ashley, enfrente. Después, aparca en B2–B6 de NewCore. Para una sesión temprana, comprueba la hora al llegar. Antes de la apertura de NewCore, el garaje indicado es el de Ashley, enfrente.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="Valida en la tableta de la planta 10." loading="lazy" decoding="async">
+  <figcaption>Valida en la tableta de la planta 10.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Antes de que NewCore abra a las 10:30, usa el garaje del edificio Ashley, enfren
 Valida en la tableta de la planta 10. El código de la entrada no sirve para el descuento. Si hay saldo, paga con tarjeta en el garaje.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/pyeongtaekvision-overflow.webp" width="1280" height="720" alt="Con solo el descuento del cine, 4 h 20 min cuestan ₩2.000." loading="lazy" decoding="async">
+  <figcaption>Con solo el descuento del cine, 4 h 20 min cuestan ₩2.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Valida en la tableta de la planta 10. El código de la entrada no sirve para el 
 Con solo el descuento del cine, 4 h 20 min cuestan ₩2.000. El cajero del parking solo acepta tarjeta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongtaekvision-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="Baja en 뉴코아 백화점 si tomas el autobús 91 · 98 · 1311." loading="lazy" decoding="async">
+  <figcaption>Baja en 뉴코아 백화점 si tomas el autobús 91 · 98 · 1311.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>뉴코아 백화점 → Autobús 91 · 98 · 1311 → A unos 500 m a pie</td></tr>
+  </tbody>
+</table>
 
 El cine está en la planta 10 de NewCore Outlet, 경기대로 279. Sube para localizar la tableta de registro.
 
@@ -79,6 +86,6 @@ El cine está en la planta 10 de NewCore Outlet, 경기대로 279. Sube para loc
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

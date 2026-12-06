@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking.jpg"
+cover: "/images/covers/cgv-suyu-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Suyu"
 coverCaption: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h."
@@ -21,7 +21,7 @@ Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-rates-en.webp" width="1280" height="720" alt="Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h.
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="Hay 61 plazas en las plantas B1 a B3." loading="lazy" decoding="async">
+  <figcaption>Hay 61 plazas en las plantas B1 a B3.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h.
 Hay 61 plazas en las plantas B1 a B3. Puede costar encontrar plaza en tardes laborables, fines de semana y festivos. El cine no anuncia otro garaje con el mismo descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pay." loading="lazy" decoding="async">
+  <figcaption>Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pay.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Hay 61 plazas en las plantas B1 a B3. Puede costar encontrar plaza en tardes lab
 Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pay. Para efectivo, pregunta en el bar de esa planta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="Con la tarifa del cine, 3 h 20 min cuestan ₩3.000: ₩2.000 más ₩1.000 de exceso." loading="lazy" decoding="async">
+  <figcaption>Con la tarifa del cine, 3 h 20 min cuestan ₩3.000: ₩2.000 más ₩1.000 de exceso.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,19 @@ Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pa
 Con la tarifa del cine, 3 h 20 min cuestan ₩3.000: ₩2.000 más ₩1.000 de exceso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="Desde 수유역, salida 8, a unos 10 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 수유역, salida 8, a unos 10 min a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>수유역 → Salida 8 → A unos 10 min a pie</td></tr>
+    <tr><th scope="row">Metro o tren</th><td>쌍문역 → Salida 3 → A unos 10 min a pie</td></tr>
+  </tbody>
+</table>
 
 En la línea 4, hay unos diez minutos a pie desde la salida 8 de Suyu (수유역) hacia el puente Uigyo o desde la salida 3 de Ssangmun (쌍문역).
 
@@ -79,6 +87,6 @@ En la línea 4, hay unos diez minutos a pie desde la salida 8 de Suyu (수유역
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/suyu-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

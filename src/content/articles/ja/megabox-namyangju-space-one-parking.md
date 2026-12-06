@@ -20,8 +20,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
-  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="当日の映画券で入庫から3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>当日の映画券で入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金はいくらですか？
@@ -38,8 +38,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="最初の上映の30分前に開場します。" loading="lazy" decoding="async">
+  <figcaption>最初の上映の30分前に開場します。</figcaption>
 </figure>
 
 ## ② どの駐車場・階を使いますか？
@@ -47,8 +47,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 最初の上映の30分前に開場します。土日祝の10時30分前はSPACE B付近の地上に停め、SPACE Aの4番ゲートまで歩きます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
-  <figcaption>精算に備えて映画券を用意します。</figcaption>
+  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="鑑賞後、出庫前に精算機で当日の映画券を認証します。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後、出庫前に精算機で当日の映画券を認証します。</figcaption>
 </figure>
 
 ## ③ どこで駐車割引を受けますか？
@@ -56,8 +56,8 @@ translationKey: "megabox-namyangju-space-one-parking"
 鑑賞後、出庫前に精算機で当日の映画券を認証します。券1枚につき車1台で、3時間20分の駐車は2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
-  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="平日の営業時間外と土日祝の21時以降は地下M区画から1番ホールを利用します。" loading="lazy" decoding="async">
+  <figcaption>平日の営業時間外と土日祝の21時以降は地下M区画から1番ホールを利用します。</figcaption>
 </figure>
 
 ## ④ 割引の合算と例外
@@ -65,11 +65,18 @@ translationKey: "megabox-namyangju-space-one-parking"
 平日の営業時間外と土日祝の21時以降は地下M区画から1番ホールを利用します。現地で駐車場所が変更される場合があります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="다산역の2番出口から徒歩約13分です。" loading="lazy" decoding="async">
+  <figcaption>다산역の2番出口から徒歩約13分です。</figcaption>
 </figure>
 
-## ⑤ アクセスと公式案内
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>다산역 → 2番出口 → 徒歩約13分</td></tr>
+  </tbody>
+</table>
 
 ナビは다산순환로 50に設定します。10時30分〜21時はアウトレットの通常の案内に従います。
 

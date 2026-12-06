@@ -20,8 +20,8 @@ Escanea el código de la entrada en el cajero para tener 6 h gratis desde el acc
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="La entrada de cine da 6 h gratis desde el acceso." loading="lazy" decoding="async">
+  <figcaption>La entrada de cine da 6 h gratis desde el acceso.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Escanea el código de la entrada en el cajero para tener 6 h gratis desde el acc
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영주차장) y Hillstate." loading="lazy" decoding="async">
+  <figcaption>Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영주차장) y Hillstate.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Escanea el código de la entrada en el cajero para tener 6 h gratis desde el acc
 Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영주차장) y Hillstate. Tras unos 50 m, gira al parking del edificio a la izquierda. Usa HALL 4 junto a las columnas 42 y 46 en B2 o B3.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="Antes de salir, escanea el código de parking de la entrada impresa o digital." loading="lazy" decoding="async">
+  <figcaption>Antes de salir, escanea el código de parking de la entrada impresa o digital.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영
 Antes de salir, escanea el código de parking de la entrada impresa o digital. Con validación, 6 h 20 min cuestan ₩1.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="El parking público sirve de referencia para encontrar el giro." loading="lazy" decoding="async">
+  <figcaption>El parking público sirve de referencia para encontrar el giro.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Antes de salir, escanea el código de parking de la entrada impresa o digital. C
 El parking público sirve de referencia para encontrar el giro. Para el descuento, usa el garaje subterráneo indicado por el cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="Desde 금정역, salida 2, a unos 50 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 금정역, salida 2, a unos 50 m a pie.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>금정역 → Salida 2 → A unos 50 m a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la salida 2 de Geumjeong (금정역), líneas 1 y 4, cruza hasta la planta 1 de AK Plaza.
 

@@ -60,11 +60,18 @@ translationKey: "lotte-cinema-sihwa-parking"
 准备当天电影票和车牌号，在三楼售票处或小卖部登记，并确认免费截止时间。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-overflow.webp" alt="地下车库满位时查看指定室外停车场。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>地下车库满位时查看指定室外停车场。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="从정왕역1号出口步行约50米可到达。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>从정왕역1号出口步行约50米可到达。</figcaption>
 </figure>
 
-## ④ 出发前还要确认什么？
+## ④ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>정왕역 → 1号出口 → 步行约50米</td></tr>
+  </tbody>
+</table>
 
 室外停车场在建筑另一侧、背向正往站的巴黎贝甜（파리바게뜨）方向。可在Tmap或Kakao Navi搜索“롯데시네마 시화”。告诉工作人员实际停在哪个车场，核对优惠和超时费。
 
@@ -80,7 +87,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sihwa-overflow.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>路线与停车信息 ↗</strong>
     <span>可查看位置和停车详情。</span>

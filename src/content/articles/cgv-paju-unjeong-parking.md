@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 파주운정 주차"
 coverCaption: "CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최대 6시간 무료입니다. 영화관은 메인동 C HALL에서 4층으로 올라갑니다."
@@ -65,20 +65,32 @@ CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최�
 몰 영업시간인 10~22시 밖에는 차량으로 첫 영화 1시간 전부터 빌리지 센트럴 HALL-C 방면으로 들어갈 수 있습니다. 출차 시간 제한은 없습니다. 도보 이용자는 1층 GATE 2와 3 사이 전용문을 이용합니다. 이 문은 첫 영화 1시간 전에 열리고 마지막 영화 종료 30분 후에 닫힙니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/cgvunjeong-directions.webp" width="1280" height="720" alt="CGV 파주운정은 스타필드빌리지 운정에 있습니다." loading="lazy" decoding="async">
-  <figcaption>CGV 파주운정은 스타필드빌리지 운정에 있습니다.</figcaption>
+  <img src="../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="운정역 1번 출구에서 도보 약 7분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>운정역 1번 출구에서 도보 약 7분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>운정역 → 1번 출구 → 도보 약 7분</td></tr>
+  </tbody>
+</table>
 
 공식 지점 안내에서 첫 회차와 마지막 회차를 확인합니다. 같은 파주운정 이름을 쓰는 다른 영화관과 혼동하지 않도록 주소와 건물명을 함께 확인합니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://m.starfield.co.kr/unjeong/store/direction?move=subway">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-paju-unjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>스타필드 빌리지 운정 교통 안내 ↗</strong><span class="product-link-domain">starfield.co.kr</span></span>
 </a>

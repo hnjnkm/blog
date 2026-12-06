@@ -20,8 +20,8 @@ With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on we
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays." loading="lazy" decoding="async">
+  <figcaption>With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on we
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="Parking tower level 8 connects to department store level 6." loading="lazy" decoding="async">
+  <figcaption>Parking tower level 8 connects to department store level 6.</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on we
 Parking tower level 8 connects to department store level 6. Continue to CGV on level 9. After store hours, use the main building’s underground garage and CGV lifts 1–4.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="After the film, scan the ticket barcode at a garage pay station." loading="lazy" decoding="async">
+  <figcaption>After the film, scan the ticket barcode at a garage pay station.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Parking tower level 8 connects to department store level 6. Continue to CGV on l
 After the film, scan the ticket barcode at a garage pay station. Concession receipts cannot add time. If you drive out without validation, there is no refund.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="Extra time costs ₩1,000 per 10 minutes." loading="lazy" decoding="async">
+  <figcaption>Extra time costs ₩1,000 per 10 minutes.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ After the film, scan the ticket barcode at a garage pay station. Concession rece
 Extra time costs ₩1,000 per 10 minutes. A 3-hour-20-minute Saturday stay with validation costs ₩3,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sinsegye-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="From 죽전역, exit 2, follow the signs to the cinema." loading="lazy" decoding="async">
+  <figcaption>From 죽전역, exit 2, follow the signs to the cinema.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>죽전역 → Exit 2 → Cinema on level 9</td></tr>
+  </tbody>
+</table>
 
 Use exit 2 of Jukjeon Station (죽전역), Suin–Bundang Line. Check the cinema’s listing for any change to the promotion.
 

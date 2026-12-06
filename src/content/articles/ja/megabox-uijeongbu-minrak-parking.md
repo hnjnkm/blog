@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス議政府ミンラクの駐車場"
 coverCaption: "メガボックス議政府ミンラクは5階の売店で当日の映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに1,500ウォンです。"
@@ -67,20 +67,28 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 別の駐車場は現地の料金を確認します。公共交通なら議政府軽電鉄のオリョン駅（어룡역）2番出口から徒歩約1.4kmです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-directions.webp" width="1280" height="720" alt="ミンラク洞のメガタワーを検索します。" loading="lazy" decoding="async">
-  <figcaption>ミンラク洞のメガタワーを検索します。</figcaption>
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="어룡역の2番出口から徒歩約1400mです。" loading="lazy" decoding="async">
+  <figcaption>어룡역の2番出口から徒歩約1400mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>어룡역 → 2番出口 → 徒歩約1400m</td></tr>
+    <tr><th scope="row">鉄道</th><td>송산역 → 2番出口 → 徒歩約1600m</td></tr>
+  </tbody>
+</table>
 
 公式サイトの「극장정보」で駐車条件、「상영시간표」で上映時刻を確認できます。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

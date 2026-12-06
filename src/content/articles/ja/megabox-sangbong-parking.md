@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking.jpg"
+cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス上鳳の駐車場"
 coverCaption: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "megabox-sangbong-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-rates-en.webp" width="1280" height="720" alt="上映室に入る際に車両番号を登録すると入庫から3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>上映室に入る際に車両番号を登録すると入庫から3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "megabox-sangbong-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="安山ビル（안산빌딩）地下1階の機械式駐車場です。" loading="lazy" decoding="async">
+  <figcaption>安山ビル（안산빌딩）地下1階の機械式駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "megabox-sangbong-parking"
 安山ビル（안산빌딩）地下1階の機械式駐車場です。車高の高いSUVやRVは利用できません。 ナビは망우로30길 3に設定します。機械式のため入庫だけでなく出庫でも待つ場合があります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="入場時に車両番号を登録し、超過分はカードで支払います。" loading="lazy" decoding="async">
+  <figcaption>入場時に車両番号を登録し、超過分はカードで支払います。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "megabox-sangbong-parking"
 入場時に車両番号を登録し、超過分はカードで支払います。機械式駐車場では係員の指示に従います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/sangbong-overflow.webp" width="1280" height="720" alt="認証後3時間20分なら1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>認証後3時間20分なら1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,19 @@ translationKey: "megabox-sangbong-parking"
 認証後3時間20分なら1,000ウォンです。車高・車幅・重量の具体的な上限は公開されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" width="1280" height="720" alt="중랑역の3 · 4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>중랑역の3 · 4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>중랑역 → 3 · 4番出口</td></tr>
+    <tr><th scope="row">鉄道</th><td>상봉역 → 5 · 6番出口 → 徒歩約20分</td></tr>
+  </tbody>
+</table>
 
 中浪駅（중랑역）3・4番出口が案内されています。上鳳駅5・6番出口からは徒歩約1.2kmです。
 
@@ -79,6 +87,6 @@ translationKey: "megabox-sangbong-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sangbong-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

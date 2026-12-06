@@ -60,11 +60,18 @@ Enter through the **left lane by Lotteria (롯데리아)**. The right-hand entra
 Have your ticket and licence plate number ready. Ask the level 3 counter to validate before leaving and check when the free period ends.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-overflow.webp" alt="When the garage is full, head toward the designated outdoor lot." width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>When the garage is full, head toward the designated outdoor lot.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="It is 50 m on foot from 정왕역, exit 1." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>It is 50 m on foot from 정왕역, exit 1.</figcaption>
 </figure>
 
-## ④ What else should I check?
+## ④ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>정왕역 → Exit 1 → 50 m on foot</td></tr>
+  </tbody>
+</table>
 
 The outdoor lot is on the opposite side of the building from Jeongwang Station, toward Paris Baguette (파리바게뜨). Look up 롯데시네마 시화 in Tmap or Kakao Navi. Tell staff which lot you used and confirm its discount and overage before departure.
 
@@ -80,7 +87,7 @@ The outdoor lot is on the opposite side of the building from Jeongwang Station, 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sihwa-overflow.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Directions and parking information ↗</strong>
     <span>Check the location and parking details.</span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Siheung Baegot parking"
 coverCaption: "Give your plate number at the level 7 box office or concessions to get three hours free from entry."
@@ -21,7 +21,7 @@ Give your plate number at the level 7 box office or concessions to get three hou
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabaegot-rates-en.webp" width="1280" height="720" alt="Give your plate number at the level 7 box office or concessions to get three hours free from entry." loading="lazy" decoding="async">
-  <figcaption>Check the parking allowance for your screening.</figcaption>
+  <figcaption>Give your plate number at the level 7 box office or concessions to get three hours free from entry.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -38,8 +38,8 @@ Give your plate number at the level 7 box office or concessions to get three hou
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
-  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+  <img src="../../../images/cinema/megabaegot-entry.webp" width="1280" height="720" alt="Use levels B1 and B2 at the M Plus building (M플러스)." loading="lazy" decoding="async">
+  <figcaption>Use levels B1 and B2 at the M Plus building (M플러스).</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
@@ -47,8 +47,8 @@ Give your plate number at the level 7 box office or concessions to get three hou
 Use levels B1 and B2 at the M Plus building (M플러스). CGV Baegot is at Venice Square. For Megabox, search for 배곧3로 96 and confirm the M Plus building name.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
-  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+  <img src="../../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="Register your plate at the level 7 counter and use the self-service machine on the way out." loading="lazy" decoding="async">
+  <figcaption>Register your plate at the level 7 counter and use the self-service machine on the way out.</figcaption>
 </figure>
 
 ## ③ Validation and exit
@@ -56,8 +56,8 @@ Use levels B1 and B2 at the M Plus building (M플러스). CGV Baegot is at Venic
 Register your plate at the level 7 counter and use the self-service machine on the way out.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
-  <figcaption>Some visits require extra planning.</figcaption>
+  <img src="../../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="With validation, 3 hours 20 minutes costs ₩1,000." loading="lazy" decoding="async">
+  <figcaption>With validation, 3 hours 20 minutes costs ₩1,000.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
@@ -65,11 +65,18 @@ Register your plate at the level 7 counter and use the self-service machine on t
 With validation, 3 hours 20 minutes costs ₩1,000. Because spaces are limited, the branch recommends public transport.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
-  <figcaption>Use the map to find the right cinema building.</figcaption>
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" width="1280" height="720" alt="It is 1500 m on foot from 오이도역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 1500 m on foot from 오이도역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>오이도역 → Exit 1 → 1500 m on foot</td></tr>
+  </tbody>
+</table>
 
 For rail, use Oido Station (오이도역) exit 1. The cinema gives a walking distance of about 1.5 km.
 
@@ -79,6 +86,6 @@ For rail, use Oido Station (오이도역) exit 1. The cinema gives a walking dis
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabaegot-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

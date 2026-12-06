@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking.jpg"
+cover: "/images/covers/cgv-yatap-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV野塔の駐車場"
 coverCaption: "映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。"
@@ -21,7 +21,7 @@ translationKey: "cgv-yatap-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-rates-en.webp" width="1280" height="720" alt="映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "cgv-yatap-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="テマポリス（테마폴리스）の地上駐車場を利用します。" loading="lazy" decoding="async">
+  <figcaption>テマポリス（테마폴리스）の地上駐車場を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "cgv-yatap-parking"
 テマポリス（테마폴리스）の地上駐車場を利用します。映画館は地下2階ですが、地下駐車場は割引対象外です。 入庫時は地上駐車場の表示を確認します。映画館のある階と駐車割引の対象は別です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="鑑賞後、端末の주차인증を選び、券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>鑑賞後、端末の주차인증を選び、券の下のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "cgv-yatap-parking"
 鑑賞後、端末の주차인증を選び、券の下のバーコードを読み取ります。モバイル券はQRを押すとバーコードが表示されます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="3時間30分停めると、認証後は1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>3時間30分停めると、認証後は1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "cgv-yatap-parking"
 3時間30分停めると、認証後は1,000ウォンです。鑑賞前に精算すると割引が適用されないため、鑑賞後に手続きします。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="야탑역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>야탑역の4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>야탑역 → 4番出口</td></tr>
+  </tbody>
+</table>
 
 水仁・盆唐線の野塔駅（야탑역）4番出口を利用します。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-yatap-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

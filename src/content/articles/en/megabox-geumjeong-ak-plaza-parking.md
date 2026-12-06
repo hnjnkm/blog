@@ -20,8 +20,8 @@ Scan your ticket barcode at the pay station for 6 hours free from entry, then pa
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="Viewers get 6 hours free from entry." loading="lazy" decoding="async">
+  <figcaption>Viewers get 6 hours free from entry.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Scan your ticket barcode at the pay station for 6 hours free from entry, then pa
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in." loading="lazy" decoding="async">
+  <figcaption>Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in.</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Scan your ticket barcode at the pay station for 6 hours free from entry, then pa
 Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in. Use HALL 4 by pillars 42 and 46 on B2 or B3.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="Scan the parking barcode on your paper or mobile ticket at the pay station before exit." loading="lazy" decoding="async">
+  <figcaption>Scan the parking barcode on your paper or mobile ticket at the pay station before exit.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차
 Scan the parking barcode on your paper or mobile ticket at the pay station before exit. With validation, a 6-hour-20-minute stay costs ₩1,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="The public lot is a landmark for the turning." loading="lazy" decoding="async">
+  <figcaption>The public lot is a landmark for the turning.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ Scan the parking barcode on your paper or mobile ticket at the pay station befor
 The public lot is a landmark for the turning. The cinema directs drivers to the building’s underground garage for the discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="It is 50 m on foot from 금정역, exit 2." loading="lazy" decoding="async">
+  <figcaption>It is 50 m on foot from 금정역, exit 2.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>금정역 → Exit 2 → 50 m on foot</td></tr>
+  </tbody>
+</table>
 
 From exit 2 of Geumjeong Station (금정역), lines 1 and 4, cross to AK Plaza level 1.
 

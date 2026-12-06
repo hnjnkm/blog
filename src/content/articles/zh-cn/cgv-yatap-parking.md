@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking.jpg"
+cover: "/images/covers/cgv-yatap-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 野塔停车"
 coverCaption: "观影后验证电影票，指定地上停车场免费3小时。"
@@ -21,7 +21,7 @@ translationKey: "cgv-yatap-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-rates-en.webp" width="1280" height="720" alt="观影后验证电影票，指定地上停车场免费3小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>观影后验证电影票，指定地上停车场免费3小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "cgv-yatap-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="使用Themapolis（테마폴리스）地上停车场。" loading="lazy" decoding="async">
+  <figcaption>使用Themapolis（테마폴리스）地上停车场。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "cgv-yatap-parking"
 使用Themapolis（테마폴리스）地上停车场。影院在地下2层，但地下车库不享优惠。 入场时看清地上停车场标识。影院所在楼层并不等于可享停车优惠的楼层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="观影后在停车自助机选择주차인증，扫描票底条码。" loading="lazy" decoding="async">
+  <figcaption>观影后在停车自助机选择주차인증，扫描票底条码。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "cgv-yatap-parking"
 观影后在停车自助机选择주차인증，扫描票底条码。手机票可点二维码显示条形码。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="完成验证后，停3小时30分钟需付1,000韩元。" loading="lazy" decoding="async">
+  <figcaption>完成验证后，停3小时30分钟需付1,000韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "cgv-yatap-parking"
 完成验证后，停3小时30分钟需付1,000韩元。观影前提前结算无法获得优惠，请在电影结束后办理。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yatap-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="从야탑역4号出口前往影院。" loading="lazy" decoding="async">
+  <figcaption>从야탑역4号出口前往影院。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>야탑역 → 4号出口</td></tr>
+  </tbody>
+</table>
 
 可从水仁盆唐线野塔站（야탑역）4号口出站。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-yatap-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

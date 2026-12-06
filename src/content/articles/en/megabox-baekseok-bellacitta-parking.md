@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Baekseok Bellacitta parking"
 coverCaption: "Megabox Baekseok Bellacitta offers 4 hours free from entry with lobby registration. Extra time costs ₩500 per 10 min."
@@ -67,20 +67,27 @@ Have your plate number handy and register on the lobby tablet before entering th
 If you shop or eat afterwards, eligible store discounts can bring the total free time up to ten hours. Confirm eligibility with the shop. The cinema alone gives four hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-directions.webp" width="1280" height="720" alt="The cinema is in Bellacitta’s main mall building." loading="lazy" decoding="async">
-  <figcaption>The cinema is in Bellacitta’s main mall building.</figcaption>
+  <img src="../../../images/cinema/megabox-baekseok-bellacitta-parking-transit.webp" width="1280" height="720" alt="Use 백석역, exit 8 for the cinema." loading="lazy" decoding="async">
+  <figcaption>Use 백석역, exit 8 for the cinema.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>백석역 → Exit 8</td></tr>
+  </tbody>
+</table>
 
 The official guide also lists exit 8 of Baekseok Station (백석역), Line 3, for visitors arriving by subway.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Byeolnae"
 coverCaption: "Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matrícula. Usa Gate 2 en la planta 1."
@@ -67,21 +67,28 @@ Facilita la matrícula al personal de 스위트샵 antes de salir. No hay reembo
 El cine da hasta tres horas. Consulta en cada establecimiento qué descuento ofrece. La sucursal recomienda transporte público cuando hay poca disponibilidad.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-directions.webp" width="1280" height="720" alt="Este cine está en 별내중앙로 10." loading="lazy" decoding="async">
-  <figcaption>Este cine está en 별내중앙로 10.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="Desde 별내역, salida 2, a unos 5 min a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 별내역, salida 2, a unos 5 min a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>별내역 → Salida 2 → A unos 5 min a pie</td></tr>
+  </tbody>
+</table>
 
 Megabox Byeolnae está en otro edificio, en 두물로 19. Comprueba la marca y la dirección en el mapa.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

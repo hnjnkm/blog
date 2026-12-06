@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking.jpg"
+cover: "/images/covers/cgv-ansan-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 安山停车"
 coverCaption: "验证电影票后可免费停车3小时。"
@@ -21,7 +21,7 @@ translationKey: "cgv-ansan-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-rates-en.webp" width="1280" height="720" alt="验证电影票后可免费停车3小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>验证电影票后可免费停车3小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "cgv-ansan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="使用NC百货地下2至5层车库，影院在A馆6层。" loading="lazy" decoding="async">
+  <figcaption>使用NC百货地下2至5层车库，影院在A馆6层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "cgv-ansan-parking"
 使用NC百货地下2至5层车库，影院在A馆6层。 导航核对광덕대로 194与NC百货A馆。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="在停车楼层的缴费机扫描纸质票底部条码。" loading="lazy" decoding="async">
+  <figcaption>在停车楼层的缴费机扫描纸质票底部条码。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "cgv-ansan-parking"
 在停车楼层的缴费机扫描纸质票底部条码。手机票需点击二维码调出条形码。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/cgvansan-overflow.webp" width="1280" height="720" alt="停车3小时20分钟，验证后需付2,200韩元。" loading="lazy" decoding="async">
+  <figcaption>停车3小时20分钟，验证后需付2,200韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "cgv-ansan-parking"
 停车3小时20分钟，验证后需付2,200韩元。百货营业时间外，请走A馆后门。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="从중앙역2号出口步行约15分钟可到达。" loading="lazy" decoding="async">
+  <figcaption>从중앙역2号出口步行约15分钟可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>중앙역 → 2号出口 → 步行约15分钟</td></tr>
+  </tbody>
+</table>
 
 中央站（중앙역）2号口步行约15分钟。周末及节假日车位可能较紧张。
 
@@ -79,6 +86,6 @@ translationKey: "cgv-ansan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvansan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -58,8 +58,8 @@ Set navigation to 능동로 289. The garage uses a mechanical lift and cannot ta
 Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and leave at 5:30 p.m., you pay ₩6,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gunja-overflow.webp" width="1280" height="720" alt="The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access." loading="lazy" decoding="async">
-  <figcaption>The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access.</figcaption>
+  <img src="../../../images/cinema/gunja-overflow.webp" width="1280" height="720" alt="The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&amp;G Service at 02-3409-5568 for hours and access." loading="lazy" decoding="async">
+  <figcaption>The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&amp;G Service at 02-3409-5568 for hours and access.</figcaption>
 </figure>
 
 ## ④ Exceptions to plan for
@@ -67,11 +67,18 @@ Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and l
 The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gunja-directions.webp" width="1280" height="720" alt="Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University." loading="lazy" decoding="async">
-  <figcaption>Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University.</figcaption>
+  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 군자역, exit 7." loading="lazy" decoding="async">
+  <figcaption>It is 3 min on foot from 군자역, exit 7.</figcaption>
 </figure>
 
-## ⑤ Official information and public transport
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>군자역 → Exit 7 → 3 min on foot</td></tr>
+  </tbody>
+</table>
 
 Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University.
 

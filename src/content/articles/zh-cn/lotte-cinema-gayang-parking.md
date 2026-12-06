@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院加阳停车"
 coverCaption: "在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-gayang-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-rates-en.webp" width="1280" height="720" alt="在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <img src="../../../images/cinema/gayang-rates-en.webp" width="1280" height="720" alt="在4层小卖部登记车牌后，从入场起免费3小时。" loading="lazy" decoding="async">
+  <figcaption>在4层小卖部登记车牌后，从入场起免费3小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-gayang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/gayang-entry.webp" width="1280" height="720" alt="使用Geumbu Tower（금부타워）停车场。" loading="lazy" decoding="async">
+  <figcaption>使用Geumbu Tower（금부타워）停车场。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-gayang-parking"
 使用Geumbu Tower（금부타워）停车场。从上岩方向来，可走加阳站8号口右侧小路绕行进车库。 导航输入양천로 476并核对금부타워。从麻谷方向来，经过阳川乡校站后约1公里走右侧入口。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="在4层登记车牌，离场时在1层出口用信用卡付超时费。" loading="lazy" decoding="async">
+  <figcaption>在4层登记车牌，离场时在1层出口用信用卡付超时费。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-gayang-parking"
 在4层登记车牌，离场时在1层出口用信用卡付超时费。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="仅用影院优惠停3小时20分钟需付2,000韩元。" loading="lazy" decoding="async">
+  <figcaption>仅用影院优惠停3小时20分钟需付2,000韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-gayang-parking"
 仅用影院优惠停3小时20分钟需付2,000韩元。未登记便付费离场无法退款。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" width="1280" height="720" alt="从가양역9号出口步行约50米可到达。" loading="lazy" decoding="async">
+  <figcaption>从가양역9号出口步行约50米可到达。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>가양역 → 9号出口 → 步行约50米</td></tr>
+  </tbody>
+</table>
 
 地铁9号线加阳站（가양역）9号口直走约50米，从左侧大楼进入。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-gayang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

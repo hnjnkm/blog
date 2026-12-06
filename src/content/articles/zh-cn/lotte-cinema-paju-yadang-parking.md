@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州野塘停车"
 coverCaption: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。"
@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pajuyadang-rates-en.webp" width="1280" height="720" alt="进入7层影厅区时登记车牌，可免费停车3小时30分钟。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>进入7层影厅区时登记车牌，可免费停车3小时30分钟。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/pajuyadang-entry.webp" width="1280" height="720" alt="导航至경의로 1074的Samyung Cinema（삼융시네마）。" loading="lazy" decoding="async">
+  <figcaption>导航至경의로 1074的Samyung Cinema（삼융시네마）。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 导航至경의로 1074的Samyung Cinema（삼융시네마）。官方未单独标明停车楼层或车辆入口。 影院地址标注6层，停车登记设备在7层。停好车后记下楼层和车位。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/pajuyadang-validation.webp" width="1280" height="720" alt="进入7层影厅区时，在停车登记机输入车牌号。" loading="lazy" decoding="async">
+  <figcaption>进入7层影厅区时，在停车登记机输入车牌号。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 进入7层影厅区时，在停车登记机输入车牌号。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="超出免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
+  <figcaption>超出免费时长30分钟需付1,500韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 超出免费时长30分钟需付1,500韩元。官方未列出其他优惠车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" width="1280" height="720" alt="从야당역1 · 2号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从야당역1 · 2号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>야당역 → 1 · 2号出口 → 影院在6层</td></tr>
+  </tbody>
+</table>
 
 从京义中央线野塘站（야당역）1号或2号口前往Samyung Cinema 6层。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pajuyadang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

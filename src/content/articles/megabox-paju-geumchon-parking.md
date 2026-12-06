@@ -65,11 +65,18 @@ coverCaption: "4층 매표소 차량 등록 후 입차부터 3시간 무료입�
 지하가 만차일 때 공식 안내는 주변 유료 공영주차장 이용을 안내합니다. 특정 공영주차장이나 요율은 명시하지 않아 입차 전에 현장 표지의 요금과 운영시간을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/geumchon-directions-ira.webp" width="1280" height="720" alt="경의중앙선 금촌역 1번 출구에서 도보 약 5분입니다." loading="lazy" decoding="async">
-  <figcaption>경의중앙선 금촌역 1번 출구에서 도보 약 5분입니다.</figcaption>
+  <img src="../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="금촌역 1번 출구에서 도보 약 5분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>금촌역 1번 출구에서 도보 약 5분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 금촌역에서 가는 길
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>금촌역 → 1번 출구 → 도보 약 5분</td></tr>
+  </tbody>
+</table>
 
 차 없이 방문하면 금촌역 1번 출구에서 도보 약 5분입니다. 관람할 날짜의 회차와 최신 주차 조건은 아래 공식 지점 페이지에서 확인할 수 있습니다.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking.jpg"
+cover: "/images/covers/cgv-gimpo-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 김포 주차"
 coverCaption: "CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시간 무료입니다. 상가 차량은 지하 1~2층을 이용합니다."
@@ -65,20 +65,27 @@ CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시�
 공식 안내에 따르면 재입차 시에는 다시 주차 인증이 가능합니다. 건물 내 다른 판매시설에서 주차 할인을 받았다면 CGV 3시간과 매장 2시간을 합쳐 최대 5시간 무료입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pungmu-directions.webp" width="1280" height="720" alt="풍무로 128 건물 5층이 CGV 김포입니다." loading="lazy" decoding="async">
-  <figcaption>풍무로 128 건물 5층이 CGV 김포입니다.</figcaption>
+  <img src="../../images/cinema/cgv-gimpo-parking-transit.webp" width="1280" height="720" alt="풍무역 2번 출구에서 도보 약 20분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>풍무역 2번 출구에서 도보 약 20분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>풍무역 → 2번 출구 → 도보 약 20분</td></tr>
+  </tbody>
+</table>
 
 김포운양점이나 김포한강점과 다른 지점입니다. 지도에서 풍무동 주소를 확인하고 공식 페이지에서 상영시간을 살펴봅니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

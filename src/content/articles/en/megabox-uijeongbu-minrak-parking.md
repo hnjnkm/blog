@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Uijeongbu Minrak parking"
 coverCaption: "Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket validation. Then ₩1,500 per 30 minutes."
@@ -67,20 +67,28 @@ Present your same-day ticket. Screens are entered from level 6 or 8, so stop on 
 Check the posted rates for any other lot. The cinema recommends transit or walking because spaces are limited. Eoryong Station (어룡역), exit 2, is about 1.4 km away on foot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-directions.webp" width="1280" height="720" alt="The branch is in Megatower in Minrak-dong." loading="lazy" decoding="async">
-  <figcaption>The branch is in Megatower in Minrak-dong.</figcaption>
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="It is 1400 m on foot from 어룡역, exit 2." loading="lazy" decoding="async">
+  <figcaption>It is 1400 m on foot from 어룡역, exit 2.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>어룡역 → Exit 2 → 1400 m on foot</td></tr>
+    <tr><th scope="row">Rail</th><td>송산역 → Exit 2 → 1600 m on foot</td></tr>
+  </tbody>
+</table>
 
 On the official page, use 극장정보 for parking and 상영시간표 for showtimes.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

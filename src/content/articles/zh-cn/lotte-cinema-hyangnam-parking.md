@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院香南停车"
 coverCaption: "乐天影院香南当天观影，在7层小卖部登记车辆后可免费停车3小时。出场后30分钟内再次进场不能登记免费停车。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-hyangnam-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-rates-en.webp" width="1280" height="720" alt="当天观影并登记可免费停车3小时。" loading="lazy" decoding="async">
-  <figcaption>当天观影并登记可免费停车3小时。</figcaption>
+  <img src="../../../images/cinema/hyangnam-rates-en.webp" width="1280" height="720" alt="观影并登记 · 免费3小时。" loading="lazy" decoding="async">
+  <figcaption>观影并登记 · 免费3小时。</figcaption>
 </figure>
 
 ## ① 没登记怎么收费？
@@ -67,20 +67,27 @@ translationKey: "lotte-cinema-hyangnam-parking"
 如果出场办事后又回来，重新进场产生的停车费也不能退。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-directions.webp" width="1280" height="720" alt="地址是华城市香南邑「상신하길로298번길 7-21」。" loading="lazy" decoding="async">
-  <figcaption>地址是华城市香南邑「상신하길로298번길 7-21」。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-hyangnam-parking-transit.webp" width="1280" height="720" alt="可乘32-3 · 78 · 80 · 81路，在롯데시네마 향남부영7站下车。" loading="lazy" decoding="async">
+  <figcaption>可乘32-3 · 78 · 80 · 81路，在롯데시네마 향남부영7站下车。</figcaption>
 </figure>
 
-## ⑤ 官方信息与导航
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">公交</th><td>롯데시네마 향남부영7 → 公交 32-3 · 78 · 80 · 81</td></tr>
+  </tbody>
+</table>
 
 车位紧张时影院建议乘公共交通。如果想叠加楼内商家的优惠，请向商家核对规则。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

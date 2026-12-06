@@ -21,7 +21,7 @@ Al validar tienes 4 horas gratis: una base más tres por la película. Después 
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-rates-en.webp" width="1280" height="720" alt="Al validar tienes 4 horas gratis: una base más tres por la película." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Al validar tienes 4 horas gratis: una base más tres por la película.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Al validar tienes 4 horas gratis: una base más tres por la película. Después 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="Usa B2–B4 de CGV Square." loading="lazy" decoding="async">
+  <figcaption>Usa B2–B4 de CGV Square.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Al validar tienes 4 horas gratis: una base más tres por la película. Después 
 Usa B2–B4 de CGV Square. El ascensor 5 está junto a las columnas 60, 135 y 93, respectivamente. El ascensor 5 lleva hacia el vestíbulo. El 3 desemboca en el pasillo de salida de las salas; sigue la señalización al vestíbulo.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="Valida la entrada en el quiosco de parking del vestíbulo de la planta 4 antes de salir." loading="lazy" decoding="async">
+  <figcaption>Valida la entrada en el quiosco de parking del vestíbulo de la planta 4 antes de salir.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa B2–B4 de CGV Square. El ascensor 5 está junto a las columnas 60, 135 y 93
 Valida la entrada en el quiosco de parking del vestíbulo de la planta 4 antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/ori-overflow.webp" width="1280" height="720" alt="Con la validación, 4 h 20 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Con la validación, 4 h 20 min cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Valida la entrada en el quiosco de parking del vestíbulo de la planta 4 antes d
 Con la validación, 4 h 20 min cuestan ₩1.000. Si sales sin validar, pierdes las tres horas de cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="Desde 오리역, salida 6, a unos 80 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 오리역, salida 6, a unos 80 m a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>오리역 → Salida 6 → A unos 80 m a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la salida 6 de Ori (오리역), camina unos 80 m y cruza hasta CGV Square.
 
@@ -79,6 +86,6 @@ Desde la salida 6 de Ori (오리역), camina unos 80 m y cruza hasta CGV Square.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

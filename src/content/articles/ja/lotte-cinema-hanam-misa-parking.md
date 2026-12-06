@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-rates-en.webp" width="1280" height="720" alt="公式案内では建物の地下駐車場を4時間無料で利用できます。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <figcaption>公式案内では建物の地下駐車場を4時間無料で利用できます。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="現代知識産業センター2次の地下駐車場です。" loading="lazy" decoding="async">
+  <figcaption>現代知識産業センター2次の地下駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 現代知識産業センター2次の地下駐車場です。映画館はC棟（C동）地下1階にあります。 ナビで미사대로 520を確認します。建物に着いたらC棟の表示をたどり、エレベーターかエスカレーターで地下1階に下ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="公式案内には認証端末や車両登録場所の記載がありません。" loading="lazy" decoding="async">
+  <figcaption>公式案内には認証端末や車両登録場所の記載がありません。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 公式案内には認証端末や車両登録場所の記載がありません。出庫前に映画館で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="無料時間を30分超えると1,500ウォンです。" loading="lazy" decoding="async">
+  <figcaption>無料時間を30分超えると1,500ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 無料時間を30分超えると1,500ウォンです。提携先の別駐車場は案内されていないため、ほかに停める場合は掲示料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="하남풍산역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>하남풍산역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>하남풍산역 → 1番出口 → 映画館は地下1階</td></tr>
+  </tbody>
+</table>
 
 地下鉄5号線の河南豊山駅（하남풍산역）1番出口を利用できます。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hanammisa-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

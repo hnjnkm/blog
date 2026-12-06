@@ -20,8 +20,8 @@ Register at the entrance to the screens for 4 hours free with a same-day film. E
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="Register at the entrance to the screens for 4 hours free with a same-day film." loading="lazy" decoding="async">
+  <figcaption>Register at the entrance to the screens for 4 hours free with a same-day film.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Register at the entrance to the screens for 4 hours free with a same-day film. E
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1–B4." loading="lazy" decoding="async">
+  <figcaption>At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1–B4.</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Register at the entrance to the screens for 4 hours free with a same-day film. E
 At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1–B4. Take the HALL 3 lift to the cinema on level 5.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="Register your plate on the tablet to the left of the screen entrance." loading="lazy" decoding="async">
+  <figcaption>Register your plate on the tablet to the left of the screen entrance.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1�
 Register your plate on the tablet to the left of the screen entrance. The garage pay station cannot add the cinema discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="If you skip registration, the standard rate applies and there is no refund." loading="lazy" decoding="async">
+  <figcaption>If you skip registration, the standard rate applies and there is no refund.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ Register your plate on the tablet to the left of the screen entrance. The garage
 If you skip registration, the standard rate applies and there is no refund. The building caps free parking at four hours; 20 minutes extra costs ₩1,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="It is 150 m on foot from 명지대역, exit 1." loading="lazy" decoding="async">
+  <figcaption>It is 150 m on foot from 명지대역, exit 1.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>명지대역 → Exit 1 → 150 m on foot</td></tr>
+  </tbody>
+</table>
 
 From Myongji University Station (명지대역) exit 1, walk 150 m toward the university. The pedestrian entrance is on level 1 by the university junction.
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광명사거리 주차"
 coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다."
@@ -19,7 +19,7 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 
 <figure class="section-illustration">
   <img src="../../images/cinema/gmjunction-rates-ko.webp" width="1280" height="720" alt="당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다." loading="lazy" decoding="async">
-  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+  <figcaption>당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다.</figcaption>
 </figure>
 
 ## ① 주차비와 무료 시간
@@ -36,8 +36,8 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gmjunction-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+  <img src="../../images/cinema/gmjunction-entry.webp" width="1280" height="720" alt="크로앙스 건물 지하주차장만 이용할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>크로앙스 건물 지하주차장만 이용할 수 있습니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
@@ -45,8 +45,8 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 크로앙스 건물 지하주차장만 이용할 수 있습니다. 지점은 주차 공간이 매우 협소하다고 안내합니다. 광명아울렛은 일직로 17의 다른 지점입니다. 광명사거리점은 오리로 970의 크로앙스 7층을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gmjunction-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
-  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+  <img src="../../images/cinema/gmjunction-validation.webp" width="1280" height="720" alt="주차권을 챙겨 당일 영화표와 함께 제시합니다." loading="lazy" decoding="async">
+  <figcaption>주차권을 챙겨 당일 영화표와 함께 제시합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
@@ -54,8 +54,8 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 주차권을 챙겨 당일 영화표와 함께 제시합니다. 지정 창구나 기기는 공식 안내에 상세히 나오지 않아 출차 전에 영화관에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
-  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+  <img src="../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="3시간 30분 주차하면 할인 적용 후 2,000원입니다." loading="lazy" decoding="async">
+  <figcaption>3시간 30분 주차하면 할인 적용 후 2,000원입니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
@@ -63,11 +63,18 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 3시간 30분 주차하면 할인 적용 후 2,000원입니다. 주말에 자리가 없을 때는 별도 할인 주차장을 가정하지 말고 대중교통 이용을 고려합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gmjunction-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
-  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="광명사거리역 10번 출구에서 7층 영화관으로 이동합니다." loading="lazy" decoding="async">
+  <figcaption>광명사거리역 10번 출구에서 7층 영화관으로 이동합니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>광명사거리역 → 10번 출구 → 영화관 7층</td></tr>
+  </tbody>
+</table>
 
 7호선 광명사거리역 10번 출구 방향입니다. 건물이 닫혔다면 10번 출구 밖 오른쪽 크로앙스 두 번째 입구에서 엘리베이터를 탑니다.
 
@@ -77,6 +84,6 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/gmjunction-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

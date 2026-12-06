@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pyeongtaek-parking.webp"
-shareImage: "/images/og/covers/cgv-pyeongtaek-parking.jpg"
+cover: "/images/covers/cgv-pyeongtaek-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-pyeongtaek-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV平沢の駐車場"
 coverCaption: "AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週末2,000ウォンです。時間外は条件が異なります。"
@@ -20,8 +20,8 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-rates-en.webp" width="1280" height="720" alt="AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週末2,000ウォンです。時間外は条件が異なります。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-rates-en.webp" width="1280" height="720" alt="AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週末2,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週末2,000ウォンです。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-entry.webp" width="1280" height="720" alt="営業時間内は地上3〜5階、時間外は4階に駐車して上り坂側の東入口を使います。" loading="lazy" decoding="async">
+  <figcaption>営業時間内は地上3〜5階、時間外は4階に駐車して上り坂側の東入口を使います。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 営業時間内は地上3〜5階、時間外は4階に駐車して上り坂側の東入口を使います。 映画館は8階です。時間外に車で来たら4階東入口から館内のエレベーターを利用します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="無人精算機で映画券を認証します。" loading="lazy" decoding="async">
+  <figcaption>無人精算機で映画券を認証します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 無人精算機で映画券を認証します。時間外に3・5階の出口が使えない場合は4階から屋外の駐車場階段を使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/cgvpyeongtaek-overflow.webp" width="1280" height="720" alt="10時30分前の出庫または夜の指定時刻以降の入庫は、月〜金が4時間無料、土日祝は4時間1,000ウォンです。" loading="lazy" decoding="async">
+  <figcaption>10時30分前の出庫または夜の指定時刻以降の入庫は、月〜金が4時間無料、土日祝は4時間1,000ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 10時30分前の出庫または夜の指定時刻以降の入庫は、月〜金が4時間無料、土日祝は4時間1,000ウォンです。夜の基準は月〜木・日20時、金・土・祝21時です。平日の営業時間内に4時間20分停めると2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvpyeongtaek-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" width="1280" height="720" alt="평택역から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <figcaption>평택역から映画館のある階へ向かいます。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>평택역 → 映画館は8階</td></tr>
+  </tbody>
+</table>
 
 1号線の平沢駅（평택역）直結です。時間外の徒歩入館は駅ビル3階のアートボックス右のエレベーターを使います。
 
@@ -79,6 +86,6 @@ AKプラザ営業時間内に認証すると4時間で平日1,000ウォン、週
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8F%89%ED%83%9D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvpyeongtaek-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking.jpg"
+cover: "/images/covers/cgv-cheonho-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 천호 주차"
 coverCaption: "CGV 천호는 영화 관람 후 4층 로비 QR로 할인 결제하면 3시간에 3,000원입니다. 이후 10분당 1,000원입니다."
@@ -65,20 +65,27 @@ QR을 열어 차량을 조회하고 웹에서 영화 관람 할인으로 결제�
 관람 횟수와 관계없이 하루 한 번만 적용됩니다. 홈플러스나 건물 내 다른 매장 할인과도 합산할 수 없어, 영화 뒤에 장을 볼 예정이라면 전체 주차 시간을 기준으로 요금을 계산합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/cheonho-directions.webp" width="1280" height="720" alt="목적지는 양재대로 1571의 홈플러스 건물입니다." loading="lazy" decoding="async">
-  <figcaption>목적지는 양재대로 1571의 홈플러스 건물입니다.</figcaption>
+  <img src="../../images/cinema/cgv-cheonho-parking-transit.webp" width="1280" height="720" alt="굽은다리역 1번 출구에서 도보 약 1분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>굽은다리역 1번 출구에서 도보 약 1분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>굽은다리역 → 1번 출구 → 도보 약 1분</td></tr>
+  </tbody>
+</table>
 
 주차장이 협소해 지점은 대중교통을 권합니다. 지하철 5호선 굽은다리역 1번 출구에서 도보 약 1분이며, 주차 조건과 회차는 공식 안내에서 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -20,8 +20,8 @@ Register at the cinema before the film for a four-hour parking discount from ent
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
-  <figcaption>Check how much time the cinema discount covers.</figcaption>
+  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="Register at the cinema before the film for a four-hour parking discount from entry." loading="lazy" decoding="async">
+  <figcaption>Register at the cinema before the film for a four-hour parking discount from entry.</figcaption>
 </figure>
 
 ## ① How much does parking cost?
@@ -38,8 +38,8 @@ Register at the cinema before the film for a four-hour parking discount from ent
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
-  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="Search for 동탄역 메가박스 in navigation and use the B2 retail garage (상가 주차장)." loading="lazy" decoding="async">
+  <figcaption>Search for 동탄역 메가박스 in navigation and use the B2 retail garage (상가 주차장).</figcaption>
 </figure>
 
 ## ② Which garage and level should I use?
@@ -47,8 +47,8 @@ Register at the cinema before the film for a four-hour parking discount from ent
 Search for 동탄역 메가박스 in navigation and use the B2 retail garage (상가 주차장). Apartment and officetel garages do not qualify.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
-  <figcaption>Keep the film ticket handy for validation.</figcaption>
+  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="After entering the screening area, register on the laptop in the corridor (입장로) before the film." loading="lazy" decoding="async">
+  <figcaption>After entering the screening area, register on the laptop in the corridor (입장로) before the film.</figcaption>
 </figure>
 
 ## ③ Where do I validate?
@@ -56,8 +56,8 @@ Search for 동탄역 메가박스 in navigation and use the B2 retail garage (�
 After entering the screening area, register on the laptop in the corridor (입장로) before the film. The B2 pay station cannot validate parking. Twenty minutes beyond the allowance costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
-  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="After a discounted exit, returning within an hour does not qualify." loading="lazy" decoding="async">
+  <figcaption>After a discounted exit, returning within an hour does not qualify.</figcaption>
 </figure>
 
 ## ④ Discount combinations and exceptions
@@ -65,11 +65,18 @@ After entering the screening area, register on the laptop in the corridor (입�
 After a discounted exit, returning within an hour does not qualify. Ask staff about watching two films. If the garage is full, use GTX-A Dongtan Station (동탄역) exit 4.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
-  <figcaption>The map locates the building that houses the cinema.</figcaption>
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="Use GTX-A 동탄역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <figcaption>Use GTX-A 동탄역, exit 4 for the cinema.</figcaption>
 </figure>
 
-## ⑤ Directions and official information
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail</th><td>GTX-A 동탄역 → Exit 4</td></tr>
+  </tbody>
+</table>
 
 For parking refunds and operating enquiries, call the garage operator at 1899-7275.
 

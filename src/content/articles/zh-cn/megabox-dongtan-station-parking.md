@@ -20,8 +20,8 @@ translationKey: "megabox-dongtan-station-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
-  <figcaption>先确认观影停车优惠时长。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="观影前在影厅入口通道登记，可从入场起享4小时优惠。" loading="lazy" decoding="async">
+  <figcaption>观影前在影厅入口通道登记，可从入场起享4小时优惠。</figcaption>
 </figure>
 
 ## ① 停车怎么收费？
@@ -38,8 +38,8 @@ translationKey: "megabox-dongtan-station-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
-  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。" loading="lazy" decoding="async">
+  <figcaption>导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。</figcaption>
 </figure>
 
 ## ② 该停在哪座停车场、哪一层？
@@ -47,8 +47,8 @@ translationKey: "megabox-dongtan-station-parking"
 导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。公寓和办公住宅楼车位不参加优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
-  <figcaption>保留电影票便于验证。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="入场后、电影开始前在通道（입장로）的电脑上登记。" loading="lazy" decoding="async">
+  <figcaption>入场后、电影开始前在通道（입장로）的电脑上登记。</figcaption>
 </figure>
 
 ## ③ 离场前去哪里验证？
@@ -56,8 +56,8 @@ translationKey: "megabox-dongtan-station-parking"
 入场后、电影开始前在通道（입장로）的电脑上登记。地下2层缴费机无法验证优惠。超出20分钟需付2,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
-  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="使用优惠离场后一小时内再次入场不享优惠。" loading="lazy" decoding="async">
+  <figcaption>使用优惠离场后一小时内再次入场不享优惠。</figcaption>
 </figure>
 
 ## ④ 优惠叠加和例外
@@ -65,11 +65,18 @@ translationKey: "megabox-dongtan-station-parking"
 使用优惠离场后一小时内再次入场不享优惠。连看两场请询问工作人员。车位紧张时可走GTX-A东滩站（동탄역）4号口。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongtanstn-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="从GTX-A 동탄역4号出口前往影院。" loading="lazy" decoding="async">
+  <figcaption>从GTX-A 동탄역4号出口前往影院。</figcaption>
 </figure>
 
-## ⑤ 路线与官方信息
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>GTX-A 동탄역 → 4号出口</td></tr>
+  </tbody>
+</table>
 
 退款或停车场运营问题可致电1899-7275联系运营方。
 

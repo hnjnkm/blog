@@ -21,7 +21,7 @@ Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Despu
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongnae-rates-en.webp" width="1280" height="720" alt="Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Despu
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/pyeongnae-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de Main Cinema Tower." loading="lazy" decoding="async">
+  <figcaption>Usa el garaje subterráneo de Main Cinema Tower.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Despu
 Usa el garaje subterráneo de Main Cinema Tower. El cine no indica una planta concreta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="Imprime la entrada en el quiosco o en taquilla." loading="lazy" decoding="async">
+  <figcaption>Imprime la entrada en el quiosco o en taquilla.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa el garaje subterráneo de Main Cinema Tower. El cine no indica una planta co
 Imprime la entrada en el quiosco o en taquilla. A la salida escanea el código al pie del billete impreso. Si compraste desde el móvil, imprime primero la entrada (지류 티켓). Si solo vas a comprar entradas, consulta en taquilla antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/pyeongnae-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 20 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <figcaption>Con validación, 3 h 20 min cuestan ₩1.000.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Imprime la entrada en el quiosco o en taquilla. A la salida escanea el código a
 Con validación, 3 h 20 min cuestan ₩1.000. No puedes sumar descuentos de otros comercios del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="Desde 평내호평역, salida 1, sigue hacia el cine." loading="lazy" decoding="async">
+  <figcaption>Desde 평내호평역, salida 1, sigue hacia el cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>평내호평역 → Salida 1</td></tr>
+  </tbody>
+</table>
 
 La salida 1 de Pyeongnae–Hopyeong (평내호평역), línea Gyeongchun, es la indicada por el cine.
 
@@ -79,6 +86,6 @@ La salida 1 de Pyeongnae–Hopyeong (평내호평역), línea Gyeongchun, es la 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

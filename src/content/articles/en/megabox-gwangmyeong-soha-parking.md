@@ -67,11 +67,18 @@ Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number han
 Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked on before heading to your vehicle. The branch lists no designated overflow lot with the same offer.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-directions.webp" width="1280" height="720" alt="Check the branch page and map before leaving." loading="lazy" decoding="async">
-  <figcaption>Check the branch page and map before leaving.</figcaption>
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="Transfer at 석수역중앙 for 광명테크노파크 on bus 101." loading="lazy" decoding="async">
+  <figcaption>Transfer at 석수역중앙 for 광명테크노파크 on bus 101.</figcaption>
 </figure>
 
-## ⑤ Official information and directions
+## ⑤ How to get there by public transport
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Rail + bus</th><td>석수역중앙 → Bus 101 → 광명테크노파크 → 1 min on foot</td></tr>
+  </tbody>
+</table>
 
 Make sure the map pin says 소하로 190. Megabox Gwangmyeong AK Plaza is a separate branch.
 

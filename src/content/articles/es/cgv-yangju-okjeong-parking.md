@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Yangju Okjeong"
 coverCaption: "CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7."
@@ -67,20 +67,32 @@ Para una sesión a las 15:00, puedes validar desde las 14:45. Escanea la entrada
 Dos películas o más dan un máximo de tres horas. El descuento no se acumula con el de otras tiendas. La máquina de pago solo acepta tarjetas de crédito.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-directions.webp" width="1280" height="720" alt="Comprueba que el destino esté en 옥정로 200." loading="lazy" decoding="async">
-  <figcaption>Comprueba que el destino esté en 옥정로 200.</figcaption>
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="Baja en e편한세상11단지·옥정중심상가 si tomas el autobús 77." loading="lazy" decoding="async">
+  <figcaption>Baja en e편한세상11단지·옥정중심상가 si tomas el autobús 77.</figcaption>
 </figure>
 
-## ⑤ Información oficial y mapa
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>e편한세상11단지·옥정중심상가 → Autobús 77 → Cine en la planta 7</td></tr>
+  </tbody>
+</table>
 
 El cine recomienda usar transporte público. En su web indica Nice Park (나이스파크) para consultas del aparcamiento.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
+
+<a class="product-link-preview" href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4163000000&amp;cmd=searchMetroCenter">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ruta 77 de Yangju (Gyeonggi Bus) ↗</strong><span class="product-link-domain">gbis.go.kr</span></span>
 </a>

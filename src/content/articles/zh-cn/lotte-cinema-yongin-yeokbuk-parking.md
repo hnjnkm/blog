@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
-  <figcaption>先确认观影停车优惠时长。</figcaption>
+  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="当天观影，在影厅入口登记车辆可免费停车4小时。" loading="lazy" decoding="async">
+  <figcaption>当天观影，在影厅入口登记车辆可免费停车4小时。</figcaption>
 </figure>
 
 ## ① 停车怎么收费？
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
-  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="停在The Y Square（더와이스퀘어）地下1至4层001至028号柱附近，乘HALL 3电梯到5层。" loading="lazy" decoding="async">
+  <figcaption>停在The Y Square（더와이스퀘어）地下1至4层001至028号柱附近，乘HALL 3电梯到5层。</figcaption>
 </figure>
 
 ## ② 该停在哪座停车场、哪一层？
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 停在The Y Square（더와이스퀘어）地下1至4层001至028号柱附近，乘HALL 3电梯到5层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
-  <figcaption>保留电影票便于验证。</figcaption>
+  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="在影厅入口左侧停车登记平板输入车牌。" loading="lazy" decoding="async">
+  <figcaption>在影厅入口左侧停车登记平板输入车牌。</figcaption>
 </figure>
 
 ## ③ 离场前去哪里验证？
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 在影厅入口左侧停车登记平板输入车牌。地下缴费机无法补办观影优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
-  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="未登记按原价收费，且不退款。" loading="lazy" decoding="async">
+  <figcaption>未登记按原价收费，且不退款。</figcaption>
 </figure>
 
 ## ④ 优惠叠加和例外
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 未登记按原价收费，且不退款。整栋楼的免费时长上限为4小时，超出20分钟需付1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="从명지대역1号出口步行约150米可到达。" loading="lazy" decoding="async">
+  <figcaption>从명지대역1号出口步行约150米可到达。</figcaption>
 </figure>
 
-## ⑤ 路线与官方信息
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>명지대역 → 1号出口 → 步行约150米</td></tr>
+  </tbody>
+</table>
 
 从明知大学站（명지대역）1号口向大学方向走150米，从路口一侧的1层入口进入。
 

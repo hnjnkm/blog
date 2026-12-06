@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Gimpo Hangang New Town"
 coverCaption: "La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordenador de la planta 10 aunque reserves en la app."
@@ -20,8 +20,8 @@ La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordena
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-rates-en.webp" width="1280" height="720" alt="La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordenador de la planta 10 aunque reserves en la app." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-rates-en.webp" width="1280" height="720" alt="La entrada de cine da 3 h gratis desde el acceso." loading="lazy" decoding="async">
+  <figcaption>La entrada de cine da 3 h gratis desde el acceso.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordena
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-entry.webp" width="1280" height="720" alt="Usa B1–B3 de Doowon Tower (두원타워)." loading="lazy" decoding="async">
+  <figcaption>Usa B1–B3 de Doowon Tower (두원타워).</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordena
 Usa B1–B3 de Doowon Tower (두원타워). Busca 김포한강9로75번길 180. La dirección del cine indica planta 8, pero allí no se tramita el descuento: se hace en la 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco." loading="lazy" decoding="async">
+  <figcaption>Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Usa B1–B3 de Doowon Tower (두원타워). Busca 김포한강9로75번길 180. 
 Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="Una estancia de 3 h 40 min cuesta ₩3.000: ₩2.000 por los primeros 30 min extra y ₩1.000 por los siguientes 10." loading="lazy" decoding="async">
+  <figcaption>Una estancia de 3 h 40 min cuesta ₩3.000: ₩2.000 por los primeros 30 min extra y ₩1.000 por los siguientes 10.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,19 @@ Registra la matrícula en el ordenador de parking antes de entrar en las salas d
 Una estancia de 3 h 40 min cuesta ₩3.000: ₩2.000 por los primeros 30 min extra y ₩1.000 por los siguientes 10. Volver a entrar inmediatamente no renueva el descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" width="1280" height="720" alt="Baja en 구래동주민센터입구·계림M스퀘어 si tomas el autobús 81 · 21." loading="lazy" decoding="async">
+  <figcaption>Baja en 구래동주민센터입구·계림M스퀘어 si tomas el autobús 81 · 21.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Autobús</th><td>구래동주민센터입구·계림M스퀘어 → Autobús 81 · 21 → A unos 2 min a pie</td></tr>
+    <tr><th scope="row">Autobús</th><td>계룡리슈빌·이마트 → Autobús 57 → A unos 3 min a pie</td></tr>
+  </tbody>
+</table>
 
 Comprueba el nombre completo 김포한강신도시. El cine recomienda llegar en transporte público porque el garaje es pequeño.
 
@@ -79,6 +87,6 @@ Comprueba el nombre completo 김포한강신도시. El cine recomienda llegar en
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

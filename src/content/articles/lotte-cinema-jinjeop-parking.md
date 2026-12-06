@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 진접 주차"
 coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가져가 인증하면 관람 시 3시간 무료입니다. 초과요금은 15분당 1,000원입니다."
@@ -65,20 +65,27 @@ coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가�
 건물 지하 주차장이 협소합니다. 영화관이 별도 할인 주차장을 명시하지 않아 다른 주차장에 댈 경우 해당 주차장 요금을 먼저 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/jinjeop-directions.webp" width="1280" height="720" alt="목적지는 해밀예당1로 36, 래일스타입니다." loading="lazy" decoding="async">
-  <figcaption>목적지는 해밀예당1로 36, 래일스타입니다.</figcaption>
+  <img src="../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="오남역 1번 출구에서 도보 약 15분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>오남역 1번 출구에서 도보 약 15분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 길찾기
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>오남역 → 1번 출구 → 도보 약 15분</td></tr>
+  </tbody>
+</table>
 
 관람 회차와 주차 조건은 롯데시네마 공식 지점 페이지에서 확인하고, 지도에 래일스타 건물로 표시되는지 살펴봅니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

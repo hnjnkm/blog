@@ -21,7 +21,7 @@ La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio. Desp
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-rates-en.webp" width="1280" height="720" alt="La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio. Desp
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2." loading="lazy" decoding="async">
+  <figcaption>El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio. Desp
 El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2. Comprueba 미사대로 520 en el navegador. Una vez dentro, sigue las señales al edificio C y baja a B1.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="La ficha no señala dónde registrar la matrícula ni qué cajero usar." loading="lazy" decoding="async">
+  <figcaption>La ficha no señala dónde registrar la matrícula ni qué cajero usar.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2
 La ficha no señala dónde registrar la matrícula ni qué cajero usar. Pregunta al personal antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="Treinta minutos extra cuestan ₩1.500." loading="lazy" decoding="async">
+  <figcaption>Treinta minutos extra cuestan ₩1.500.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ La ficha no señala dónde registrar la matrícula ni qué cajero usar. Pregunta
 Treinta minutos extra cuestan ₩1.500. El cine no anuncia otro garaje con el mismo descuento; consulta el precio si aparcas en otro lugar.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="Desde 하남풍산역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
+  <figcaption>Desde 하남풍산역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>하남풍산역 → Salida 1 → Cine en B1</td></tr>
+  </tbody>
+</table>
 
 En metro, usa la salida 1 de Hanam Pungsan (하남풍산역), línea 5.
 
@@ -79,6 +86,6 @@ En metro, usa la salida 1 de Hanam Pungsan (하남풍산역), línea 5.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hanammisa-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

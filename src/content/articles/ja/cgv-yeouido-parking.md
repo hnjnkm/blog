@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking.jpg"
+cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yeouido (IFC Mall)"
 coverCaption: "CGV汝矣島の駐車場は平日3時間1,500ウォン、土日祝3時間無料です。"
@@ -60,11 +60,18 @@ translationKey: "cgv-yeouido-parking"
 当日のモバイルチケットの下にある「주차인증」を選び、対象車両を確認します。スマートフォンでできない場合は映画館の端末で認証できます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-time.webp" alt="対象店舗の割引と合算できます。" width="1280" height="720" loading="lazy" decoding="async">
-  <figcaption>対象店舗の割引と合算できます。</figcaption>
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="여의도역の3番出口から徒歩約10分です。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>여의도역の3番出口から徒歩約10分です。</figcaption>
 </figure>
 
-## ④ 出発前に確認したいこと
+## ④ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>여의도역 → 3番出口 → 徒歩約10分</td></tr>
+  </tbody>
+</table>
 
 CGVでは対象店舗の割引と合わせて1日最大5時間と案内しています。IFCモールの購入額による割引は2万・4万・6万・10万・15万ウォンでそれぞれ1〜5時間です。対象店舗で登録し、精算機で最終料金を確認します。
 

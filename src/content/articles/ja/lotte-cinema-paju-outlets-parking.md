@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-paju-outlets-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ坡州ロッテアウトレットの駐車場"
 coverCaption: "ロッテシネマ坡州ロッテアウトレットは当日の映画鑑賞で3時間無料です。B棟の地下1～2階に停められます。"
@@ -69,20 +69,27 @@ translationKey: "lotte-cinema-paju-outlets-parking"
 アウトレットの営業時間内に出庫する場合は、ラグジュアリーヴィル（럭셔리빌）、スポーツヴィル（스포츠빌）、ユースカルチャーヴィル（유스컬쳐빌）も利用できます。上映の終了が遅い日は、まずB棟を検討し、到着時に出口を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/outlets-directions.webp" width="1280" height="720" alt="上映時刻と目的地の住所を確認できます。" loading="lazy" decoding="async">
-  <figcaption>上映時刻と目的地の住所を確認できます。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-paju-outlets-parking-transit.webp" width="1280" height="720" alt="롯데프리미엄아울렛停留所で降ります。案内のバスは20 · 200 · 2200です。" loading="lazy" decoding="async">
+  <figcaption>롯데프리미엄아울렛停留所で降ります。案内のバスは20 · 200 · 2200です。</figcaption>
 </figure>
 
-## ⑤ 公式案内と地図
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">バス</th><td>롯데프리미엄아울렛 → バス 20 · 200 · 2200 → 徒歩約200m</td></tr>
+  </tbody>
+</table>
 
 ロッテシネマの公式案内で上映時刻を調べ、地図では「문발로 284」を目印にします。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9113">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-outlets-parking-editorial.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

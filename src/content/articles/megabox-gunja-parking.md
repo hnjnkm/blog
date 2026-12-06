@@ -65,11 +65,18 @@ coverCaption: "당일 영화표를 정산할 때 제시하면 입차 기준 3시
 혼잡하면 입차가 안 되거나 입출차에 30분 이상 걸릴 수 있습니다. 주차장 운영시간과 차량 수용 여부는 에스앤지서비스(02-3409-5568)에 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gunja-directions.webp" width="1280" height="720" alt="군자역 7번 출구에서 걸어갈 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>군자역 7번 출구에서 걸어갈 수 있습니다.</figcaption>
+  <img src="../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="군자역 7번 출구에서 도보 약 3분 거리입니다." loading="lazy" decoding="async">
+  <figcaption>군자역 7번 출구에서 도보 약 3분 거리입니다.</figcaption>
 </figure>
 
-## ⑤ 공식 안내와 대중교통
+## ⑤ 대중교통으로 가는 길
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">지하철·철도</th><td>군자역 → 7번 출구 → 도보 약 3분</td></tr>
+  </tbody>
+</table>
 
 5·7호선 군자역 7번 출구에서 세종대 방면으로 걸으면 약 3분입니다. 높이가 큰 차를 가져갈 때는 지하철이 대안입니다.
 

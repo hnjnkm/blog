@@ -21,7 +21,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-rates-en.webp" width="1280" height="720" alt="影院指引显示，使用楼内地下停车场可免费4小时。" loading="lazy" decoding="async">
-  <figcaption>先确认当天观影的免费停车时长。</figcaption>
+  <figcaption>影院指引显示，使用楼内地下停车场可免费4小时。</figcaption>
 </figure>
 
 ## ① 停车费与免费时长
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="从车库前往影院前先确认动线。" loading="lazy" decoding="async">
-  <figcaption>从车库前往影院前先确认动线。</figcaption>
+  <img src="../../../images/cinema/hanammisa-entry.webp" width="1280" height="720" alt="使用现代知识产业中心二期地下停车场。" loading="lazy" decoding="async">
+  <figcaption>使用现代知识产业中心二期地下停车场。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 使用现代知识产业中心二期地下停车场。影院在C栋（C동）地下1层。 导航核对미사대로 520。到达后跟随C栋标识，乘电梯或扶梯到地下1层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-validation.webp" width="1280" height="720" alt="离场前确认影院的验证方式。" loading="lazy" decoding="async">
-  <figcaption>离场前确认影院的验证方式。</figcaption>
+  <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="官方指引未注明登记车牌或缴费设备的位置。" loading="lazy" decoding="async">
+  <figcaption>官方指引未注明登记车牌或缴费设备的位置。</figcaption>
 </figure>
 
 ## ③ 登记与离场
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 官方指引未注明登记车牌或缴费设备的位置。离场前可向影院确认。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="出发前可查阅适用条件。" loading="lazy" decoding="async">
-  <figcaption>出发前可查阅适用条件。</figcaption>
+  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="超过免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
+  <figcaption>超过免费时长30分钟需付1,500韩元。</figcaption>
 </figure>
 
 ## ④ 出发前留意的事项
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 超过免费时长30分钟需付1,500韩元。影院未列出其他合作停车场，停别处时请查现场标价。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-directions.webp" width="1280" height="720" alt="在地图上核对影院所在建筑。" loading="lazy" decoding="async">
-  <figcaption>在地图上核对影院所在建筑。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="从하남풍산역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <figcaption>从하남풍산역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
-## ⑤ 官方信息与路线
+## ⑤ 公共交通路线
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">地铁或铁路</th><td>하남풍산역 → 1号出口 → 影院在地下1层</td></tr>
+  </tbody>
+</table>
 
 可乘地铁5号线，从河南丰山站（하남풍산역）1号口出站。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hanammisa-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

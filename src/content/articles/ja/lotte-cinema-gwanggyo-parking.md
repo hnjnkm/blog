@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ光教の駐車場"
 coverCaption: "当日の鑑賞で入庫から3時間30分無料です。ロッテモールの買い物割引と合わせて最長7時間30分です。"
@@ -20,8 +20,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="当日の鑑賞で入庫から3時間30分無料です。ロッテモールの買い物割引と合わせて最長7時間30分です。" loading="lazy" decoding="async">
-  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-rates-en.webp" width="1280" height="720" alt="当日の鑑賞で入庫から3時間30分無料です。" loading="lazy" decoding="async">
+  <figcaption>当日の鑑賞で入庫から3時間30分無料です。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -38,8 +38,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
-  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="ロッテモール地下2〜4階のC4〜C6付近に停め、映画館用エレベーターで4階に上がります。" loading="lazy" decoding="async">
+  <figcaption>ロッテモール地下2〜4階のC4〜C6付近に停め、映画館用エレベーターで4階に上がります。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
@@ -47,8 +47,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 ロッテモール地下2〜4階のC4〜C6付近に停め、映画館用エレベーターで4階に上がります。 10時30分より前の案内された入場時間には中央または右側のエレベーターを使います。その後は映画館の営業時間内に全機を利用できます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
-  <figcaption>出庫前に認証方法を確認します。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <figcaption>地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
@@ -56,8 +56,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
-  <figcaption>利用前に例外条件を確認します。</figcaption>
+  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="映画館内では精算できません。" loading="lazy" decoding="async">
+  <figcaption>映画館内では精算できません。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
@@ -65,11 +65,18 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 映画館内では精算できません。映画割引のみで4時間停めると超過30分は1,500ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
-  <figcaption>地図で映画館のある建物を探します。</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="광교중앙역の4番出口から徒歩約300mです。" loading="lazy" decoding="async">
+  <figcaption>광교중앙역の4番出口から徒歩約300mです。</figcaption>
 </figure>
 
-## ⑤ 公式案内とアクセス
+## ⑤ 公共交通での行き方
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鉄道</th><td>광교중앙역 → 4番出口 → 徒歩約300m</td></tr>
+  </tbody>
+</table>
 
 ギャラリアのCGV光教とは別です。ロッテモールは도청로 10を検索します。
 
@@ -79,6 +86,6 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

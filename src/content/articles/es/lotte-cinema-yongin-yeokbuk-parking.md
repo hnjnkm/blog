@@ -20,8 +20,8 @@ Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Des
 <aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
-  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-rates-en.webp" width="1280" height="720" alt="Registra el coche en la entrada de las salas para tener 4 h gratis ese día." loading="lazy" decoding="async">
+  <figcaption>Registra el coche en la entrada de las salas para tener 4 h gratis ese día.</figcaption>
 </figure>
 
 ## ① ¿Cuánto cuesta aparcar?
@@ -38,8 +38,8 @@ Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Des
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
-  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en B1–B4." loading="lazy" decoding="async">
+  <figcaption>En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en B1–B4.</figcaption>
 </figure>
 
 ## ② ¿Qué garaje y planta convienen?
@@ -47,8 +47,8 @@ Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Des
 En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en B1–B4. Usa el ascensor HALL 3 hasta la planta 5.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
-  <figcaption>Ten a mano la entrada para validar.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="Registra la matrícula en la tableta a la izquierda del acceso a las salas." loading="lazy" decoding="async">
+  <figcaption>Registra la matrícula en la tableta a la izquierda del acceso a las salas.</figcaption>
 </figure>
 
 ## ③ ¿Dónde se valida el descuento?
@@ -56,8 +56,8 @@ En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en 
 Registra la matrícula en la tableta a la izquierda del acceso a las salas. El cajero del garaje no puede añadir el descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
-  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+  <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="Sin registro, se cobra la tarifa normal y no hay devolución." loading="lazy" decoding="async">
+  <figcaption>Sin registro, se cobra la tarifa normal y no hay devolución.</figcaption>
 </figure>
 
 ## ④ Descuentos y excepciones
@@ -65,11 +65,18 @@ Registra la matrícula en la tableta a la izquierda del acceso a las salas. El c
 Sin registro, se cobra la tarifa normal y no hay devolución. El límite es de 4 h gratis; 20 minutos extra cuestan ₩1.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeokbuk-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
-  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="Desde 명지대역, salida 1, a unos 150 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 명지대역, salida 1, a unos 150 m a pie.</figcaption>
 </figure>
 
-## ⑤ Cómo llegar e información oficial
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>명지대역 → Salida 1 → A unos 150 m a pie</td></tr>
+  </tbody>
+</table>
 
 Desde la salida 1 de Myongji University (명지대역), camina 150 m hacia la universidad. Entra por la planta 1 junto al cruce.
 

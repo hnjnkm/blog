@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Bulgwang"
 coverCaption: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000."
@@ -21,7 +21,7 @@ Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Pre
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-rates-en.webp" width="1280" height="720" alt="Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000." loading="lazy" decoding="async">
-  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+  <figcaption>Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000.</figcaption>
 </figure>
 
 ## ① Tarifa y tiempo gratuito
@@ -38,8 +38,8 @@ Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Pre
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
-  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="Aparca en B3–B8 de los grandes almacenes NC en Palm Square." loading="lazy" decoding="async">
+  <figcaption>Aparca en B3–B8 de los grandes almacenes NC en Palm Square.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
@@ -47,8 +47,8 @@ Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Pre
 Aparca en B3–B8 de los grandes almacenes NC en Palm Square. Busca 불광로 20. El cine y el punto de venta del pase están en la planta 11.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
-  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+  <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir." loading="lazy" decoding="async">
+  <figcaption>Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir.</figcaption>
 </figure>
 
 ## ③ Validación y salida
@@ -56,8 +56,8 @@ Aparca en B3–B8 de los grandes almacenes NC en Palm Square. Busca 불광로 20
 Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
-  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+  <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="Con el pase, 3 h 30 min cuestan ₩2.000 en total." loading="lazy" decoding="async">
+  <figcaption>Con el pase, 3 h 30 min cuestan ₩2.000 en total.</figcaption>
 </figure>
 
 ## ④ Qué conviene comprobar
@@ -65,11 +65,18 @@ Presenta la entrada del cine en la planta 11, compra el pase y valídalo al sali
 Con el pase, 3 h 30 min cuestan ₩2.000 en total. El límite de descuento es 3 h al día, incluso sumando tiendas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
-  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+  <img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" width="1280" height="720" alt="Desde 불광역, salida 6, a unos 50 m a pie." loading="lazy" decoding="async">
+  <figcaption>Desde 불광역, salida 6, a unos 50 m a pie.</figcaption>
 </figure>
 
-## ⑤ Información oficial y cómo llegar
+## ⑤ Cómo llegar en transporte público
+
+<table class="cinema-transit-guide">
+  <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Metro o tren</th><td>불광역 → Salida 6 → A unos 50 m a pie</td></tr>
+  </tbody>
+</table>
 
 Hay unos 50 m desde la salida 6 de Bulgwang (불광역), líneas 3 y 6.
 
@@ -79,6 +86,6 @@ Hay unos 50 m desde la salida 6 de Bulgwang (불광역), líneas 3 y 6.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/bulgwang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
