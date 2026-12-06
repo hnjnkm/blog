@@ -9,7 +9,7 @@ export type InfoSection = readonly [
 
 export const infoPages = {
   about: {
-    title: '소개',
+    title: '블로그 소개',
     description: '주드가 운영하는 리빙·테크 블로그를 소개합니다.',
     sections: [
       [null, 'juderoom는 디자이너 주드가 운영하는 리빙·테크 블로그입니다. 책상 조명처럼 작업 공간을 구성하는 물건부터 AI 도구의 요금과 사용법까지, 일상과 작업에 필요한 선택 기준을 정리합니다.'],

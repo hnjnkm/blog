@@ -22,7 +22,7 @@ const menuSections = (['tech', 'living'] as const).filter((section) =>
   articles.some(({ data }) => matchesSection(data, section))
 );
 const aboutPath = '/info/about/';
-const aboutLabel = { ko: infoPages.about.title, en: 'About', 'zh-cn': '关于', ja: 'サイト紹介', es: 'Acerca de' }[lang];
+const aboutLabel = { ko: infoPages.about.title, en: 'About the blog', 'zh-cn': '博客介绍', ja: 'ブログ紹介', es: 'Acerca del blog' }[lang];
 ---
 <!doctype html>
 <html lang={language[lang].tag}>
@@ -125,7 +125,6 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About', 'zh-cn': '关于', 
             <div class="menu-panel smoothed">
               <nav aria-label={t.nav}>
                 <a href={sitePath(aboutPath)} hreflang="ko" aria-current={paths[lang] === aboutPath ? 'page' : undefined}>{aboutLabel}</a>
-                <hr class="menu-divider" aria-hidden="true" />
                 {menuSections.map((key) => (
                   <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[Object.keys(sections).indexOf(key)]}</a>
                 ))}
