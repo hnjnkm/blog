@@ -21,7 +21,8 @@ const articles = await getArticles('latest', lang);
 const menuSections = (['tech', 'living'] as const).filter((section) =>
   articles.some(({ data }) => matchesSection(data, section))
 );
-const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', es: 'Menú' }[lang];
+const aboutPath = '/info/about/';
+const aboutLabel = { ko: infoPages.about.title, en: 'About', 'zh-cn': '关于', ja: 'サイト紹介', es: 'Acerca de' }[lang];
 ---
 <!doctype html>
 <html lang={language[lang].tag}>
@@ -120,12 +121,13 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
           <LanguagePicker locale={lang} paths={paths} />
           <ArchiveSearch locale={lang} articles={articles} />
           <details class="site-menu">
-            <summary class="header-button header-icon-button smoothed" aria-label={menu}><span class="header-menu-icon" aria-hidden="true"></span></summary>
+            <summary class="header-button header-icon-button smoothed" aria-label={t.nav}><span class="header-menu-icon" aria-hidden="true"></span></summary>
             <div class="menu-panel smoothed">
               <nav aria-label={t.nav}>
                 {menuSections.map((key) => (
                   <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[Object.keys(sections).indexOf(key)]}</a>
                 ))}
+                <a href={sitePath(aboutPath)} hreflang="ko" aria-current={paths[lang] === aboutPath ? 'page' : undefined}>{aboutLabel}</a>
               </nav>
               <div class="menu-actions">
                 <PartnershipInquiry locale={lang} />
