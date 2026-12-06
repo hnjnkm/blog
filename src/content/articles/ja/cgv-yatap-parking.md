@@ -1,0 +1,84 @@
+---
+title: "CGV野塔の駐車場｜地上のみ3時間無料・鑑賞後に認証"
+description: "映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。 3時間を超えると30分1,000ウォンです。"
+cardSummary: "映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yatap-parking.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV野塔の駐車場"
+coverCaption: "映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。"
+locale: "ja"
+translationKey: "cgv-yatap-parking"
+---
+
+映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。 3時間を超えると30分1,000ウォンです。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yatap-rates-en.webp" width="1280" height="720" alt="映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+</figure>
+
+## ① 駐車料金と無料時間
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>3時間を超えると30分1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>テマポリス（테마폴리스）の地上駐車場を利用します。映画館は地下2階ですが、地下駐車場は割引対象外です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後、端末の주차인증を選び、券の下のバーコードを読み取ります。モバイル券はQRを押すとバーコードが表示されます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 성남시 분당구 성남대로925번길 16, 테마폴리스 지하 2층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yatap-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
+  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+</figure>
+
+## ② 駐車場から映画館まで
+
+テマポリス（테마폴리스）の地上駐車場を利用します。映画館は地下2階ですが、地下駐車場は割引対象外です。 入庫時は地上駐車場の表示を確認します。映画館のある階と駐車割引の対象は別です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
+  <figcaption>出庫前に認証方法を確認します。</figcaption>
+</figure>
+
+## ③ 登録と出庫
+
+鑑賞後、端末の주차인증を選び、券の下のバーコードを読み取ります。モバイル券はQRを押すとバーコードが表示されます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yatap-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
+  <figcaption>利用前に例外条件を確認します。</figcaption>
+</figure>
+
+## ④ 利用前の確認事項
+
+3時間30分停めると、認証後は1,000ウォンです。鑑賞前に精算すると割引が適用されないため、鑑賞後に手続きします。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yatap-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
+  <figcaption>地図で映画館のある建物を探します。</figcaption>
+</figure>
+
+## ⑤ 公式案内とアクセス
+
+水仁・盆唐線の野塔駅（야탑역）4番出口を利用します。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0003001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yatap-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

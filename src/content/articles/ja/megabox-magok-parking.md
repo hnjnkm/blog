@@ -1,0 +1,84 @@
+---
+title: "メガボックス麻谷の駐車場｜3時間無料・4階窓口で認証"
+description: "4階の窓口で認証すると入庫から3時間無料です。 超過は10分500ウォンで、出庫時に支払います。"
+cardSummary: "4階の窓口で認証すると入庫から3時間無料です。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-magok-parking.webp"
+shareImage: "/images/og/covers/megabox-magok-parking.jpg"
+coverStyle: "photo"
+coverAlt: "メガボックス麻谷の駐車場"
+coverCaption: "4階の窓口で認証すると入庫から3時間無料です。"
+locale: "ja"
+translationKey: "megabox-magok-parking"
+---
+
+4階の窓口で認証すると入庫から3時間無料です。 超過は10分500ウォンで、出庫時に支払います。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/magok-rates-en.webp" width="1280" height="720" alt="4階の窓口で認証すると入庫から3時間無料です。" loading="lazy" decoding="async">
+  <figcaption>鑑賞時に使える無料駐車の時間を確認します。</figcaption>
+</figure>
+
+## ① 駐車料金と無料時間
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>4階の窓口で認証すると入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>超過は10分500ウォンで、出庫時に支払います。</td></tr>
+    <tr><th scope="row">駐車場</th><td>クイーンズパークナイン地下駐車場を利用します。映画館はB棟4階で、指定の駐車階は案内されていません。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>4階の窓口で認証します。超過分は出庫時に無人精算機で支払います。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 강서구 공항대로 247, 퀸즈파크나인 B동 4층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="駐車場から映画館への動線を確認します。" loading="lazy" decoding="async">
+  <figcaption>駐車場から映画館への動線を確認します。</figcaption>
+</figure>
+
+## ② 駐車場から映画館まで
+
+クイーンズパークナイン地下駐車場を利用します。映画館はB棟4階で、指定の駐車階は案内されていません。 ナビで공항대로 247と建物名퀸즈파크나인を確認します。映画館はB棟です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="出庫前に認証方法を確認します。" loading="lazy" decoding="async">
+  <figcaption>出庫前に認証方法を確認します。</figcaption>
+</figure>
+
+## ③ 登録と出庫
+
+4階の窓口で認証します。超過分は出庫時に無人精算機で支払います。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/magok-overflow.webp" width="1280" height="720" alt="利用前に例外条件を確認します。" loading="lazy" decoding="async">
+  <figcaption>利用前に例外条件を確認します。</figcaption>
+</figure>
+
+## ④ 利用前の確認事項
+
+入庫から3時間20分の駐車は、認証後1,000ウォンです。別の提携駐車場は案内されていません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/magok-directions.webp" width="1280" height="720" alt="地図で映画館のある建物を探します。" loading="lazy" decoding="async">
+  <figcaption>地図で映画館のある建物を探します。</figcaption>
+</figure>
+
+## ⑤ 公式案内とアクセス
+
+公共交通では、鉢山駅（발산역）9番出口側のバス経路を公式案内で確認できます。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1572">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/magok-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/magok-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

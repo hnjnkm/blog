@@ -1,0 +1,82 @@
+---
+title: "롯데시네마 동탄 주차｜3시간 무료, 7층에는 정산기 없음"
+description: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다. 무료 시간 초과는 10분당 1,000원입니다."
+cardSummary: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-dongtan-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking.jpg"
+coverStyle: "photo"
+coverAlt: "롯데시네마 동탄 주차"
+coverCaption: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다."
+---
+
+당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다. 무료 시간 초과는 10분당 1,000원입니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/lottedongtan-rates-ko.webp" width="1280" height="720" alt="당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다." loading="lazy" decoding="async">
+  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+</figure>
+
+## ① 주차비와 무료 시간
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>무료 시간 초과는 10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>롯데백화점 동탄점 지하주차장입니다. 지하 2~5층은 D2·E2, 지하 6층은 D2 엘리베이터를 이용합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>앱 주차권의 ‘무료주차권/사전할인’에서 등록하거나 지하 4~6층 엘리베이터·에스컬레이터 홀 정산기에서 바코드를 읽힙니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 화성시 동탄역로 160, 롯데백화점 7층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/lottedongtan-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+</figure>
+
+## ② 주차장과 영화관 동선
+
+롯데백화점 동탄점 지하주차장입니다. 지하 2~5층은 D2·E2, 지하 6층은 D2 엘리베이터를 이용합니다. D1~3 또는 E1~3이 영화관 접근에 편합니다. 백화점 에스컬레이터가 닫힐 시간이라면 엘리베이터를 이용합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
+  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+</figure>
+
+## ③ 등록과 출차 전 확인
+
+앱 주차권의 ‘무료주차권/사전할인’에서 등록하거나 지하 4~6층 엘리베이터·에스컬레이터 홀 정산기에서 바코드를 읽힙니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
+  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+</figure>
+
+## ④ 이용 전 확인할 조건
+
+영화관 7층에는 정산기가 없습니다. 영화 할인만 받아 3시간 20분을 주차하면 2,000원입니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/lottedongtan-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+내비에서 동탄역로 160을 확인합니다. 인근 메가박스 동탄역은 동탄오산로 29의 다른 주차장입니다.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3048">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lottedongtan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lottedongtan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
