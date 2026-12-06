@@ -31,7 +31,6 @@ const paths = { ko: `/info/${Astro.params.page}/` };
           <div class="illustration-frame smoothed" style={{ backgroundColor: illustration.background }}>
             <img src={sitePath(illustration.src)} alt={illustration.alt} width={illustration.width} height={illustration.height} />
           </div>
-          <figcaption>{illustration.caption}</figcaption>
         </figure>
       )}
       <div class:list={{ prose: isAbout }}>

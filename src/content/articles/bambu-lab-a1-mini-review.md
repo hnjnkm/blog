@@ -132,7 +132,6 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
   <div class="illustration-frame smoothed" style="background-color: #f3ebde">
     <img src="../../images/bambu-a1/storage-illustration.webp" width="638" height="800" alt="책과 상자가 정리된 선반 일러스트" loading="lazy" decoding="async">
   </div>
-  <figcaption>프린터를 옮겨 쓴다면 사용하지 않을 때 둘 자리도 봅니다.</figcaption>
 </figure>
 
 ## ⑦ 작은 크기는 안 쓸 때 더 좋았습니다.
@@ -143,7 +142,6 @@ A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. 
   <div class="illustration-frame smoothed" style="background-color: #e9eff5">
     <img src="../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="붉은 부품을 출력하는 3D 프린터 일러스트" loading="lazy" decoding="async">
   </div>
-  <figcaption>3D 프린터가 부품을 출력하는 모습을 그렸습니다.</figcaption>
 </figure>
 
 ## ⑧ 한동안 안 쓰고 다시 켜도 잘 뽑혔습니다.

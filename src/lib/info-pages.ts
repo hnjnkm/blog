@@ -18,7 +18,6 @@ export const infoPages = {
       height: 800,
       background: '#e9eff5',
       alt: '노트북으로 블로그 글을 쓰는 사람 일러스트',
-      caption: '노트북으로 블로그 글을 쓰는 모습을 담았습니다.',
     },
     sections: [
       [null, 'juderoom은 디자이너 주드가 운영하는 리빙·테크 블로그입니다. 집과 작업 공간에서 쓰는 물건, 디지털 도구의 요금과 사용법, 일상에 필요한 제도와 신청 절차를 다룹니다.'],
@@ -35,7 +34,6 @@ export const infoPages = {
       height: 757,
       background: '#f3ebde',
       alt: '이메일을 뜻하는 골뱅이 표시가 담긴 편지 봉투 일러스트',
-      caption: '글에 대한 의견과 협업 제안을 이메일로 받습니다.',
     },
     sections: [
       ['문의 이메일', null, contactEmail],

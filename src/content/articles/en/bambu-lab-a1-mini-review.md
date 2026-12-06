@@ -103,7 +103,6 @@ The bed moves forward and back on both printers. A shelf that fits the base can 
   <div class="illustration-frame smoothed" style="background-color: #f3ebde">
     <img src="../../../images/bambu-a1/storage-illustration.webp" width="638" height="800" alt="Illustration of books and boxes arranged on shelves" loading="lazy" decoding="async">
   </div>
-  <figcaption>If you move the printer between projects, plan where you’ll put it away.</figcaption>
 </figure>
 
 ## ⑦ The size mattered more between prints.
@@ -114,7 +113,6 @@ I found the A1 mini easy to move or put away. I use it when I have something to 
   <div class="illustration-frame smoothed" style="background-color: #e9eff5">
     <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Illustration of a 3D printer making a red part" loading="lazy" decoding="async">
   </div>
-  <figcaption>The illustration shows a 3D printer making a part.</figcaption>
 </figure>
 
 ## ⑧ How it printed after sitting idle

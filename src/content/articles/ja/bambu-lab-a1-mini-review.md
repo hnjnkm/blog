@@ -103,7 +103,6 @@ A1のプレート面積はA1 miniの約2倍です。20cm四方のトレーを一
   <div class="illustration-frame smoothed" style="background-color: #f3ebde">
     <img src="../../../images/bambu-a1/storage-illustration.webp" width="638" height="800" alt="本や箱を整理した棚のイラスト" loading="lazy" decoding="async">
   </div>
-  <figcaption>必要なときだけ取り出すなら、使わない間の置き場所も考えます。</figcaption>
 </figure>
 
 ## ⑦ 使わないときに小ささが効いた。
@@ -114,7 +113,6 @@ A1 miniは、置き場所を変えたり片づけたりしやすいと感じま�
   <div class="illustration-frame smoothed" style="background-color: #e9eff5">
     <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="赤い部品を造形する3Dプリンターのイラスト" loading="lazy" decoding="async">
   </div>
-  <figcaption>3Dプリンターで部品を造形する様子です。</figcaption>
 </figure>
 
 ## ⑧ しばらく使わなくても再開できた。

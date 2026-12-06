@@ -103,7 +103,6 @@ En ambas impresoras la cama va hacia delante y hacia atrás. Que la base quepa e
   <div class="illustration-frame smoothed" style="background-color: #f3ebde">
     <img src="../../../images/bambu-a1/storage-illustration.webp" width="638" height="800" alt="Ilustración de una estantería con libros y cajas" loading="lazy" decoding="async">
   </div>
-  <figcaption>Si mueves la impresora entre proyectos, piensa dónde la vas a guardar.</figcaption>
 </figure>
 
 ## ⑦ El tamaño se agradece entre impresiones.
@@ -114,7 +113,6 @@ Me resultó fácil mover la A1 mini o guardarla. La saco cuando tengo algo que h
   <div class="illustration-frame smoothed" style="background-color: #e9eff5">
     <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Ilustración de una impresora 3D fabricando una pieza roja" loading="lazy" decoding="async">
   </div>
-  <figcaption>La ilustración muestra cómo una impresora 3D fabrica una pieza.</figcaption>
 </figure>
 
 ## ⑧ Volví a imprimir después de dejarla parada.

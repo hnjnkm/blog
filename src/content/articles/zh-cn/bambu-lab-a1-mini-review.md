@@ -103,7 +103,6 @@ A1 的打印平台面积约为 A1 mini 的两倍。要一次打印边长 20 厘�
   <div class="illustration-frame smoothed" style="background-color: #f3ebde">
     <img src="../../../images/bambu-a1/storage-illustration.webp" width="638" height="800" alt="摆放着书本和收纳盒的置物架插画" loading="lazy" decoding="async">
   </div>
-  <figcaption>如果只在需要时拿出打印机，也要考虑平时放在哪里。</figcaption>
 </figure>
 
 ## ⑦ 不用时，小尺寸反而更有价值。
@@ -114,7 +113,6 @@ A1 mini 换地方或收起来都比较方便。我通常有东西要做才会拿
   <div class="illustration-frame smoothed" style="background-color: #e9eff5">
     <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="正在打印红色零件的 3D 打印机插画" loading="lazy" decoding="async">
   </div>
-  <figcaption>插画展示了 3D 打印机制作零件的过程。</figcaption>
 </figure>
 
 ## ⑧ 放了一阵子，再开机也能接着用。
