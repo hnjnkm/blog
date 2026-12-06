@@ -12,53 +12,47 @@ export function getStaticPaths() {
 }
 
 const { page } = Astro.props;
+const isAbout = Astro.params.page === 'about';
 const sections: readonly InfoSection[] = page.sections;
 const illustration = 'illustration' in page ? page.illustration : undefined;
 const paths = { ko: `/info/${Astro.params.page}/` };
 ---
 <Shell title={`${page.title} / ${siteName()}`} description={page.description} locale="ko" paths={paths} reading>
   <article class="story info-page">
-    <h1>{page.title}</h1>
-    {illustration && (
-      <figure class="info-illustration">
-        <div class="info-illustration-frame smoothed" style={{ backgroundColor: illustration.background }}>
-          <img src={sitePath(illustration.src)} alt={illustration.alt} width={illustration.width} height={illustration.height} />
-        </div>
-        <figcaption>{illustration.caption}</figcaption>
-      </figure>
-    )}
-    {sections.map(([heading, text, email, links]) => heading ? (
-      <section>
-        <h2>{heading}</h2>
-        {text && <p>{text}</p>}
-        {email && <p><a class="contact-email" href={`mailto:${email}`}>{email}</a></p>}
-        {links && <ul class="info-links">
-          {links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
-        </ul>}
-      </section>
-    ) : <p>{text}</p>)}
+    <div class:list={{ 'story-copy': isAbout }}>
+      {isAbout ? (
+        <header class="story-heading">
+          <div class="card-chips"><span class="card-chip smoothed">{page.title}</span></div>
+          <h1>{page.title}</h1>
+        </header>
+      ) : <h1>{page.title}</h1>}
+      {illustration && (
+        <figure class:list={['info-illustration', { 'info-illustration-spaced': !isAbout }]}>
+          <div class="illustration-frame smoothed" style={{ backgroundColor: illustration.background }}>
+            <img src={sitePath(illustration.src)} alt={illustration.alt} width={illustration.width} height={illustration.height} />
+          </div>
+          <figcaption>{illustration.caption}</figcaption>
+        </figure>
+      )}
+      <div class:list={{ prose: isAbout }}>
+        {sections.map(([heading, text, email, links]) => heading ? (
+          <section>
+            <h2>{heading}</h2>
+            {text && <p>{text}</p>}
+            {email && <p><a class="contact-email" href={`mailto:${email}`}>{email}</a></p>}
+            {links && <ul class="info-links">
+              {links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+            </ul>}
+          </section>
+        ) : <p>{text}</p>)}
+      </div>
+    </div>
   </article>
 </Shell>
 
 <style>
-  .info-illustration {
+  .info-illustration-spaced {
     margin-block: 18px 28px;
-  }
-
-  .info-illustration-frame {
-    --corner-radius: 24px;
-    position: relative;
-    aspect-ratio: 16 / 9;
-  }
-
-  .info-illustration-frame img {
-    position: absolute;
-    inset: 12%;
-    width: 76%;
-    height: 76%;
-    object-fit: contain;
-    border-radius: 0;
-    clip-path: none;
   }
 
   .info-page h2 {
