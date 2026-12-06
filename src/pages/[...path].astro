@@ -22,6 +22,9 @@ const topicListing = props.kind === 'topic' ? props : null;
 const topicHeading = topicListing && topics[topicListing.topic][topicListing.locale];
 const listing = props.kind === 'listing' ? props : null;
 const isHome = listing?.section === null;
+const isKoreanHome = isHome && listing.locale === 'ko' && listing.page === 1;
+const homeTitle = `${siteName()}(주드룸) | 리빙·테크 블로그`;
+const homeDescription = `${siteName()}은 디자이너 주드가 운영하는 리빙·테크 블로그입니다.`;
 const articles = isHome ? await getArticles('latest', listing.locale) : [];
 const collection = listing ?? topicListing;
 const withPage = (title: string) => collection && collection.page > 1
@@ -43,14 +46,15 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
 ---
 {props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
 {listing && t && heading && (
-  <Shell title={listing.section ? `${withPage(heading)} / ${siteName()}` : withPage(siteName())} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
+  <Shell title={isKoreanHome ? homeTitle : listing.section ? `${withPage(heading)} / ${siteName()}` : withPage(siteName())} description={isKoreanHome ? homeDescription : t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
     {listing.section ? (
       <header class="listing-heading">
         <h1>{withPage(heading)}</h1>
         {listing.page === 1 && <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>}
       </header>
     ) : <h1 class="sr-only">{withPage(siteName())}</h1>}
-    <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
+    {isKoreanHome && <p class="home-description">{homeDescription}</p>}
+    <div class:list={[listing.section ? 'category-feed' : 'home-feed']} data-nosnippet={isKoreanHome ? '' : undefined}>
       {popular.length > 0 && (
         <section class="home-popular-carousel" aria-labelledby="popular-heading" data-popular-carousel>
           <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
@@ -75,6 +79,18 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
     <ArchivePagination listing={topicListing} />
   </Shell>
 )}
+
+<style>
+  .home-description {
+    color: var(--muted);
+    line-height: 1.5;
+    margin: clamp(20px, 5vw, 48px) 0 12px;
+  }
+
+  .home-description + .home-feed {
+    margin-top: 0;
+  }
+</style>
 
 <script>
   const carousel = document.querySelector<HTMLElement>('[data-popular-carousel]');

@@ -30,7 +30,8 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About the blog', 'zh-cn': '
     <meta charset="utf-8" />
     <link rel="preload" href={gulimUrl} as="font" type="font/woff2" crossorigin="anonymous" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href={sitePath('/favicon.svg')} />
+    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48 96x96" href={sitePath('/favicon.ico')} />
+    <link rel="icon" type="image/svg+xml" sizes="any" href={sitePath('/favicon.svg')} />
     <meta name="theme-color" content="#000000" />
     <script is:inline>
       (() => {
@@ -97,6 +98,7 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About the blog', 'zh-cn': '
         "@context": "https://schema.org",
         "@type": "WebSite",
         name: siteName(),
+        alternateName: "주드룸",
         url: canonical.href,
       })} />
     )}
