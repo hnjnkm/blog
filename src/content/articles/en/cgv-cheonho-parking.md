@@ -1,0 +1,80 @@
+---
+title: "CGV Cheonho parking｜₩3,000 for 3 hours, level 4 QR payment and 2.1 m clearance"
+description: "CGV Cheonho charges ₩3,000 for 3 hours with QR payment on level 4 after the film, then ₩1,000 per 10 minutes."
+cardSummary: "CGV Cheonho charges ₩3,000 for 3 hours with QR payment on level 4 after the film, then ₩1,000 per 10 minutes."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-cheonho-parking.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Cheonho parking"
+coverCaption: "CGV Cheonho charges ₩3,000 for 3 hours with QR payment on level 4 after the film, then ₩1,000 per 10 minutes."
+locale: "en"
+translationKey: "cgv-cheonho-parking"
+---
+
+CGV Cheonho charges ₩3,000 for 3 hours with QR payment on level 4 after the film, then ₩1,000 per 10 minutes.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cheonho-rates-en.webp" width="1280" height="720" alt="The moviegoer rate is ₩3,000 for up to three hours." loading="lazy" decoding="async">
+  <figcaption>The moviegoer rate is ₩3,000 for up to three hours.</figcaption>
+</figure>
+
+## ① How much will I pay?
+
+If the system counts 3 hours and 20 minutes, the validated rate totals ₩5,000. Pay by card.
+
+| Item | Rate |
+| --- | --- |
+| Moviegoer rate paid after the film | ₩3,000 for three hours. |
+| Extra time | ₩1,000 per 10 minutes. |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="The Homeplus building garage occupies B3 to B6 and has a 2.1 m height limit." loading="lazy" decoding="async">
+  <figcaption>The Homeplus building garage occupies B3 to B6 and has a 2.1 m height limit.</figcaption>
+</figure>
+
+## ② Where do I park, and will my car fit?
+
+Navigate to 1571 Yangjae-daero (양재대로 1571), Gangdong-gu, Seoul. The garage is accessible on weekends and public holidays. The cinema lobby is on level 4.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cheonho-validation.webp" width="1280" height="720" alt="After the film, find the QR banner by the lifts in the level 4 lobby." loading="lazy" decoding="async">
+  <figcaption>After the film, find the QR banner by the lifts in the level 4 lobby.</figcaption>
+</figure>
+
+## ③ How do I use the lobby QR payment?
+
+Scan it, look up your vehicle and pay the discounted rate on the web page before leaving. The branch says charges paid at the standard rate on exit cannot be refunded.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cheonho-overflow.webp" width="1280" height="720" alt="The cinema discount applies once per vehicle per day." loading="lazy" decoding="async">
+  <figcaption>The cinema discount applies once per vehicle per day.</figcaption>
+</figure>
+
+## ④ Can I combine two films or a Homeplus purchase?
+
+Watching a second film does not extend the discount. Homeplus and other shops in the building cannot add to the allowance, so include any shopping time in your estimate.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cheonho-directions.webp" width="1280" height="720" alt="CGV Cheonho is in the Homeplus building at 양재대로 1571." loading="lazy" decoding="async">
+  <figcaption>CGV Cheonho is in the Homeplus building at 양재대로 1571.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+Parking is limited. The cinema is about one minute on foot from exit 1 of Gubeundari Station (굽은다리역), Line 5.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
