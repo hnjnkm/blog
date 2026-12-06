@@ -38,7 +38,7 @@ Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.00
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="El aparcamiento abre 30 min antes de la primera sesión." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/spaceone-entry-single.webp" width="1280" height="720" alt="El aparcamiento abre 30 min antes de la primera sesión." loading="lazy" decoding="async">
   <figcaption>El aparcamiento abre 30 min antes de la primera sesión.</figcaption>
 </figure>
 
@@ -64,6 +64,10 @@ Tras la película, valida la entrada del día en el cajero antes de salir. Cada 
 
 Fuera del horario comercial entre semana, o después de las 21:00 en festivos y fines de semana, usa la zona subterránea M y el vestíbulo 1. Sigue las indicaciones del personal si cambia la zona.
 
+Pon 다산순환로 50 en el navegador. Entre las 10:30 y las 21:00, sigue la señalización habitual del outlet.
+
+La zona recomendada cambia entre una sesión matinal de fin de semana y una visita después de las 21:00. Para la primera, calcula el paseo hasta la puerta 4 de SPACE A. Para la segunda, toma como referencia el vestíbulo 1 de la zona M del sótano.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="Desde 다산역, salida 2, a unos 13 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 다산역, salida 2, a unos 13 min a pie.</figcaption>
@@ -77,8 +81,6 @@ Fuera del horario comercial entre semana, o después de las 21:00 en festivos y 
     <tr><th scope="row">Metro o tren</th><td>다산역 → Salida 2 → A unos 13 min a pie</td></tr>
   </tbody>
 </table>
-
-Pon 다산순환로 50 en el navegador. Entre las 10:30 y las 21:00, sigue la señalización habitual del outlet.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>

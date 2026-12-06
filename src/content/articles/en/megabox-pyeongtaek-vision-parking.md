@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Pyeongtaek Vision parking"
 coverCaption: "Register at the box office tablet for four free hours from arrival, in either the NewCore or Ashley building garage."
@@ -46,6 +46,8 @@ Register at the box office tablet for four free hours from arrival, in either th
 
 Before NewCore opens at 10:30 a.m., use the Ashley building opposite. After opening, use NewCore B2–B6. For a morning screening, check the time when you arrive. Before NewCore opens, the designated option is the Ashley building across the street.
 
+The cinema is on level 10 of NewCore Outlet at 경기대로 279. Go upstairs to locate the validation tablet.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="Validate on the tablet at the level 10 box office." loading="lazy" decoding="async">
   <figcaption>Validate on the tablet at the level 10 box office.</figcaption>
@@ -78,10 +80,8 @@ With the cinema discount alone, 4 hours 20 minutes costs ₩2,000. The parking p
   </tbody>
 </table>
 
-The cinema is on level 10 of NewCore Outlet at 경기대로 279. Go upstairs to locate the validation tablet.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0064">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

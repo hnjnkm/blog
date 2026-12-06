@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州云井停车"
 coverCaption: "乐天影院坡州云井仅开放地上停车场。当天观影后验证可免费停车3小时，结算后30分钟内出场。"
@@ -49,7 +49,7 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 影院官方说明 Homeplus 区域未营业，地下停车场不可用。导航输入「청암로17번길 17」，停在地上3层、4层更方便进影院。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unjeong-validation.webp" width="1280" height="720" alt="纸票和手机票均使用票底的停车条码。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unjeong-validation-single.webp" width="1280" height="720" alt="纸票和手机票均使用票底的停车条码。" loading="lazy" decoding="async">
   <figcaption>纸票和手机票均使用票底的停车条码。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 自助机在3层大厅、4层影厅入口通道及各停车楼层入口。手机票请打开「바로티켓」底部的停车条码。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unjeong-overflow.webp" width="1280" height="720" alt="完成结算后应在30分钟内出场。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unjeong-overflow-single.webp" width="1280" height="720" alt="完成结算后应在30分钟内出场。" loading="lazy" decoding="async">
   <figcaption>完成结算后应在30分钟内出场。</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
   </tbody>
 </table>
 
-云井还有其他品牌的影院。出发前在乐天影院官方页面查询场次，并核对地图地址。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

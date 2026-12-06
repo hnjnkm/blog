@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
+cover: "/images/covers/cgv-sopung-parking-single.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Sopung"
 coverCaption: "La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10.000, con recibo, añade una hora. El máximo con descuentos combinados es de 4 h gratis."
@@ -33,7 +33,7 @@ La entrada del día da 3 h gratis. Una compra en el bar de CGV de al menos ₩10
     <tr><th scope="row">Recargo</th><td>El exceso cuesta ₩1.000 por 30 min.</td></tr>
     <tr><th scope="row">Aparcamiento</th><td>Usa el garaje subterráneo de Bucheon Terminal Sopung. El cine avisa de restricciones parciales en B2; B1 y B3 quedan operativas.</td></tr>
     <tr><th scope="row">Validación y pago</th><td>Guarda la entrada del día y, si corresponde, el recibo. Consulta en el cine dónde aplicar el descuento antes de salir.</td></tr>
-    <tr><th scope="row">Dirección</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6~7층</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6–7층</td></tr>
   </tbody>
 </table>
 

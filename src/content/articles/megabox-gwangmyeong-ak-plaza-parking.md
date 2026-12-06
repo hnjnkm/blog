@@ -36,7 +36,7 @@ coverCaption: "입차부터 4시간 무료입니다. 지하 1층 상영관 입�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="AK플라자 광명점 지하주차장입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/gwangmyeongak-entry-single.webp" width="1280" height="720" alt="AK플라자 광명점 지하주차장입니다." loading="lazy" decoding="async">
   <figcaption>AK플라자 광명점 지하주차장입니다.</figcaption>
 </figure>
 
@@ -75,8 +75,6 @@ AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19�
     <tr><th scope="row">지하철·철도</th><td>광명역 → 1번 출구 → 영화관 지하 1층</td></tr>
   </tbody>
 </table>
-
-롯데시네마 광명아울렛과 주소가 다릅니다. 메가박스는 양지로 17을 확인합니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0029">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/gwangmyeongak-validation.webp" alt="" loading="lazy"></span>

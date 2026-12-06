@@ -40,7 +40,7 @@ At Megabox Paju Geumchon (메가박스 파주금촌), register your plate at the
 Enter at 1:30 p.m. and the free period runs to 4:30 p.m. Leaving at 4:50 p.m. costs ₩1,000 after validation.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-garage-ira.webp" width="1280" height="720" alt="Park on B1 or B2 and go up to level 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-garage-ira-single.webp" width="1280" height="720" alt="Park on B1 or B2 and go up to level 4." loading="lazy" decoding="async">
   <figcaption>Park on B1 or B2 and go up to level 4.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Navigate to 중앙로 328, Geumchon-dong, Paju. Park under the cinema building, 
 Have the licence plate and booking details handy at the box office (매표소). Confirm the discount before leaving the cinema and settle any balance on exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-overflow-ira.webp" width="1280" height="720" alt="Nearby public parking has its own fees." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-overflow-ira-single.webp" width="1280" height="720" alt="Nearby public parking has its own fees." loading="lazy" decoding="async">
   <figcaption>Nearby public parking has its own fees.</figcaption>
 </figure>
 

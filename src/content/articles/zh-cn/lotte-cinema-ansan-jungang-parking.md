@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院安山中央停车"
 coverCaption: "验证当天电影票的停车券，可从入场起免费4小时。"
@@ -55,8 +55,10 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 
 在地下1或2层电梯厅自助机扫描纸质票底部条码，或打开바로티켓页面顶部的주차권。
 
+使用纸质票时，回车库前检查票底有无停车条码。用App时先打开停车券，在地下电梯厅扫码。纸票缺少条码可在离开7楼前询问零食柜台。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="验证后停车4小时30分钟需付1,000韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteansan-overflow-single.webp" width="1280" height="720" alt="验证后停车4小时30分钟需付1,000韩元。" loading="lazy" decoding="async">
   <figcaption>验证后停车4小时30分钟需付1,000韩元。</figcaption>
 </figure>
 
@@ -78,8 +80,6 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
     <tr><th scope="row">公交</th><td>중앙초등학교 / 센트럴푸르지오 → 公交 11 · 22 · 52 → 步行约200米</td></tr>
   </tbody>
 </table>
-
-地图核对Daedong Joy World 7层。离场前在停车楼层的缴费机确认优惠已生效。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3012">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteansan-validation.webp" alt="" loading="lazy"></span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
+cover: "/images/covers/megabox-magok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Magok"
 coverCaption: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso."
@@ -38,13 +38,15 @@ Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso. El e
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="Usa el garaje de Queens Park Nine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/magok-entry-single.webp" width="1280" height="720" alt="Usa el garaje de Queens Park Nine." loading="lazy" decoding="async">
   <figcaption>Usa el garaje de Queens Park Nine.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
 
 Usa el garaje de Queens Park Nine. El cine está en la planta 4 del edificio B y no indica una planta de aparcamiento concreta. Comprueba 공항대로 247 y el nombre 퀸즈파크나인. Sigue las señales del edificio B.
+
+Una vez aparcado, dirígete al edificio B. Queens Park Nine es el nombre del complejo, así que comprueba la letra del edificio antes de subir a la taquilla de la planta 4. Apunta también por dónde entraste para volver al coche.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="Solicita la validación en taquilla en la planta 4 y liquida el saldo en el cajero al salir." loading="lazy" decoding="async">
@@ -75,6 +77,7 @@ Con validación, 3 h 20 min desde el acceso cuestan ₩1.000. El cine no indica 
   <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
   <tbody>
     <tr><th scope="row">Metro o tren</th><td>발산역 → Salida 9 → A unos 300 m a pie</td></tr>
+    <tr><th scope="row">Autobús</th><td>Cerca de la salida 9 de 발산역 → líneas 6630, 6632, 6645, 6648 y N65</td></tr>
   </tbody>
 </table>
 

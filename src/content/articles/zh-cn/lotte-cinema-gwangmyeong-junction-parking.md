@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光明十字路口停车"
 coverCaption: "同时出示当天电影票与停车票，可免费停车3小时。"
@@ -56,7 +56,7 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 带上停车票和当天电影票。官方未说明具体柜台或设备，请在离场前向影院确认。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="完成验证后停3小时30分钟需付2,000韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gmjunction-overflow-single.webp" width="1280" height="720" alt="完成验证后停3小时30分钟需付2,000韩元。" loading="lazy" decoding="async">
   <figcaption>完成验证后停3小时30分钟需付2,000韩元。</figcaption>
 </figure>
 

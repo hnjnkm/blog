@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 시흥배곧 주차"
 coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다."
@@ -45,13 +45,13 @@ coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준
 M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스스퀘어, 메가박스는 M플러스빌딩입니다. 내비에서 배곧3로 96을 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/megabaegot-validation-single.webp" width="1280" height="720" alt="7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다." loading="lazy" decoding="async">
   <figcaption>7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
 
-7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다.
+상영관으로 바로 들어가기 전에 7층 매표·매점에 들러 직원에게 차량번호를 알려줍니다. 영화가 끝난 뒤에는 차로 돌아가 무인정산기에서 할인 적용 후 금액을 확인합니다. 주말에 혼잡하면 같은 배곧의 베니스스퀘어 대신 아래 오이도역 도보 경로를 이용할 수 있습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="입차부터 3시간 20분을 주차하면 인증 후 1,000원입니다." loading="lazy" decoding="async">
@@ -63,8 +63,8 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 입차부터 3시간 20분을 주차하면 인증 후 1,000원입니다. 건물 주차 공간이 협소해 지점은 대중교통을 권장합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabox-siheung-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역 1번 출구에서 도보 약 1500m 거리입니다." loading="lazy" decoding="async">
-  <figcaption>오이도역 1번 출구에서 도보 약 1500m 거리입니다.</figcaption>
+  <img src="../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="오이도역 1번 출구에서 도보로 약 15분입니다." loading="lazy" decoding="async">
+  <figcaption>오이도역 1번 출구에서 도보로 약 15분입니다.</figcaption>
 </figure>
 
 ## ⑤ 대중교통으로 가는 길
@@ -72,18 +72,19 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 <table class="cinema-transit-guide">
   <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
   <tbody>
-    <tr><th scope="row">지하철·철도</th><td>오이도역 → 1번 출구 → 도보 약 1500m</td></tr>
+    <tr><th scope="row">지하철·철도</th><td>오이도역 → 1번 출구 → 도보 약 15분 · 1.5km</td></tr>
+    <tr><th scope="row">버스</th><td>오이도역 25944번 정류장 → 99-2번. 오이도역 25966번 정류장 → 11-A·11-B·11-C번.</td></tr>
   </tbody>
 </table>
 
-오이도역 1번 출구에서 영화관까지 공식 안내의 도보 거리는 약 1.5km입니다.
+지하철 4호선과 수인분당선이 오이도역에 정차합니다. 버스를 이용할 경우 지점 안내에 나온 오이도역 승차 정류장을 기준으로 지도에서 M플러스빌딩까지의 하차 지점을 확인합니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4291">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabaegot-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabaegot-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-siheung-baegot-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

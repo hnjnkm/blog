@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sanbon FITIN parking"
 coverCaption: "Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time."
@@ -47,13 +47,15 @@ Moviegoers get three hours free from arrival. Eligible FITIN purchases can add t
 Use the FITIN Sanbon garage. The branch lists pay stations on B1–B4. Check 번영로 485 and FITIN Sanbon in navigation. If you miss the machine on level 9, use the one by the lift on your parking level.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sanbonfitin-validation-single.webp" width="1280" height="720" alt="Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4." loading="lazy" decoding="async">
   <figcaption>Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4.</figcaption>
 </figure>
 
 ## ③ Validation and exit
 
 Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4.
+
+You can settle parking beside Angel-in-us on level 9 before returning to the car. If you have already gone downstairs, look for the machine by the lift on your basement level before driving to the barrier.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the shop about combining discounts if you plan to stay for a meal." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the s
 Walk about 70 m from Sanbon Station (산본역) exit 2 toward the west junction. During mall hours, use the entrance beside Starbucks on level 1 and take the lift to level 9.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3031">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

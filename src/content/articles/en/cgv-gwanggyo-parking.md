@@ -64,6 +64,8 @@ After the film, use the CGV app or a level 10 ticket machine. Concessions receip
 
 At the posted rate, 20 extra minutes cost ₩2,000. Eligible store parking credits can add two hours to the cinema’s three. After store hours on foot, descend the stairs between the department store and convention centre opposite Elport (엘포트), then use the B1 entrance.
 
+Two screenings still give you three hours of cinema parking. If you plan to stay for five hours including a meal, ask the department-store venue whether its own discount applies and can be combined. Cinema concessions receipts do not count.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="It is 740 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
   <figcaption>It is 740 m on foot from 광교중앙역, exit 4.</figcaption>

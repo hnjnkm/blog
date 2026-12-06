@@ -47,7 +47,7 @@ Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Despu
 Usa el garaje subterráneo de Main Cinema Tower. El cine no indica una planta concreta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="Imprime la entrada en el quiosco o en taquilla." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pyeongnae-validation-single.webp" width="1280" height="720" alt="Imprime la entrada en el quiosco o en taquilla." loading="lazy" decoding="async">
   <figcaption>Imprime la entrada en el quiosco o en taquilla.</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Imprime la entrada en el quiosco o en taquilla. A la salida escanea el código a
 ## ④ Qué conviene comprobar
 
 Con validación, 3 h 20 min cuestan ₩1.000. No puedes sumar descuentos de otros comercios del edificio.
+
+Si reservaste con el móvil, recoge la entrada impresa antes de bajar al garaje. Si también comes en el edificio, compara cuánto cubre cada oferta: no se pueden acumular la del cine y la del otro local.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="Desde 평내호평역, salida 1, sigue hacia el cine." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ Con validación, 3 h 20 min cuestan ₩1.000. No puedes sumar descuentos de otro
 La salida 1 de Pyeongnae–Hopyeong (평내호평역), línea Gyeongchun, es la indicada por el cine.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

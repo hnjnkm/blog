@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマピョンジョムの駐車場"
 coverCaption: "ロッテシネマピョンジョムでは8階で登録すると鑑賞当日3時間30分無料です。テアンプラザとの提携は終了しました。"
@@ -40,7 +40,7 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 館内の対象店舗を利用すると2時間30分を追加登録でき、合計6時間です。通常の超過料金は公式案内に記載がありません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="シネシャルマンA・B棟の地下駐車場を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-entry-single.webp" width="1280" height="720" alt="シネシャルマンA・B棟の地下駐車場を利用します。" loading="lazy" decoding="async">
   <figcaption>シネシャルマンA・B棟の地下駐車場を利用します。</figcaption>
 </figure>
 
@@ -48,8 +48,10 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 
 ナビには華城市「효행로 1052」と入力します。入口は建物裏の旧ロッテスーパー側です。提携が終わったテアンプラザ（태안프라자）は有料です。
 
+古い案内にテアンプラザの名前があっても、駐車は最新の公式ページで確認します。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-validation.webp" width="1280" height="720" alt="A棟8階のホールにあります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-validation-single.webp" width="1280" height="720" alt="A棟8階のホールにあります。" loading="lazy" decoding="async">
   <figcaption>A棟8階のホールにあります。</figcaption>
 </figure>
 
@@ -58,7 +60,7 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 エレベーターで8階へ行き、駐車用タブレットで事前精算をします。精算せずに出庫すると駐車料金が発生し、返金は難しいと案内されています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-overflow.webp" width="1280" height="720" alt="30分以内の再入庫には割引が適用されません。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-overflow-single.webp" width="1280" height="720" alt="30分以内の再入庫には割引が適用されません。" loading="lazy" decoding="async">
   <figcaption>30分以内の再入庫には割引が適用されません。</figcaption>
 </figure>
 
@@ -67,7 +69,7 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 この場合は10分ごとに700ウォンです。再入庫後30分なら2,100ウォンになります。これは再入庫の条件に記載された料金です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit.webp" width="1280" height="720" alt="병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-single.webp" width="1280" height="720" alt="병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。" loading="lazy" decoding="async">
   <figcaption>병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。</figcaption>
 </figure>
 
@@ -80,14 +82,12 @@ translationKey: "lotte-cinema-byeongjeom-parking"
   </tbody>
 </table>
 
-古い案内にテアンプラザの名前があっても、駐車は最新の公式ページで確認します。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

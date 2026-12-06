@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
+cover: "/images/covers/cgv-sopung-parking-single.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGVソプンの駐車場"
 coverCaption: "当日の映画券があれば曜日に関係なく3時間無料です。CGV売店で10,000ウォン以上購入し、領収書を持参すると1時間追加されます。 他店と合算しても最長4時間無料です。"
@@ -33,7 +33,7 @@ translationKey: "cgv-sopung-parking"
     <tr><th scope="row">超過料金</th><td>超過は30分1,000ウォンです。</td></tr>
     <tr><th scope="row">駐車場</th><td>富川ターミナルソプンの地下駐車場を利用します。地下2階の一部規制と地下1・3階の通常運用が告知されています。</td></tr>
     <tr><th scope="row">登録・精算</th><td>当日の映画券と、対象の売店領収書を保管します。出庫前に映画館で割引の適用場所を確認します。</td></tr>
-    <tr><th scope="row">住所</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6~7층</td></tr>
+    <tr><th scope="row">住所</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6–7층</td></tr>
   </tbody>
 </table>
 

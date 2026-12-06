@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
+cover: "/images/covers/cgv-yatap-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 野塔停车"
 coverCaption: "观影后验证电影票，指定地上停车场免费3小时。"
@@ -63,6 +63,8 @@ translationKey: "cgv-yatap-parking"
 ## ④ 出发前留意的事项
 
 完成验证后，停3小时30分钟需付1,000韩元。观影前提前结算无法获得优惠，请在电影结束后办理。
+
+例如13:00驶入地上车库，观影后验证并于16:00离场，仍在免费时限内。16:30离场则超出30分钟。如果先让同伴下车，要享受影院优惠的车辆仍须停在地上车库。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="从야탑역4号出口前往影院。" loading="lazy" decoding="async">

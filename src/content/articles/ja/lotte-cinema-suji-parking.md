@@ -66,6 +66,8 @@ translationKey: "lotte-cinema-suji-parking"
 
 モールやマートの買い物分を合算すると最長6時間無料です。映画だけなら3時間30分を目安にします。
 
+14時に入庫した場合、映画の割引だけなら17時30分までです。食事や買い物もするなら、会計時に各店舗の割引と登録方法を聞き、精算機で合算後の金額を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="성복역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>성복역の1番出口から映画館のある階へ向かいます。</figcaption>

@@ -64,6 +64,8 @@ coverCaption: "당일 영화 관람객은 3시간 30분 무료입니다. 주차�
 
 몰·마트 구매 할인과 합산하면 최대 6시간 무료입니다. 영화만 본 날은 3시간 30분을 기준으로 잡습니다.
 
+오후 2시에 들어가면 영화 할인만으로는 오후 5시 30분까지입니다. 저녁 식사나 쇼핑을 이어갈 계획이라면 결제할 때 각 매장의 추가 할인과 적용 방법을 확인한 뒤 합산 금액을 정산기에서 봅니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="성복역 1번 출구에서 5층 영화관으로 이동합니다." loading="lazy" decoding="async">
   <figcaption>성복역 1번 출구에서 5층 영화관으로 이동합니다.</figcaption>

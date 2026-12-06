@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
+cover: "/images/covers/megabox-sangbong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Sangbong parking"
 coverCaption: "Register your plate when entering the screening area for three free hours from arrival."
@@ -38,13 +38,15 @@ Register your plate when entering the screening area for three free hours from a
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="The mechanical garage is on B1 of Ansan Building (안산빌딩)." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sangbong-entry-single.webp" width="1280" height="720" alt="The mechanical garage is on B1 of Ansan Building (안산빌딩)." loading="lazy" decoding="async">
   <figcaption>The mechanical garage is on B1 of Ansan Building (안산빌딩).</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
 
 The mechanical garage is on B1 of Ansan Building (안산빌딩). Tall SUVs and RVs cannot use the tower. Check 망우로30길 3 in navigation. The mechanical lift can add waiting time both when dropping off and collecting a vehicle.
+
+If you drive an SUV or RV, plan a different way to arrive. Walking from Jungnang Station is one option. If you choose another car park, check its prices and vehicle restrictions separately.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="Register the plate as you enter the screening area." loading="lazy" decoding="async">

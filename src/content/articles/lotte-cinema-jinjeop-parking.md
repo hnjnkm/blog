@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 진접 주차"
 coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가져가 인증하면 관람 시 3시간 무료입니다. 초과요금은 15분당 1,000원입니다."
@@ -38,7 +38,7 @@ coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가�
 할인 적용 후 정산 시간이 3시간 30분이면 추가요금은 2,000원입니다. 지점 안내에는 무료 시간의 기산점이나 부분 단위 정산 방식이 따로 나와 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="래일스타 건물 지하에 주차하고 영화관이 있는 9층으로 이동합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/jinjeop-entry-single.webp" width="1280" height="720" alt="래일스타 건물 지하에 주차하고 영화관이 있는 9층으로 이동합니다." loading="lazy" decoding="async">
   <figcaption>래일스타 건물 지하에 주차하고 영화관이 있는 9층으로 이동합니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가�
 내비에 ‘롯데시네마 진접’ 또는 ‘남양주시 진접읍 해밀예당1로 36’을 입력합니다. 지하 주차장 이용 후 주차권을 챙겨 엘리베이터를 탑니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/jinjeop-validation.webp" width="1280" height="720" alt="주차권을 갖고 9층 스위트샵을 방문해야 합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/jinjeop-validation-single.webp" width="1280" height="720" alt="주차권을 갖고 9층 스위트샵을 방문해야 합니다." loading="lazy" decoding="async">
   <figcaption>주차권을 갖고 9층 스위트샵을 방문해야 합니다.</figcaption>
 </figure>
 
@@ -78,14 +78,12 @@ coverCaption: "롯데시네마 진접은 주차권을 9층 스위트샵에 가�
   </tbody>
 </table>
 
-관람 회차와 주차 조건은 롯데시네마 공식 지점 페이지에서 확인하고, 지도에 래일스타 건물로 표시되는지 살펴봅니다.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

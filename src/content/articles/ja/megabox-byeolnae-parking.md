@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックスピョルネの駐車場"
 coverCaption: "メガボックスピョルネの6階で当日の映画チケットを提示すると、建物地下に3時間無料で停められます。"
@@ -40,7 +40,7 @@ translationKey: "megabox-byeolnae-parking"
 精算上3時間30分なら、割引後の超過料金は1,500ウォンです。上限は入庫から24時間で20,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="映画館が入る建物の地下です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-entry-single.webp" width="1280" height="720" alt="映画館が入る建物の地下です。" loading="lazy" decoding="async">
   <figcaption>映画館が入る建物の地下です。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ translationKey: "megabox-byeolnae-parking"
 ナビには「메가박스 별내」または「두물로 19」と入力します。入口や地下の階は現地の案内表示を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-validation.webp" width="1280" height="720" alt="6階の窓口か売店で当日のチケットを提示します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-validation-single.webp" width="1280" height="720" alt="6階の窓口か売店で当日のチケットを提示します。" loading="lazy" decoding="async">
   <figcaption>6階の窓口か売店で当日のチケットを提示します。</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ translationKey: "megabox-byeolnae-parking"
   </tbody>
 </table>
 
-ロッテシネマピョルネは「별내중앙로 10」にあります。予約した映画館の住所を確認します。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

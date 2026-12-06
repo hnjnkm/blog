@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマピョルネの駐車場"
 coverCaption: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
@@ -40,7 +40,7 @@ translationKey: "lotte-cinema-byeolnae-parking"
 14時に入庫して17時30分に出庫した場合、認証後の超過料金は1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="車は地上1〜3階で、映画館は地下2階です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lb-entry-single.webp" width="1280" height="720" alt="車は地上1〜3階で、映画館は地下2階です。" loading="lazy" decoding="async">
   <figcaption>車は地上1〜3階で、映画館は地下2階です。</figcaption>
 </figure>
 
@@ -58,13 +58,15 @@ translationKey: "lotte-cinema-byeolnae-parking"
 出庫前に車両登録を済ませます。認証なしで支払った料金は返金されません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-overflow.webp" width="1280" height="720" alt="同じ建物内の対象店舗と合算できます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lb-overflow-single.webp" width="1280" height="720" alt="同じ建物内の対象店舗と合算できます。" loading="lazy" decoding="async">
   <figcaption>同じ建物内の対象店舗と合算できます。</figcaption>
 </figure>
 
 ## ④ ほかの店の割引と合算できますか？
 
 映画館は最大3時間を提供します。買い物分の適用は各店に確認してください。混雑時には公共交通が案内されています。
+
+ナビで別内中央路10を確認し、アイプレイス1階のGATE 2から入庫します。地下2階の売店を通るときに車両登録を済ませてから出庫レーンへ向かいます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="별내역の2番出口から徒歩約5分です。" loading="lazy" decoding="async">
@@ -80,15 +82,13 @@ translationKey: "lotte-cinema-byeolnae-parking"
   </tbody>
 </table>
 
-メガボックスピョルネは「두물로 19」の別の建物です。地図で映画館名と住所を照合します。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

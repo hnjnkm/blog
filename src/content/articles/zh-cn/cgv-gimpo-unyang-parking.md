@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 金浦云阳停车"
 coverCaption: "CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时。超时每30分钟1,500韩元。"
@@ -40,7 +40,7 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
 已享受优惠且停车4小时，超时费为3,000韩元。出场时在自助刷卡机缴费，不收现金。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza 地下1至3层共90个车位。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-entry-single.webp" width="1280" height="720" alt="Ace Plaza 地下1至3层共90个车位。" loading="lazy" decoding="async">
   <figcaption>Ace Plaza 地下1至3层共90个车位。</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
 
 用当天电影票在停车电脑自助验证。开车去出口之前确认优惠已经应用。
 
+车位有限，影院建议乘公共交通。出口和缴费问题可咨询官网所列的 KM Park（케이엠파크）。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-overflow.webp" width="1280" height="720" alt="每天只能验证一次，再进场不能重复验证。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-overflow-single.webp" width="1280" height="720" alt="每天只能验证一次，再进场不能重复验证。" loading="lazy" decoding="async">
   <figcaption>每天只能验证一次，再进场不能重复验证。</figcaption>
 </figure>
 
@@ -80,14 +82,12 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
   </tbody>
 </table>
 
-车位有限，影院建议乘公共交通。出口和缴费问题可咨询官网所列的 KM Park（케이엠파크）。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking-editorial.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Paju Unjeong"
 coverCaption: "Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícula en la taquilla de la planta 3."
@@ -40,7 +40,7 @@ Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícu
 Si entras a las 14:00, el tiempo gratuito termina a las 17:00. Si sales a las 17:30 superas el límite en 30 minutos. El cine no publica el precio del exceso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="Usa el edificio de aparcamiento que queda detrás del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mbunjeong-entry-single.webp" width="1280" height="720" alt="Usa el edificio de aparcamiento que queda detrás del cine." loading="lazy" decoding="async">
   <figcaption>Usa el edificio de aparcamiento que queda detrás del cine.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Da al personal la matrícula para que pueda localizarla y aplicar el descuento. 
 Si sales tarde o vas a tardar más de tres horas, consulta los carteles de salida y las tarifas del garaje. La sucursal indica autobuses desde la estación Yadang (야당역).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="Haz transbordo al autobús en 야당역." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-single.webp" width="1280" height="720" alt="Haz transbordo al autobús en 야당역." loading="lazy" decoding="async">
   <figcaption>Haz transbordo al autobús en 야당역.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ Si sales tarde o vas a tardar más de tres horas, consulta los carteles de salid
   </tbody>
 </table>
 
-En Unjeong también hay sucursales de CGV y Lotte Cinema. Elige la dirección de Megabox y consulta las sesiones en su página oficial.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

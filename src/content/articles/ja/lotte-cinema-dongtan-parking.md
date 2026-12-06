@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ東灘の駐車場"
 coverCaption: "当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。"
@@ -46,14 +46,18 @@ translationKey: "lotte-cinema-dongtan-parking"
 
 ロッテ百貨店の地下駐車場です。地下2〜5階はD2またはE2、地下6階はD2のエレベーターを使います。 映画館へはD1〜3またはE1〜3の区画が便利です。エスカレーターが使えない時間はエレベーターを利用します。
 
+ナビで동탄역로 160を確認します。メガボックス東灘駅は동탄오산로 29の別の駐車場です。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="アプリの駐車券で무료주차권/사전할인を選びます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottedongtan-validation-single.webp" width="1280" height="720" alt="アプリの駐車券で무료주차권/사전할인を選びます。" loading="lazy" decoding="async">
   <figcaption>アプリの駐車券で무료주차권/사전할인を選びます。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
 
 アプリの駐車券で무료주차권/사전할인を選びます。現地では地下4〜6階のエレベーター・エスカレーター付近で券のバーコードを読み取ります。
+
+アプリを使う場合は、当日の映画チケットに付く駐車券メニューを開きます。精算機を使う場合は、地下4–6階のエレベーターまたはエスカレーターのホールへ下ります。出口ゲートに着く前に割引を確認します。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="映画館のある7階に精算機はありません。" loading="lazy" decoding="async">
@@ -78,10 +82,8 @@ translationKey: "lotte-cinema-dongtan-parking"
   </tbody>
 </table>
 
-ナビで동탄역로 160を確認します。メガボックス東灘駅は동탄오산로 29の別の駐車場です。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3048">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

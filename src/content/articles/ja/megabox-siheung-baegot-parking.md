@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス始興ペゴッの駐車場"
 coverCaption: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。"
@@ -47,13 +47,13 @@ translationKey: "megabox-siheung-baegot-parking"
 Mプラスビル（M플러스）の地下1・2階に駐車します。 ペゴッのCGVはベニススクエアですが、メガボックスはMプラスです。ナビで배곧3로 96を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="7階の窓口・売店で登録し、出庫時に無人精算機を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabaegot-validation-single.webp" width="1280" height="720" alt="7階の窓口・売店で登録し、出庫時に無人精算機を利用します。" loading="lazy" decoding="async">
   <figcaption>7階の窓口・売店で登録し、出庫時に無人精算機を利用します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
 
-7階の窓口・売店で登録し、出庫時に無人精算機を利用します。
+入場前に7階のチケット・売店カウンターで車両番号を伝えます。鑑賞後は車に戻り、無人精算機で割引適用後の金額を確認します。駐車場が混む日は、下記の烏耳島駅からの徒歩ルートも利用できます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="認証後に3時間20分なら1,000ウォンです。" loading="lazy" decoding="async">
@@ -65,8 +65,8 @@ Mプラスビル（M플러스）の地下1・2階に駐車します。 ペゴッ
 認証後に3時間20分なら1,000ウォンです。駐車スペースが限られているため、映画館は公共交通を勧めています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역の1番出口から徒歩約1500mです。" loading="lazy" decoding="async">
-  <figcaption>오이도역の1番出口から徒歩約1500mです。</figcaption>
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="오이도역の1番出口から徒歩約15分です。" loading="lazy" decoding="async">
+  <figcaption>오이도역の1番出口から徒歩約15分です。</figcaption>
 </figure>
 
 ## ⑤ 公共交通での行き方
@@ -74,18 +74,19 @@ Mプラスビル（M플러스）の地下1・2階に駐車します。 ペゴッ
 <table class="cinema-transit-guide">
   <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
   <tbody>
-    <tr><th scope="row">鉄道</th><td>오이도역 → 1番出口 → 徒歩約1500m</td></tr>
+    <tr><th scope="row">鉄道</th><td>오이도역 → 1番出口 → 徒歩約15分（1.5km）</td></tr>
+    <tr><th scope="row">バス</th><td>오이도역の停留所25944 → 99-2番。停留所25966 → 11-A・11-B・11-C番。</td></tr>
   </tbody>
 </table>
 
-烏耳島駅（오이도역）1番出口から映画館までは案内上、徒歩約1.5kmです。
+오이도역には地下鉄4号線と水仁・盆唐線が停まります。バスの場合は、案内にある駅前の停留所番号を使い、Mプラスビルに近い降車停留所を地図で確認します。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4291">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabaegot-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabaegot-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -46,6 +46,8 @@ Valida la entrada del día para tener 4 h desde el acceso, incluidos los primero
 
 El cine está en B1 de P1 en Famious Mall (파미어스몰). Aparca en B2–B4; B5 es exclusivo de Dears y queda fuera del descuento.
 
+Comprueba si has aparcado en C1 o C2. El cine es el mismo, pero si usas el garaje del edificio 2, enfrente, tendrás que volver a ese edificio y usar su terminal.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera." loading="lazy" decoding="async">
   <figcaption>Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera.</figcaption>
@@ -64,8 +66,10 @@ Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la
 
 Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2), enfrente. Si vuelves a entrar en menos de una hora, pierdes el descuento.
 
+Una estancia de 4 h 30 min cuesta ₩2.500 con solo el descuento del cine. Las compras pueden ampliar el total a 6 h; ver dos películas no amplía las 4 h.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택." loading="lazy" decoding="async">
   <figcaption>Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택.</figcaption>
 </figure>
 
@@ -77,8 +81,6 @@ Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2)
     <tr><th scope="row">Tren + autobús</th><td>판교역 동편 → Autobús 55 · 310 · 누리2 → I_SQUARE.창업주택 → A unos 3 min a pie</td></tr>
   </tbody>
 </table>
-
-Una estancia de 4 h 30 min cuesta ₩2.500 con solo el descuento del cine. Las compras pueden ampliar el total a 6 h; ver dos películas no amplía las 4 h.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>

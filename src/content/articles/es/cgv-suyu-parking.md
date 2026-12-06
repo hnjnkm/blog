@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
+cover: "/images/covers/cgv-suyu-parking-single.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Suyu"
 coverCaption: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h."
@@ -38,7 +38,7 @@ Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h.
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="Hay 61 plazas en las plantas B1 a B3." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/suyu-entry-single.webp" width="1280" height="720" alt="Hay 61 plazas en las plantas B1 a B3." loading="lazy" decoding="async">
   <figcaption>Hay 61 plazas en las plantas B1 a B3.</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ Hay 61 plazas en las plantas B1 a B3. Puede costar encontrar plaza en tardes lab
 ## ③ Validación y salida
 
 Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pay. Para efectivo, pregunta en el bar de esa planta.
+
+Con la tarifa del cine, las primeras tres horas cuestan 2.000 wones. Prepara un medio de pago admitido en el terminal del vestíbulo. Para una parada breve, los 20 minutos de cortesía para vehículos en general se cuentan desde la entrada.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="Con la tarifa del cine, 3 h 20 min cuestan ₩3.000: ₩2.000 más ₩1.000 de exceso." loading="lazy" decoding="async">

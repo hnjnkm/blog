@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 서수원 주차"
 coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차량번호 4자리를 입력하면 관람 당일 3시간 무료입니다."
@@ -29,9 +29,9 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>첫 30분 1,000원, 이후 10분당 500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>리더스빌딩 뒤편 주차장 입구로 들어갑니다. 내비에서 ‘롯데시네마 서수원’이나 ‘수원시 권선구 금곡로 219’를 검색합니다. 지하 1~3층에 주차하고 엘리베이터로 영화관이 있는 9~10층까지 이동합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>리더스빌딩 뒤편 주차장 입구로 들어갑니다. 내비에서 ‘롯데시네마 서수원’이나 ‘수원시 권선구 금곡로 219’를 검색합니다. 지하 1–3층에 주차하고 엘리베이터로 영화관이 있는 9–10층까지 이동합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다. 관람하러 입장할 때 매점에 들러 등록합니다. 영화관이 9층에도 있지만 공식 안내가 명시한 등록 기기는 10층입니다.</td></tr>
-    <tr><th scope="row">주소</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+    <tr><th scope="row">주소</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9–10층</td></tr>
   </tbody>
 </table>
 
@@ -44,10 +44,10 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
 
 ## ② 지하주차장 입구는 어디인가요?
 
-내비에서 ‘롯데시네마 서수원’이나 ‘수원시 권선구 금곡로 219’를 검색합니다. 지하 1~3층에 주차하고 엘리베이터로 영화관이 있는 9~10층까지 이동합니다.
+내비에서 ‘롯데시네마 서수원’이나 ‘수원시 권선구 금곡로 219’를 검색합니다. 지하 1–3층에 주차하고 엘리베이터로 영화관이 있는 9–10층까지 이동합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/seosuwon-validation.webp" width="1280" height="720" alt="10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/seosuwon-validation-single.webp" width="1280" height="720" alt="10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다." loading="lazy" decoding="async">
   <figcaption>10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
 관람하러 입장할 때 매점에 들러 등록합니다. 영화관이 9층에도 있지만 공식 안내가 명시한 등록 기기는 10층입니다. 미등록 상태면 정상 요금이 부과됩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/seosuwon-overflow.webp" width="1280" height="720" alt="지점이 안내하는 대체 주차장은 딜라이트2 주차타워입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/seosuwon-overflow-single.webp" width="1280" height="720" alt="지점이 안내하는 대체 주차장은 딜라이트2 주차타워입니다." loading="lazy" decoding="async">
   <figcaption>지점이 안내하는 대체 주차장은 딜라이트2 주차타워입니다.</figcaption>
 </figure>
 
@@ -78,14 +78,12 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
   </tbody>
 </table>
 
-지도에서 영화관과 대체 주차타워의 목적지를 구별하고, 공식 페이지에서 상영시간과 주차 조건을 확인합니다.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

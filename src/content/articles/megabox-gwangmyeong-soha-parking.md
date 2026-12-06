@@ -56,16 +56,16 @@ coverCaption: "메가박스 광명소하는 관람 시 4시간 무료입니다. 
 로비 태블릿의 ‘셀프 주차 등록’을 이용합니다. 주차 후 차량번호를 확인해 두면 로비에서 바로 등록할 수 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="상영관 입구와 퇴장로가 서로 다른 층에 있습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/soha-overflow-single.webp" width="1280" height="720" alt="상영관 입구와 퇴장로가 서로 다른 층에 있습니다." loading="lazy" decoding="async">
   <figcaption>상영관 입구와 퇴장로가 서로 다른 층에 있습니다.</figcaption>
 </figure>
 
 ## ④ 영화가 끝나면 어느 층으로 나오나요?
 
-1~6관 입장로는 지하 1층, 퇴장로는 지하 2층입니다. 출차 전 주차한 층을 확인합니다. 공식 안내에는 만차 시 할인되는 별도 주차장이 명시되어 있지 않습니다.
+1–6관 입장로는 지하 1층, 퇴장로는 지하 2층입니다. 출차 전 주차한 층을 확인합니다. 공식 안내에는 만차 시 할인되는 별도 주차장이 명시되어 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="석수역중앙에서 101번 버스로 광명테크노파크까지 이동합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="석수역중앙에서 101번 버스로 광명테크노파크까지 이동합니다." loading="lazy" decoding="async">
   <figcaption>석수역중앙에서 101번 버스로 광명테크노파크까지 이동합니다.</figcaption>
 </figure>
 
@@ -77,8 +77,6 @@ coverCaption: "메가박스 광명소하는 관람 시 4시간 무료입니다. 
     <tr><th scope="row">철도 + 버스</th><td>석수역중앙 → 버스 101 → 광명테크노파크 → 도보 약 1분</td></tr>
   </tbody>
 </table>
-
-지도에서 주소가 ‘소하로 190’인지 확인합니다. 메가박스 광명AK플라자와 다른 지점입니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>

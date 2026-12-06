@@ -55,6 +55,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 
 上映室入口の左にある端末で車両を登録します。地下駐車場の精算機では映画の割引を追加できません。
 
+上映室の入口へ行く前に車両番号を用意します。地下の精算機では割引を後付けできないため、入場前にタブレットの登録結果を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="未登録は通常料金で返金不可です。" loading="lazy" decoding="async">
   <figcaption>未登録は通常料金で返金不可です。</figcaption>

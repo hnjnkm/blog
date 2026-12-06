@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 
 映画館はパミアーズモール（파미어스몰）P1地下1階にあります。地下2〜4階に駐車し、Dears専用の地下5階は避けます。
 
+駐車後に精算区画がC1かC2か確認します。向かいの2棟に止めた場合は、同じ映画館でも帰る駐車棟と使う精算機がP1とは異なります。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。</figcaption>
@@ -64,8 +66,10 @@ translationKey: "lotte-cinema-pangyo-parking"
 
 満車のときは向かいの2棟（파미어스몰 2동、C2）地下2階を使えます。出庫後1時間以内の再入庫は割引対象外です。
 
+映画割引のみで4時間30分なら2,500ウォンです。他店と合算して最長6時間、映画の連続鑑賞だけでは4時間です。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。" loading="lazy" decoding="async">
   <figcaption>판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。</figcaption>
 </figure>
 
@@ -77,8 +81,6 @@ translationKey: "lotte-cinema-pangyo-parking"
     <tr><th scope="row">鉄道＋バス</th><td>판교역 동편 → バス 55 · 310 · 누리2 → I_SQUARE.창업주택 → 徒歩約3分</td></tr>
   </tbody>
 </table>
-
-映画割引のみで4時間30分なら2,500ウォンです。他店と合算して最長6時間、映画の連続鑑賞だけでは4時間です。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>

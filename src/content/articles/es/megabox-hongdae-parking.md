@@ -6,10 +6,10 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
 coverStyle: "photo"
-coverAlt: "Megabox Hongdae (Anime)"
+coverAlt: "Ilustración de aparcamiento de Megabox Hongdae"
 coverCaption: "Megabox Hongdae ofrece una hora gratis con validación en la séptima planta y luego cobra ₩3.000 cada 30 minutos."
 locale: "es"
 translationKey: "megabox-hongdae-parking"
@@ -22,7 +22,7 @@ En Megabox Hongdae (메가박스 홍대), en Seúl, la **primera hora desde la e
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-rates-en.webp" alt="La hora gratuita se cuenta desde que entra el coche." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-rates-en-single.webp" alt="La hora gratuita se cuenta desde que entra el coche." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>La hora gratuita se cuenta desde que entra el coche.</figcaption>
 </figure>
 
@@ -42,7 +42,7 @@ En Megabox Hongdae (메가박스 홍대), en Seúl, la **primera hora desde la e
 Si entras a las 13:30 y sales a las 15:30, pagarás ₩6.000 tras validar. Si sales a las 16:00, serán ₩9.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-entry.webp" alt="El garaje Ilex ocupa las plantas B2 a B4." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-entry-single.webp" alt="El garaje Ilex ocupa las plantas B2 a B4." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>El garaje Ilex ocupa las plantas B2 a B4.</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ Si entras a las 13:30 y sales a las 15:30, pagarás ₩6.000 tras validar. Si sa
 Busca «아일렉스 주차장» o «양화로 147» en el navegador. Tras aparcar, sube en ascensor al vestíbulo de la séptima planta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="Registra el cupón en el ordenador de la séptima planta." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="Registra el cupón en el ordenador de la séptima planta." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Registra el cupón en el ordenador de la séptima planta.</figcaption>
 </figure>
 
@@ -75,10 +75,15 @@ Ten a mano la matrícula y la reserva del día. Usa el ordenador marcado «주�
 
 El cine no indica un garaje alternativo concertado. Si utilizas otro, comprueba el precio y el descuento antes de entrar. Desde la estación Hongik University (홍대입구역), toma la salida 1.
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/megabox-hongdae-source-single.webp" alt="La dirección del edificio Ilex es Yanghwa-ro 147 (양화로 147)." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>La dirección del edificio Ilex es Yanghwa-ro 147 (양화로 147).</figcaption>
+</figure>
+
 ## ⑤ Información oficial y cómo llegar
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Información oficial del cine ↗</strong>
     <span>Consulta el aparcamiento y las sesiones.</span>
@@ -87,7 +92,7 @@ El cine no indica un garaje alternativo concertado. Si utilizas otro, comprueba 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Cómo llegar y dónde aparcar ↗</strong>
     <span>Consulta la ubicación y las opciones de aparcamiento.</span>

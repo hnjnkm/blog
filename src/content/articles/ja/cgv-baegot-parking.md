@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking-editorial.jpg"
+cover: "/images/covers/cgv-baegot-parking-single.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGVペゴッの駐車場"
 coverCaption: "CGVペゴッは券売機かアプリで映画チケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
@@ -33,7 +33,7 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
     <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
     <tr><th scope="row">駐車場</th><td>ロッテマート駐車場へ向かう道路を使います。 「CGV 배곧」か「베니스스퀘어」を検索します。 駐車するのはベニススクエアの地下1〜2階です。</td></tr>
     <tr><th scope="row">登録・精算</th><td>券売機でもアプリでも認証できます。 紙の場合は券売機の「주차인증」で下部のバーコードを読み取ります。 モバイルの場合はCGVアプリのチケットから駐車認証を開きます。</td></tr>
-    <tr><th scope="row">住所</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7~8층</td></tr>
+    <tr><th scope="row">住所</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7–8층</td></tr>
   </tbody>
 </table>
 
@@ -49,7 +49,7 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 「CGV 배곧」か「베니스스퀘어」を検索します。駐車するのはベニススクエアの地下1〜2階です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/baegot-validation.webp" width="1280" height="720" alt="券売機でもアプリでも認証できます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/baegot-validation-single.webp" width="1280" height="720" alt="券売機でもアプリでも認証できます。" loading="lazy" decoding="async">
   <figcaption>券売機でもアプリでも認証できます。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 紙の場合は券売機の「주차인증」で下部のバーコードを読み取ります。モバイルの場合はCGVアプリのチケットから駐車認証を開きます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/baegot-overflow.webp" width="1280" height="720" alt="2本見ても無料は3時間です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/baegot-overflow-single.webp" width="1280" height="720" alt="2本見ても無料は3時間です。" loading="lazy" decoding="async">
   <figcaption>2本見ても無料は3時間です。</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 合間の食事や待ち時間も含めて計算します。別の駐車場を使う場合は現地料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-baegot-parking-transit.webp" width="1280" height="720" alt="오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-baegot-parking-transit-single.webp" width="1280" height="720" alt="오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。" loading="lazy" decoding="async">
   <figcaption>오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 公共交通ではオイド駅（오이도역）からバスに乗り、ハンシンヒュープラス前で降りる経路が案内されています。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

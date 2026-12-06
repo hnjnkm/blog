@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Bulgwang"
 coverCaption: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000."
@@ -38,7 +38,7 @@ Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Pre
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="Aparca en B3–B8 de los grandes almacenes NC en Palm Square." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bulgwang-entry-single.webp" width="1280" height="720" alt="Aparca en B3–B8 de los grandes almacenes NC en Palm Square." loading="lazy" decoding="async">
   <figcaption>Aparca en B3–B8 de los grandes almacenes NC en Palm Square.</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ Aparca en B3–B8 de los grandes almacenes NC en Palm Square. Busca 불광로 20
 ## ③ Validación y salida
 
 Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir.
+
+Los 1.000 wones son el precio del bono de tres horas que se compra en la planta 11. Antes de bajar del cine, guarda el bono con la entrada para tenerlo a mano en la barrera de salida.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="Con el pase, 3 h 30 min cuestan ₩2.000 en total." loading="lazy" decoding="async">

@@ -33,7 +33,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
     <tr><th scope="row">超时费</th><td>官方指引注明停车免费，未列出超时费。</td></tr>
     <tr><th scope="row">停车场</th><td>影院在商场5至8层，官方建议使用地面停车场。   22点后前往地下4至6层，请乘3号厅的6号或7号电梯。</td></tr>
     <tr><th scope="row">登记与结算</th><td>出场时无须扫描电影票。 22点后去地面1层，请乘影院内的4号或5号电梯。</td></tr>
-    <tr><th scope="row">地址</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+    <tr><th scope="row">地址</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5–8층</td></tr>
   </tbody>
 </table>
 
@@ -48,6 +48,8 @@ translationKey: "cgv-starfield-city-wirye-parking"
 
 影院在商场5至8层，官方建议使用地面停车场。
 
+看晚场时，记下地面车位和影院内4、5号电梯的位置。22:00后可搭这些电梯下到地面1楼。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="出场时无须扫描电影票。22点后去地面1层，请乘影院内的4号或5号电梯。" loading="lazy" decoding="async">
   <figcaption>出场时无须扫描电影票。22点后去地面1层，请乘影院内的4号或5号电梯。</figcaption>
@@ -58,7 +60,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
 出场时无须扫描电影票。22点后去地面1层，请乘影院内的4号或5号电梯。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="商场正门与停车场自动门通常在8点30分开放。如果有更早的场次，提前30分钟开门。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/wirye-overflow-single.webp" width="1280" height="720" alt="商场正门与停车场自动门通常在8点30分开放。如果有更早的场次，提前30分钟开门。" loading="lazy" decoding="async">
   <figcaption>商场正门与停车场自动门通常在8点30分开放。如果有更早的场次，提前30分钟开门。</figcaption>
 </figure>
 

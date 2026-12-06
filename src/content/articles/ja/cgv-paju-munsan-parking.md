@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-editorial.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV坡州文山の駐車場"
 coverCaption: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
@@ -40,7 +40,7 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 14時に入庫し17時30分に出庫すると、超過30分の料金は1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="地下1・2階に停め、3階の映画館に向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/munsan-entry-single.webp" width="1280" height="720" alt="地下1・2階に停め、3階の映画館に向かいます。" loading="lazy" decoding="async">
   <figcaption>地下1・2階に停め、3階の映画館に向かいます。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 ナビには「CGV 파주문산」または「방촌로 1719-10」と入力します。建物に着いたら地下駐車場の表示を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-validation.webp" width="1280" height="720" alt="鑑賞後にアプリか券売機で手続きします。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/munsan-validation-single.webp" width="1280" height="720" alt="鑑賞後にアプリか券売機で手続きします。" loading="lazy" decoding="async">
   <figcaption>鑑賞後にアプリか券売機で手続きします。</figcaption>
 </figure>
 
@@ -66,6 +66,8 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 
 上映の合間の待ち時間や食事も含めて計算します。駐車台数が限られるため、映画館は公共交通機関を勧めています。別の割引駐車場は案内されていません。
 
+14時に入庫して17時の2本目を見るなら、2本目が始まる時点で3時間の無料枠は終わっています。長時間滞在する場合は、下記の文山駅からの徒歩ルートも検討できます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="문산역の1番出口から徒歩約1–3分です。" loading="lazy" decoding="async">
   <figcaption>문산역の1番出口から徒歩約1–3分です。</figcaption>
@@ -80,14 +82,12 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
   </tbody>
 </table>
 
-坡州市内のほかのCGVと間違えないよう「방촌로 1719-10」を確認します。上映時刻は公式案内で調べられます。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

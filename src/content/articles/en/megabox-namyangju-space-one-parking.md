@@ -38,7 +38,7 @@ Validate your same-day movie ticket for 3 hours free from entry, then ₩1,000 p
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="Parking opens 30 minutes before the first screening." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/spaceone-entry-single.webp" width="1280" height="720" alt="Parking opens 30 minutes before the first screening." loading="lazy" decoding="async">
   <figcaption>Parking opens 30 minutes before the first screening.</figcaption>
 </figure>
 
@@ -64,6 +64,10 @@ After the film, validate at a parking pay station before leaving. Each ticket co
 
 On weekdays outside outlet hours, or after 9 p.m. on weekends and holidays, use underground zone M and Hall 1. Follow any updated directions posted on site.
 
+Set navigation to 다산순환로 50. Between 10:30 a.m. and 9 p.m., follow the outlet’s regular garage directions.
+
+The recommended area changes between an early weekend show and a visit after 9 p.m. For the early show, allow time to walk to SPACE A Gate 4. For a late visit, use Hall 1 in basement zone M as a reference for the return trip.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="It is 13 min on foot from 다산역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 13 min on foot from 다산역, exit 2.</figcaption>
@@ -77,8 +81,6 @@ On weekdays outside outlet hours, or after 9 p.m. on weekends and holidays, use 
     <tr><th scope="row">Rail</th><td>다산역 → Exit 2 → 13 min on foot</td></tr>
   </tbody>
 </table>
-
-Set navigation to 다산순환로 50. Between 10:30 a.m. and 9 p.m., follow the outlet’s regular garage directions.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>

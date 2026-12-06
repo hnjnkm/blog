@@ -22,7 +22,7 @@ Lotte Cinema Sihwa (롯데시네마 시화), near Jeongwang Station in Siheung, 
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-rates-en.webp" alt="Up to three hours free from entry, with validation on level 3." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sihwa-rates-en-single.webp" alt="Up to three hours free from entry, with validation on level 3." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Up to three hours free from entry, with validation on level 3.</figcaption>
 </figure>
 
@@ -50,6 +50,8 @@ If you enter at 1:40 p.m., the three-hour allowance runs until 4:40 p.m. Time sp
 
 Enter through the **left lane by Lotteria (롯데리아)**. The right-hand entrance by Mobaksa (모박사 부대찌개) serves another building. On foot, use Jeongwang Station Exit 1 (정왕역 1번 출구), cross the street, walk about 50 metres to the right and take the lift to level 3.
 
+The outdoor lot is on the opposite side of the building from Jeongwang Station, toward Paris Baguette (파리바게뜨). Look up 롯데시네마 시화 in Tmap or Kakao Navi. Tell staff which lot you used and confirm its discount and overage before departure.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/sihwa-register.webp" alt="Level 3 is where you validate your car." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Level 3 is where you validate your car.</figcaption>
@@ -70,10 +72,16 @@ Have your ticket and licence plate number ready. Ask the level 3 counter to vali
   <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
   <tbody>
     <tr><th scope="row">Rail</th><td>정왕역 → Exit 1 → 50 m on foot</td></tr>
+    <tr><th scope="row">Bus</th><td>Stops in front of 정왕역 or behind the cinema towards E-Mart → routes 7, 20-1, 25, 26, 28 and others</td></tr>
   </tbody>
 </table>
 
-The outdoor lot is on the opposite side of the building from Jeongwang Station, toward Paris Baguette (파리바게뜨). Look up 롯데시네마 시화 in Tmap or Kakao Navi. Tell staff which lot you used and confirm its discount and overage before departure.
+Cross in front of 정왕역 exit 1, then walk about 50 metres to the right. Enter the cinema building on your left and take the lift to level 3.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-source-single.webp" alt="The branch guide shows the cinema building and the overflow parking location." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>The branch guide shows the cinema building and the overflow parking location.</figcaption>
+</figure>
 
 ## ⑤ Official guidance and directions
 

@@ -47,7 +47,7 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 メインシネマタワーの地下駐車場です。公式案内に詳しい階の記載はありません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pyeongnae-validation-single.webp" width="1280" height="720" alt="券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>券売機または窓口で紙の映画券を発券し、出庫精算機で券の下のバーコードを読み取ります。</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 ## ④ 利用前の確認事項
 
 認証後に3時間20分駐車すると1,000ウォンです。同じ建物の他店の割引とは合算できません。
+
+スマートフォンで予約した場合は、駐車場に戻る前に映画館で紙のチケットを発券します。同じ建物で食事をする場合、映画館と店舗の割引は併用できないため、適用時間を比べて選びます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="평내호평역の1番出口から映画館へ向かいます。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 京春線の坪内好坪駅（평내호평역）1番出口を利用できます。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

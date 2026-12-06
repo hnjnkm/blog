@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 城南牡丹停车"
 coverCaption: "在9层售票处出示当天电影票，可从入场起免费停车3小时。"
@@ -38,7 +38,7 @@ translationKey: "megabox-seongnam-moran-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="使用牡丹Needs Mall（니즈몰）车库。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/moran-entry-single.webp" width="1280" height="720" alt="使用牡丹Needs Mall（니즈몰）车库。" loading="lazy" decoding="async">
   <figcaption>使用牡丹Needs Mall（니즈몰）车库。</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ translationKey: "megabox-seongnam-moran-parking"
 ## ④ 出发前留意的事项
 
 14点入场时可免费停到17点。预计超过17点离场，可先向售票处确认超时收费。
+
+开场前的用餐时间也算在停车时长里。如果预计会超过3小时，带当天电影票到9楼办理优惠时一并确认超时费用。影院注明可刷卡付款。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="从모란역4号出口前往影院所在楼层。" loading="lazy" decoding="async">

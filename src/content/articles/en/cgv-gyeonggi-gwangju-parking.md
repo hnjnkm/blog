@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-editorial.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gyeonggi Gwangju parking"
 coverCaption: "CGV Gyeonggi Gwangju offers 3 hours free after ticket validation on level 2. Extra time costs ₩1,000 per 10 minutes."
@@ -49,7 +49,7 @@ If the system counts 3 hours and 20 minutes after applying the offer, the extra 
 Navigate to 89-6 Jungang-ro, Gwangju-si, Gyeonggi-do (경기 광주시 중앙로 89-6), then follow the basement parking signs.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ggwangju-validation.webp" width="1280" height="720" alt="The parking machine is to the left of the ticket machine on level 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/ggwangju-validation-single.webp" width="1280" height="720" alt="The parking machine is to the left of the ticket machine on level 2." loading="lazy" decoding="async">
   <figcaption>The parking machine is to the left of the ticket machine on level 2.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Scan the barcode at the bottom of a printed ticket or the QR code on your mobile
 CGV suggests nearby public parking if the basement is full. Search 경안시장 공영주차장 and check that lot’s posted rates separately.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit.webp" width="1280" height="720" alt="Transfer at 경기광주역 for 광주시축협 on bus 20." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 경기광주역 for 광주시축협 on bus 20." loading="lazy" decoding="async">
   <figcaption>Transfer at 경기광주역 for 광주시축협 on bus 20.</figcaption>
 </figure>
 
@@ -80,19 +80,17 @@ CGV suggests nearby public parking if the basement is full. Search 경안시장 
   </tbody>
 </table>
 
-This branch is in Gwangju-si, Gyeonggi-do. Check the branch page for showtimes and parking terms.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Gwangju city public parking list ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

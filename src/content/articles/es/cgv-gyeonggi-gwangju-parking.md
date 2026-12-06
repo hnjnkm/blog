@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-editorial.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Gyeonggi Gwangju"
 coverCaption: "CGV Gyeonggi Gwangju ofrece 3 horas gratis con validación en la planta 2. Luego cobra ₩1.000 por cada 10 minutos."
@@ -49,7 +49,7 @@ Si el sistema cuenta 3 horas y 20 minutos, con el descuento se pagan 2.000 wones
 Introduce 경기 광주시 중앙로 89-6 en el navegador y sigue las señales del aparcamiento subterráneo del cine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ggwangju-validation.webp" width="1280" height="720" alt="La máquina está a la izquierda del dispensador de entradas, en la segunda planta." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/ggwangju-validation-single.webp" width="1280" height="720" alt="La máquina está a la izquierda del dispensador de entradas, en la segunda planta." loading="lazy" decoding="async">
   <figcaption>La máquina está a la izquierda del dispensador de entradas, en la segunda planta.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Escanea el código de barras que aparece abajo en la entrada impresa o el QR de 
 Busca 경안시장 공영주차장. Es un aparcamiento de gestión independiente y se aplican sus propias tarifas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit.webp" width="1280" height="720" alt="Desde 경기광주역, toma el autobús 20 hasta 광주시축협." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit-single.webp" width="1280" height="720" alt="Desde 경기광주역, toma el autobús 20 hasta 광주시축협." loading="lazy" decoding="async">
   <figcaption>Desde 경기광주역, toma el autobús 20 hasta 광주시축협.</figcaption>
 </figure>
 
@@ -80,19 +80,17 @@ Busca 경안시장 공영주차장. Es un aparcamiento de gestión independiente
   </tbody>
 </table>
 
-Comprueba que el mapa indique 중앙로 89-6 y consulta horarios y condiciones en la página oficial.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Lista municipal de aparcamientos públicos ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

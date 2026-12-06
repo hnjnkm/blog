@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 佛光停车"
 coverCaption: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。"
@@ -38,7 +38,7 @@ translationKey: "cgv-bulgwang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="停在Palm Square内NC百货地下3至8层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bulgwang-entry-single.webp" width="1280" height="720" alt="停在Palm Square内NC百货地下3至8层。" loading="lazy" decoding="async">
   <figcaption>停在Palm Square内NC百货地下3至8层。</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ translationKey: "cgv-bulgwang-parking"
 ## ③ 登记与离场
 
 在11层影院验证电影票并购买停车券，离场时再验证停车券。
+
+1,000韩元是要在11楼购买的3小时停车券价格。离开影厅所在楼层之前把电影票和停车券放在一起，到出口闸机时便可取用。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="买券后停3小时30分钟共2,000韩元。" loading="lazy" decoding="async">

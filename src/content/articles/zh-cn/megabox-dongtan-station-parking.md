@@ -64,6 +64,10 @@ translationKey: "megabox-dongtan-station-parking"
 
 使用优惠离场后一小时内再次入场不享优惠。连看两场请询问工作人员。车位紧张时可走GTX-A东滩站（동탄역）4号口。
 
+退款或停车场运营问题可致电1899-7275联系运营方。
+
+驾车时看清是地下2层商用停车场，仅认东滩站名称容易走错。周末坐火车前来，可按影院指引走东滩站4号口。临时驶出再返回时，留意1小时内再次进场的规则。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="从GTX-A 동탄역4号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从GTX-A 동탄역4号出口前往影院。</figcaption>
@@ -77,8 +81,6 @@ translationKey: "megabox-dongtan-station-parking"
     <tr><th scope="row">地铁或铁路</th><td>GTX-A 동탄역 → 4号出口</td></tr>
   </tbody>
 </table>
-
-退款或停车场运营问题可致电1899-7275联系运营方。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 平泽 Vision 停车"
 coverCaption: "在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。"
@@ -46,6 +46,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 
 NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCore地下2至6层。 赶早场时先看抵达时间。NewCore开门前，影院指定的停车选择是对面的Ashley大楼。
 
+影院在경기대로 279的NewCore奥特莱斯10层。停车后上楼找登记平板。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="在10层售票处平板登记。" loading="lazy" decoding="async">
   <figcaption>在10层售票处平板登记。</figcaption>
@@ -78,10 +80,8 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
   </tbody>
 </table>
 
-影院在경기대로 279的NewCore奥特莱斯10层。停车后上楼找登记平板。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0064">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

@@ -46,6 +46,8 @@ Scan a same-day ticket before exit for 4 hours free from entry, including the fi
 
 The cinema is on P1 level B1 at Famious Mall (파미어스몰). Park on B2–B4; level B5 is reserved for Dears residents and excludes cinema discounts.
 
+Check whether you are parked in C1 or C2. The cinema is the same, but if you use the garage across the road in building 2, you will return to a different building and use its payment machine.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="Scan the barcode at the underground pay station, before reaching the exit barrier." loading="lazy" decoding="async">
   <figcaption>Scan the barcode at the underground pay station, before reaching the exit barrier.</figcaption>
@@ -64,8 +66,10 @@ Scan the barcode at the underground pay station, before reaching the exit barrie
 
 If the main garage is full, use B2 across the street at Famious Mall Building 2 (파미어스몰 2동, C2). Re-entering within one hour of leaving voids the parking discount.
 
+A 4½-hour stay costs ₩2,500 with only the cinema discount. Shop credits can raise the total to six hours; watching back-to-back films alone still gives four.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="Transfer at 판교역 동편 for I_SQUARE.창업주택 on bus 55 · 310 · 누리2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 판교역 동편 for I_SQUARE.창업주택 on bus 55 · 310 · 누리2." loading="lazy" decoding="async">
   <figcaption>Transfer at 판교역 동편 for I_SQUARE.창업주택 on bus 55 · 310 · 누리2.</figcaption>
 </figure>
 
@@ -77,8 +81,6 @@ If the main garage is full, use B2 across the street at Famious Mall Building 2 
     <tr><th scope="row">Rail + bus</th><td>판교역 동편 → Bus 55 · 310 · 누리2 → I_SQUARE.창업주택 → 3 min on foot</td></tr>
   </tbody>
 </table>
-
-A 4½-hour stay costs ₩2,500 with only the cinema discount. Shop credits can raise the total to six hours; watching back-to-back films alone still gives four.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>

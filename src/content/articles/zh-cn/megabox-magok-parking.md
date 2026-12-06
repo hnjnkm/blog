@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
+cover: "/images/covers/megabox-magok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 麻谷停车"
 coverCaption: "在4层售票处验证后，从入场起免费停车3小时。"
@@ -38,13 +38,15 @@ translationKey: "megabox-magok-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="使用Queens Park Nine地下车库。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/magok-entry-single.webp" width="1280" height="720" alt="使用Queens Park Nine地下车库。" loading="lazy" decoding="async">
   <figcaption>使用Queens Park Nine地下车库。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
 
 使用Queens Park Nine地下车库。影院在B栋4层，官方未指定停车楼层。 导航核对공항대로 247及楼名퀸즈파크나인。按B栋指引找影院。
+
+在地下车库停车后走向B栋。Queens Park Nine是整个建筑群的名称，上楼去4楼柜台前先核对栋号。顺手记下停车位置和所用入口，散场后更容易找到车。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="先在4层售票处办理停车验证，离场时在自助机支付超时费用。" loading="lazy" decoding="async">
@@ -75,6 +77,7 @@ translationKey: "megabox-magok-parking"
   <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
   <tbody>
     <tr><th scope="row">地铁或铁路</th><td>발산역 → 9号出口 → 步行约300米</td></tr>
+    <tr><th scope="row">公交</th><td>발산역9号口附近 → 6630、6632、6645、6648、N65路</td></tr>
   </tbody>
 </table>
 

@@ -55,6 +55,8 @@ translationKey: "cgv-seohyeon-parking"
 
 使用CGV应用中的手机电影票，或在售票机自助验证。
 
+优惠每天仅一次。如果先开车出去，当天再回来，第二次入场不要按免费计算。离开前确认App或售票机上已完成验证，并核对超过3小时的费用。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="验证后停3小时30分钟需付4,000韩元。" loading="lazy" decoding="async">
   <figcaption>验证后停3小时30分钟需付4,000韩元。</figcaption>

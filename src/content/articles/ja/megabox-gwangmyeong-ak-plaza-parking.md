@@ -38,7 +38,7 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="AKプラザ地下駐車場を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongak-entry-single.webp" width="1280" height="720" alt="AKプラザ地下駐車場を利用します。" loading="lazy" decoding="async">
   <figcaption>AKプラザ地下駐車場を利用します。</figcaption>
 </figure>
 
@@ -77,8 +77,6 @@ AKプラザ地下駐車場を利用します。エレベーターは地下4階UB
     <tr><th scope="row">鉄道</th><td>광명역 → 1番出口 → 映画館は地下1階</td></tr>
   </tbody>
 </table>
-
-ロッテシネマ光明アウトレットとは住所が異なります。ナビで양지로 17を確認します。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0029">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-validation.webp" alt="" loading="lazy"></span>

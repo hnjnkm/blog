@@ -22,7 +22,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-rates-en.webp" alt="免费时间从车辆入场开始计算。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sihwa-rates-en-single.webp" alt="免费时间从车辆入场开始计算。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>免费时间从车辆入场开始计算。</figcaption>
 </figure>
 
@@ -50,6 +50,8 @@ translationKey: "lotte-cinema-sihwa-parking"
 
 从有乐天利（롯데리아）标志的一侧走左边。右侧部队锅店（모박사 부대찌개）旁边是另一栋楼的入口。步行可从正往站（정왕역）1号出口过马路，再向右走约50米。
 
+室外停车场在建筑另一侧、背向正往站的巴黎贝甜（파리바게뜨）方向。可在Tmap或Kakao Navi搜索“롯데시네마 시화”。告诉工作人员实际停在哪个车场，核对优惠和超时费。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/sihwa-register.webp" alt="出场前在三楼登记车辆。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>出场前在三楼登记车辆。</figcaption>
@@ -70,10 +72,16 @@ translationKey: "lotte-cinema-sihwa-parking"
   <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
   <tbody>
     <tr><th scope="row">地铁或铁路</th><td>정왕역 → 1号出口 → 步行约50米</td></tr>
+    <tr><th scope="row">公交</th><td>정왕역正面或影院背面（易买得方向）→ 7、20-1、25、26、28路等</td></tr>
   </tbody>
 </table>
 
-室外停车场在建筑另一侧、背向正往站的巴黎贝甜（파리바게뜨）方向。可在Tmap或Kakao Navi搜索“롯데시네마 시화”。告诉工作人员实际停在哪个车场，核对优惠和超时费。
+在정왕역1号口前过街，右转走约50米。从左侧影院所在大楼进入，搭电梯到3层。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-source-single.webp" alt="影院官方指引可查询影院大楼和外部停车场的位置。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>影院官方指引可查询影院大楼和外部停车场的位置。</figcaption>
+</figure>
 
 ## ⑤ 官方信息与路线
 

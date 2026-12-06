@@ -13,7 +13,7 @@ coverAlt: "롯데시네마 용인역북 주차"
 coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다. 초과 10분당 500원입니다."
 ---
 
-당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다. 초과 10분당 500원입니다. 더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다.
+당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다. 초과 10분당 500원입니다. 더와이스퀘어 지하 1–4층에서 001–028번 기둥 근처에 주차합니다.
 
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
@@ -29,20 +29,20 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>당일 관람객은 상영관 입장로에서 차량을 등록하면 4시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다. HALL 3 엘리베이터를 타면 5층 영화관으로 올라갑니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>더와이스퀘어 지하 1–4층에서 001–028번 기둥 근처에 주차합니다. HALL 3 엘리베이터를 타면 5층 영화관으로 올라갑니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다. 지하 주차장 정산기에서는 영화 할인을 뒤늦게 적용할 수 없습니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 용인시 처인구 중부대로 1294, 더와이스퀘어 5층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다." loading="lazy" decoding="async">
-  <figcaption>더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다.</figcaption>
+  <img src="../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="더와이스퀘어 지하 1–4층에서 001–028번 기둥 근처에 주차합니다." loading="lazy" decoding="async">
+  <figcaption>더와이스퀘어 지하 1–4층에서 001–028번 기둥 근처에 주차합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
 
-더와이스퀘어 지하 1~4층에서 001~028번 기둥 근처에 주차합니다. HALL 3 엘리베이터를 타면 5층 영화관으로 올라갑니다.
+더와이스퀘어 지하 1–4층에서 001–028번 기둥 근처에 주차합니다. HALL 3 엘리베이터를 타면 5층 영화관으로 올라갑니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yeokbuk-validation.webp" width="1280" height="720" alt="상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다." loading="lazy" decoding="async">
@@ -52,6 +52,8 @@ coverCaption: "당일 관람객은 상영관 입장로에서 차량을 등록하
 ## ③ 출차 전에 어디서 인증하나요?
 
 상영관 입장로 왼쪽의 주차용 태블릿에서 차량을 직접 등록합니다. 지하 주차장 정산기에서는 영화 할인을 뒤늦게 적용할 수 없습니다.
+
+차량번호를 확인해두고 상영관 입구에 도착했을 때 등록을 끝냅니다. 할인 적용이 빠진 채로 내려가면 지하 정산기에서는 해결할 수 없으므로, 상영관에 들어가기 전에 태블릿에서 등록 결과를 봅니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="등록을 건너뛰면 정상 요금이 부과되고 환불되지 않습니다." loading="lazy" decoding="async">

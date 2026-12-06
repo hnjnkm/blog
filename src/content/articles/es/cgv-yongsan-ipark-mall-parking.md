@@ -46,6 +46,8 @@ Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y
 
 Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5. Fuera del horario comercial, entra por Fashion Park (패션파크) en la planta 4 y sube a la 6.
 
+En las sesiones tempranas, el recorrido desde el garaje es distinto del acceso desde la estación. Si llegas en coche con el centro cerrado, busca la puerta de Fashion Park en la planta 4 antes de subir al cine en la 6.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7." loading="lazy" decoding="async">
   <figcaption>Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7.</figcaption>

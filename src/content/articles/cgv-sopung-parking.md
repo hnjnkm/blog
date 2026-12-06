@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
+cover: "/images/covers/cgv-sopung-parking-single.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 소풍 주차"
 coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다."
@@ -31,7 +31,7 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
     <tr><th scope="row">초과요금</th><td>3시간 무료 기준 초과 30분당 1,000원입니다.</td></tr>
     <tr><th scope="row">주차장</th><td>부천터미널소풍 지하주차장을 이용합니다. 지점은 지하 2층 일부 통제와 지하 1·3층 정상 운영을 공지했습니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>당일 티켓을 준비합니다. 매점 할인도 받으려면 영수증을 보관하고 출차 전 적용 위치를 극장에 확인합니다.</td></tr>
-    <tr><th scope="row">주소</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6~7층</td></tr>
+    <tr><th scope="row">주소</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6–7층</td></tr>
   </tbody>
 </table>
 

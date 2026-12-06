@@ -66,6 +66,8 @@ Escanea el código de parking de la entrada física o móvil en el cajero. Compr
 
 Al combinarlo con compras del centro comercial o del supermercado, el máximo es de 6 horas. Si solo vas al cine, cuenta con 3 h 30 min.
 
+Si entras a las 14:00, solo con la entrada del cine tienes hasta las 17:30. Si vas a comer o comprar después, pregunta en cada comercio cómo se aplica su descuento y comprueba el importe final en el terminal.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="Desde 성복역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 성복역, salida 1, sigue la señalización del cine.</figcaption>

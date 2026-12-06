@@ -64,6 +64,10 @@ translationKey: "megabox-dongtan-station-parking"
 
 割引で出庫後、1時間以内の再入庫は対象外です。2本観る場合は係員に確認し、混雑時はGTX-A東灘駅（동탄역）4番出口を利用できます。
 
+返金や運営に関する問い合わせは駐車場の運営会社1899-7275へ連絡します。
+
+車では駅名だけで判断せず、地下2階の商業施設用駐車場に入ります。週末に鉄道で訪れる場合、映画館の案内は東灘駅4番出口です。一度出庫して戻る予定なら、1時間以内の再入庫条件を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="GTX-A 동탄역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
   <figcaption>GTX-A 동탄역の4番出口から映画館へ向かいます。</figcaption>
@@ -77,8 +81,6 @@ translationKey: "megabox-dongtan-station-parking"
     <tr><th scope="row">鉄道</th><td>GTX-A 동탄역 → 4番出口</td></tr>
   </tbody>
 </table>
-
-返金や運営に関する問い合わせは駐車場の運営会社1899-7275へ連絡します。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>

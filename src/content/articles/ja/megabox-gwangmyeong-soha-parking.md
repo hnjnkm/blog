@@ -58,7 +58,7 @@ translationKey: "megabox-gwangmyeong-soha-parking"
 ロビーのタブレットで「셀프 주차 등록」を選びます。車両番号を控えておくと便利です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="1〜6番スクリーンの出口は地下2階です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/soha-overflow-single.webp" width="1280" height="720" alt="1〜6番スクリーンの出口は地下2階です。" loading="lazy" decoding="async">
   <figcaption>1〜6番スクリーンの出口は地下2階です。</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ translationKey: "megabox-gwangmyeong-soha-parking"
 入口は地下1階、出口は地下2階です。車に戻るときは駐車階を確認します。割引対象となる予備駐車場は公式案内に記載されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="석수역중앙でバス101に乗り換え、광명테크노파크で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="석수역중앙でバス101に乗り換え、광명테크노파크で降ります。" loading="lazy" decoding="async">
   <figcaption>석수역중앙でバス101に乗り換え、광명테크노파크で降ります。</figcaption>
 </figure>
 
@@ -79,8 +79,6 @@ translationKey: "megabox-gwangmyeong-soha-parking"
     <tr><th scope="row">鉄道＋バス</th><td>석수역중앙 → バス 101 → 광명테크노파크 → 徒歩約1分</td></tr>
   </tbody>
 </table>
-
-地図では「소하로 190」を確認します。光明AKプラザ店とは別の映画館です。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>

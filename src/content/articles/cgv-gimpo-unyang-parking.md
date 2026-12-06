@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 김포운양 주차"
 coverCaption: "CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3시간 무료입니다. 이후 30분당 1,500원입니다."
@@ -29,7 +29,7 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>30분당 1,500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>에이스프라자 지하 1~3층을 이용합니다. 내비에 ‘김포시 김포한강11로 288-31’을 넣습니다. 에이스프라자에 도착하면 현장 지하 주차장 표지를 확인합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>에이스프라자 지하 1–3층을 이용합니다. 내비에 ‘김포시 김포한강11로 288-31’을 넣습니다. 에이스프라자에 도착하면 현장 지하 주차장 표지를 확인합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>7층에서 내려 왼쪽 로비 주차 PC로 갑니다. 당일 영화표로 셀프 인증을 완료합니다. 출차 때 카드정산기에 도착하기 전에 할인이 적용됐는지 확인해 두면 됩니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
   </tbody>
@@ -38,8 +38,8 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
 할인 적용 후 정산 시간이 4시간이면 초과요금은 3,000원입니다. 출차 시 무인 카드정산기에서 결제하며 현금은 받지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="에이스프라자 지하 1~3층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>에이스프라자 지하 1~3층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/unyang-entry-single.webp" width="1280" height="720" alt="에이스프라자 지하 1–3층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>에이스프라자 지하 1–3층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 건물 어디에 주차하나요?
@@ -55,8 +55,10 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
 
 당일 영화표로 셀프 인증을 완료합니다. 출차 때 카드정산기에 도착하기 전에 할인이 적용됐는지 확인해 두면 됩니다.
 
+지점은 주차장이 협소해 대중교통을 권합니다. 출차와 정산 문의는 공식 안내에 기재된 케이엠파크로 할 수 있습니다.
+
 <figure class="section-illustration">
-  <img src="../../images/cinema/unyang-overflow.webp" width="1280" height="720" alt="주차 인증은 하루 한 번이며 재입차 시 재인증할 수 없습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/unyang-overflow-single.webp" width="1280" height="720" alt="주차 인증은 하루 한 번이며 재입차 시 재인증할 수 없습니다." loading="lazy" decoding="async">
   <figcaption>주차 인증은 하루 한 번이며 재입차 시 재인증할 수 없습니다.</figcaption>
 </figure>
 
@@ -78,14 +80,12 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
   </tbody>
 </table>
 
-지점은 주차장이 협소해 대중교통을 권합니다. 출차와 정산 문의는 공식 안내에 기재된 케이엠파크로 할 수 있습니다.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

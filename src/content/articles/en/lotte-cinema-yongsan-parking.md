@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Yongsan parking"
 coverCaption: "Register after your same-day film for three hours free. A second film does not extend the allowance."
@@ -33,7 +33,7 @@ Register after your same-day film for three hours free. A second film does not e
     <tr><th scope="row">Overage</th><td>Unregistered vehicles are charged. The cinema does not list the overage rate after validation; check the garage’s posted price.</td></tr>
     <tr><th scope="row">Car park</th><td>Level 6 rooftop parking is closest. The ramp is beside GATE 12 at the Electronics Land main building.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>After watching, register your vehicle at the parking PC on level 4.</td></tr>
-    <tr><th scope="row">Address</th><td>서울 용산구 청파로 74, 용산전자랜드 4~5층</td></tr>
+    <tr><th scope="row">Address</th><td>서울 용산구 청파로 74, 용산전자랜드 4–5층</td></tr>
   </tbody>
 </table>
 
@@ -46,8 +46,10 @@ Register after your same-day film for three hours free. A second film does not e
 
 Level 6 rooftop parking is closest. The ramp is beside GATE 12 at the Electronics Land main building. From the roof, take the cinema lift to levels 4 and 5. If full, consider the Electronics Land main-building or new-building underground garage.
 
+Search for 롯데시네마 용산 옥상 주차장 or 청파로 74. This is a different address from CGV at Yongsan Station.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="After watching, register your vehicle at the parking PC on level 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="After watching, register your vehicle at the parking PC on level 4." loading="lazy" decoding="async">
   <figcaption>After watching, register your vehicle at the parking PC on level 4.</figcaption>
 </figure>
 
@@ -64,6 +66,8 @@ After watching, register your vehicle at the parking PC on level 4.
 
 The main and underground alternatives accept entry only during Electronics Land hours, 10 a.m.–8 p.m. An arrival at 2 p.m. is covered until 5 p.m. by the cinema allowance alone.
 
+If you expect to arrive after 8 p.m., check entry hours before relying on either of the basement garages. Even if you parked on the roof, stop at the level 4 registration computer after the film before heading back to the lift.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="Use 용산역, exit 3 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use 용산역, exit 3 for the cinema.</figcaption>
@@ -79,10 +83,8 @@ The main and underground alternatives accept entry only during Electronics Land 
   </tbody>
 </table>
 
-Search for 롯데시네마 용산 옥상 주차장 or 청파로 74. This is a different address from CGV at Yongsan Station.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=1014">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

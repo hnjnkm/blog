@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
+cover: "/images/covers/megabox-hwagok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Hwagok"
 coverCaption: "Megabox Hwagok da 3 horas gratis desde la entrada si validas en la caseta de la planta 1. Después, ₩2.000 cada 30 min."
@@ -49,7 +49,7 @@ Si entras a las 14:00 y sales a las 17:30, la media hora adicional cuesta 2.000 
 Navega a 화곡로 142, en Gangseo-gu, Seúl. El cine advierte de que está prohibido aparcar en las calles cercanas. Sigue las señales del garaje del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-validation.webp" width="1280" height="720" alt="Preséntala en la caseta de aparcamiento de la primera planta al salir con el coche." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-validation-single.webp" width="1280" height="720" alt="Preséntala en la caseta de aparcamiento de la primera planta al salir con el coche." loading="lazy" decoding="async">
   <figcaption>Preséntala en la caseta de aparcamiento de la primera planta al salir con el coche.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Navega a 화곡로 142, en Gangseo-gu, Seúl. El cine advierte de que está proh
 El vestíbulo del cine está en la cuarta planta. Ten a mano la entrada antes de llegar a la caseta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-overflow.webp" width="1280" height="720" alt="Para volver a tener el descuento, sal y espera 30 minutos antes de volver a entrar." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-overflow-single.webp" width="1280" height="720" alt="Para volver a tener el descuento, sal y espera 30 minutos antes de volver a entrar." loading="lazy" decoding="async">
   <figcaption>Para volver a tener el descuento, sal y espera 30 minutos antes de volver a entrar.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Ver dos películas sin mover el coche no amplía el tiempo gratis. Tampoco se co
 El cine recomienda el transporte público por el tamaño del garaje. La salida 6 de Hwagok (화곡역), línea 5, queda a unos tres minutos a pie.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

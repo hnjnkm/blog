@@ -55,6 +55,8 @@ At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1�
 
 Register your plate on the tablet to the left of the screen entrance. The garage pay station cannot add the cinema discount.
 
+Have your plate number ready at the auditorium entrance. Check the confirmation on the tablet before entering, since the garage payment machine cannot add the cinema discount later.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="If you skip registration, the standard rate applies and there is no refund." loading="lazy" decoding="async">
   <figcaption>If you skip registration, the standard rate applies and there is no refund.</figcaption>

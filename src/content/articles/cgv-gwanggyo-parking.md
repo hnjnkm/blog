@@ -62,6 +62,8 @@ coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 두 편�
 
 초과 20분에 안내 요율을 적용하면 2,000원입니다. 영화 할인 3시간과 백화점 매장 할인 2시간을 합쳐 최대 5시간까지 가능합니다. 백화점 영업시간 밖에 걸어서 들어갈 때는 엘포트 맞은편, 백화점과 컨벤션센터 사이 계단을 내려가 지하 1층 문을 찾습니다.
 
+두 편을 연달아 봐도 영화 할인은 3시간입니다. 식사를 겸할 때 5시간을 예상한다면, 매점이 아닌 백화점의 구매처에서 적용 가능한 주차 시간과 합산 여부를 먼저 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="광교중앙역 4번 출구에서 도보 약 740m 거리입니다." loading="lazy" decoding="async">
   <figcaption>광교중앙역 4번 출구에서 도보 약 740m 거리입니다.</figcaption>

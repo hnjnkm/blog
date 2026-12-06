@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス金浦漢江新都市の駐車場"
 coverCaption: "入庫から3時間無料です。アプリ予約でも10階の駐車端末で登録します。"
@@ -47,13 +47,15 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 斗元タワー（두원타워）地下1〜3階を利用します。 ナビは김포한강9로75번길 180に設定します。住所の階は8階ですが、車両登録は10階です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="10階の上映室に入る前に駐車端末で車両を登録します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gimpohangang-validation-single.webp" width="1280" height="720" alt="10階の上映室に入る前に駐車端末で車両を登録します。" loading="lazy" decoding="async">
   <figcaption>10階の上映室に入る前に駐車端末で車両を登録します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
 
 10階の上映室に入る前に駐車端末で車両を登録します。券売機で発券した場合も同じです。
+
+映画館の住所表記は8階ですが、車両登録は上映室側の10階にある端末で行います。アプリ予約や発券とは別の手順なので、入場時に車両番号を用意します。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="3時間40分停めると、超過30分2,000ウォンと追加10分1,000ウォンで3,000ウォンです。" loading="lazy" decoding="async">
@@ -79,10 +81,8 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
   </tbody>
 </table>
 
-支店名の김포한강신도시まで確認します。駐車場が狭いため、公式案内では公共交通を勧めています。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4152">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

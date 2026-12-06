@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Gimpo"
 coverCaption: "CGV Gimpo da 3 horas gratis desde la entrada al validar en la planta 5 o en la app. Aparca en B1 o B2."
@@ -49,7 +49,7 @@ Si entras a las 14:00 y sales a las 17:20, el exceso cuesta 1.000 wones. En la m
 Busca 풍무로 128 o 김포풍무웰라움퍼펙트시티 en el navegador. B3 a B5 están reservadas a residentes.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-validation.webp" width="1280" height="720" alt="Valida en la máquina de entradas de la quinta planta o en la app de CGV." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-validation-single.webp" width="1280" height="720" alt="Valida en la máquina de entradas de la quinta planta o en la app de CGV." loading="lazy" decoding="async">
   <figcaption>Valida en la máquina de entradas de la quinta planta o en la app de CGV.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Busca 풍무로 128 o 김포풍무웰라움퍼펙트시티 en el navegador. B3 a
 En el móvil, abre 주차인증 en la entrada. La máquina de salida cobra el exceso, pero no registra las horas gratis.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-overflow.webp" width="1280" height="720" alt="Dos películas seguidas dan hasta tres horas gratis." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-overflow-single.webp" width="1280" height="720" alt="Dos películas seguidas dan hasta tres horas gratis." loading="lazy" decoding="async">
   <figcaption>Dos películas seguidas dan hasta tres horas gratis.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ La sucursal permite validar de nuevo si vuelves a entrar. Si un comercio del edi
   </tbody>
 </table>
 
-Comprueba la dirección para distinguirla de CGV Gimpo Unyang y Gimpo Hangang. Consulta las sesiones en la web oficial.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

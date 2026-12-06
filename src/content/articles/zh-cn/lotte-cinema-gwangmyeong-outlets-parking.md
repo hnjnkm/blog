@@ -47,7 +47,7 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 前往5层影院，建议停在地下1层J4、K4、L4、M4，或地面1至2层A4至E4附近。 光明站附近还有Megabox。去乐天影院请核对일직로 17，并记住车位楼层与柱号。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="在地下1层至地面2层电梯旁预缴费机，扫描纸质票底部条码，或在应用바로티켓左上角打开주차권。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="在地下1层至地面2层电梯旁预缴费机，扫描纸质票底部条码，或在应用바로티켓左上角打开주차권。" loading="lazy" decoding="async">
   <figcaption>在地下1层至地面2层电梯旁预缴费机，扫描纸质票底部条码，或在应用바로티켓左上角打开주차권。</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 从光明站（광명역）1号口前往Costco对面的乐天商场。商场关闭后，从建筑侧面的隧道（덕안터널）方向找电梯。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3025">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

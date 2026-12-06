@@ -46,6 +46,8 @@ translationKey: "cgv-junggye-parking"
 
 ナビはCGV 중계または동일로204가길 12に設定します。無料駐車の対象はホームプラス中渓店（홈플러스 중계점）です。
 
+入庫前にナビの行き先がホームプラス中渓店になっているか確認します。無料駐車の案内は同店の2–4階に適用されます。周辺の有料駐車場は別料金です。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。" loading="lazy" decoding="async">
   <figcaption>映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。</figcaption>

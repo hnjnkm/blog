@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Seongnam Moran parking"
 coverCaption: "Show your same-day ticket at the level 9 box office for three hours free from arrival."
@@ -38,7 +38,7 @@ Show your same-day ticket at the level 9 box office for three hours free from ar
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="Use the Moran Needs Mall garage." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/moran-entry-single.webp" width="1280" height="720" alt="Use the Moran Needs Mall garage." loading="lazy" decoding="async">
   <figcaption>Use the Moran Needs Mall garage.</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Show your same-day cinema ticket at the box office on level 9. The official noti
 ## ④ Conditions to check before visiting
 
 If you arrive at 2 p.m., the film allowance lasts until 5 p.m. Check the excess rate at the box office if you expect to stay longer.
+
+Time spent eating before the show counts towards the allowance. If your visit will pass three hours, take the same-day ticket to level 9 and ask about the overage when staff apply your discount. The branch lists card payment.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="From 모란역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">

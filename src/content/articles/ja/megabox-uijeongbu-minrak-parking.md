@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス議政府ミンラクの駐車場"
 coverCaption: "メガボックス議政府ミンラクは5階の売店で当日の映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに1,500ウォンです。"
@@ -40,7 +40,7 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 14時から17時30分まで停めて認証した場合は1,500ウォンです。支払いはクレジットカードのみです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="メガタワーの地下1〜3階に停めます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/minrak-entry-single.webp" width="1280" height="720" alt="メガタワーの地下1〜3階に停めます。" loading="lazy" decoding="async">
   <figcaption>メガタワーの地下1〜3階に停めます。</figcaption>
 </figure>
 
@@ -81,14 +81,12 @@ translationKey: "megabox-uijeongbu-minrak-parking"
   </tbody>
 </table>
 
-公式サイトの「극장정보」で駐車条件、「상영시간표」で上映時刻を確認できます。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

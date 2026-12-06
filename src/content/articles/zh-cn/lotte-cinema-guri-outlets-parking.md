@@ -48,6 +48,10 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 
 在No Brand（노브랜드）与奥特莱斯之间左转。地下2至5层靠近A至C的7区较方便。从地下4或5层先乘扶梯到地下3层再换电梯。
 
+小卖部在6层，影厅在7层。周末请留出等候入场的时间。
+
+若停在地下4层或5层，先上到地下3层，再找通往影院的电梯。从No Brand一侧驶来时，认清可享受影院优惠的奥特莱斯地下车库标识。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="使用手机바로티켓或纸质电影票底部的停车条码。7层、地下2至3层电梯前、地下2至5层扶梯前均设有预结算机。" loading="lazy" decoding="async">
   <figcaption>使用手机바로티켓或纸质电影票底部的停车条码。7层、地下2至3层电梯前、地下2至5层扶梯前均设有预结算机。</figcaption>
@@ -80,8 +84,6 @@ translationKey: "lotte-cinema-guri-outlets-parking"
     <tr><th scope="row">公交</th><td>동구동행정복지센터 → 公交 96 · 167-1 · 6</td></tr>
   </tbody>
 </table>
-
-小卖部在6层，影厅在7层。周末请留出等候入场的时间。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>

@@ -64,6 +64,8 @@ translationKey: "cgv-gwanggyo-parking"
 
 20分超過すると2,000ウォンです。百貨店で対象の利用があれば2時間分を追加でき、最長5時間です。 営業時間外に徒歩で入る場合は、エルポート（엘포트）の向かいで百貨店とコンベンションセンターの間の階段を下り、地下1階から入ります。
 
+続けて2本見ても映画割引は3時間です。食事も含めて5時間滞在するなら、映画館の売店ではなく百貨店の利用店舗で、駐車割引の時間と併用条件を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="광교중앙역の4番出口から徒歩約740mです。" loading="lazy" decoding="async">
   <figcaption>광교중앙역の4番出口から徒歩約740mです。</figcaption>

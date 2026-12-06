@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Uijeongbu Minrak"
 coverCaption: "Megabox Uijeongbu Minrak ofrece 3 horas gratis desde la entrada si validas en la planta 5. Luego, ₩1.500 cada 30 min."
@@ -40,7 +40,7 @@ Megabox Uijeongbu Minrak ofrece 3 horas gratis desde la entrada si validas en la
 Si entras a las 14:00 y sales a las 17:30 con el descuento, pagas 1.500 wones. Solo se admite tarjeta de crédito.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="Se usan los sótanos B1 a B3 de Megatower." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/minrak-entry-single.webp" width="1280" height="720" alt="Se usan los sótanos B1 a B3 de Megatower." loading="lazy" decoding="async">
   <figcaption>Se usan los sótanos B1 a B3 de Megatower.</figcaption>
 </figure>
 
@@ -81,14 +81,12 @@ Consulta las tarifas de cualquier otro aparcamiento. Como alternativa, la salida
   </tbody>
 </table>
 
-En la web de la sucursal, la pestaña 극장정보 recoge el aparcamiento y 상영시간표 muestra las sesiones.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

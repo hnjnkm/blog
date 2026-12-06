@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Jinjeop parking"
 coverCaption: "Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the level 9 Sweet Shop. Then ₩1,000 per 15 min."
@@ -40,7 +40,7 @@ Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the leve
 If the system counts 3 hours and 30 minutes, the extra charge is ₩2,000 after validation. The official guide does not state when the allowance starts or how partial intervals are rounded.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="Park underneath Raeil Star and go up to level 9." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jinjeop-entry-single.webp" width="1280" height="720" alt="Park underneath Raeil Star and go up to level 9." loading="lazy" decoding="async">
   <figcaption>Park underneath Raeil Star and go up to level 9.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ If the system counts 3 hours and 30 minutes, the extra charge is ₩2,000 after 
 Search 롯데시네마 진접 or 36 Haemilyedang 1-ro (해밀예당1로 36), Namyangju. Take the parking slip with you when you leave the car.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jinjeop-validation.webp" width="1280" height="720" alt="Bring the parking slip to the Sweet Shop on level 9." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jinjeop-validation-single.webp" width="1280" height="720" alt="Bring the parking slip to the Sweet Shop on level 9." loading="lazy" decoding="async">
   <figcaption>Bring the parking slip to the Sweet Shop on level 9.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ The cinema lists a walk of about 15 minutes from exit 1 of Onam Station (오남�
   </tbody>
 </table>
 
-Use the official page to check showtimes and confirm the building name 래일스타 on the map.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

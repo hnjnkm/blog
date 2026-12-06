@@ -51,7 +51,7 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
 导航可输入「포천씨네파크」或「포천시 소흘읍 호국로 689」。到达建筑后按现场停车入口指示行驶。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-validation.webp" width="1280" height="720" alt="纸票和电子票的扫码位置不同。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-validation-single.webp" width="1280" height="720" alt="纸票和电子票的扫码位置不同。" loading="lazy" decoding="async">
   <figcaption>纸票和电子票的扫码位置不同。</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
 纸票扫描底部的条形码，电子票扫描顶部的二维码。排队出场前可以先把电影票准备好。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-overflow.webp" width="1280" height="720" alt="两张或更多电影票的优惠无法叠加。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-overflow-single.webp" width="1280" height="720" alt="两张或更多电影票的优惠无法叠加。" loading="lazy" decoding="async">
   <figcaption>两张或更多电影票的优惠无法叠加。</figcaption>
 </figure>
 
@@ -81,8 +81,6 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
     <tr><th scope="row">公交</th><td>송우리터미널 → 步行约4分钟</td></tr>
   </tbody>
 </table>
-
-在 CGV 官网查看场次。在地图选择目的地时，核对地址是否为「호국로 689」。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>

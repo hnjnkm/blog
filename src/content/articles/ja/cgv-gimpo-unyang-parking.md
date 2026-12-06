@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV金浦ウンヤンの駐車場"
 coverCaption: "CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3時間無料です。超過は30分ごとに1,500ウォンです。"
@@ -40,7 +40,7 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
 割引後、駐車時間が4時間なら超過料金は3,000ウォンです。出庫時に無人カード精算機で支払います。現金は使えません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="エースプラザの地下1〜3階に90台分あります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-entry-single.webp" width="1280" height="720" alt="エースプラザの地下1〜3階に90台分あります。" loading="lazy" decoding="async">
   <figcaption>エースプラザの地下1〜3階に90台分あります。</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
 
 ロビーの駐車用端末で当日のチケットを認証し、車を出す前に割引を確認します。
 
+駐車台数が限られるため公共交通が案内されています。出庫や精算の問い合わせ先は公式ページに記載されています。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-overflow.webp" width="1280" height="720" alt="認証は1日1回で、再入庫時は認証できません。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-overflow-single.webp" width="1280" height="720" alt="認証は1日1回で、再入庫時は認証できません。" loading="lazy" decoding="async">
   <figcaption>認証は1日1回で、再入庫時は認証できません。</figcaption>
 </figure>
 
@@ -80,14 +82,12 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
   </tbody>
 </table>
 
-駐車台数が限られるため公共交通が案内されています。出庫や精算の問い合わせ先は公式ページに記載されています。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-editorial.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-single.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Baekseok Bellacitta parking"
 coverCaption: "Megabox Baekseok Bellacitta offers 4 hours free from entry with lobby registration. Extra time costs ₩500 per 10 min."
@@ -40,7 +40,7 @@ Megabox Baekseok Bellacitta offers 4 hours free from entry with lobby registrati
 Enter at 2 p.m. and exit at 6:20 p.m. and the cinema-only allowance leaves ₩1,000 to pay.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="Use the Bellacitta retail garage opposite Goyang Bus Terminal." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-entry-single.webp" width="1280" height="720" alt="Use the Bellacitta retail garage opposite Goyang Bus Terminal." loading="lazy" decoding="async">
   <figcaption>Use the Bellacitta retail garage opposite Goyang Bus Terminal.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Enter at 2 p.m. and exit at 6:20 p.m. and the cinema-only allowance leaves ₩1,
 Navigate to 33 Gangsong-ro (강송로 33). Park on B2 to B4 of Bellacitta in Yojin Y City, then take the lift by pillar B503 to level 2 of the main mall building.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-validation.webp" width="1280" height="720" alt="Use the self-service tablet in the level 2 lobby." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="Use the self-service tablet in the level 2 lobby." loading="lazy" decoding="async">
   <figcaption>Use the self-service tablet in the level 2 lobby.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Navigate to 33 Gangsong-ro (강송로 33). Park on B2 to B4 of Bellacitta in Yoj
 Have your plate number handy and register on the lobby tablet before entering the auditorium.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-overflow.webp" width="1280" height="720" alt="The entrance to the screens is on level 2 and the exit is on level 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-overflow-single.webp" width="1280" height="720" alt="The entrance to the screens is on level 2 and the exit is on level 1." loading="lazy" decoding="async">
   <figcaption>The entrance to the screens is on level 2 and the exit is on level 1.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ If you shop or eat afterwards, eligible store discounts can bring the total free
 The official guide also lists exit 8 of Baekseok Station (백석역), Line 3, for visitors arriving by subway.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

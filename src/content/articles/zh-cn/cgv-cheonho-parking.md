@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking-editorial.jpg"
+cover: "/images/covers/cgv-cheonho-parking-single.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 千户停车"
 coverCaption: "CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。超时每10分钟1,000韩元。"
@@ -20,7 +20,7 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 <aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-rates-en.webp" width="1280" height="720" alt="观影优惠价是3小时3,000韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cheonho-rates-en-single.webp" width="1280" height="720" alt="观影优惠价是3小时3,000韩元。" loading="lazy" decoding="async">
   <figcaption>观影优惠价是3小时3,000韩元。</figcaption>
 </figure>
 
@@ -40,7 +40,7 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 若系统计时3小时20分钟，优惠后合计5,000韩元。停车费只接受刷卡。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="Homeplus 大楼地下3至6层可停车，限高2.1米。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cheonho-entry-single.webp" width="1280" height="720" alt="Homeplus 大楼地下3至6层可停车，限高2.1米。" loading="lazy" decoding="async">
   <figcaption>Homeplus 大楼地下3至6层可停车，限高2.1米。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 导航输入首尔江东区「양재대로 1571」。周末和公共假日也可进出。影院大厅在4层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-validation.webp" width="1280" height="720" alt="散场后，到4层大厅电梯前扫横幅上的二维码。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="散场后，到4层大厅电梯前扫横幅上的二维码。" loading="lazy" decoding="async">
   <figcaption>散场后，到4层大厅电梯前扫横幅上的二维码。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 打开网页后查询车辆，按观影优惠价结算再离场。如果按原价缴费出场，影院不予退款。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cheonho-overflow.webp" width="1280" height="720" alt="每辆车每天只能使用一次观影优惠。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cheonho-overflow-single.webp" width="1280" height="720" alt="每辆车每天只能使用一次观影优惠。" loading="lazy" decoding="async">
   <figcaption>每辆车每天只能使用一次观影优惠。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 车位紧张时可乘地铁5号线，从굽은다리역 1号出口步行约1分钟。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

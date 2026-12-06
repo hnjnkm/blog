@@ -33,7 +33,7 @@ El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascen
     <tr><th scope="row">Recargo</th><td>La ficha del cine indica que es gratis y no publica recargos.</td></tr>
     <tr><th scope="row">Aparcamiento</th><td>El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6.</td></tr>
     <tr><th scope="row">Validación y pago</th><td>Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.</td></tr>
-    <tr><th scope="row">Dirección</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5–8층</td></tr>
   </tbody>
 </table>
 
@@ -48,6 +48,8 @@ La ficha oficial no indica límite de tiempo ni recargo.
 
 El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie.
 
+Si vas a una sesión tardía, apunta dónde has aparcado y localiza los ascensores 4 y 5 dentro del cine. A partir de las 22:00, son los que llevan a la planta baja.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1." loading="lazy" decoding="async">
   <figcaption>Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.</figcaption>
@@ -58,7 +60,7 @@ El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie.
 Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/wirye-overflow-single.webp" width="1280" height="720" alt="La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana." loading="lazy" decoding="async">
   <figcaption>La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana.</figcaption>
 </figure>
 

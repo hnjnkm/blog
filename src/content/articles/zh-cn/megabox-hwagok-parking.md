@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
+cover: "/images/covers/megabox-hwagok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 禾谷停车"
 coverCaption: "Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费停车3小时。超时每30分钟2,000韩元。"
@@ -49,7 +49,7 @@ Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费
 导航到首尔江西区「화곡로 142」，也可搜索「메가박스 화곡」。根据影院提示，附近道路禁停，请沿楼内停车标识行驶。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-validation.webp" width="1280" height="720" alt="开车离场时在一层停车收费亭出示。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-validation-single.webp" width="1280" height="720" alt="开车离场时在一层停车收费亭出示。" loading="lazy" decoding="async">
   <figcaption>开车离场时在一层停车收费亭出示。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费
 影院大厅在4层，停车验票处在一层出口。回车库前把电影票准备好。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-overflow.webp" width="1280" height="720" alt="如需再次享受免费停车，须在出场30分钟后重新进场。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-overflow-single.webp" width="1280" height="720" alt="如需再次享受免费停车，须在出场30分钟后重新进场。" loading="lazy" decoding="async">
   <figcaption>如需再次享受免费停车，须在出场30分钟后重新进场。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费
 官方提示车库较小，建议乘公共交通。地铁5号线禾谷站（화곡역）6号出口步行约3分钟。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

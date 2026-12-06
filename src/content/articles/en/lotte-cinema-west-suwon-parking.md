@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema West Suwon parking"
 coverCaption: "Lotte Cinema West Suwon gives 3 hours free when you register four plate digits on the level 10 Sweet Shop tablet."
@@ -33,7 +33,7 @@ Lotte Cinema West Suwon gives 3 hours free when you register four plate digits o
     <tr><th scope="row">Overage</th><td>₩1,000 for the first 30 min, then ₩500 per 10 min.</td></tr>
     <tr><th scope="row">Car park</th><td>The garage entrance is behind Leaders Building. Search for 219 Geumgok-ro (금곡로 219). Park on B1, B2 or B3 and take the lift to the cinema on levels 9 and 10.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>Use the level 10 Sweet Shop tablet to enter the car’s four plate digits. Register when you arrive for the film. The branch lists the tablet on level 10, even if you are headed to level 9 first.</td></tr>
-    <tr><th scope="row">Address</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+    <tr><th scope="row">Address</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9–10층</td></tr>
   </tbody>
 </table>
 
@@ -49,7 +49,7 @@ If the system counts 3 hours and 40 minutes, the extra charge is ₩1,500.
 Search for 219 Geumgok-ro (금곡로 219). Park on B1, B2 or B3 and take the lift to the cinema on levels 9 and 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-validation.webp" width="1280" height="720" alt="Use the level 10 Sweet Shop tablet to enter the car’s four plate digits." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/seosuwon-validation-single.webp" width="1280" height="720" alt="Use the level 10 Sweet Shop tablet to enter the car’s four plate digits." loading="lazy" decoding="async">
   <figcaption>Use the level 10 Sweet Shop tablet to enter the car’s four plate digits.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Search for 219 Geumgok-ro (금곡로 219). Park on B1, B2 or B3 and take the lif
 Register when you arrive for the film. The branch lists the tablet on level 10, even if you are headed to level 9 first. Regular charges apply without registration.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-overflow.webp" width="1280" height="720" alt="The cinema lists Delight 2 Parking Tower as an alternative." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/seosuwon-overflow-single.webp" width="1280" height="720" alt="The cinema lists Delight 2 Parking Tower as an alternative." loading="lazy" decoding="async">
   <figcaption>The cinema lists Delight 2 Parking Tower as an alternative.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ Look for 딜라이트2 주차타워, the building with Nonghyup and Lotteria. Th
   </tbody>
 </table>
 
-Confirm that the map points to the cinema building or the overflow garage you intend to use.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

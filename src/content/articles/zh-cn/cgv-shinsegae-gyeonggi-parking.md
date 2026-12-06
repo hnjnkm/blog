@@ -64,6 +64,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 
 超时每10分钟1,000韩元。周六停3小时20分钟并完成验证，总费用为3,000韩元。
 
+都是停3小时，平日和周末的价格也不同。例如13:00入、16:00出，验证后在平日活动有效时免费，周六或公休日收1,000韩元。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="从죽전역2号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从죽전역2号出口前往影院所在楼层。</figcaption>

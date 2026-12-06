@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV仏光の駐車場"
 coverCaption: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。"
@@ -38,7 +38,7 @@ translationKey: "cgv-bulgwang-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="パームスクエアのNC百貨店地下3〜8階を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bulgwang-entry-single.webp" width="1280" height="720" alt="パームスクエアのNC百貨店地下3〜8階を利用します。" loading="lazy" decoding="async">
   <figcaption>パームスクエアのNC百貨店地下3〜8階を利用します。</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ translationKey: "cgv-bulgwang-parking"
 ## ③ 登録と出庫
 
 11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。
+
+1,000ウォンは11階で買う3時間券の代金です。出庫ゲートで困らないよう、映画館の階を離れる前にチケットと駐車券を手元にそろえます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="駐車券を購入して3時間30分停めると合計2,000ウォンです。" loading="lazy" decoding="async">

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 미사강변 주차"
 coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
@@ -78,14 +78,12 @@ coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를
   </tbody>
 </table>
 
-하남스타필드점과 별개입니다. 공식 페이지에서 영화 회차를 확인하고 지도에서 미사강변중앙로 218을 확인합니다.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

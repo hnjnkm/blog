@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ光教の駐車場"
 coverCaption: "当日の鑑賞で入庫から3時間30分無料です。ロッテモールの買い物割引と合わせて最長7時間30分です。"
@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 ロッテモール地下2〜4階のC4〜C6付近に停め、映画館用エレベーターで4階に上がります。 10時30分より前の案内された入場時間には中央または右側のエレベーターを使います。その後は映画館の営業時間内に全機を利用できます。
 
+朝の回なら地下の駐車階とC区画の柱番号を覚えておきます。帰りはチケットのバーコードを用意し、同じエレベーターホール前の精算機を使います。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。</figcaption>
@@ -56,7 +58,7 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="映画館内では精算できません。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="映画館内では精算できません。" loading="lazy" decoding="async">
   <figcaption>映画館内では精算できません。</figcaption>
 </figure>
 
@@ -77,8 +79,6 @@ translationKey: "lotte-cinema-gwanggyo-parking"
     <tr><th scope="row">鉄道</th><td>광교중앙역 → 4番出口 → 徒歩約300m</td></tr>
   </tbody>
 </table>
-
-ギャラリアのCGV光教とは別です。ロッテモールは도청로 10を検索します。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3030">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-validation.webp" alt="" loading="lazy"></span>

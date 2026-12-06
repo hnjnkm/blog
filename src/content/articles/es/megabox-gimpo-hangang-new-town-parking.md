@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Gimpo Hangang New Town"
 coverCaption: "La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordenador de la planta 10 aunque reserves en la app."
@@ -47,13 +47,15 @@ La entrada de cine da 3 h gratis desde el acceso. Registra el coche en el ordena
 Usa B1–B3 de Doowon Tower (두원타워). Busca 김포한강9로75번길 180. La dirección del cine indica planta 8, pero allí no se tramita el descuento: se hace en la 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gimpohangang-validation-single.webp" width="1280" height="720" alt="Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco." loading="lazy" decoding="async">
   <figcaption>Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco.</figcaption>
 </figure>
 
 ## ③ Validación y salida
 
 Registra la matrícula en el ordenador de parking antes de entrar en las salas de la planta 10, también si compraste en el quiosco.
+
+La dirección del cine indica la planta 8, pero el ordenador para registrar el coche está en la planta 10, cerca de las salas. Reservar en el móvil o recoger la entrada no registra la matrícula.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="Una estancia de 3 h 40 min cuesta ₩3.000: ₩2.000 por los primeros 30 min extra y ₩1.000 por los siguientes 10." loading="lazy" decoding="async">
@@ -79,10 +81,8 @@ Una estancia de 3 h 40 min cuesta ₩3.000: ₩2.000 por los primeros 30 min ext
   </tbody>
 </table>
 
-Comprueba el nombre completo 김포한강신도시. El cine recomienda llegar en transporte público porque el garaje es pequeño.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4152">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

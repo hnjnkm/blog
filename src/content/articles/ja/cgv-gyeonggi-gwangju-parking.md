@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-editorial.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV京畿広州の駐車場"
 coverCaption: "CGV京畿広州は2階の無人精算機で映画のチケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
@@ -49,7 +49,7 @@ CGV京畿広州は2階の無人精算機で映画のチケットを認証する�
 ナビに「경기 광주시 중앙로 89-6」と入力し、到着後は映画館の建物の地下駐車場の表示を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ggwangju-validation.webp" width="1280" height="720" alt="2階の券売機の左にある無人精算機を使います。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/ggwangju-validation-single.webp" width="1280" height="720" alt="2階の券売機の左にある無人精算機を使います。" loading="lazy" decoding="async">
   <figcaption>2階の券売機の左にある無人精算機を使います。</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ CGV京畿広州は2階の無人精算機で映画のチケットを認証する�
 地下が満車なら「경안시장 공영주차장」を検索します。映画館とは別の駐車場なので、現地の料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit.webp" width="1280" height="720" alt="경기광주역でバス20に乗り換え、광주시축협で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit-single.webp" width="1280" height="720" alt="경기광주역でバス20に乗り換え、광주시축협で降ります。" loading="lazy" decoding="async">
   <figcaption>경기광주역でバス20に乗り換え、광주시축협で降ります。</figcaption>
 </figure>
 
@@ -80,19 +80,17 @@ CGV京畿広州は2階の無人精算機で映画のチケットを認証する�
   </tbody>
 </table>
 
-地図で「중앙로 89-6」を照合し、上映時刻や駐車条件はCGVの公式ページで確認します。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>広州市の公営駐車場一覧 ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

@@ -64,6 +64,10 @@ After entering the screening area, register on the laptop in the corridor (입�
 
 After a discounted exit, returning within an hour does not qualify. Ask staff about watching two films. If the garage is full, use GTX-A Dongtan Station (동탄역) exit 4.
 
+For parking refunds and operating enquiries, call the garage operator at 1899-7275.
+
+Follow the signs for the retail car park on B2 rather than relying on the station name. If you take the train on a busy weekend, the cinema lists Dongtan Station exit 4. If you plan to drive out and return, keep the one-hour re-entry rule in mind.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="Use GTX-A 동탄역, exit 4 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use GTX-A 동탄역, exit 4 for the cinema.</figcaption>
@@ -77,8 +81,6 @@ After a discounted exit, returning within an hour does not qualify. Ask staff ab
     <tr><th scope="row">Rail</th><td>GTX-A 동탄역 → Exit 4</td></tr>
   </tbody>
 </table>
-
-For parking refunds and operating enquiries, call the garage operator at 1899-7275.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>

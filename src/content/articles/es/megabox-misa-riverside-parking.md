@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Misa Riverside"
 coverCaption: "Megabox Misa Riverside da 3 horas gratis con registro en la planta 4. Luego cobra ₩500 cada 10 min."
@@ -80,14 +80,12 @@ El cine recomienda el transporte público porque hay pocas plazas. Si utilizas o
   </tbody>
 </table>
 
-Megabox Hanam Starfield es otro cine. Consulta los horarios y comprueba la dirección en el mapa.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

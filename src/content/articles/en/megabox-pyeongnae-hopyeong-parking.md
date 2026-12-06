@@ -47,7 +47,7 @@ Scan the printed movie ticket at exit for three free hours from entry. After thr
 Use the underground garage at Main Cinema Tower. The cinema does not specify a floor.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="Print the ticket at a kiosk or the box office." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pyeongnae-validation-single.webp" width="1280" height="720" alt="Print the ticket at a kiosk or the box office." loading="lazy" decoding="async">
   <figcaption>Print the ticket at a kiosk or the box office.</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Print the ticket at a kiosk or the box office. At exit, scan the barcode at the 
 ## ④ Conditions to check before visiting
 
 With validation, a 3-hour-20-minute stay costs ₩1,000. Discounts from other tenants cannot be combined.
+
+If you booked on your phone, collect the paper ticket while you are still in the cinema instead of taking only the booking screen to the machine. If you also eat in the building, compare the two parking offers first because the cinema and shop discounts do not combine.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="Use 평내호평역, exit 1 for the cinema." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ With validation, a 3-hour-20-minute stay costs ₩1,000. Discounts from other te
 The cinema directs rail users to Pyeongnae–Hopyeong Station (평내호평역), exit 1, on the Gyeongchun Line.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongnae-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

@@ -33,7 +33,7 @@ Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for 
     <tr><th scope="row">Overage</th><td>Parking is free in the branch guidance, which lists no overage charge.</td></tr>
     <tr><th scope="row">Car park</th><td>The cinema occupies floors 5–8. CGV recommends the above-ground car park. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>You can drive out without scanning a movie ticket. After 10 p.m., use cinema lifts 4 and 5 if you need street level (1F).</td></tr>
-    <tr><th scope="row">Address</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+    <tr><th scope="row">Address</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5–8층</td></tr>
   </tbody>
 </table>
 
@@ -48,6 +48,8 @@ The cinema lists no time cap or overage rate.
 
 The cinema occupies floors 5–8. CGV recommends the above-ground car park.
 
+For a late show, take note of your above-ground parking spot and the signs for lifts 4 and 5 inside the cinema. After 10 p.m. those lifts take you down to ground level.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="You can drive out without scanning a movie ticket. After 10 p.m., use cinema lifts 4 and 5 if you need street level (1F)." loading="lazy" decoding="async">
   <figcaption>You can drive out without scanning a movie ticket. After 10 p.m., use cinema lifts 4 and 5 if you need street level (1F).</figcaption>
@@ -58,7 +60,7 @@ The cinema occupies floors 5–8. CGV recommends the above-ground car park.
 You can drive out without scanning a movie ticket. After 10 p.m., use cinema lifts 4 and 5 if you need street level (1F).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes before an earlier screening." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/wirye-overflow-single.webp" width="1280" height="720" alt="The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes before an earlier screening." loading="lazy" decoding="async">
   <figcaption>The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes before an earlier screening.</figcaption>
 </figure>
 

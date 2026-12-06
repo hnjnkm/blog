@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Sanbon FITIN"
 coverCaption: "La entrada de cine da 3 h gratis desde el acceso. Las compras válidas en FITIN pueden ampliar el tiempo."
@@ -47,13 +47,15 @@ La entrada de cine da 3 h gratis desde el acceso. Las compras válidas en FITIN 
 Usa el aparcamiento de FITIN Sanbon. La ficha sitúa cajeros en B1–B4. Comprueba 번영로 485 y FITIN Sanbon. Si no pasaste por el cajero de la planta 9, busca el que está junto al ascensor en tu planta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="Paga antes de salir en el cajero junto a Angel-in-us (엔제리너스), en la planta 9, o junto a los ascensores de B1–B4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sanbonfitin-validation-single.webp" width="1280" height="720" alt="Paga antes de salir en el cajero junto a Angel-in-us (엔제리너스), en la planta 9, o junto a los ascensores de B1–B4." loading="lazy" decoding="async">
   <figcaption>Paga antes de salir en el cajero junto a Angel-in-us (엔제리너스), en la planta 9, o junto a los ascensores de B1–B4.</figcaption>
 </figure>
 
 ## ③ Validación y salida
 
 Paga antes de salir en el cajero junto a Angel-in-us (엔제리너스), en la planta 9, o junto a los ascensores de B1–B4.
+
+Puedes liquidar el aparcamiento junto a Angel-in-us en la planta 9 antes de volver al coche. Si ya has bajado, busca el terminal al lado del ascensor de tu sótano antes de ir a la barrera.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="Si entras a las 14:00, solo el descuento del cine cubre hasta las 17:00." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ Si entras a las 14:00, solo el descuento del cine cubre hasta las 17:00. Si vas 
 Desde la salida 2 de Sanbon (산본역), camina unos 70 m hacia el cruce oeste. Durante el horario comercial, entra junto a Starbucks en la planta 1 y sube a la 9.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3031">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

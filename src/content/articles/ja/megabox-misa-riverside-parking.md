@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックスミサ江辺の駐車場"
 coverCaption: "メガボックスミサ江辺は4階の窓口で車両番号を登録すると入庫から3時間無料です。超過は10分ごとに500ウォンです。"
@@ -80,14 +80,12 @@ translationKey: "megabox-misa-riverside-parking"
   </tbody>
 </table>
 
-河南スターフィールドとは別の映画館です。地図で住所を確認し、公式ページで上映時刻を調べます。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

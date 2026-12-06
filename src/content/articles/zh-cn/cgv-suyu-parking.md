@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
+cover: "/images/covers/cgv-suyu-parking-single.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 水逾停车"
 coverCaption: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。"
@@ -38,7 +38,7 @@ translationKey: "cgv-suyu-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="楼内地下1至3层共有61个车位。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/suyu-entry-single.webp" width="1280" height="720" alt="楼内地下1至3层共有61个车位。" loading="lazy" decoding="async">
   <figcaption>楼内地下1至3层共有61个车位。</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ translationKey: "cgv-suyu-parking"
 ## ③ 登记与离场
 
 在1层大厅自助机扫描条码，用信用卡或Samsung Pay结算。现金支付请咨询1层小卖部。
+
+使用影院优惠时，前3小时收取2,000韩元。准备好一楼缴费机可用的付款方式。如果只是短暂停留，普通车辆的20分钟免费时限也从进场时起算。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="使用观影优惠停3小时20分钟，总价3,000韩元，含基础2,000韩元与超时1,000韩元。" loading="lazy" decoding="async">

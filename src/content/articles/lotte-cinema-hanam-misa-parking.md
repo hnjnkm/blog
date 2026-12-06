@@ -44,6 +44,8 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 
 현대지식산업센터 2차의 지하주차장입니다. 영화관은 C동 지하 1층입니다. 내비에서는 ‘하남미사’와 함께 미사대로 520을 확인합니다. 건물에 도착하면 C동 표지를 따라 엘리베이터나 에스컬레이터로 지하 1층으로 갑니다.
 
+지하층이라는 정보만 따라가면 여러 동을 지나칠 수 있습니다. 주차장에서 영화관으로 갈 때는 먼저 C동 표지를 찾고, 돌아올 때 찾기 쉽도록 주차층과 가까운 출입구를 함께 기억해둡니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다." loading="lazy" decoding="async">
   <figcaption>공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다.</figcaption>
@@ -54,7 +56,7 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다. 출차 전에 영화관에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="무료 시간보다 30분 더 주차하면 1,500원입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/hanammisa-overflow-single.webp" width="1280" height="720" alt="무료 시간보다 30분 더 주차하면 1,500원입니다." loading="lazy" decoding="async">
   <figcaption>무료 시간보다 30분 더 주차하면 1,500원입니다.</figcaption>
 </figure>
 

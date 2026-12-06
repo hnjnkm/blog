@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 불광 주차"
 coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다."
@@ -29,20 +29,20 @@ coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>3시간 이후 30분당 1,000원입니다. 미인증 시 30분당 1,000원이며 30분 안에 출차하면 무료입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>팜스퀘어 NC백화점 지하 3~8층을 이용합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>팜스퀘어 NC백화점 지하 3–8층을 이용합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>11층 CGV에서 영화표를 인증하고 주차권을 구매합니다. 출차할 때 구매한 주차권을 인증합니다.</td></tr>
     <tr><th scope="row">주소</th><td>서울 은평구 불광로 20, 팜스퀘어 11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="팜스퀘어 NC백화점 지하 3~8층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>팜스퀘어 NC백화점 지하 3~8층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/bulgwang-entry-single.webp" width="1280" height="720" alt="팜스퀘어 NC백화점 지하 3–8층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>팜스퀘어 NC백화점 지하 3–8층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-팜스퀘어 NC백화점 지하 3~8층을 이용합니다. 내비에 불광로 20을 입력합니다. 영화관은 11층이며 주차권도 이 층에서 구매합니다.
+팜스퀘어 NC백화점 지하 3–8층을 이용합니다. 내비에 불광로 20을 입력합니다. 영화관은 11층이며 주차권도 이 층에서 구매합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="11층 CGV에서 영화표를 인증하고 주차권을 구매합니다." loading="lazy" decoding="async">
@@ -52,6 +52,8 @@ coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,
 ## ③ 등록과 출차 전 확인
 
 11층 CGV에서 영화표를 인증하고 주차권을 구매합니다. 출차할 때 구매한 주차권을 인증합니다.
+
+여기서 1,000원은 자동으로 차감되는 금액이 아니라 11층에서 사는 3시간권 가격입니다. 출차 차단기까지 내려간 뒤 빠뜨린 것을 알아차리지 않도록, 상영관이 있는 층을 떠나기 전에 영화표와 주차권을 함께 챙깁니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="3시간권을 산 상태로 3시간 30분을 이용하면 총 2,000원입니다." loading="lazy" decoding="async">

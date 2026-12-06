@@ -46,6 +46,8 @@ La ficha del cine indica 4 h gratis en el garaje subterráneo del edificio. Desp
 
 El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2. Comprueba 미사대로 520 en el navegador. Una vez dentro, sigue las señales al edificio C y baja a B1.
 
+El complejo tiene varios edificios. Sigue primero la señal del bloque C y después busca el cine en el sótano 1. Apunta dónde has aparcado y el acceso más cercano para la vuelta.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="La ficha no señala dónde registrar la matrícula ni qué cajero usar." loading="lazy" decoding="async">
   <figcaption>La ficha no señala dónde registrar la matrícula ni qué cajero usar.</figcaption>
@@ -56,7 +58,7 @@ El cine está en B1 del edificio C (C동) de Hyundai Knowledge Industry Center 2
 La ficha no señala dónde registrar la matrícula ni qué cajero usar. Pregunta al personal antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="Treinta minutos extra cuestan ₩1.500." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hanammisa-overflow-single.webp" width="1280" height="720" alt="Treinta minutos extra cuestan ₩1.500." loading="lazy" decoding="async">
   <figcaption>Treinta minutos extra cuestan ₩1.500.</figcaption>
 </figure>
 

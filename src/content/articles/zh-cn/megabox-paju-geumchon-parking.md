@@ -40,7 +40,7 @@ translationKey: "megabox-paju-geumchon-parking"
 如果13:30进场，免费停车到16:30。完成登记后16:50离场，超出的20分钟收费1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-garage-ira.webp" width="1280" height="720" alt="停在地下1至2层，再上4楼。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-garage-ira-single.webp" width="1280" height="720" alt="停在地下1至2层，再上4楼。" loading="lazy" decoding="async">
   <figcaption>停在地下1至2层，再上4楼。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ translationKey: "megabox-paju-geumchon-parking"
 到4楼售票处（매표소）登记车牌，备好当天订票信息，回车前核对优惠是否登记成功。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-overflow-ira.webp" width="1280" height="720" alt="附近公共停车场单独收费。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-overflow-ira-single.webp" width="1280" height="720" alt="附近公共停车场单独收费。" loading="lazy" decoding="async">
   <figcaption>附近公共停车场单独收费。</figcaption>
 </figure>
 

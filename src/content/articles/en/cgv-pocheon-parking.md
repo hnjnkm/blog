@@ -51,7 +51,7 @@ A four-hour stay leaves exactly 30 minutes to pay for, so it costs ₩500 with v
 Search for 포천씨네파크 or 689 Hoguk-ro, Soheul-eup, Pocheon (포천시 소흘읍 호국로 689). The branch lists B1 and lots at the front and rear of the building. Follow the parking signs on arrival.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-validation.webp" width="1280" height="720" alt="The code sits in different places on paper and mobile tickets." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-validation-single.webp" width="1280" height="720" alt="The code sits in different places on paper and mobile tickets." loading="lazy" decoding="async">
   <figcaption>The code sits in different places on paper and mobile tickets.</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ Search for 포천씨네파크 or 689 Hoguk-ro, Soheul-eup, Pocheon (포천시 �
 Scan the bottom barcode on a paper ticket or the top QR code on a mobile ticket at the barrier. Open the ticket before joining the exit queue.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-overflow.webp" width="1280" height="720" alt="Back-to-back tickets do not add to your parking allowance." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-overflow-single.webp" width="1280" height="720" alt="Back-to-back tickets do not add to your parking allowance." loading="lazy" decoding="async">
   <figcaption>Back-to-back tickets do not add to your parking allowance.</figcaption>
 </figure>
 
@@ -81,8 +81,6 @@ CGV applies the offer once even if you see two or more films. Allow for the gap 
     <tr><th scope="row">Bus</th><td>송우리터미널 → 4 min on foot</td></tr>
   </tbody>
 </table>
-
-Check your screening on CGV’s site and match the map destination to 689 Hoguk-ro.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>

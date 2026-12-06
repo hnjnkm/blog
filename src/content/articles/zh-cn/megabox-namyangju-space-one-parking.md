@@ -38,7 +38,7 @@ translationKey: "megabox-namyangju-space-one-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="停车场在首场电影开场前30分钟开放。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/spaceone-entry-single.webp" width="1280" height="720" alt="停车场在首场电影开场前30分钟开放。" loading="lazy" decoding="async">
   <figcaption>停车场在首场电影开场前30分钟开放。</figcaption>
 </figure>
 
@@ -64,6 +64,10 @@ translationKey: "megabox-namyangju-space-one-parking"
 
 平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。现场有调整时请按引导停车。
 
+导航核对다산순환로 50。10点30分至21点按奥特莱斯的常规停车指引行驶。
+
+周末早场和21:00以后的停车区域不同。看早场要预留走到SPACE A 4号门的时间，晚场则记住地下M区1号厅作为返回车库的地标。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="从다산역2号出口步行约13分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从다산역2号出口步行约13分钟可到达。</figcaption>
@@ -77,8 +81,6 @@ translationKey: "megabox-namyangju-space-one-parking"
     <tr><th scope="row">地铁或铁路</th><td>다산역 → 2号出口 → 步行约13分钟</td></tr>
   </tbody>
 </table>
-
-导航核对다산순환로 50。10点30分至21点按奥特莱斯的常规停车指引行驶。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 양주옥정 주차"
 coverCaption: "CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상영 15분 전부터 모바일 티켓이나 7층 판매기에서 인증할 수 있습니다."
@@ -29,25 +29,25 @@ CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>처음 30분 1,000원, 이후 10분당 1,000원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>씨네마엠디프라자 지하 1~3층을 이용합니다. 내비에 ‘양주시 옥정로 200’이나 ‘씨네마엠디프라자’를 검색합니다. 건물 주차장은 총 117대 규모이고 CGV는 지상 7~8층에 있습니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>씨네마엠디프라자 지하 1–3층을 이용합니다. 내비에 ‘양주시 옥정로 200’이나 ‘씨네마엠디프라자’를 검색합니다. 건물 주차장은 총 117대 규모이고 CGV는 지상 7–8층에 있습니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>상영 시작 15분 전부터 인증할 수 있습니다. 7층 티켓판매기에서 당일 티켓 바코드를 읽히거나, CGV 모바일 티켓 하단 ‘주차인증’ 메뉴를 선택합니다. 15시 상영이라면 14시 45분부터 인증이 가능합니다.</td></tr>
-    <tr><th scope="row">주소</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+    <tr><th scope="row">주소</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7–8층</td></tr>
   </tbody>
 </table>
 
 정산 기준 3시간 40분이면 초과 첫 30분에 1,000원, 다음 10분에 1,000원으로 총 2,000원입니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="씨네마엠디프라자 지하 1~3층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>씨네마엠디프라자 지하 1~3층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/okjeong-entry-single.webp" width="1280" height="720" alt="씨네마엠디프라자 지하 1–3층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>씨네마엠디프라자 지하 1–3층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 어디에 주차하나요?
 
-내비에 ‘양주시 옥정로 200’이나 ‘씨네마엠디프라자’를 검색합니다. 건물 주차장은 총 117대 규모이고 CGV는 지상 7~8층에 있습니다.
+내비에 ‘양주시 옥정로 200’이나 ‘씨네마엠디프라자’를 검색합니다. 건물 주차장은 총 117대 규모이고 CGV는 지상 7–8층에 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/okjeong-validation.webp" width="1280" height="720" alt="상영 시작 15분 전부터 인증할 수 있습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/okjeong-validation-single.webp" width="1280" height="720" alt="상영 시작 15분 전부터 인증할 수 있습니다." loading="lazy" decoding="async">
   <figcaption>상영 시작 15분 전부터 인증할 수 있습니다.</figcaption>
 </figure>
 
@@ -55,8 +55,10 @@ CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상�
 
 7층 티켓판매기에서 당일 티켓 바코드를 읽히거나, CGV 모바일 티켓 하단 ‘주차인증’ 메뉴를 선택합니다. 15시 상영이라면 14시 45분부터 인증이 가능합니다.
 
+지점은 주차장이 협소해 대중교통을 권합니다. 주차장 운영 문의는 공식 안내에 기재된 나이스파크로 연락할 수 있습니다.
+
 <figure class="section-illustration">
-  <img src="../../images/cinema/okjeong-overflow.webp" width="1280" height="720" alt="짧은 출차와 연속 관람에는 다른 조건이 적용됩니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/okjeong-overflow-single.webp" width="1280" height="720" alt="짧은 출차와 연속 관람에는 다른 조건이 적용됩니다." loading="lazy" decoding="async">
   <figcaption>짧은 출차와 연속 관람에는 다른 조건이 적용됩니다.</figcaption>
 </figure>
 
@@ -78,15 +80,13 @@ CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상�
   </tbody>
 </table>
 
-지점은 주차장이 협소해 대중교통을 권합니다. 주차장 운영 문의는 공식 안내에 기재된 나이스파크로 연락할 수 있습니다.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

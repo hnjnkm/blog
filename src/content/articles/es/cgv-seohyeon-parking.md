@@ -55,6 +55,8 @@ Dirígete a Vision World (비전월드빌딩). El cine no publica las plantas de
 
 Valida en la entrada móvil de CGV o en un quiosco de venta.
 
+El descuento se aplica una vez al día. Si sales y vuelves ese mismo día, no cuentes con otras tres horas gratis. Antes de salir, comprueba la validación en la aplicación o en la máquina de entradas y revisa el importe si has superado el límite.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 30 min cuestan ₩4.000." loading="lazy" decoding="async">
   <figcaption>Con validación, 3 h 30 min cuestan ₩4.000.</figcaption>

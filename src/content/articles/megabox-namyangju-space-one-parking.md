@@ -36,7 +36,7 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="첫 영화 30분 전에 주차장이 열립니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/spaceone-entry-single.webp" width="1280" height="720" alt="첫 영화 30분 전에 주차장이 열립니다." loading="lazy" decoding="async">
   <figcaption>첫 영화 30분 전에 주차장이 열립니다.</figcaption>
 </figure>
 
@@ -62,6 +62,10 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
 
 평일 아울렛 영업시간 밖이나 주말·공휴일 밤 9시 이후에는 지하 M구역의 1번 홀을 이용합니다. 현장 주차 유도에 따라 지정 구역이 바뀔 수 있습니다.
 
+내비에서 다산순환로 50을 확인합니다. 오전 10시 30분부터 밤 9시까지는 아울렛 주차 안내를 따릅니다.
+
+같은 지점이라도 주말 조조와 밤 9시 이후는 주차 구역이 달라집니다. 이른 회차에는 SPACE A 4번 게이트까지 걸어갈 시간을 포함하고, 늦은 회차에는 지하 M구역 1번 홀을 기준으로 돌아오는 길을 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="다산역 2번 출구에서 도보 약 13분 거리입니다." loading="lazy" decoding="async">
   <figcaption>다산역 2번 출구에서 도보 약 13분 거리입니다.</figcaption>
@@ -75,8 +79,6 @@ coverCaption: "관람 후 당일 티켓으로 정산하면 입차 기준 3시간
     <tr><th scope="row">지하철·철도</th><td>다산역 → 2번 출구 → 도보 약 13분</td></tr>
   </tbody>
 </table>
-
-내비에서 다산순환로 50을 확인합니다. 오전 10시 30분부터 밤 9시까지는 아울렛 주차 안내를 따릅니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Oeste de Suwon"
 coverCaption: "Lotte Cinema Oeste de Suwon da 3 horas gratis si registras los cuatro dígitos de la matrícula en la planta 10."
@@ -33,7 +33,7 @@ Lotte Cinema Oeste de Suwon da 3 horas gratis si registras los cuatro dígitos d
     <tr><th scope="row">Recargo</th><td>Primeros 30 min por 1.000 wones. Luego 500 wones cada 10 min.</td></tr>
     <tr><th scope="row">Aparcamiento</th><td>La entrada está detrás de Leaders Building. Busca 금곡로 219 en el navegador. Se aparca entre B1 y B3 y se sube en ascensor a las plantas 9 o 10.</td></tr>
     <tr><th scope="row">Validación y pago</th><td>Introduce los cuatro dígitos en la tableta del Sweet Shop de la planta 10. Pasa por 스위트샵 al llegar a la sesión. Aunque haya salas en la planta 9, la tableta indicada está en la 10.</td></tr>
-    <tr><th scope="row">Dirección</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9–10층</td></tr>
   </tbody>
 </table>
 
@@ -49,7 +49,7 @@ Si el sistema cuenta 3 horas y 40 minutos, el exceso cuesta 1.500 wones.
 Busca 금곡로 219 en el navegador. Se aparca entre B1 y B3 y se sube en ascensor a las plantas 9 o 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-validation.webp" width="1280" height="720" alt="Introduce los cuatro dígitos en la tableta del Sweet Shop de la planta 10." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/seosuwon-validation-single.webp" width="1280" height="720" alt="Introduce los cuatro dígitos en la tableta del Sweet Shop de la planta 10." loading="lazy" decoding="async">
   <figcaption>Introduce los cuatro dígitos en la tableta del Sweet Shop de la planta 10.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Busca 금곡로 219 en el navegador. Se aparca entre B1 y B3 y se sube en ascens
 Pasa por 스위트샵 al llegar a la sesión. Aunque haya salas en la planta 9, la tableta indicada está en la 10. Sin registro se cobra la tarifa normal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/seosuwon-overflow.webp" width="1280" height="720" alt="La sucursal indica la torre Delight 2 como alternativa." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/seosuwon-overflow-single.webp" width="1280" height="720" alt="La sucursal indica la torre Delight 2 como alternativa." loading="lazy" decoding="async">
   <figcaption>La sucursal indica la torre Delight 2 como alternativa.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ Busca 딜라이트2 주차타워, en el edificio con Nonghyup y Lotteria. El cin
   </tbody>
 </table>
 
-En el mapa, distingue el edificio del cine de la torre de aparcamiento. Consulta las sesiones en la web oficial.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

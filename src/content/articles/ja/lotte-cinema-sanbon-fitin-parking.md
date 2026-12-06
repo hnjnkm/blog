@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ山本FITINの駐車場"
 coverCaption: "映画鑑賞で入庫から3時間無料です。FITINでの買い物分を条件に応じて合算できます。"
@@ -47,13 +47,15 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 FITIN山本店の駐車場です。地下1〜4階に精算機があります。 ナビで번영로 485とFITIN山本店を確認します。9階で精算しなかった場合は駐車階のエレベーター横で手続きできます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sanbonfitin-validation-single.webp" width="1280" height="720" alt="9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。" loading="lazy" decoding="async">
   <figcaption>9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
 
 9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。
+
+鑑賞後は車に戻る前に、9階のエンジェリナス横で精算できます。すでに地下に下りた場合は、出口へ向かう前に駐車階のエレベーター横で精算します。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="14時に入庫した場合、映画割引のみでは17時まで無料です。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ FITIN山本店の駐車場です。地下1〜4階に精算機があります。 
 山本駅（산본역）2番出口から西部交差点方向へ約70mです。モール営業時間内は1階スターバックス横の入口から9階へ上がります。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3031">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

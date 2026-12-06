@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
+cover: "/images/covers/megabox-sangbong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス上鳳の駐車場"
 coverCaption: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。"
@@ -38,13 +38,15 @@ translationKey: "megabox-sangbong-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="安山ビル（안산빌딩）地下1階の機械式駐車場です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sangbong-entry-single.webp" width="1280" height="720" alt="安山ビル（안산빌딩）地下1階の機械式駐車場です。" loading="lazy" decoding="async">
   <figcaption>安山ビル（안산빌딩）地下1階の機械式駐車場です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
 
 安山ビル（안산빌딩）地下1階の機械式駐車場です。車高の高いSUVやRVは利用できません。 ナビは망우로30길 3に設定します。機械式のため入庫だけでなく出庫でも待つ場合があります。
+
+SUVやRVの場合は映画館の機械式駐車場を前提にせず、中浪駅からの徒歩ルートも検討します。外部駐車場を使う場合は、その駐車場の料金と車両制限を確認します。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="入場時に車両番号を登録し、超過分はカードで支払います。" loading="lazy" decoding="async">

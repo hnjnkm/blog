@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 성남모란 주차"
 coverCaption: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다."
@@ -36,13 +36,13 @@ coverCaption: "당일 관람 티켓을 9층 매표소에 제시하면 입차부�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/moran-entry.webp" width="1280" height="720" alt="모란니즈몰 주차장을 이용합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/moran-entry-single.webp" width="1280" height="720" alt="모란니즈몰 주차장을 이용합니다." loading="lazy" decoding="async">
   <figcaption>모란니즈몰 주차장을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-모란니즈몰 주차장을 이용합니다. 공식 안내에는 상세 주차층이 표시되어 있지 않습니다. 내비에서 성남대로 1136과 니즈몰을 확인합니다. 매표소에서 등록을 마친 뒤 차로 돌아갑니다.
+모란니즈몰 주차장을 이용합니다. 공식 안내에는 상세 주차층이 표시되어 있지 않습니다. 내비에서 성남대로 1136과 니즈몰을 확인합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/moran-validation.webp" width="1280" height="720" alt="9층 매표소에서 당일 티켓을 보여주고 주차 할인을 받습니다." loading="lazy" decoding="async">
@@ -61,6 +61,8 @@ coverCaption: "당일 관람 티켓을 9층 매표소에 제시하면 입차부�
 ## ④ 이용 전 확인할 조건
 
 14시에 들어오면 관람객 무료 구간은 17시까지입니다. 17시를 넘겨 나올 예정이면 인증 후 초과 요율을 매표소에 문의합니다.
+
+영화 시작 전 식사를 할 때도 차량이 들어온 시각은 그대로입니다. 영화가 끝나기 전에 3시간이 지날 것 같다면, 당일 티켓을 챙겨 9층에서 할인 등록과 초과분 결제 수단을 함께 확인합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="모란역 4번 출구에서 9층 영화관으로 이동합니다." loading="lazy" decoding="async">

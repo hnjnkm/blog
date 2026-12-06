@@ -55,6 +55,8 @@ Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차
 
 Scan the parking barcode on your paper or mobile ticket at the pay station before exit. With validation, a 6-hour-20-minute stay costs ₩1,000.
 
+Use Hall 4 by pillars 42 and 46 as a landmark for the return to your car. Before leaving, open the parking barcode on your phone or paper ticket and check the discounted total at the payment machine.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="The public lot is a landmark for the turning." loading="lazy" decoding="async">
   <figcaption>The public lot is a landmark for the turning.</figcaption>

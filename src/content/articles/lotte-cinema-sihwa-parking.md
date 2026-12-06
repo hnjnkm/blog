@@ -20,7 +20,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sihwa-rates.webp?v=illustrated" alt="시화점 무료 주차는 입차 시각부터 계산합니다." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../images/cinema/sihwa-rates-single.webp?v=illustrated" alt="시화점 무료 주차는 입차 시각부터 계산합니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>시화점 무료 주차는 입차 시각부터 계산합니다.</figcaption>
 </figure>
 
@@ -50,6 +50,10 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 
 도보로 갈 때는 정왕역 **1번 출구**에서 앞 횡단보도를 건너 오른쪽으로 약 50m 이동합니다. 왼쪽 건물로 들어가 엘리베이터를 타고 3층으로 올라가면 됩니다.
 
+롯데시네마 안내에 따르면 외부주차장은 **영화관 건물 반대편, 정왕역 반대쪽의 파리바게뜨가 있는 방향**입니다. T맵이나 카카오내비에서 ‘롯데시네마 시화’를 검색해 외부주차장 위치를 확인할 수 있습니다. 주변 주차장 이름이 비슷하므로 입차 전에 영화관이 안내한 외부주차장이 맞는지 표지판을 봅니다.
+
+외부주차장의 등록 절차와 초과요금은 공식 지점 안내에 따로 표기되어 있지 않습니다. 외부에 주차했다면 등록할 때 **어느 주차장에 댔는지 먼저 말하고**, 해당 차량의 무료 시간과 추가 요금을 확인하면 됩니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/sihwa-register.webp" alt="차량 등록은 영화관이 있는 3층에서 합니다." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>차량 등록은 영화관이 있는 3층에서 합니다.</figcaption>
@@ -70,12 +74,16 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
   <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
   <tbody>
     <tr><th scope="row">지하철·철도</th><td>정왕역 → 1번 출구 → 도보 약 50m</td></tr>
+    <tr><th scope="row">버스</th><td>정왕역 정면 또는 영화관 뒤편(이마트 방향) → 7·20-1·25·26·28번 등</td></tr>
   </tbody>
 </table>
 
-롯데시네마 안내에 따르면 외부주차장은 **영화관 건물 반대편, 정왕역 반대쪽의 파리바게뜨가 있는 방향**입니다. T맵이나 카카오내비에서 ‘롯데시네마 시화’를 검색해 외부주차장 위치를 확인할 수 있습니다. 주변 주차장 이름이 비슷하므로 입차 전에 영화관이 안내한 외부주차장이 맞는지 표지판을 봅니다.
+정왕역 1번 출구 앞 횡단보도를 건넌 뒤 오른쪽으로 약 50m 걷습니다. 왼쪽 영화관 건물로 들어가 엘리베이터로 3층에 올라갑니다.
 
-외부주차장의 등록 절차와 초과요금은 공식 지점 안내에 따로 표기되어 있지 않습니다. 외부에 주차했다면 등록할 때 **어느 주차장에 댔는지 먼저 말하고**, 해당 차량의 무료 시간과 추가 요금을 확인하면 됩니다.
+<figure class="section-illustration">
+  <img src="../../images/cinema/lotte-cinema-sihwa-source-single.webp" alt="공식 지점 안내에서 영화관 건물과 외부주차장 위치를 확인합니다." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>공식 지점 안내에서 영화관 건물과 외부주차장 위치를 확인합니다.</figcaption>
+</figure>
 
 ## ⑤ 시화(정왕역) 공식 주차 안내와 길찾기
 

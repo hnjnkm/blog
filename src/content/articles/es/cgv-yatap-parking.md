@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
+cover: "/images/covers/cgv-yatap-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Yatap"
 coverCaption: "Valida después de la película para tener 3 h gratis en el garaje indicado sobre rasante."
@@ -63,6 +63,8 @@ Tras la sesión, elige 주차인증 en el quiosco y escanea el código al pie de
 ## ④ Qué conviene comprobar
 
 Con validación, 3 h 30 min cuestan ₩1.000. Si pagas antes de ver la película, no se aplica el descuento.
+
+Si entras en el aparcamiento en superficie a las 13:00 y sales a las 16:00 tras validar la entrada, sigues dentro de las tres horas gratuitas. A las 16:30 pagarías un tramo adicional. Si primero dejas a alguien en el cine, lleva el coche al aparcamiento en superficie para usar el descuento.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="Desde 야탑역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">

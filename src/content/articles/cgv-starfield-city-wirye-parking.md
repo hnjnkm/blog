@@ -1,7 +1,7 @@
 ---
 title: "CGV 스타필드시티위례 주차｜무료, 밤 10시 이후 엘리베이터"
-description: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4~6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
-cardSummary: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4~6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
+description: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
+cardSummary: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
@@ -10,10 +10,10 @@ cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
 shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 스타필드시티위례 주차"
-coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4~6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
+coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
 ---
 
-주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4~6층으로 갈 때는 3번 홀 6·7호기를 이용합니다.
+주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다.
 
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
@@ -31,7 +31,7 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
     <tr><th scope="row">초과요금</th><td>공식 안내 기준 무료이며 별도 초과 요금은 명시되어 있지 않습니다.</td></tr>
     <tr><th scope="row">주차장</th><td>영화관은 스타필드시티 위례 5–8층입니다. CGV는 지상 주차장 이용을 권장합니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>영화표로 주차 인증을 할 필요가 없습니다. 밤 10시 이후 지상 1층으로 갈 때는 영화관 내부 4·5호기를 이용합니다.</td></tr>
-    <tr><th scope="row">주소</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+    <tr><th scope="row">주소</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5–8층</td></tr>
   </tbody>
 </table>
 
@@ -46,6 +46,8 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
 
 영화관은 스타필드시티 위례 5–8층입니다. CGV는 지상 주차장 이용을 권장합니다.
 
+늦은 회차를 본다면 올라올 때 지상 주차 위치와 영화관 내부의 4·5호기 표지를 같이 기억해둡니다. 밤 10시 이후에는 이 엘리베이터로 지상 1층에 내려갈 수 있어 쇼핑몰 동선을 다시 찾을 필요가 없습니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="밤 10시 이후에는 목적지에 따라 엘리베이터가 달라집니다." loading="lazy" decoding="async">
   <figcaption>밤 10시 이후에는 목적지에 따라 엘리베이터가 달라집니다.</figcaption>
@@ -56,7 +58,7 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
 영화표로 주차 인증을 할 필요가 없습니다. 밤 10시 이후 지상 1층으로 갈 때는 영화관 내부 4·5호기를 이용합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="조조 회차는 개방 시간을 확인합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/wirye-overflow-single.webp" width="1280" height="720" alt="조조 회차는 개방 시간을 확인합니다." loading="lazy" decoding="async">
   <figcaption>조조 회차는 개방 시간을 확인합니다.</figcaption>
 </figure>
 

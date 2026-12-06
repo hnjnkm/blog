@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
+cover: "/images/covers/cgv-yatap-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 야탑 주차"
 coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다."
@@ -42,7 +42,7 @@ coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장�
 
 ## ② 주차장과 영화관 동선
 
-테마폴리스 건물 지상주차장입니다. 영화관은 지하 2층이지만 지하주차장은 할인이 적용되지 않습니다. 차를 댈 때는 영화관 층과 할인 주차 위치를 구분합니다. 할인 대상은 지상주차장입니다.
+테마폴리스 건물 지상주차장입니다. 영화관은 지하 2층이지만 지하주차장은 할인이 적용되지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="관람 후 주차 키오스크의 ‘주차인증’에서 티켓 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
@@ -61,6 +61,8 @@ coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장�
 ## ④ 이용 전 확인할 조건
 
 3시간 30분을 주차하면 인증 후 1,000원입니다. 영화 전에 사전 정산하면 할인이 적용되지 않으므로 관람 뒤 정산합니다.
+
+예를 들어 오후 1시에 지상주차장에 들어가 오후 4시에 출차하면, 관람 후 인증을 마쳤을 때 3시간 무료 범위에 들어갑니다. 4시 30분에 나가면 30분이 초과됩니다. 일행을 내려주고 지하로 이동할 계획이라면, 영화 할인을 쓸 차는 처음부터 지상주차장으로 들어가야 합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="야탑역 4번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">

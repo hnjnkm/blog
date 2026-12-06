@@ -66,6 +66,8 @@ At the self-service machine, scan the parking barcode on your paper or mobile ti
 
 Mall or supermarket purchases can extend free parking to six hours total. If the film is your only stop, allow for the 3½-hour window.
 
+A 2 p.m. entry gives you until 5:30 p.m. on the cinema allowance alone. If you plan to eat or shop after the film, ask each store how its parking discount is applied and check the combined result at the payment machine.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="From 성복역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 성복역, exit 1, follow the signs to the cinema.</figcaption>

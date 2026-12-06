@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
+cover: "/images/covers/megabox-sangbong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Sangbong"
 coverCaption: "Registra la matrícula al acceder a las salas para tener 3 h gratis desde la entrada."
@@ -38,13 +38,15 @@ Registra la matrícula al acceder a las salas para tener 3 h gratis desde la ent
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="El garaje mecánico está en B1 de Ansan Building (안산빌딩)." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sangbong-entry-single.webp" width="1280" height="720" alt="El garaje mecánico está en B1 de Ansan Building (안산빌딩)." loading="lazy" decoding="async">
   <figcaption>El garaje mecánico está en B1 de Ansan Building (안산빌딩).</figcaption>
 </figure>
 
 ## ② Del garaje al cine
 
 El garaje mecánico está en B1 de Ansan Building (안산빌딩). Los SUV y RV altos no caben en la torre. Busca 망우로30길 3. El elevador mecánico puede causar esperas tanto para dejar como para recoger el coche.
+
+Si conduces un SUV o un vehículo recreativo, considera ir a pie desde la estación de Jungnang. Si eliges otro aparcamiento, consulta sus tarifas y restricciones por separado.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="Registra la matrícula al entrar en las salas." loading="lazy" decoding="async">

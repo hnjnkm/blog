@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 동백 주차"
 coverCaption: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
@@ -29,7 +29,7 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>최대 3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>정산 후 20분 이내 출차합니다. 이후 10분당 500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>쥬네브썬월드빌딩 지하 2~4층을 이용합니다. 내비에 ‘용인시 기흥구 동백죽전대로 444’를 입력합니다. 지점은 어정삼거리 앞 호수공원 근처의 ‘쥬네브썬월드빌딩’을 안내합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>쥬네브썬월드빌딩 지하 2–4층을 이용합니다. 내비에 ‘용인시 기흥구 동백죽전대로 444’를 입력합니다. 지점은 어정삼거리 앞 호수공원 근처의 ‘쥬네브썬월드빌딩’을 안내합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다. 관람 전에 먼저 정산하면 무료 혜택이 적용되지 않습니다. 영화가 끝난 뒤 정산하고, 출차 시간 20분을 고려해 건물에서 볼일을 먼저 마칩니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 용인시 기흥구 동백죽전대로 444</td></tr>
   </tbody>
@@ -38,8 +38,8 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
 예를 들어 17시 10분에 정산을 마쳤다면 17시 30분까지 출차합니다. 지점은 이후 10분당 500원 추가요금을 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="쥬네브썬월드빌딩 지하 2~4층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>쥬네브썬월드빌딩 지하 2~4층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="쥬네브썬월드빌딩 지하 2–4층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>쥬네브썬월드빌딩 지하 2–4층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 어디에 주차하나요?
@@ -47,7 +47,7 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
 내비에 ‘용인시 기흥구 동백죽전대로 444’를 입력합니다. 지점은 어정삼거리 앞 호수공원 근처의 ‘쥬네브썬월드빌딩’을 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다." loading="lazy" decoding="async">
   <figcaption>영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다.</figcaption>
 </figure>
 
@@ -78,14 +78,14 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
   </tbody>
 </table>
 
-방문하는 날의 회차는 공식 지점 페이지에서 확인합니다. 주차장 안내와 함께 상영 여부를 확인하면 휴점일에 헛걸음하는 일을 줄일 수 있습니다.
+용인경전철 어정역에서 내려 죽전·성남 방향으로 약 10분 걷습니다. 지점은 어정삼거리 앞 호수공원 근처 쥬네브썬월드빌딩을 도착지로 안내합니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

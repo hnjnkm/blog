@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-editorial.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Misa Riverside parking"
 coverCaption: "Megabox Misa Riverside offers 3 hours free from entry after plate registration on level 4. Then ₩500 per 10 minutes."
@@ -80,14 +80,12 @@ The branch recommends using transit because parking is limited. If you use anoth
   </tbody>
 </table>
 
-Megabox Hanam Starfield is a separate cinema. Confirm the map address and select your screening on the official page.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

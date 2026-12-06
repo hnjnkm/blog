@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 별내 주차"
 coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화표를 제시하면 건물 지하주차장 3시간 무료입니다."
@@ -38,7 +38,7 @@ coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화�
 정산 기준 3시간 30분을 이용했다면 관람 할인 후 초과요금은 1,500원입니다. 지점 안내는 입차 기준 24시간에 최대 20,000원을 명시합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/mb-entry.webp" width="1280" height="720" alt="두물로 19의 영화관 건물 지하주차장을 이용합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/mb-entry-single.webp" width="1280" height="720" alt="두물로 19의 영화관 건물 지하주차장을 이용합니다." loading="lazy" decoding="async">
   <figcaption>두물로 19의 영화관 건물 지하주차장을 이용합니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화�
 내비에 ‘메가박스 별내’나 ‘남양주시 두물로 19’를 입력합니다. 차량 진입구와 지하 세부 층은 공식 안내에 따로 나와 있지 않아 현장 표지로 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/mb-validation.webp" width="1280" height="720" alt="당일 영화표를 6층 매표소나 매점에 보여줍니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/mb-validation-single.webp" width="1280" height="720" alt="당일 영화표를 6층 매표소나 매점에 보여줍니다." loading="lazy" decoding="async">
   <figcaption>당일 영화표를 6층 매표소나 매점에 보여줍니다.</figcaption>
 </figure>
 
@@ -78,15 +78,13 @@ coverCaption: "메가박스 별내는 6층 매표소나 매점에 당일 영화�
   </tbody>
 </table>
 
-롯데시네마 별내 주차장을 찾는다면 별내중앙로 10 안내를 확인합니다. 두 곳의 주차장이나 인증 절차는 서로 다릅니다.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
+cover: "/images/covers/cgv-ansan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Ansan parking"
 coverCaption: "Validate the cinema ticket for three hours free."
@@ -38,13 +38,15 @@ Validate the cinema ticket for three hours free. Before exit, scan the paper tic
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="Use B2–B5 of NC Department Store." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvansan-entry-single.webp" width="1280" height="720" alt="Use B2–B5 of NC Department Store." loading="lazy" decoding="async">
   <figcaption>Use B2–B5 of NC Department Store.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
 
 Use B2–B5 of NC Department Store. The cinema is on level 6 of Building A. Navigate to 광덕대로 194 and check signs for NC Building A.
+
+When the department store is closed, pedestrians should go to the rear entrance of Building A. If you drive, note your basement level so you can validate the ticket there after the film.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Before exit, scan the paper ticket barcode at the machine on your parking level." loading="lazy" decoding="async">

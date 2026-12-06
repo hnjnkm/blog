@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Byeolnae"
 coverCaption: "Megabox Byeolnae da 3 horas gratis en el garaje del edificio al presentar la entrada del día en la planta 6."
@@ -40,7 +40,7 @@ Megabox Byeolnae da 3 horas gratis en el garaje del edificio al presentar la ent
 Si el sistema cuenta 3 horas y 30 minutos, el exceso cuesta 1.500 wones con el descuento. Hay un máximo de 20.000 wones por 24 horas desde la entrada.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="En el aparcamiento bajo el edificio del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-entry-single.webp" width="1280" height="720" alt="En el aparcamiento bajo el edificio del cine." loading="lazy" decoding="async">
   <figcaption>En el aparcamiento bajo el edificio del cine.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Si el sistema cuenta 3 horas y 30 minutos, el exceso cuesta 1.500 wones con el d
 Busca 메가박스 별내 o 두물로 19. La ficha oficial no especifica el acceso ni la planta del garaje. Sigue las señales del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-validation.webp" width="1280" height="720" alt="Muestra la entrada del día en la taquilla o el puesto de comida de la planta 6." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-validation-single.webp" width="1280" height="720" alt="Muestra la entrada del día en la taquilla o el puesto de comida de la planta 6." loading="lazy" decoding="async">
   <figcaption>Muestra la entrada del día en la taquilla o el puesto de comida de la planta 6.</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ La sucursal lo indica como alternativa. Consulta su tarifa en el acceso. Las tre
   </tbody>
 </table>
 
-Lotte Cinema Byeolnae está en 별내중앙로 10 y tiene su propio aparcamiento. Verifica la dirección de la entrada que compraste.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

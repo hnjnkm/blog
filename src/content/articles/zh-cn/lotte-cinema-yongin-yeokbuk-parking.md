@@ -55,6 +55,8 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 
 在影厅入口左侧停车登记平板输入车牌。地下缴费机无法补办观影优惠。
 
+到影厅入口前准备好车牌号。地下缴费机不能补登影院优惠，所以入场前先在平板上确认登记结果。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="未登记按原价收费，且不退款。" loading="lazy" decoding="async">
   <figcaption>未登记按原价收费，且不退款。</figcaption>

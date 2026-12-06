@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gayang parking"
 coverCaption: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five."
@@ -47,13 +47,15 @@ Register your plate at the level 4 concessions counter for three hours free from
 Use Geumbu Tower parking. From Sangam, the official route turns into the lane right of Gayang Station exit 8 and loops back to the garage. Navigate to 양천로 476 and confirm 금부타워. From Magok, the garage is on the right about 1 km after Yangcheon Hyanggyo Station.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="Register on level 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gayang-validation-single.webp" width="1280" height="720" alt="Register on level 4." loading="lazy" decoding="async">
   <figcaption>Register on level 4.</figcaption>
 </figure>
 
 ## ③ Validation and exit
 
 Register on level 4. Pay any balance with a credit card at the level 1 exit.
+
+Before you head down to the level 1 exit, confirm registration at the concessions counter on level 4. If you are staying for dinner, ask the restaurant whether it can add parking time when you pay.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone. The cinema 
 From Gayang Station (가양역) exit 9 on Line 9, walk about 50 m and enter the building on the left.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9094">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

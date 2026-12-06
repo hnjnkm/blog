@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwangmyeong Junction"
 coverCaption: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis."
@@ -56,7 +56,7 @@ Usa el garaje subterráneo de Croangse (크로앙스). El cine indica que hay mu
 Lleva ambos tickets. La ficha no especifica mostrador ni cajero, así que confirma el trámite antes de salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="Con validación, 3 h 30 min cuestan ₩2.000." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gmjunction-overflow-single.webp" width="1280" height="720" alt="Con validación, 3 h 30 min cuestan ₩2.000." loading="lazy" decoding="async">
   <figcaption>Con validación, 3 h 30 min cuestan ₩2.000.</figcaption>
 </figure>
 

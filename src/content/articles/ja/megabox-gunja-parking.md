@@ -66,6 +66,8 @@ translationKey: "megabox-gunja-parking"
 
 混雑時は入庫できない場合や、入出庫に30分以上かかる場合があります。営業時間や車種の確認は運営会社（02-3409-5568）に問い合わせます。
 
+車高がある車は出発前に駐車場の運営者へ受け入れ可否を確認します。地下鉄5・7号線を使う場合は、군자역の7番出口から映画館まで歩けます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="군자역の7番出口から徒歩約3分です。" loading="lazy" decoding="async">
   <figcaption>군자역の7番出口から徒歩約3分です。</figcaption>

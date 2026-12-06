@@ -66,6 +66,8 @@ Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and l
 
 The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access.
 
+If you drive a tall vehicle, check with the parking operator before setting off so you do not lose time at the machine. Lines 5 and 7 both stop at 군자역, and exit 7 is a short walk from the cinema.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 군자역, exit 7." loading="lazy" decoding="async">
   <figcaption>It is 3 min on foot from 군자역, exit 7.</figcaption>

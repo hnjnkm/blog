@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Dongdaemun"
 coverCaption: "Los primeros 30 min son gratis y la entrada de cine añade 2 h 30 min, hasta 3 h en total. Una compra válida en Hyundai City Outlet puede elevar el máximo a 4 h."
@@ -33,12 +33,12 @@ Los primeros 30 min son gratis y la entrada de cine añade 2 h 30 min, hasta 3 h
     <tr><th scope="row">Recargo</th><td>El exceso cuesta ₩800 por 10 min.</td></tr>
     <tr><th scope="row">Aparcamiento</th><td>Usa B3–B6 de Hyundai City Outlet. Si vas a salir después de las 22:30, aparca en B3 o B4.</td></tr>
     <tr><th scope="row">Validación y pago</th><td>Tras la película, valida en un quiosco de entradas o en el terminal junto a los ascensores de la planta 10.</td></tr>
-    <tr><th scope="row">Dirección</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 중구 장충단로13길 20, 현대시티타워 10–11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="Usa B3–B6 de Hyundai City Outlet." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongdaemun-entry-single.webp" width="1280" height="720" alt="Usa B3–B6 de Hyundai City Outlet." loading="lazy" decoding="async">
   <figcaption>Usa B3–B6 de Hyundai City Outlet.</figcaption>
 </figure>
 

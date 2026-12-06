@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-editorial.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-ira-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Anseong parking"
 coverCaption: "Use level 1 parking for late screenings at Lotte Cinema Anseong."
@@ -67,7 +67,7 @@ For screenings that start after 9 p.m., the film may finish after the mart close
 The cinema does not list a designated overflow lot. If level 1 is full before a late screening, check how you will reach level 2 after the film with staff or on-site signs.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit.webp" width="1280" height="720" alt="Transfer at 평택역 for 롯데마트 안성점 on bus 70 · 50 · 380." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 평택역 for 롯데마트 안성점 on bus 70 · 50 · 380." loading="lazy" decoding="async">
   <figcaption>Transfer at 평택역 for 롯데마트 안성점 on bus 70 · 50 · 380.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ The cinema does not list a designated overflow lot. If level 1 is full before a 
   </tbody>
 </table>
 
-Check the screening time on the branch page and enter through the Lotte Mart Anseong (롯데마트 안성점) driveway.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

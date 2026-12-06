@@ -66,6 +66,8 @@ translationKey: "megabox-gunja-parking"
 
 繁忙时可能无法入场，存取车也可能耗时30分钟以上。开放时间和车型限制请致电运营方02-3409-5568。
 
+车身较高时，出发前先向停车场运营方确认能否入库，以免到场后误了开场。也可坐5号线或7号线到군자역，从7号口走去影院。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="从군자역7号出口步行约3分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从군자역7号出口步行约3分钟可到达。</figcaption>

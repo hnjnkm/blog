@@ -46,6 +46,8 @@ Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge wi
 
 Set navigation to CGV 중계 or 동일로204가길 12 in Nowon. The free garage in the cinema’s guidance is the one at Homeplus Junggye (홈플러스 중계점).
 
+Check that your navigation destination is Homeplus Junggye before turning into the garage. The free-parking guidance is for its levels 2–4. Nearby paid car parks have their own rules.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="You do not have to register your plate in the app or scan your film ticket before exit." loading="lazy" decoding="async">
   <figcaption>You do not have to register your plate in the app or scan your film ticket before exit.</figcaption>

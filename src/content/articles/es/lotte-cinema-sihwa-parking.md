@@ -22,7 +22,7 @@ En Lotte Cinema Sihwa (롯데시네마 시화), cerca de la estación de Jeongwa
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-rates-en.webp" alt="Las tres horas empiezan cuando entras al aparcamiento." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sihwa-rates-en-single.webp" alt="Las tres horas empiezan cuando entras al aparcamiento." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Las tres horas empiezan cuando entras al aparcamiento.</figcaption>
 </figure>
 
@@ -50,6 +50,8 @@ Si entras a las 13:40, la gratuidad acaba a las 16:40. Cuenta el tiempo de esper
 
 El carril junto a Lotteria (롯데리아) lleva al cine. La entrada de la derecha, junto al restaurante 모박사 부대찌개, corresponde a otro edificio. Si vas a pie, cruza desde la salida 1 de Jeongwang (정왕역) y camina unos 50 metros a la derecha.
 
+Está en el lado opuesto a la estación, hacia Paris Baguette (파리바게뜨). Busca 롯데시네마 시화 en Tmap o Kakao Navi e indica al personal dónde aparcaste para confirmar el descuento y el exceso.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/sihwa-register.webp" alt="Valida la matrícula en la tercera planta antes de salir." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Valida la matrícula en la tercera planta antes de salir.</figcaption>
@@ -70,10 +72,16 @@ Ten a mano la entrada y la matrícula. Pide que registren el coche en la taquill
   <thead><tr><th scope="col">Transporte</th><th scope="col">Parada y trayecto a pie</th></tr></thead>
   <tbody>
     <tr><th scope="row">Metro o tren</th><td>정왕역 → Salida 1 → A unos 50 m a pie</td></tr>
+    <tr><th scope="row">Autobús</th><td>Paradas frente a 정왕역 o detrás del cine hacia E-Mart → líneas 7, 20-1, 25, 26, 28 y otras</td></tr>
   </tbody>
 </table>
 
-Está en el lado opuesto a la estación, hacia Paris Baguette (파리바게뜨). Busca 롯데시네마 시화 en Tmap o Kakao Navi e indica al personal dónde aparcaste para confirmar el descuento y el exceso.
+Cruza frente a la salida 1 de 정왕역 y camina unos 50 metros a la derecha. Entra en el edificio del cine, a la izquierda, y sube en ascensor a la planta 3.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-source-single.webp" alt="La ficha oficial indica dónde están el cine y el aparcamiento exterior." width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>La ficha oficial indica dónde están el cine y el aparcamiento exterior.</figcaption>
+</figure>
 
 ## ⑤ Información oficial y cómo llegar
 

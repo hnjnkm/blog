@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 용산 주차"
 coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다."
@@ -31,7 +31,7 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
     <tr><th scope="row">초과요금</th><td>미등록 시 주차요금이 부과됩니다. 영화 할인 초과 요율은 지점 안내에 없어 현장 요금을 확인합니다.</td></tr>
     <tr><th scope="row">주차장</th><td>전자랜드 6층 옥상주차장이 영화관과 가깝습니다. 진입로는 본관 GATE 12 출입구 옆입니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.</td></tr>
-    <tr><th scope="row">주소</th><td>서울 용산구 청파로 74, 용산전자랜드 4~5층</td></tr>
+    <tr><th scope="row">주소</th><td>서울 용산구 청파로 74, 용산전자랜드 4–5층</td></tr>
   </tbody>
 </table>
 
@@ -42,10 +42,12 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 
 ## ② 주차장과 영화관 동선
 
-전자랜드 6층 옥상주차장이 영화관과 가깝습니다. 진입로는 본관 GATE 12 출입구 옆입니다. 옥상에서는 시네마 전용 엘리베이터로 4~5층에 갈 수 있습니다. 옥상이 만차면 전자랜드 본관 또는 신관 지하 주차장을 검토합니다.
+전자랜드 6층 옥상주차장이 영화관과 가깝습니다. 진입로는 본관 GATE 12 출입구 옆입니다. 옥상에서는 시네마 전용 엘리베이터로 4–5층에 갈 수 있습니다. 옥상이 만차면 전자랜드 본관 또는 신관 지하 주차장을 검토합니다.
+
+내비에 ‘롯데시네마 용산 옥상 주차장’ 또는 청파로 74를 입력합니다. 용산역 아이파크몰의 CGV와 주소가 다릅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다." loading="lazy" decoding="async">
   <figcaption>영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.</figcaption>
 </figure>
 
@@ -54,13 +56,15 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="본관과 지하주차장은 전자랜드 영업시간 10–20시에만 입차할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>본관과 지하주차장은 전자랜드 영업시간 10–20시에만 입차할 수 있습니다.</figcaption>
 </figure>
 
 ## ④ 이용 전 확인할 조건
 
-본관과 지하주차장은 전자랜드 영업시간 10~20시에만 입차할 수 있습니다. 14시에 입차했다면 영화 할인만 적용할 때 17시까지입니다.
+본관과 지하주차장은 전자랜드 영업시간 10–20시에만 입차할 수 있습니다. 14시에 입차했다면 영화 할인만 적용할 때 17시까지입니다.
+
+오후 8시를 넘겨 도착하는 회차라면 본관이나 신관 지하를 대안으로 잡기 전에 입차 가능 시간을 비교합니다. 옥상에서 올라오더라도 차량 등록은 관람 뒤 4층 PC에서 마쳐야 하므로 엘리베이터로 다시 돌아가기 전에 들릅니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="용산역 3번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
@@ -77,10 +81,8 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
   </tbody>
 </table>
 
-내비에 ‘롯데시네마 용산 옥상 주차장’ 또는 청파로 74를 입력합니다. 용산역 아이파크몰의 CGV와 주소가 다릅니다.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=1014">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotteyongsan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotteyongsan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

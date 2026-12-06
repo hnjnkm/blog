@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gimpo Unyang parking"
 coverCaption: "CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking costs ₩1,500 per 30 minutes."
@@ -40,7 +40,7 @@ CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking c
 A four-hour stay costs ₩3,000 beyond the validated allowance. Pay at the card machine as you exit. Cash is not accepted.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza has 90 spaces across B1 through B3." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-entry-single.webp" width="1280" height="720" alt="Ace Plaza has 90 spaces across B1 through B3." loading="lazy" decoding="async">
   <figcaption>Ace Plaza has 90 spaces across B1 through B3.</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ Navigate to 김포한강11로 288-31, Gimpo, and follow the building’s basemen
 
 Use the self-service parking computer to validate with your same-day movie ticket. Confirm the discount before heading to the exit.
 
+CGV recommends public transport because spaces are limited. Its branch page lists KM Park (케이엠파크) for exit and payment questions.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/unyang-overflow.webp" width="1280" height="720" alt="Validation is limited to once a day." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/unyang-overflow-single.webp" width="1280" height="720" alt="Validation is limited to once a day." loading="lazy" decoding="async">
   <figcaption>Validation is limited to once a day.</figcaption>
 </figure>
 
@@ -80,14 +82,12 @@ If you drive out and return, you cannot validate a second time. The cinema allow
   </tbody>
 </table>
 
-CGV recommends public transport because spaces are limited. Its branch page lists KM Park (케이엠파크) for exit and payment questions.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

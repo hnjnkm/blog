@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Ansan Jungang parking"
 coverCaption: "Validate a same-day cinema ticket for four hours free from arrival."
@@ -55,8 +55,10 @@ Enter behind Daedong Joy World (대동조이월드) and use B1 or B2. The lift g
 
 At a pay station in the B1 or B2 lift lobby, scan the paper ticket’s parking barcode or open 주차권 at the top of 바로티켓.
 
+Check that a printed ticket has a parking barcode before returning to the car. In the app, open the parking voucher before using the machine in the basement lift lobby. If the printed code is missing, ask the Sweet Shop before leaving level 7.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="A validated stay of 4 hours 30 minutes costs ₩1,000." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteansan-overflow-single.webp" width="1280" height="720" alt="A validated stay of 4 hours 30 minutes costs ₩1,000." loading="lazy" decoding="async">
   <figcaption>A validated stay of 4 hours 30 minutes costs ₩1,000.</figcaption>
 </figure>
 
@@ -78,8 +80,6 @@ A validated stay of 4 hours 30 minutes costs ₩1,000. If a paper ticket lacks a
     <tr><th scope="row">Bus</th><td>중앙초등학교 / 센트럴푸르지오 → Bus 11 · 22 · 52 → 200 m on foot</td></tr>
   </tbody>
 </table>
-
-Confirm level 7 of Daedong Joy World on your map. Check that the discount appears at the machine on your parking level before leaving.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3012">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteansan-validation.webp" alt="" loading="lazy"></span>

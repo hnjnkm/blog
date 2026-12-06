@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광명사거리 주차"
 coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다."
@@ -54,7 +54,7 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 주차권을 챙겨 당일 영화표와 함께 제시합니다. 지정 창구나 기기는 공식 안내에 상세히 나오지 않아 출차 전에 영화관에서 확인합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="3시간 30분 주차하면 할인 적용 후 2,000원입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/gmjunction-overflow-single.webp" width="1280" height="720" alt="3시간 30분 주차하면 할인 적용 후 2,000원입니다." loading="lazy" decoding="async">
   <figcaption>3시간 30분 주차하면 할인 적용 후 2,000원입니다.</figcaption>
 </figure>
 

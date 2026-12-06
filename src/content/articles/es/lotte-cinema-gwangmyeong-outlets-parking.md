@@ -47,7 +47,7 @@ Con la entrada tienes 3 h desde el acceso. Una compra de ₩10.000 o más en Lot
 Para subir al cine en la planta 5, aparca cerca de J4, K4, L4 o M4 en B1, o de A4 a E4 en las plantas 1 y 2. También hay un Megabox cerca de la estación. Para Lotte Cinema, busca 일직로 17 y anota la planta y la columna.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓." loading="lazy" decoding="async">
   <figcaption>Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓.</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ Con solo el descuento del cine, 3 h 20 min cuestan ₩1.000. Fuera de 10:30 a 21
 Desde la salida 1 de Gwangmyeong (광명역), ve al centro frente a Costco. Si está cerrado, busca el ascensor en el lateral que da al túnel 덕안터널.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3025">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

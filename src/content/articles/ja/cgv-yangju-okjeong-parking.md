@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV楊州オクチョンの駐車場"
 coverCaption: "CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料です。上映15分前からアプリまたは7階券売機で認証できます。"
@@ -33,14 +33,14 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
     <tr><th scope="row">超過料金</th><td>最初の30分は1,000ウォン、以降10分ごとに1,000ウォンです。</td></tr>
     <tr><th scope="row">駐車場</th><td>地下1階から3階まで利用できます。 ナビは「옥정로 200」または「씨네마엠디프라자」で検索します。 駐車場は117台分で、映画館は7〜8階です。</td></tr>
     <tr><th scope="row">登録・精算</th><td>上映15分前から手続きできます。 15時の回なら14時45分からです。 7階券売機で当日のチケットのバーコードを読み取るか、モバイルチケット下の「주차인증」を開きます。</td></tr>
-    <tr><th scope="row">住所</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+    <tr><th scope="row">住所</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7–8층</td></tr>
   </tbody>
 </table>
 
 精算上3時間40分なら、超過料金は2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="地下1階から3階まで利用できます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-entry-single.webp" width="1280" height="720" alt="地下1階から3階まで利用できます。" loading="lazy" decoding="async">
   <figcaption>地下1階から3階まで利用できます。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 ナビは「옥정로 200」または「씨네마엠디프라자」で検索します。駐車場は117台分で、映画館は7〜8階です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-validation.webp" width="1280" height="720" alt="上映15分前から手続きできます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-validation-single.webp" width="1280" height="720" alt="上映15分前から手続きできます。" loading="lazy" decoding="async">
   <figcaption>上映15分前から手続きできます。</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 
 15時の回なら14時45分からです。7階券売機で当日のチケットのバーコードを読み取るか、モバイルチケット下の「주차인증」を開きます。
 
+映画館は公共交通を勧めています。駐車場の問い合わせ先は公式案内に掲載のナイスパーク（나이스파크）です。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-overflow.webp" width="1280" height="720" alt="入庫から15分以内の出庫は無料です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-overflow-single.webp" width="1280" height="720" alt="入庫から15分以内の出庫は無料です。" loading="lazy" decoding="async">
   <figcaption>入庫から15分以内の出庫は無料です。</figcaption>
 </figure>
 
@@ -80,15 +82,13 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
   </tbody>
 </table>
 
-映画館は公共交通を勧めています。駐車場の問い合わせ先は公式案内に掲載のナイスパーク（나이스파크）です。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

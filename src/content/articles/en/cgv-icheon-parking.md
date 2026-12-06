@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira-editorial.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira-editorial.jpg"
+cover: "/images/covers/cgv-icheon-parking-ira-single.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-ira-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Icheon Parking | 3 Hours Free with a Paper Ticket"
 coverCaption: "Scan your same-day paper ticket at CGV Icheon for up to three free hours of parking from entry."
@@ -40,7 +40,7 @@ At CGV Icheon (CGV 이천), the barcode on a same-day **paper movie ticket** unl
 Arrive at 1:20 p.m. and the validated window runs until 4:20 p.m. The cinema does not specify how it applies the standard rate after that window. Check the kiosk before leaving.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-kiosks-ira.webp" alt="If you use the outdoor lot, pay at the machine by its exit." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-kiosks-ira-single.webp" alt="If you use the outdoor lot, pay at the machine by its exit." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>If you use the outdoor lot, pay at the machine by its exit.</figcaption>
 </figure>
 
@@ -49,13 +49,15 @@ Arrive at 1:20 p.m. and the validated window runs until 4:20 p.m. The cinema doe
 Navigate to CGV 이천 or 58 Jungnicheon-ro (중리천로 58), Icheon. The cinema is on level 4. For underground parking, use the machine by the level 4 lifts or at the level 1 exit. The outdoor lot has a machine by its own exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/icheon-two-cars-ira.webp" alt="One ticket covers one car. For a second car, ask at the level 4 counter." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/icheon-two-cars-ira-single.webp" alt="One ticket covers one car. For a second car, ask at the level 4 counter." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>One ticket covers one car. For a second car, ask at the level 4 counter.</figcaption>
 </figure>
 
 ## ③ Paper tickets and two cars
 
 Scan the barcode at the bottom of your printed ticket. One ticket covers one vehicle. Ask the level 4 ticket or concessions counter (매표소·매점) about additional validation if you arrive in separate cars.
+
+The building manages parking. Use the cinema page to check current showtimes and the garage machines to check actual charges.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-icheon-parking-transit.webp" alt="Get off at 명동타운 on bus 23 · 23-1." width="1280" height="720" loading="lazy" decoding="async">
@@ -71,14 +73,12 @@ Scan the barcode at the bottom of your printed ticket. One ticket covers one veh
   </tbody>
 </table>
 
-The building manages parking. Use the cinema page to check current showtimes and the garage machines to check actual charges.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official CGV Icheon information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV Icheon on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

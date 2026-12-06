@@ -47,7 +47,7 @@ Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall
 For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on levels 1 and 2. There is also a Megabox near Gwangmyeong Station. For Lotte Cinema, use 일직로 17 and note the level and pillar where you park.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongout-validation.webp" width="1280" height="720" alt="At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app." loading="lazy" decoding="async">
   <figcaption>At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app.</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ A 3-hour-20-minute stay costs ₩1,000 on the film discount alone. Outside 10:30
 From Gwangmyeong Station (광명역) exit 1, head to Lotte Mall opposite Costco. When closed, look for the lift at the side facing Deogan Tunnel (덕안터널).
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3025">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongout-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

@@ -64,6 +64,8 @@ Después de ver la película, escanea el código en el cajero del parking. Los r
 
 Cada 10 min adicionales cuestan ₩1.000. Un sábado, 3 h 20 min con validación cuestan ₩3.000.
 
+Las primeras tres horas tienen distinto precio según el día. Si entras a las 13:00 y sales a las 16:00 con validación, el aparcamiento es gratis entre semana mientras dure la promoción y cuesta 1.000 wones el sábado o un festivo.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="Desde 죽전역, salida 2, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 죽전역, salida 2, sigue la señalización del cine.</figcaption>

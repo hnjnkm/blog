@@ -55,6 +55,8 @@ translationKey: "cgv-seohyeon-parking"
 
 CGVアプリのモバイル券または券売機でセルフ認証します。
 
+割引は1日1回です。一度出庫して同じ日に戻る場合、2回目も無料とは限りません。出庫前にアプリまたは券売機で登録済みか確かめ、3時間を超えた分の料金を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="認証後に3時間30分停めると4,000ウォンです。" loading="lazy" decoding="async">
   <figcaption>認証後に3時間30分停めると4,000ウォンです。</figcaption>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 东大门停车"
 coverCaption: "基础免费30分钟，观影验证再加2小时30分钟，合计3小时。 叠加现代城市奥特莱斯优惠最多4小时。"
@@ -33,12 +33,12 @@ translationKey: "cgv-dongdaemun-parking"
     <tr><th scope="row">超时费</th><td>超时每10分钟800韩元。</td></tr>
     <tr><th scope="row">停车场</th><td>使用现代城市奥特莱斯地下3至6层。22点30分后离场请停在地下3或4层。</td></tr>
     <tr><th scope="row">登记与结算</th><td>散场后在售票机或10层电梯前的自助机验证。</td></tr>
-    <tr><th scope="row">地址</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+    <tr><th scope="row">地址</th><td>서울 중구 장충단로13길 20, 현대시티타워 10–11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="使用现代城市奥特莱斯地下3至6层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongdaemun-entry-single.webp" width="1280" height="720" alt="使用现代城市奥特莱斯地下3至6层。" loading="lazy" decoding="async">
   <figcaption>使用现代城市奥特莱斯地下3至6层。</figcaption>
 </figure>
 

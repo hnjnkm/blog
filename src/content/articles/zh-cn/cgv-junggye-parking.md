@@ -46,6 +46,8 @@ translationKey: "cgv-junggye-parking"
 
 导航输入CGV 중계或芦原区동일로204가길 12。影院指引中的免费停车场是Homeplus中溪店（홈플러스 중계점）。
 
+驶入前先确认导航目的地是Homeplus中溪店。免费停车说明适用于该店2至4楼，周边收费停车场按各自规则计费。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="离场前无须用应用登记车牌，也不必扫描电影票。" loading="lazy" decoding="async">
   <figcaption>离场前无须用应用登记车牌，也不必扫描电影票。</figcaption>

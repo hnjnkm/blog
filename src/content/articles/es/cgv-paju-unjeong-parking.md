@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Paju Unjeong"
 coverCaption: "CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edificio principal de Starfield Village."
@@ -40,7 +40,7 @@ CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edi
 Si el sistema cuenta 6 horas y 20 minutos, el exceso tras validar cuesta 1.000 wones.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="Usa el Hall C de Village Central, el edificio principal." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-entry-single.webp" width="1280" height="720" alt="Usa el Hall C de Village Central, el edificio principal." loading="lazy" decoding="async">
   <figcaption>Usa el Hall C de Village Central, el edificio principal.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Si el sistema cuenta 6 horas y 20 minutos, el exceso tras validar cuesta 1.000 w
 Navega a 와석순환로515번길 70. Aparca en B1 o B2 y toma los ascensores 1 a 4 del Hall C hasta la cuarta planta. El edificio C es otro bloque.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-validation.webp" width="1280" height="720" alt="Después de la película, usa la máquina del aparcamiento subterráneo." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-validation-single.webp" width="1280" height="720" alt="Después de la película, usa la máquina del aparcamiento subterráneo." loading="lazy" decoding="async">
   <figcaption>Después de la película, usa la máquina del aparcamiento subterráneo.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Navega a 와석순환로515번길 70. Aparca en B1 o B2 y toma los ascensores 1 
 Valida con la entrada impresa o móvil y confirma que se sumen dos horas antes de salir. Los cargos ya pagados sin validar no se reembolsan.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-overflow.webp" width="1280" height="720" alt="Fuera del horario de 10:00 a 22:00 hay accesos distintos para coches y peatones." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-overflow-single.webp" width="1280" height="720" alt="Fuera del horario de 10:00 a 22:00 hay accesos distintos para coches y peatones." loading="lazy" decoding="async">
   <figcaption>Fuera del horario de 10:00 a 22:00 hay accesos distintos para coches y peatones.</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ En coche, entra por el lado de Village Central Hall C desde una hora antes de la
   </tbody>
 </table>
 
-Consulta la primera y última sesión en la página oficial y verifica la dirección. Hay otros cines con Unjeong en el nombre.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

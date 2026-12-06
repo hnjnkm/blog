@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV金浦の駐車場"
 coverCaption: "CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料です。来館者は地下1〜2階に駐車します。"
@@ -49,7 +49,7 @@ CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料
 ナビに「풍무로 128」または「김포풍무웰라움퍼펙트시티」と入力します。地下3〜5階は居住者専用です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-validation.webp" width="1280" height="720" alt="5階の券売機かCGVモバイルチケットで認証します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-validation-single.webp" width="1280" height="720" alt="5階の券売機かCGVモバイルチケットで認証します。" loading="lazy" decoding="async">
   <figcaption>5階の券売機かCGVモバイルチケットで認証します。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料
 アプリはチケットの「주차인증」を使います。出口の機械では超過料金の支払いはできますが、無料登録はできません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-overflow.webp" width="1280" height="720" alt="2本続けて映画を見る場合でも最大3時間無料です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-overflow-single.webp" width="1280" height="720" alt="2本続けて映画を見る場合でも最大3時間無料です。" loading="lazy" decoding="async">
   <figcaption>2本続けて映画を見る場合でも最大3時間無料です。</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料
   </tbody>
 </table>
 
-金浦ウンヤンや金浦漢江とは別の映画館です。地図でプンム洞の住所を確認し、公式ページで上映を確認します。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

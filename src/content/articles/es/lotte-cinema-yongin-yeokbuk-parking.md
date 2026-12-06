@@ -55,6 +55,8 @@ En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en 
 
 Registra la matrícula en la tableta a la izquierda del acceso a las salas. El cajero del garaje no puede añadir el descuento.
 
+Ten a mano la matrícula al llegar a la sala. Confirma el registro en la tableta antes de entrar, porque el terminal del garaje no puede añadir el descuento después.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-overflow.webp" width="1280" height="720" alt="Sin registro, se cobra la tarifa normal y no hay devolución." loading="lazy" decoding="async">
   <figcaption>Sin registro, se cobra la tarifa normal y no hay devolución.</figcaption>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Hyangnam"
 coverCaption: "Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si vuelves en 30 min, no se aplica."
@@ -40,7 +40,7 @@ Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si
 Sin registro, 40 minutos cuestan 2.700 wones: 2.000 por la primera media hora y 700 por los diez minutos siguientes.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="La entrada del garaje está detrás del edificio del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-entry-single.webp" width="1280" height="720" alt="La entrada del garaje está detrás del edificio del cine." loading="lazy" decoding="async">
   <figcaption>La entrada del garaje está detrás del edificio del cine.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Sin registro, 40 minutos cuestan 2.700 wones: 2.000 por la primera media hora y 
 Busca 롯데시네마 향남 o 상신하길로298번길 7-21, en Hwaseong. Tras aparcar, sube en ascensor a la séptima planta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-validation.webp" width="1280" height="720" alt="Presenta la entrada del día en el Sweet Shop de la planta 7." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-validation-single.webp" width="1280" height="720" alt="Presenta la entrada del día en el Sweet Shop de la planta 7." loading="lazy" decoding="async">
   <figcaption>Presenta la entrada del día en el Sweet Shop de la planta 7.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Busca 롯데시네마 향남 o 상신하길로298번길 7-21, en Hwaseong. Tras 
 Pide el registro en 스위트샵 y comprueba que se haya aplicado antes de salir. No se reembolsan los cargos por salir sin registrar.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-overflow.webp" width="1280" height="720" alt="Si vuelves dentro de los 30 minutos siguientes, no puedes registrar el coche para aparcar gratis." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-overflow-single.webp" width="1280" height="720" alt="Si vuelves dentro de los 30 minutos siguientes, no puedes registrar el coche para aparcar gratis." loading="lazy" decoding="async">
   <figcaption>Si vuelves dentro de los 30 minutos siguientes, no puedes registrar el coche para aparcar gratis.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ La sucursal tampoco reembolsa los cargos que se generen en ese segundo acceso.
 El cine recomienda transporte público cuando hay mucha demanda. Para sumar descuentos, consulta las condiciones en la tienda correspondiente.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

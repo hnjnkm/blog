@@ -55,6 +55,8 @@ Set your destination to Vision World Building (비전월드빌딩). The cinema d
 
 Use self-service parking validation on your CGV mobile ticket or at a ticket machine.
 
+The discount applies once a day. If you drive out and return later, do not budget for another free stay. Before leaving, check that the app or ticket machine has confirmed validation and allow for any time beyond three hours.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="A validated stay of 3 hours 30 minutes costs ₩4,000." loading="lazy" decoding="async">
   <figcaption>A validated stay of 3 hours 30 minutes costs ₩4,000.</figcaption>

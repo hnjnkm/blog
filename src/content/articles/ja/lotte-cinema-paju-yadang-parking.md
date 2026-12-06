@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ坡州野塘の駐車場"
 coverCaption: "7階の入場時に車両番号を登録すると3時間30分無料です。"
@@ -55,8 +55,10 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 
 7階の上映室へ入る際に、駐車登録端末で車両番号を入力します。
 
+6階に着いたら上映室へ進み、7階の登録機を使います。入場前に入力できるよう、車を降りる際に車両番号を控えておきます。超過分の支払い場所は建物内の案内で確認します。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="無料時間を30分超えると1,500ウォンです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pajuyadang-overflow-single.webp" width="1280" height="720" alt="無料時間を30分超えると1,500ウォンです。" loading="lazy" decoding="async">
   <figcaption>無料時間を30分超えると1,500ウォンです。</figcaption>
 </figure>
 

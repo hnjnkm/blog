@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-editorial.jpg"
+cover: "/images/covers/cgv-gimpo-parking-single.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 金浦停车"
 coverCaption: "CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。观影车辆可停地下1至2层商业车位。"
@@ -49,7 +49,7 @@ CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。�
 导航输入「풍무로 128」或「김포풍무웰라움퍼펙트시티」。地下3至5层是公寓住户专用区。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-validation.webp" width="1280" height="720" alt="到5层售票机或CGV手机票页面验证。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-validation-single.webp" width="1280" height="720" alt="到5层售票机或CGV手机票页面验证。" loading="lazy" decoding="async">
   <figcaption>到5层售票机或CGV手机票页面验证。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。�
 App中的项目为「주차인증」。出口自助机只能结算费用，不能办理免费停车验证。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pungmu-overflow.webp" width="1280" height="720" alt="连看两部电影也最多免费3小时。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pungmu-overflow-single.webp" width="1280" height="720" alt="连看两部电影也最多免费3小时。" loading="lazy" decoding="async">
   <figcaption>连看两部电影也最多免费3小时。</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ App中的项目为「주차인증」。出口自助机只能结算费用，不�
   </tbody>
 </table>
 
-金浦云阳、金浦汉江是其他分店。出发前核对丰舞洞地址，再到分店官网查询场次。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

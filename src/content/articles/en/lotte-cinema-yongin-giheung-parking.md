@@ -46,6 +46,8 @@ Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The 
 
 Use the AK& Giheung garage (AK&기흥), level B2, zones A–E. The lift by pillars C5–C6 goes to the cinema on level 5.
 
+The station park-and-ride (환승주차장) is a separate garage. Use 기흥역로 63 and AK&기흥 to identify the right location.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Enter the last four digits of your plate on the entrance tablet and apply the discount code." loading="lazy" decoding="async">
   <figcaption>Enter the last four digits of your plate on the entrance tablet and apply the discount code.</figcaption>
@@ -64,6 +66,8 @@ Enter the last four digits of your plate on the entrance tablet and apply the di
 
 Combine shopping credits for up to 5 h 30 min free in a day. Leaving and returning or seeing two films does not extend that daily cap.
 
+If you enter the AK& car park at 1 p.m., the cinema allowance runs until 4 p.m. For a longer stay, ask the shop where you make a purchase about its discount. The station park-and-ride is a different car park.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="From 기흥역, exit 3 · 4, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 기흥역, exit 3 · 4, follow the signs to the cinema.</figcaption>
@@ -77,8 +81,6 @@ Combine shopping credits for up to 5 h 30 min free in a day. Leaving and returni
     <tr><th scope="row">Rail</th><td>기흥역 → Exit 3 · 4 → Cinema on level 5</td></tr>
   </tbody>
 </table>
-
-The station park-and-ride (환승주차장) is a separate garage. Use 기흥역로 63 and AK&기흥 to identify the right location.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>

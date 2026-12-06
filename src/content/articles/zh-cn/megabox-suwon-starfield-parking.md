@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-editorial.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 水原 Starfield 停车"
 coverCaption: "Starfield水原停车可免费6小时。"
@@ -47,7 +47,7 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 主楼可停地下3至8层。主楼拥挤时，运营方另指引至大有坪公园地下1至2层。 10点至22点以外，驾车从华西站方向的西侧入口进入地下3层，乘E厅电梯到7层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-validation.webp" width="1280" height="720" alt="前6小时免费是商场通用政策。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="前6小时免费是商场通用政策。" loading="lazy" decoding="async">
   <figcaption>前6小时免费是商场通用政策。</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 ## ④ 出发前留意的事项
 
 停车6小时20分钟需付1,000韩元。晚场也要预留散场后返回车库的时间。
+
+观影前后还要吃饭或购物时，6小时从车辆入场开始计算。商场营业时间之外走本馆车库，记住地下3层E厅和华西站方向的西侧车辆入口。满位时可查看运营方另行指引的大有坪公园停车场。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="从화서역4号出口步行约5分钟可到达。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 步行请找东侧3号门的兔子雕像，再前往E厅。华西站（화서역）4号口约5分钟。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0062">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

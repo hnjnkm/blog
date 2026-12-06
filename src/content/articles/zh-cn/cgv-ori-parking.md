@@ -38,13 +38,15 @@ translationKey: "cgv-ori-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="停在CGV Square地下2至4层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/ori-entry-single.webp" width="1280" height="720" alt="停在CGV Square地下2至4层。" loading="lazy" decoding="async">
   <figcaption>停在CGV Square地下2至4层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
 
 停在CGV Square地下2至4层。5号电梯分别在地下2层60号柱、3层135号柱、4层93号柱旁。 乘5号电梯可到大厅。若乘3号电梯，会到散场通道，再按照标识前往大厅。
+
+先看所在停车层对应的柱号，再找5号电梯。记下停车层，在4楼大厅验证电影票之后，就能直接回到正确的楼层。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="离场前在4层影院大厅的自助机验证电影票。" loading="lazy" decoding="async">
@@ -65,8 +67,8 @@ translationKey: "cgv-ori-parking"
 验证后停车4小时20分钟需付1,000韩元。未经验证离场则无法享受3小时观影优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="从오리역6号出口步行约80米可到达。" loading="lazy" decoding="async">
-  <figcaption>从오리역6号出口步行约80米可到达。</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" width="1280" height="720" alt="从오리역6号口直走约80米后过人行横道。" loading="lazy" decoding="async">
+  <figcaption>从오리역6号口直走约80米后过人行横道。</figcaption>
 </figure>
 
 ## ⑤ 公共交通路线
@@ -74,11 +76,11 @@ translationKey: "cgv-ori-parking"
 <table class="cinema-transit-guide">
   <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
   <tbody>
-    <tr><th scope="row">地铁或铁路</th><td>오리역 → 6号出口 → 步行约80米</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>오리역 → 6号出口 → 直走约80米 → 过人行横道 → CGV Square 4层</td></tr>
   </tbody>
 </table>
 
-从梧里站（오리역）6号口直走约80米，过人行横道即可找到CGV Square。
+从梧里站6号口出站，直走约80米后过人行横道。过街后右侧是CGV Square，影院在4楼。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0004001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-validation.webp" alt="" loading="lazy"></span>
@@ -86,6 +88,6 @@ translationKey: "cgv-ori-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

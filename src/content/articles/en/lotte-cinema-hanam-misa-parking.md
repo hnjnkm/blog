@@ -46,6 +46,8 @@ The branch lists four free hours in the building’s underground garage. Extra t
 
 Park under Hyundai Knowledge Industry Center 2. The cinema is on B1 in Building C (C동). Match the destination to 미사대로 520. Once inside, follow the signs for Building C and use the lift or escalator to B1.
 
+The complex has several buildings. Follow signs for Building C before looking for the B1 cinema, and note the nearest garage entrance to your parking spot for the return trip.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="The cinema does not publish a validation machine or registration location." loading="lazy" decoding="async">
   <figcaption>The cinema does not publish a validation machine or registration location.</figcaption>
@@ -56,7 +58,7 @@ Park under Hyundai Knowledge Industry Center 2. The cinema is on B1 in Building 
 The cinema does not publish a validation machine or registration location. Ask the staff before driving out.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="Thirty minutes beyond the free allowance costs ₩1,500." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hanammisa-overflow-single.webp" width="1280" height="720" alt="Thirty minutes beyond the free allowance costs ₩1,500." loading="lazy" decoding="async">
   <figcaption>Thirty minutes beyond the free allowance costs ₩1,500.</figcaption>
 </figure>
 

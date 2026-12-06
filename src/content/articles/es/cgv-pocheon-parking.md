@@ -51,7 +51,7 @@ Una estancia de cuatro horas deja exactamente 30 minutos de pago y cuesta 500 wo
 Busca 포천씨네파크 o 포천시 소흘읍 호국로 689 en el navegador. Al llegar, sigue las señales hacia B1 o hacia los aparcamientos de delante y detrás del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-validation.webp" width="1280" height="720" alt="Las entradas impresas y móviles colocan el código en sitios distintos." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-validation-single.webp" width="1280" height="720" alt="Las entradas impresas y móviles colocan el código en sitios distintos." loading="lazy" decoding="async">
   <figcaption>Las entradas impresas y móviles colocan el código en sitios distintos.</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ Busca 포천씨네파크 o 포천시 소흘읍 호국로 689 en el navegador. Al
 En la barrera, escanea el código de barras de la parte inferior de la entrada en papel o el QR que aparece arriba en la entrada móvil. Ten la entrada lista antes de hacer cola.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-overflow.webp" width="1280" height="720" alt="Las entradas de varias sesiones no acumulan tiempo gratis." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-overflow-single.webp" width="1280" height="720" alt="Las entradas de varias sesiones no acumulan tiempo gratis." loading="lazy" decoding="async">
   <figcaption>Las entradas de varias sesiones no acumulan tiempo gratis.</figcaption>
 </figure>
 
@@ -81,8 +81,6 @@ Calcula la estancia completa desde que aparcas hasta que sales, incluidas las pa
     <tr><th scope="row">Autobús</th><td>송우리터미널 → A unos 4 min a pie</td></tr>
   </tbody>
 </table>
-
-Comprueba la sesión y verifica que el destino del mapa indique 호국로 689.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>

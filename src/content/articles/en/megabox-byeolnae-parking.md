@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Byeolnae parking"
 coverCaption: "Megabox Byeolnae gives 3 hours free in the basement garage if you show your same-day ticket on level 6."
@@ -40,7 +40,7 @@ Megabox Byeolnae gives 3 hours free in the basement garage if you show your same
 If the system counts 3 hours and 30 minutes, the extra charge after validation is ₩1,500. The branch lists a ₩20,000 cap per 24 hours from entry.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="Park underneath the cinema at 19 Dumul-ro." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-entry-single.webp" width="1280" height="720" alt="Park underneath the cinema at 19 Dumul-ro." loading="lazy" decoding="async">
   <figcaption>Park underneath the cinema at 19 Dumul-ro.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ If the system counts 3 hours and 30 minutes, the extra charge after validation i
 Search 메가박스 별내 or 두물로 19. The branch does not specify the driveway or individual basement floor, so follow the signs on arrival.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-validation.webp" width="1280" height="720" alt="Take your same-day ticket to the level 6 ticket counter or concessions." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-validation-single.webp" width="1280" height="720" alt="Take your same-day ticket to the level 6 ticket counter or concessions." loading="lazy" decoding="async">
   <figcaption>Take your same-day ticket to the level 6 ticket counter or concessions.</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ The branch lists it as a fallback. Check its own posted rates, since the cinema�
   </tbody>
 </table>
 
-Lotte Cinema Byeolnae is on a different street, at 별내중앙로 10. The two branches have different parking arrangements.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

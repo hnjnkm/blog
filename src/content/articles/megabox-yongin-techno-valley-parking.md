@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-yongin-techno-valley-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking-editorial.jpg"
+cover: "/images/covers/megabox-yongin-techno-valley-parking-single.webp"
+shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 용인테크노밸리 주차"
 coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에서 주차 등록 시 3시간 무료입니다. 평일 18시 이후 입차와 주말·공휴일도 무료로 안내합니다."
@@ -38,7 +38,7 @@ coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에�
 평일 17시 50분에 입차해 18시 이후까지 머물렀다면 ‘18시 이후 입차’ 조건에는 해당하지 않습니다. 영화 관람객 3시간 할인은 매표소에서 등록합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongintech-entry.webp" width="1280" height="720" alt="용인테크노밸리 지하주차장을 이용하고 영화관은 A동 지하 1층에서 찾습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/yongintech-entry-single.webp" width="1280" height="720" alt="용인테크노밸리 지하주차장을 이용하고 영화관은 A동 지하 1층에서 찾습니다." loading="lazy" decoding="async">
   <figcaption>용인테크노밸리 지하주차장을 이용하고 영화관은 A동 지하 1층에서 찾습니다.</figcaption>
 </figure>
 
@@ -56,7 +56,7 @@ coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에�
 영화 관람으로 3시간 무료를 받으려면 매표소에서 등록해야 합니다. 차량번호를 미리 확인해 두고 출차 전에 등록을 마칩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongintech-overflow.webp" width="1280" height="720" alt="별도 할인 주차장과 초과 단가는 지점 안내에 명시되어 있지 않습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/yongintech-overflow-single.webp" width="1280" height="720" alt="별도 할인 주차장과 초과 단가는 지점 안내에 명시되어 있지 않습니다." loading="lazy" decoding="async">
   <figcaption>별도 할인 주차장과 초과 단가는 지점 안내에 명시되어 있지 않습니다.</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에�
 주차 시간이 길어지면 출차 전에 현장 요금을 확인합니다. 주차가 어려울 때는 지점이 안내하는 구성역 또는 동백역에서 마을버스로 갈아타는 경로도 있습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/megabox-yongin-techno-valley-parking-transit.webp" width="1280" height="720" alt="구성역에서 버스로 갈아탑니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/megabox-yongin-techno-valley-parking-transit-single.webp" width="1280" height="720" alt="구성역에서 버스로 갈아탑니다." loading="lazy" decoding="async">
   <figcaption>구성역에서 버스로 갈아탑니다.</figcaption>
 </figure>
 
@@ -79,14 +79,12 @@ coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에�
   </tbody>
 </table>
 
-지도에서 구성로 357을 확인합니다. 상영시간표와 주차 조건은 메가박스 공식 극장정보에서 볼 수 있습니다.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4462">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9A%A9%EC%9D%B8%ED%85%8C%ED%81%AC%EB%85%B8%EB%B0%B8%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

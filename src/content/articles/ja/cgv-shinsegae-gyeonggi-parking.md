@@ -64,6 +64,8 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 
 超過は10分1,000ウォンです。土曜日に3時間20分停めて認証した場合は合計3,000ウォンです。
 
+3時間ちょうどでも曜日で料金が変わります。13時に入庫して16時に出庫する場合、認証後は平日の期間限定特典が適用中なら無料、土曜や祝日なら1,000ウォンです。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="죽전역の2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>죽전역の2番出口から映画館のある階へ向かいます。</figcaption>

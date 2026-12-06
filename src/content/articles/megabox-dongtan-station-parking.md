@@ -62,6 +62,10 @@ coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등�
 
 할인 후 출차해 1시간 이내 재입차하면 할인 적용이 불가합니다. 두 편 관람은 현장에 문의하고, 주말 혼잡 시 GTX-A 동탄역 4번 출구를 이용할 수 있습니다.
 
+주차 관련 환불과 운영 문의는 주차장 운영사 1899-7275로 연락합니다.
+
+차로 들어갈 때는 동탄역 이름만 확인하지 말고 지하 2층 상가 주차장인지 봅니다. 주말에 동탄역으로 기차를 타고 온다면 4번 출구 쪽이 지점에서 안내한 경로입니다. 관람 후 잠깐 차를 뺐다가 다시 들어오는 일정이라면 한 시간 제한을 먼저 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="GTX-A 동탄역 4번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
   <figcaption>GTX-A 동탄역 4번 출구에서 영화관으로 이동합니다.</figcaption>
@@ -75,8 +79,6 @@ coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등�
     <tr><th scope="row">지하철·철도</th><td>GTX-A 동탄역 → 4번 출구</td></tr>
   </tbody>
 </table>
-
-주차 관련 환불과 운영 문의는 주차장 운영사 1899-7275로 연락합니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Siheung Jeongwang parking"
 coverCaption: "Megabox Siheung Jeongwang gives 3 hours free with level 10 ticket validation. Extra time costs ₩1,000 per 10 minutes."
@@ -40,7 +40,7 @@ Megabox Siheung Jeongwang gives 3 hours free with level 10 ticket validation. Ex
 A system-recorded stay of 3 hours and 20 minutes costs ₩2,000 beyond the cinema allowance. The branch does not specify the clock start or how partial intervals are rounded.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="Parking is on B1 and above-ground levels 6 to 8." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jeongwang-entry-single.webp" width="1280" height="720" alt="Parking is on B1 and above-ground levels 6 to 8." loading="lazy" decoding="async">
   <figcaption>Parking is on B1 and above-ground levels 6 to 8.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Search Seongdam Square (성담스퀘어) or 210 Jeongwang-daero (정왕대로 21
 The cinema and concessions are on level 10. Validate there before going back to the parking floor.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jeongwang-overflow.webp" width="1280" height="720" alt="Combined store discounts can give up to five hours per day." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jeongwang-overflow-single.webp" width="1280" height="720" alt="Combined store discounts can give up to five hours per day." loading="lazy" decoding="async">
   <figcaption>Combined store discounts can give up to five hours per day.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ The movie ticket alone gives three hours. Ask the store whether your purchase qu
 The branch guide puts the cinema about 700 metres on foot from exit 1 of Jeongwang Station (정왕역).
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

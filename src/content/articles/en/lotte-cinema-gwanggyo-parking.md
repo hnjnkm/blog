@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwanggyo parking"
 coverCaption: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits."
@@ -46,6 +46,8 @@ Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte 
 
 Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4. For published early access before 10:30 a.m., use the central or right-hand lift. All lifts are available after 10:30 a.m. during cinema hours.
 
+For a morning show, note your basement level and the pillar number in zone C. On your way back to the car, take the ticket barcode to the machine in front of the same lift lobby.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="Use the parking pay station facing the cinema lift on B2–B4." loading="lazy" decoding="async">
   <figcaption>Use the parking pay station facing the cinema lift on B2–B4.</figcaption>
@@ -56,7 +58,7 @@ Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4. 
 Use the parking pay station facing the cinema lift on B2–B4. Scan the paper ticket’s parking barcode or open 주차권 in 바로티켓.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="The pay stations are in the garage." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="The pay stations are in the garage." loading="lazy" decoding="async">
   <figcaption>The pay stations are in the garage.</figcaption>
 </figure>
 
@@ -77,8 +79,6 @@ The pay stations are in the garage. A four-hour stay on the film allowance alone
     <tr><th scope="row">Rail</th><td>광교중앙역 → Exit 4 → 300 m on foot</td></tr>
   </tbody>
 </table>
-
-This is the Lotte Mall cinema at 도청로 10. The CGV Gwanggyo cinema is at Galleria.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3030">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-validation.webp" alt="" loading="lazy"></span>

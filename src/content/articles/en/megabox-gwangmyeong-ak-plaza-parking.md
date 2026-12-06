@@ -38,7 +38,7 @@ Viewers get four hours free from entry when they show a ticket and register on B
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="Use the AK Plaza garage." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongak-entry-single.webp" width="1280" height="720" alt="Use the AK Plaza garage." loading="lazy" decoding="async">
   <figcaption>Use the AK Plaza garage.</figcaption>
 </figure>
 
@@ -77,8 +77,6 @@ At the mall’s standard rate, 40 extra minutes would cost ₩4,000. The parking
     <tr><th scope="row">Rail</th><td>광명역 → Exit 1 → Cinema on B1</td></tr>
   </tbody>
 </table>
-
-Select 양지로 17 in navigation. Lotte Cinema Gwangmyeong Outlets is at a different address.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0029">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-validation.webp" alt="" loading="lazy"></span>

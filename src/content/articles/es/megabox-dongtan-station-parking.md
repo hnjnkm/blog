@@ -64,6 +64,10 @@ Antes de la proyección, regístrate en el portátil del pasillo de acceso (입�
 
 Si sales con descuento y vuelves antes de una hora, no se aplica otra vez. Consulta al personal si vas a dos sesiones. Si no hay plaza, usa la salida 4 de Dongtan (동탄역), GTX-A.
 
+Para reembolsos o consultas sobre el garaje, llama al operador al 1899-7275.
+
+Sigue la señal del garaje comercial del sótano 2. Si el fin de semana vas en tren, el cine indica la salida 4 de la estación de Dongtan. Si piensas sacar el coche y volver, ten en cuenta la regla de reentrada de una hora.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="Desde GTX-A 동탄역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
   <figcaption>Desde GTX-A 동탄역, salida 4, sigue hacia el cine.</figcaption>
@@ -77,8 +81,6 @@ Si sales con descuento y vuelves antes de una hora, no se aplica otra vez. Consu
     <tr><th scope="row">Metro o tren</th><td>GTX-A 동탄역 → Salida 4</td></tr>
   </tbody>
 </table>
-
-Para reembolsos o consultas sobre el garaje, llama al operador al 1899-7275.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>

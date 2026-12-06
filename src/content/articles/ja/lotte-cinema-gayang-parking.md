@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ加陽の駐車場"
 coverCaption: "4階の売店で車両番号を登録すると入庫から3時間無料です。他店の割引を合算すると最長5時間です。"
@@ -47,13 +47,15 @@ translationKey: "lotte-cinema-gayang-parking"
 クムブタワー（금부타워）を利用します。上岩からは加陽駅8番出口右の路地に入り、回り込むルートが案内されています。 ナビは양천로 476の금부타워に設定します。麻谷方面からは陽川郷校駅を過ぎて約1km先の右側に入ります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="4階で車両を登録し、超過分は1階の出口でクレジットカード払いです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gayang-validation-single.webp" width="1280" height="720" alt="4階で車両を登録し、超過分は1階の出口でクレジットカード払いです。" loading="lazy" decoding="async">
   <figcaption>4階で車両を登録し、超過分は1階の出口でクレジットカード払いです。</figcaption>
 </figure>
 
 ## ③ 登録と出庫
 
 4階で車両を登録し、超過分は1階の出口でクレジットカード払いです。
+
+1階の出口へ向かう前に、4階の売店で車両登録を確認します。映画の後に食事をするなら、会計時に店で駐車時間を追加できるか聞きます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="映画割引のみで3時間20分なら2,000ウォンです。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ translationKey: "lotte-cinema-gayang-parking"
 9号線加陽駅（가양역）9番出口から約50m直進し、左の建物に入ります。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9094">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

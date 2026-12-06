@@ -6,10 +6,10 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
 coverStyle: "photo"
-coverAlt: "Megabox Hongdae (Anime)"
+coverAlt: "Megabox弘大影院停车指南插图"
 coverCaption: "Megabox弘大在7楼登记后免费1小时，超时每30分钟3,000韩元。"
 locale: "zh-cn"
 translationKey: "megabox-hongdae-parking"
@@ -22,7 +22,7 @@ translationKey: "megabox-hongdae-parking"
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-rates-en.webp" alt="免费1小时从进入车场时算起。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-rates-en-single.webp" alt="免费1小时从进入车场时算起。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>免费1小时从进入车场时算起。</figcaption>
 </figure>
 
@@ -42,7 +42,7 @@ translationKey: "megabox-hongdae-parking"
 例如13:30进场、15:30出场，登记后收费6,000韩元；16:00离场则收费9,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-entry.webp" alt="Ilex大楼地下2至4层可以停车。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-entry-single.webp" alt="Ilex大楼地下2至4层可以停车。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Ilex大楼地下2至4层可以停车。</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ translationKey: "megabox-hongdae-parking"
 导航搜索“아일렉스 주차장”或“양화로 147”。记下车位所在楼层，再搭电梯到7楼大厅。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="免费券需要在7楼电脑上登记。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="免费券需要在7楼电脑上登记。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>免费券需要在7楼电脑上登记。</figcaption>
 </figure>
 
@@ -75,10 +75,15 @@ translationKey: "megabox-hongdae-parking"
 
 影院没有公布指定的备用停车场。若停到附近其他车场，请在进场前确认收费和观影优惠。乘地铁可使用弘大入口站（홍대입구역）1号出口。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/megabox-hongdae-source-single.webp" alt="Ilex大楼的道路地址为양화로 147。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>Ilex大楼的道路地址为양화로 147。</figcaption>
+</figure>
+
 ## ⑤ 官方信息与路线
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>影院官方信息 ↗</strong>
     <span>可查看停车信息和放映时间。</span>
@@ -87,7 +92,7 @@ translationKey: "megabox-hongdae-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>路线与停车信息 ↗</strong>
     <span>可查看位置和停车详情。</span>

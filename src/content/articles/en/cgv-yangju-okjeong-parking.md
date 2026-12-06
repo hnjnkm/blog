@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yangju Okjeong parking"
 coverCaption: "CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile ticket or level 7 machine."
@@ -33,14 +33,14 @@ CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile 
     <tr><th scope="row">Overage</th><td>₩1,000 for the first 30 minutes, then ₩1,000 per 10 minutes.</td></tr>
     <tr><th scope="row">Car park</th><td>Use B1 through B3 in Cinema MD Plaza. Navigate to 200 Okjeong-ro (옥정로 200) in Yangju. The car park has 117 spaces, and CGV occupies levels 7 and 8.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>Validation opens 15 minutes before showtime. For a 3 p.m. screening, you can validate from 2:45 p.m. Scan your same-day ticket at the level 7 machine or choose 주차인증 under your CGV mobile ticket.</td></tr>
-    <tr><th scope="row">Address</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+    <tr><th scope="row">Address</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7–8층</td></tr>
   </tbody>
 </table>
 
 If the system counts 3 hours and 40 minutes, the extra time costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="Use B1 through B3 in Cinema MD Plaza." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-entry-single.webp" width="1280" height="720" alt="Use B1 through B3 in Cinema MD Plaza." loading="lazy" decoding="async">
   <figcaption>Use B1 through B3 in Cinema MD Plaza.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ If the system counts 3 hours and 40 minutes, the extra time costs ₩2,000.
 Navigate to 200 Okjeong-ro (옥정로 200) in Yangju. The car park has 117 spaces, and CGV occupies levels 7 and 8.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-validation.webp" width="1280" height="720" alt="Validation opens 15 minutes before showtime." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-validation-single.webp" width="1280" height="720" alt="Validation opens 15 minutes before showtime." loading="lazy" decoding="async">
   <figcaption>Validation opens 15 minutes before showtime.</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ Navigate to 200 Okjeong-ro (옥정로 200) in Yangju. The car park has 117 space
 
 For a 3 p.m. screening, you can validate from 2:45 p.m. Scan your same-day ticket at the level 7 machine or choose 주차인증 under your CGV mobile ticket.
 
+CGV recommends transit if parking is tight. For parking operations, the official page lists Nice Park (나이스파크).
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-overflow.webp" width="1280" height="720" alt="Leaving within 15 minutes of entry is free." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-overflow-single.webp" width="1280" height="720" alt="Leaving within 15 minutes of entry is free." loading="lazy" decoding="async">
   <figcaption>Leaving within 15 minutes of entry is free.</figcaption>
 </figure>
 
@@ -80,15 +82,13 @@ Multiple screenings still give up to three hours, and discounts from other shops
   </tbody>
 </table>
 
-CGV recommends transit if parking is tight. For parking operations, the official page lists Nice Park (나이스파크).
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

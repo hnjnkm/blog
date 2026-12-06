@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-editorial.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-single.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス白石ベラシタの駐車場"
 coverCaption: "メガボックス白石ベラシタは2階ロビーで登録すると入庫から4時間無料です。超過は10分ごとに500ウォンです。"
@@ -40,7 +40,7 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 14時に入庫して18時20分に出庫すると、映画の割引だけなら超過は1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="高陽総合ターミナル向かいの商業施設用駐車場を使います。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-entry-single.webp" width="1280" height="720" alt="高陽総合ターミナル向かいの商業施設用駐車場を使います。" loading="lazy" decoding="async">
   <figcaption>高陽総合ターミナル向かいの商業施設用駐車場を使います。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 ナビに「강송로 33」と入力します。地下2〜4階に停め、B503の柱の近くのエレベーターで本館2階へ上がります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-validation.webp" width="1280" height="720" alt="上映室に入る前に2階ロビーのタブレットを使います。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="上映室に入る前に2階ロビーのタブレットを使います。" loading="lazy" decoding="async">
   <figcaption>上映室に入る前に2階ロビーのタブレットを使います。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 車両番号を控え、入場前にセルフ登録します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bellacitta-overflow.webp" width="1280" height="720" alt="上映室の入口は2階、出口は1階です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bellacitta-overflow-single.webp" width="1280" height="720" alt="上映室の入口は2階、出口は1階です。" loading="lazy" decoding="async">
   <figcaption>上映室の入口は2階、出口は1階です。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 地図で「강송로 33」を確認します。地下鉄の場合は3号線の白石駅（백석역）8番出口を利用できます。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

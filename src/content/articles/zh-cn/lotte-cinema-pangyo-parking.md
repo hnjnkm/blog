@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-pangyo-parking"
 
 影院位于Famious Mall（파미어스몰）P1地下1层。停车可用地下2至4层，Dears专用的地下5层不享观影优惠。
 
+停车后记下应在C1还是C2缴费。即使看的是同一家影院，停在对面2栋时，散场后也要返回该栋车库，使用那里的机器。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="在地下预缴费机扫描电影票底部的条码。" loading="lazy" decoding="async">
   <figcaption>在地下预缴费机扫描电影票底部的条码。</figcaption>
@@ -64,8 +66,10 @@ translationKey: "lotte-cinema-pangyo-parking"
 
 主停车场拥挤时，可以停对面2栋（파미어스몰 2동、C2）地下2层。离场后一小时内再次入场无法享优惠。
 
+只用影院优惠停4小时30分钟需付2,500韩元。叠加其他店铺优惠最多6小时，连续观影仍最多4小时。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit.webp" width="1280" height="720" alt="从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。" loading="lazy" decoding="async">
   <figcaption>从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。</figcaption>
 </figure>
 
@@ -77,8 +81,6 @@ translationKey: "lotte-cinema-pangyo-parking"
     <tr><th scope="row">地铁换公交</th><td>판교역 동편 → 公交 55 · 310 · 누리2 → I_SQUARE.창업주택 → 步行约3分钟</td></tr>
   </tbody>
 </table>
-
-只用影院优惠停4小时30分钟需付2,500韩元。叠加其他店铺优惠最多6小时，连续观影仍最多4小时。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>

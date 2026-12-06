@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス城南牡丹の駐車場"
 coverCaption: "9階の窓口で当日の映画券を提示すると入庫から3時間無料です。"
@@ -38,7 +38,7 @@ translationKey: "megabox-seongnam-moran-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="牡丹ニーズモール（니즈몰）の駐車場です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/moran-entry-single.webp" width="1280" height="720" alt="牡丹ニーズモール（니즈몰）の駐車場です。" loading="lazy" decoding="async">
   <figcaption>牡丹ニーズモール（니즈몰）の駐車場です。</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ translationKey: "megabox-seongnam-moran-parking"
 ## ④ 利用前の確認事項
 
 14時に入庫すると無料時間は17時までです。それ以降に出る場合は窓口で超過料金を確認します。
+
+上映前の食事時間も駐車時間に含まれます。3時間を超えそうなら、当日のチケットを持って9階へ行き、割引登録の際に追加分の料金と支払いを確認します。支払いはカードです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="모란역の4番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">

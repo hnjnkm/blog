@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-editorial.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Paju Munsan parking"
 coverCaption: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
@@ -40,7 +40,7 @@ CGV Paju Munsan offers 3 hours free from entry with app or machine validation. T
 Enter at 2 p.m. and leave at 5:30 p.m. and the extra 30 minutes cost ₩1,000 after validation.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="Park on B1 or B2 and go to level 3 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/munsan-entry-single.webp" width="1280" height="720" alt="Park on B1 or B2 and go to level 3 for the cinema." loading="lazy" decoding="async">
   <figcaption>Park on B1 or B2 and go to level 3 for the cinema.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Enter at 2 p.m. and leave at 5:30 p.m. and the extra 30 minutes cost ₩1,000 af
 Search for CGV 파주문산 or 1719-10 Bangchon-ro (방촌로 1719-10). Follow the basement parking signs at the building.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/munsan-validation.webp" width="1280" height="720" alt="After the film, use the CGV app or a ticket machine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/munsan-validation-single.webp" width="1280" height="720" alt="After the film, use the CGV app or a ticket machine." loading="lazy" decoding="async">
   <figcaption>After the film, use the CGV app or a ticket machine.</figcaption>
 </figure>
 
@@ -66,6 +66,8 @@ Use your same-day movie ticket before driving out. The branch says it cannot ref
 
 Include any meal or break between screenings in your estimate. Spaces are limited, and the cinema recommends public transport. It lists no separate lot with the discount.
 
+If you park at 2 p.m. and stay for a second show at 5 p.m., the three-hour allowance has already ended as that screening begins. If you will be here most of the afternoon, consider walking from Munsan Station instead.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="It is 1–3 min on foot from 문산역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 1–3 min on foot from 문산역, exit 1.</figcaption>
@@ -80,14 +82,12 @@ Include any meal or break between screenings in your estimate. Spaces are limite
   </tbody>
 </table>
 
-Look for Bangchon-ro in Munsan-eup and check showtimes on the CGV branch page.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -55,6 +55,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 
 离场前在自助机扫描纸质票或手机票的停车条码。完成验证后，停车6小时20分钟需付1,000韩元。
 
+把42、46号柱附近的HALL 4当作回车库的地标。离场前准备好手机或纸质票上的停车条码，在预缴费机确认折后金额。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="公共停车场是辨认路口的地标。" loading="lazy" decoding="async">
   <figcaption>公共停车场是辨认路口的地标。</figcaption>

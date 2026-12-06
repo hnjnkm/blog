@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwangmyeong Junction parking"
 coverCaption: "Show the same-day film ticket together with the parking ticket for three free hours."
@@ -56,7 +56,7 @@ Use the underground garage at Croangse (크로앙스). The cinema warns that spa
 Bring both tickets. The cinema does not specify a counter or machine, so confirm the procedure before leaving.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="A validated stay of 3 hours 30 minutes costs ₩2,000." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gmjunction-overflow-single.webp" width="1280" height="720" alt="A validated stay of 3 hours 30 minutes costs ₩2,000." loading="lazy" decoding="async">
   <figcaption>A validated stay of 3 hours 30 minutes costs ₩2,000.</figcaption>
 </figure>
 

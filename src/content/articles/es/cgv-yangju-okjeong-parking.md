@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Yangju Okjeong"
 coverCaption: "CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes de la sesión en la app o en la planta 7."
@@ -33,14 +33,14 @@ CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes 
     <tr><th scope="row">Recargo</th><td>Primeros 30 minutos por 1.000 wones. Luego, 1.000 wones por 10 minutos.</td></tr>
     <tr><th scope="row">Aparcamiento</th><td>El aparcamiento ocupa B1 a B3 de Cinema MD Plaza. Busca 옥정로 200 o 씨네마엠디프라자. Hay 117 plazas y las instalaciones del cine están en las plantas 7 y 8.</td></tr>
     <tr><th scope="row">Validación y pago</th><td>La validación se abre 15 minutos antes de la sesión. Para una sesión a las 15:00, puedes validar desde las 14:45. Escanea la entrada del día en la máquina de la planta 7 o abre 주차인증 debajo de la entrada móvil.</td></tr>
-    <tr><th scope="row">Dirección</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7–8층</td></tr>
   </tbody>
 </table>
 
 Una estancia computada de 3 horas y 40 minutos supone 2.000 wones de exceso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="El aparcamiento ocupa B1 a B3 de Cinema MD Plaza." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-entry-single.webp" width="1280" height="720" alt="El aparcamiento ocupa B1 a B3 de Cinema MD Plaza." loading="lazy" decoding="async">
   <figcaption>El aparcamiento ocupa B1 a B3 de Cinema MD Plaza.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Una estancia computada de 3 horas y 40 minutos supone 2.000 wones de exceso.
 Busca 옥정로 200 o 씨네마엠디프라자. Hay 117 plazas y las instalaciones del cine están en las plantas 7 y 8.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-validation.webp" width="1280" height="720" alt="La validación se abre 15 minutos antes de la sesión." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-validation-single.webp" width="1280" height="720" alt="La validación se abre 15 minutos antes de la sesión." loading="lazy" decoding="async">
   <figcaption>La validación se abre 15 minutos antes de la sesión.</figcaption>
 </figure>
 
@@ -57,8 +57,10 @@ Busca 옥정로 200 o 씨네마엠디프라자. Hay 117 plazas y las instalacion
 
 Para una sesión a las 15:00, puedes validar desde las 14:45. Escanea la entrada del día en la máquina de la planta 7 o abre 주차인증 debajo de la entrada móvil.
 
+El cine recomienda usar transporte público. En su web indica Nice Park (나이스파크) para consultas del aparcamiento.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/okjeong-overflow.webp" width="1280" height="720" alt="Salir en los 15 minutos posteriores a la entrada es gratis." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/okjeong-overflow-single.webp" width="1280" height="720" alt="Salir en los 15 minutos posteriores a la entrada es gratis." loading="lazy" decoding="async">
   <figcaption>Salir en los 15 minutos posteriores a la entrada es gratis.</figcaption>
 </figure>
 
@@ -80,15 +82,13 @@ Dos películas o más dan un máximo de tres horas. El descuento no se acumula c
   </tbody>
 </table>
 
-El cine recomienda usar transporte público. En su web indica Nice Park (나이스파크) para consultas del aparcamiento.
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
+cover: "/images/covers/cgv-ansan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Ansan"
 coverCaption: "Valida la entrada para tener 3 h gratis."
@@ -38,13 +38,15 @@ Valida la entrada para tener 3 h gratis. Antes de salir, escanea el código al p
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="Usa B2–B5 de los grandes almacenes NC." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvansan-entry-single.webp" width="1280" height="720" alt="Usa B2–B5 de los grandes almacenes NC." loading="lazy" decoding="async">
   <figcaption>Usa B2–B5 de los grandes almacenes NC.</figcaption>
 </figure>
 
 ## ② Del garaje al cine
 
 Usa B2–B5 de los grandes almacenes NC. El cine está en la planta 6 del edificio A. Busca 광덕대로 194 y localiza el edificio A de NC.
+
+Fuera del horario de los grandes almacenes, los peatones acceden por la entrada trasera del edificio A. Si llegas en coche, apunta en qué sótano has aparcado para validar allí la entrada después de la sesión.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Antes de salir, escanea el código al pie de la entrada en el cajero de tu planta." loading="lazy" decoding="async">

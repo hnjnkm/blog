@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking-editorial.jpg"
+cover: "/images/covers/megabox-hwagok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス華谷の駐車場"
 coverCaption: "メガボックス華谷は出庫時に1階ブースで映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに2,000ウォンです。"
@@ -49,7 +49,7 @@ translationKey: "megabox-hwagok-parking"
 ナビに「화곡로 142」または「메가박스 화곡」と入力します。周辺道路は駐車禁止と案内されているので、建物の駐車場表示に従います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-validation.webp" width="1280" height="720" alt="車で出るときに1階の精算ブースで提示します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-validation-single.webp" width="1280" height="720" alt="車で出るときに1階の精算ブースで提示します。" loading="lazy" decoding="async">
   <figcaption>車で出るときに1階の精算ブースで提示します。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ translationKey: "megabox-hwagok-parking"
 映画館ロビーは4階ですが、駐車割引の確認は1階です。車に戻る前にチケットを用意します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hwagok-overflow.webp" width="1280" height="720" alt="再度無料にするには、出庫から30分経過後に再入庫します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hwagok-overflow-single.webp" width="1280" height="720" alt="再度無料にするには、出庫から30分経過後に再入庫します。" loading="lazy" decoding="async">
   <figcaption>再度無料にするには、出庫から30分経過後に再入庫します。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-hwagok-parking"
 駐車場が狭いため公共交通が勧められています。地下鉄5号線華谷駅（화곡역）6番出口から徒歩約3分です。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

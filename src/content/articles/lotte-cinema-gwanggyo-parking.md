@@ -1,13 +1,13 @@
 ---
-title: "롯데시네마 광교 주차｜3시간 30분 무료, 지하 C4~C6와 정산기"
+title: "롯데시네마 광교 주차｜3시간 30분 무료, 지하 C4–C6와 정산기"
 description: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다. 초과 10분당 500원입니다."
 cardSummary: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광교 주차"
 coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다."
@@ -29,32 +29,34 @@ coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>초과 10분당 500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>롯데몰 지하 2~4층 C4~C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다.</td></tr>
-    <tr><th scope="row">등록 및 정산</th><td>지하 2~4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다. 모바일 바로티켓의 ‘주차권’ 또는 지류 티켓 하단 바코드를 읽힙니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>롯데몰 지하 2–4층 C4–C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다. 모바일 바로티켓의 ‘주차권’ 또는 지류 티켓 하단 바코드를 읽힙니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 수원시 영통구 도청로 10, 롯데몰 4층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="롯데몰 지하 2~4층 C4~C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다." loading="lazy" decoding="async">
-  <figcaption>롯데몰 지하 2~4층 C4~C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다.</figcaption>
+  <img src="../../images/cinema/lottegwanggyo-entry.webp" width="1280" height="720" alt="롯데몰 지하 2–4층 C4–C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다." loading="lazy" decoding="async">
+  <figcaption>롯데몰 지하 2–4층 C4–C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-롯데몰 지하 2~4층 C4~C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다. 오전 10시 30분 전에는 지점이 안내한 조조 입장 시간에 중앙 또는 오른쪽 엘리베이터를 사용합니다. 이후에는 전체 엘리베이터를 이용할 수 있습니다.
+롯데몰 지하 2–4층 C4–C6 기둥 부근에 주차하고 영화관 엘리베이터로 4층까지 이동합니다. 오전 10시 30분 전에는 지점이 안내한 조조 입장 시간에 중앙 또는 오른쪽 엘리베이터를 사용합니다. 이후에는 전체 엘리베이터를 이용할 수 있습니다.
+
+조조에 방문한다면 주차한 층과 C구역 기둥 번호를 도착할 때 기억해둡니다. 돌아갈 때는 관람권 바코드를 챙겨 같은 엘리베이터 홀 앞에서 정산하면 됩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="지하 2~4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다." loading="lazy" decoding="async">
-  <figcaption>지하 2~4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다.</figcaption>
+  <img src="../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다." loading="lazy" decoding="async">
+  <figcaption>지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다.</figcaption>
 </figure>
 
 ## ③ 등록과 출차 전 확인
 
-지하 2~4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다. 모바일 바로티켓의 ‘주차권’ 또는 지류 티켓 하단 바코드를 읽힙니다.
+지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다. 모바일 바로티켓의 ‘주차권’ 또는 지류 티켓 하단 바코드를 읽힙니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="영화관 내부에서는 정산할 수 없습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="영화관 내부에서는 정산할 수 없습니다." loading="lazy" decoding="async">
   <figcaption>영화관 내부에서는 정산할 수 없습니다.</figcaption>
 </figure>
 
@@ -75,8 +77,6 @@ coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니�
     <tr><th scope="row">지하철·철도</th><td>광교중앙역 → 4번 출구 → 도보 약 300m</td></tr>
   </tbody>
 </table>
-
-갤러리아의 CGV 광교와 다른 영화관입니다. 롯데몰 주차장은 도청로 10을 검색합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3030">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lottegwanggyo-validation.webp" alt="" loading="lazy"></span>

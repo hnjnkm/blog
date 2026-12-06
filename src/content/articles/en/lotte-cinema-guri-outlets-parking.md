@@ -48,6 +48,10 @@ Twenty minutes beyond the film allowance costs ₩1,000.
 
 Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7. From B4 or B5, take the escalator to B3 and change to the lift.
 
+The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.
+
+If you find a space on B4 or B5, go up to B3 for the cinema lift. From the No Brand side, follow signs for the outlet’s underground garage, where the cinema discount applies.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators." loading="lazy" decoding="async">
   <figcaption>Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators.</figcaption>
@@ -80,8 +84,6 @@ The outdoor lot, parking tower, market and supermarket lots are outside the offe
     <tr><th scope="row">Bus</th><td>동구동행정복지센터 → Bus 96 · 167-1 · 6</td></tr>
   </tbody>
 </table>
-
-The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>

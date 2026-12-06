@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Gimpo Hangang New Town parking"
 coverCaption: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
@@ -47,13 +47,15 @@ Viewers get three hours free from arrival. Use the level 10 parking PC even when
 Use Doowon Tower (두원타워) parking on B1–B3. Use 김포한강9로75번길 180. The cinema lists level 8 as its address, but parking validation is on level 10.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Self-register your vehicle at the parking PC before entering the screens on level 10." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gimpohangang-validation-single.webp" width="1280" height="720" alt="Self-register your vehicle at the parking PC before entering the screens on level 10." loading="lazy" decoding="async">
   <figcaption>Self-register your vehicle at the parking PC before entering the screens on level 10.</figcaption>
 </figure>
 
 ## ③ Validation and exit
 
 Self-register your vehicle at the parking PC before entering the screens on level 10. Kiosk bookings still require this step.
+
+The cinema’s address lists level 8, but the parking computer is on level 10 near the auditorium entrance. Booking on your phone or collecting a ticket does not register the car, so have your plate number ready.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10." loading="lazy" decoding="async">
@@ -79,10 +81,8 @@ A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes 
   </tbody>
 </table>
 
-Check that the branch name includes 김포한강신도시. The cinema recommends public transport because the garage is small.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4152">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

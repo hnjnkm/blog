@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Hyangnam parking"
 coverCaption: "Lotte Cinema Hyangnam offers 3 hours free with level 7 registration. Re-entry within 30 minutes is ineligible."
@@ -40,7 +40,7 @@ Lotte Cinema Hyangnam offers 3 hours free with level 7 registration. Re-entry wi
 An unregistered stay of 40 minutes costs ₩2,700: ₩2,000 for the first half hour and ₩700 for the next ten minutes.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="Drive in at the back of the cinema building." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-entry-single.webp" width="1280" height="720" alt="Drive in at the back of the cinema building." loading="lazy" decoding="async">
   <figcaption>Drive in at the back of the cinema building.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ An unregistered stay of 40 minutes costs ₩2,700: ₩2,000 for the first half h
 Navigate to 롯데시네마 향남 or 상신하길로298번길 7-21 in Hwaseong. After parking, take the lift to level 7.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-validation.webp" width="1280" height="720" alt="Show your same-day ticket at the level 7 Sweet Shop." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-validation-single.webp" width="1280" height="720" alt="Show your same-day ticket at the level 7 Sweet Shop." loading="lazy" decoding="async">
   <figcaption>Show your same-day ticket at the level 7 Sweet Shop.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Navigate to 롯데시네마 향남 or 상신하길로298번길 7-21 in Hwaseong.
 Ask the staff at 스위트샵 to register the car and check it has gone through before leaving. The cinema does not refund normal parking charges if you forget.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hyangnam-overflow.webp" width="1280" height="720" alt="Re-entry within 30 minutes is ineligible for free registration." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hyangnam-overflow-single.webp" width="1280" height="720" alt="Re-entry within 30 minutes is ineligible for free registration." loading="lazy" decoding="async">
   <figcaption>Re-entry within 30 minutes is ineligible for free registration.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ If you drive out for a quick errand and return within half an hour, the branch s
 The cinema recommends transit when the garage is busy. Ask the participating shop about conditions if combining parking discounts.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

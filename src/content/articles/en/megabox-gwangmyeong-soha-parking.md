@@ -58,7 +58,7 @@ Navigate to Gwangmyeong G Tower (광명 G타워), 190 Soha-ro (소하로 190). F
 Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number handy.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="The auditoriums exit onto B2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/soha-overflow-single.webp" width="1280" height="720" alt="The auditoriums exit onto B2." loading="lazy" decoding="async">
   <figcaption>The auditoriums exit onto B2.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number han
 Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked on before heading to your vehicle. The branch lists no designated overflow lot with the same offer.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="Transfer at 석수역중앙 for 광명테크노파크 on bus 101." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 석수역중앙 for 광명테크노파크 on bus 101." loading="lazy" decoding="async">
   <figcaption>Transfer at 석수역중앙 for 광명테크노파크 on bus 101.</figcaption>
 </figure>
 
@@ -79,8 +79,6 @@ Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked
     <tr><th scope="row">Rail + bus</th><td>석수역중앙 → Bus 101 → 광명테크노파크 → 1 min on foot</td></tr>
   </tbody>
 </table>
-
-Make sure the map pin says 소하로 190. Megabox Gwangmyeong AK Plaza is a separate branch.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>

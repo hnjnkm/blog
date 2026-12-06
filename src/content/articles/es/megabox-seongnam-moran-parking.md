@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-editorial.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Seongnam Moran"
 coverCaption: "Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde el acceso."
@@ -38,7 +38,7 @@ Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde e
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/moran-entry.webp" width="1280" height="720" alt="Usa el aparcamiento de Moran Needs Mall (니즈몰)." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/moran-entry-single.webp" width="1280" height="720" alt="Usa el aparcamiento de Moran Needs Mall (니즈몰)." loading="lazy" decoding="async">
   <figcaption>Usa el aparcamiento de Moran Needs Mall (니즈몰).</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Presenta en la planta 9 la entrada del día para validar. La ficha indica que el
 ## ④ Qué conviene comprobar
 
 Si entras a las 14:00, la gratuidad dura hasta las 17:00. Si prevés salir más tarde, pregunta por el recargo en taquilla.
+
+El tiempo que pases comiendo antes de la película también cuenta. Si vas a superar las tres horas, lleva la entrada del día a la planta 9 y pregunta por el recargo al validar el descuento. El cine indica pago con tarjeta.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="Desde 모란역, salida 4, sigue la señalización del cine." loading="lazy" decoding="async">

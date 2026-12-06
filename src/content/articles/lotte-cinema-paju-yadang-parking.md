@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 파주야당 주차"
 coverCaption: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다."
@@ -53,8 +53,10 @@ coverCaption: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료
 
 상영관 7층에 입장할 때 주차 정산 등록기에 차량번호를 입력합니다.
 
+6층에 도착했을 때 정산기를 찾기보다 상영관으로 올라가는 동선에서 7층 등록기를 이용합니다. 관람 전 등록을 마치려면 차에서 내릴 때 차량번호를 메모해두면 됩니다. 공식 안내는 차량번호를 넣는 위치까지 확인해 주며, 건물의 초과요금 결제 위치는 현장에서 확인합니다.
+
 <figure class="section-illustration">
-  <img src="../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="무료 시간보다 30분 더 주차하면 1,500원입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/pajuyadang-overflow-single.webp" width="1280" height="720" alt="무료 시간보다 30분 더 주차하면 1,500원입니다." loading="lazy" decoding="async">
   <figcaption>무료 시간보다 30분 더 주차하면 1,500원입니다.</figcaption>
 </figure>
 

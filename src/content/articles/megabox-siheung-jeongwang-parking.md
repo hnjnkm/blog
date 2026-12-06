@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 시흥정왕 주차"
 coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓을 인증하면 3시간 무료이며, 이후 10분당 1,000원입니다."
@@ -29,7 +29,7 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>지하 1층 또는 지상 6~8층에 주차합니다. 내비에서 ‘시흥시 정왕대로 210’이나 ‘성담스퀘어’를 검색합니다. 지하가 만차라면 공식 안내에 나온 지상 주차층을 확인합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>지하 1층 또는 지상 6–8층에 주차합니다. 내비에서 ‘시흥시 정왕대로 210’이나 ‘성담스퀘어’를 검색합니다. 지하가 만차라면 공식 안내에 나온 지상 주차층을 확인합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>10층 무인 주차 정산기에서 영화 티켓을 인증합니다. 상영관과 매점이 10층에 있으므로 영화가 끝난 뒤 주차층으로 내려가기 전에 인증을 마칩니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
   </tbody>
@@ -38,8 +38,8 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 정산 기준 3시간 20분이면 영화 할인 적용 후 초과요금은 2,000원입니다. 무료 시간의 기산점과 부분 단위 정산은 공식 지점 안내에 따로 나와 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="지하 1층 또는 지상 6~8층에 주차합니다." loading="lazy" decoding="async">
-  <figcaption>지하 1층 또는 지상 6~8층에 주차합니다.</figcaption>
+  <img src="../../images/cinema/jeongwang-entry-single.webp" width="1280" height="720" alt="지하 1층 또는 지상 6–8층에 주차합니다." loading="lazy" decoding="async">
+  <figcaption>지하 1층 또는 지상 6–8층에 주차합니다.</figcaption>
 </figure>
 
 ## ② 성담스퀘어 어디에 주차할 수 있나요?
@@ -56,7 +56,7 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 상영관과 매점이 10층에 있으므로 영화가 끝난 뒤 주차층으로 내려가기 전에 인증을 마칩니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/jeongwang-overflow.webp" width="1280" height="720" alt="건물 내 다른 매장 할인과 합산해 하루 최대 5시간입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/jeongwang-overflow-single.webp" width="1280" height="720" alt="건물 내 다른 매장 할인과 합산해 하루 최대 5시간입니다." loading="lazy" decoding="async">
   <figcaption>건물 내 다른 매장 할인과 합산해 하루 최대 5시간입니다.</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 공식 극장정보에서 주차 조건을 확인합니다. 차 없이 방문한다면 정왕역 1번 출구에서 도보 약 700m입니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

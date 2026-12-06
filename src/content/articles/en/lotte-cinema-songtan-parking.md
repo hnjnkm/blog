@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Songtan parking"
 coverCaption: "Lotte Cinema Songtan offers 3 hours free after same-day registration. Use the level 6 or 8 tablet and enter by Gong Cha."
@@ -49,7 +49,7 @@ If the system counts 3 hours and 40 minutes, extra time costs ₩800. Free time 
 Navigate to 19 Gwangwangteukgu-ro (관광특구로 19), Pyeongtaek. The same driveway serves entry and exit. Park on B1 to B3 and take the lift to level 8.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/songtan-validation.webp" width="1280" height="720" alt="Enter the four digits of your plate and select three hours free." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/songtan-validation-single.webp" width="1280" height="720" alt="Enter the four digits of your plate and select three hours free." loading="lazy" decoding="async">
   <figcaption>Enter the four digits of your plate and select three hours free.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Find a tablet behind the concessions counter on level 8 or by the auditorium ent
 Check the public lot in front of the building or the Songtan district office lot (송탄출장소). Check their own posted rates and terms.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit.webp" width="1280" height="720" alt="Transfer at 송탄역 for 롯데시네마 앞 on bus 1311." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 송탄역 for 롯데시네마 앞 on bus 1311." loading="lazy" decoding="async">
   <figcaption>Transfer at 송탄역 for 롯데시네마 앞 on bus 1311.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ Check the public lot in front of the building or the Songtan district office lot
   </tbody>
 </table>
 
-Use the cinema page for showtimes and match the pin to 관광특구로 19.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

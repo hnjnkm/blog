@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 别内停车"
 coverCaption: "Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停车3小时。"
@@ -40,7 +40,7 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 系统计时3小时30分钟，验证后的超时费为1,500韩元。官方列明进场起24小时内上限20,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="使用「두물로 19」影院楼的地下车库。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-entry-single.webp" width="1280" height="720" alt="使用「두물로 19」影院楼的地下车库。" loading="lazy" decoding="async">
   <figcaption>使用「두물로 19」影院楼的地下车库。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 导航搜索「메가박스 별내」。官方未标明具体入口和地下楼层，到楼下后请按现场标识进入。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/mb-validation.webp" width="1280" height="720" alt="在6层售票处或小卖部出示当天电影票。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/mb-validation-single.webp" width="1280" height="720" alt="在6层售票处或小卖部出示当天电影票。" loading="lazy" decoding="async">
   <figcaption>在6层售票处或小卖部出示当天电影票。</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
   </tbody>
 </table>
 
-乐天影院别内在「별내중앙로 10」。两家影院停车和验证流程不同。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 시흥장현 주차"
 coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등록을 하면 3시간 무료입니다. 플랑드르 지하 진입 후 오른쪽 A게이트 쪽에 주차하면 편합니다."
@@ -38,7 +38,7 @@ coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등�
 정산 기준 3시간 20분을 이용했다면 초과요금은 2,000원입니다. 무료 시간의 기산점이나 부분 단위 과금 방식은 지점 안내에 구체적으로 나와 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="지하주차장에 들어선 뒤 오른쪽으로 계속 갑니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/janghyeon-entry-single.webp" width="1280" height="720" alt="지하주차장에 들어선 뒤 오른쪽으로 계속 갑니다." loading="lazy" decoding="async">
   <figcaption>지하주차장에 들어선 뒤 오른쪽으로 계속 갑니다.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등�
 내비에 ‘시흥시 장현능곡로 155’ 또는 ‘시흥플랑드르 주차장’을 입력합니다. 공식 안내는 A게이트 부근에 주차한 뒤 엘리베이터로 6층 영화관에 가는 동선을 안내합니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/janghyeon-validation.webp" width="1280" height="720" alt="영화 보기 전에 사전 등록을 끝냅니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/janghyeon-validation-single.webp" width="1280" height="720" alt="영화 보기 전에 사전 등록을 끝냅니다." loading="lazy" decoding="async">
   <figcaption>영화 보기 전에 사전 등록을 끝냅니다.</figcaption>
 </figure>
 
@@ -78,14 +78,12 @@ coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등�
   </tbody>
 </table>
 
-같은 시흥에 있는 롯데시네마 시화와 구분하려면 지도에서 장현능곡로 155를 확인합니다.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

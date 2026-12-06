@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 
 現代知識産業センター2次の地下駐車場です。映画館はC棟（C동）地下1階にあります。 ナビで미사대로 520を確認します。建物に着いたらC棟の表示をたどり、エレベーターかエスカレーターで地下1階に下ります。
 
+施設には複数の棟があります。地下1階の映画館を探す前にC棟の表示を確認し、戻るときのために駐車階と最寄りの出入口を覚えておきます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="公式案内には認証端末や車両登録場所の記載がありません。" loading="lazy" decoding="async">
   <figcaption>公式案内には認証端末や車両登録場所の記載がありません。</figcaption>
@@ -56,7 +58,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 公式案内には認証端末や車両登録場所の記載がありません。出庫前に映画館で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="無料時間を30分超えると1,500ウォンです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hanammisa-overflow-single.webp" width="1280" height="720" alt="無料時間を30分超えると1,500ウォンです。" loading="lazy" decoding="async">
   <figcaption>無料時間を30分超えると1,500ウォンです。</figcaption>
 </figure>
 

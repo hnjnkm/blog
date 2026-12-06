@@ -40,7 +40,7 @@ translationKey: "megabox-paju-geumchon-parking"
 13時30分に入庫したら無料時間は16時30分までです。認証後、16時50分に出庫すると超過20分で1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-garage-ira.webp" width="1280" height="720" alt="地下1・2階に駐車し、4階へ上がります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-garage-ira-single.webp" width="1280" height="720" alt="地下1・2階に駐車し、4階へ上がります。" loading="lazy" decoding="async">
   <figcaption>地下1・2階に駐車し、4階へ上がります。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ translationKey: "megabox-paju-geumchon-parking"
 4階のチケット売り場（매표소）で車両番号を伝えます。当日の予約情報も用意し、車に戻る前に認証を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-overflow-ira.webp" width="1280" height="720" alt="公共の有料駐車場は別料金です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-overflow-ira-single.webp" width="1280" height="720" alt="公共の有料駐車場は別料金です。" loading="lazy" decoding="async">
   <figcaption>公共の有料駐車場は別料金です。</figcaption>
 </figure>
 

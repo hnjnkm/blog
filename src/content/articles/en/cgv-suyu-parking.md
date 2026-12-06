@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
+cover: "/images/covers/cgv-suyu-parking-single.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Suyu parking"
 coverCaption: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours."
@@ -38,7 +38,7 @@ Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours.
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="The building has 61 parking spaces on B1–B3." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/suyu-entry-single.webp" width="1280" height="720" alt="The building has 61 parking spaces on B1–B3." loading="lazy" decoding="async">
   <figcaption>The building has 61 parking spaces on B1–B3.</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ The building has 61 parking spaces on B1–B3. The cinema warns that the 61 spac
 ## ③ Validation and exit
 
 Use the level 1 lobby pay station with a credit card or Samsung Pay. For cash payment, ask at the level 1 concessions counter.
+
+The first three hours cost ₩2,000 with the cinema rate. Have a supported payment method ready for the lobby machine. For a quick stop, the separate 20-minute grace period for general parking runs from entry.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="With the cinema rate, 3 hours 20 minutes costs ₩3,000: ₩2,000 for the first three hours and ₩1,000 for the excess." loading="lazy" decoding="async">

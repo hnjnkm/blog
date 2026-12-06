@@ -55,6 +55,8 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 
 紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。認証後、6時間20分なら1,000ウォンです。
 
+42・46番の柱付近にあるHALL 4を車に戻る目印にします。出庫前にスマートフォンまたは紙のチケットで駐車バーコードを用意し、事前精算機で割引後の金額を確かめます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="公営駐車場は入口を探す目印です。" loading="lazy" decoding="async">
   <figcaption>公営駐車場は入口を探す目印です。</figcaption>

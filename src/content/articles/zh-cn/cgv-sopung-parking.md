@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
+cover: "/images/covers/cgv-sopung-parking-single.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Sopung 停车"
 coverCaption: "每天凭当天票免费停车3小时。在CGV小卖部消费满10,000韩元并保留收据，可再加1小时。 叠加其他店铺优惠也最多免费4小时。"
@@ -33,7 +33,7 @@ translationKey: "cgv-sopung-parking"
     <tr><th scope="row">超时费</th><td>超过免费时长后，每30分钟1,000韩元。</td></tr>
     <tr><th scope="row">停车场</th><td>使用富川客运站Sopung地下车库。影院公告地下2层部分管制，地下1与3层正常开放。</td></tr>
     <tr><th scope="row">登记与结算</th><td>保留当天的电影票。如需使用小卖部优惠，也保留收据，离场前向影院确认办理地点。</td></tr>
-    <tr><th scope="row">地址</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6~7층</td></tr>
+    <tr><th scope="row">地址</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6–7층</td></tr>
   </tbody>
 </table>
 

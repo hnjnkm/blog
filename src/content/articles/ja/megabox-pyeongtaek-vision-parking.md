@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス平沢ビジョンの駐車場"
 coverCaption: "窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。"
@@ -46,6 +46,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 
 ニューコアが10時30分に開くまでは向かいのアシュリーの建物へ、開店後はニューコア地下2〜6階へ駐車します。 朝の上映では到着時刻を確認します。ニューコア開店前の指定先は向かいのアシュリーの建物です。
 
+映画館は경기대로 279、ニューコアアウトレット10階です。駐車後に窓口の登録端末を探します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="10階の窓口端末で登録します。" loading="lazy" decoding="async">
   <figcaption>10階の窓口端末で登録します。</figcaption>
@@ -78,10 +80,8 @@ translationKey: "megabox-pyeongtaek-vision-parking"
   </tbody>
 </table>
 
-映画館は경기대로 279、ニューコアアウトレット10階です。駐車後に窓口の登録端末を探します。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0064">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/pyeongtaekvision-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

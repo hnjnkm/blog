@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 始兴 Baegot停车"
 coverCaption: "在7层售票处或小卖部提供车牌，入场起免费3小时。"
@@ -47,13 +47,13 @@ translationKey: "megabox-siheung-baegot-parking"
 使用M Plus（M플러스）大楼地下1至2层。 CGV在Venice Square，Megabox在M Plus。导航请确认배곧3로 96和建筑名。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabaegot-validation.webp" width="1280" height="720" alt="在7层柜台登记车牌，离场时使用自助缴费机。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabaegot-validation-single.webp" width="1280" height="720" alt="在7层柜台登记车牌，离场时使用自助缴费机。" loading="lazy" decoding="async">
   <figcaption>在7层柜台登记车牌，离场时使用自助缴费机。</figcaption>
 </figure>
 
 ## ③ 登记与离场
 
-在7层柜台登记车牌，离场时使用自助缴费机。
+入场前先到7楼售票或小卖部柜台报车牌号。散场后回到车库，在无人缴费机确认折扣后的金额。M Plus车库拥挤时，也可以按下文从乌耳岛站步行到影院。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabaegot-overflow.webp" width="1280" height="720" alt="登记后停3小时20分钟需付1,000韩元。" loading="lazy" decoding="async">
@@ -65,8 +65,8 @@ translationKey: "megabox-siheung-baegot-parking"
 登记后停3小时20分钟需付1,000韩元。车位有限，影院建议乘公共交通。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" width="1280" height="720" alt="从오이도역1号出口步行约1500米可到达。" loading="lazy" decoding="async">
-  <figcaption>从오이도역1号出口步行约1500米可到达。</figcaption>
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="从오이도역1号口步行约15分钟。" loading="lazy" decoding="async">
+  <figcaption>从오이도역1号口步行约15分钟。</figcaption>
 </figure>
 
 ## ⑤ 公共交通路线
@@ -74,18 +74,19 @@ translationKey: "megabox-siheung-baegot-parking"
 <table class="cinema-transit-guide">
   <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
   <tbody>
-    <tr><th scope="row">地铁或铁路</th><td>오이도역 → 1号出口 → 步行约1500米</td></tr>
+    <tr><th scope="row">地铁或铁路</th><td>오이도역 → 1号出口 → 步行约15分钟（1.5公里）</td></tr>
+    <tr><th scope="row">公交</th><td>오이도역25944号站牌 → 99-2路；25966号站牌 → 11-A、11-B或11-C路。</td></tr>
   </tbody>
 </table>
 
-从乌耳岛站（오이도역）1号口出站，影院指引的步行距离约1.5公里。
+4号线和水仁盆唐线均停靠오이도역。若换乘公交，可按影院所列的站前站牌编号查找上车点，再在地图上确认离M Plus最近的下车点。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4291">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabaegot-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabaegot-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

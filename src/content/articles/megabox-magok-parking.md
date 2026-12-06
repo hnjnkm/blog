@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
+cover: "/images/covers/megabox-magok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 마곡 주차"
 coverCaption: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다."
@@ -36,13 +36,15 @@ coverCaption: "4층 매표소에서 인증하면 입차부터 3시간 무료입�
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/magok-entry.webp" width="1280" height="720" alt="퀸즈파크나인 지하주차장을 이용합니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/magok-entry-single.webp" width="1280" height="720" alt="퀸즈파크나인 지하주차장을 이용합니다." loading="lazy" decoding="async">
   <figcaption>퀸즈파크나인 지하주차장을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-퀸즈파크나인 지하주차장을 이용합니다. 영화관은 B동 4층이며 공식 안내에 세부 주차층은 표시돼 있지 않습니다. 내비에서 공항대로 247과 퀸즈파크나인을 함께 확인합니다. 지점이 안내하는 영화관은 B동입니다.
+퀸즈파크나인 지하주차장을 이용합니다. 영화관은 B동 4층이며 공식 안내에 세부 주차층은 표시돼 있지 않습니다. 내비에서 공항대로 247과 퀸즈파크나인을 함께 확인합니다.
+
+지하에 차를 댄 뒤에는 영화관이 있는 B동으로 이동합니다. 상가 출입구에서 퀸즈파크나인 이름만 확인하고 다른 동으로 올라가면 4층 매표소를 다시 찾아야 합니다. 주차 위치와 함께 어느 동의 입구로 올라왔는지를 기억해두면 돌아갈 때도 편합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/magok-validation.webp" width="1280" height="720" alt="4층 매표소에서 주차 인증을 먼저 받습니다." loading="lazy" decoding="async">
@@ -73,6 +75,7 @@ coverCaption: "4층 매표소에서 인증하면 입차부터 3시간 무료입�
   <thead><tr><th scope="col">수단</th><th scope="col">역·정류장과 이동 방법</th></tr></thead>
   <tbody>
     <tr><th scope="row">지하철·철도</th><td>발산역 → 9번 출구 → 도보 약 300m</td></tr>
+    <tr><th scope="row">버스</th><td>발산역 9번 출구 부근 → 6630·6632·6645·6648·N65번</td></tr>
   </tbody>
 </table>
 

@@ -53,6 +53,8 @@ coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 하루 �
 
 CGV 앱의 모바일 티켓이나 현장 티켓판매기에서 셀프 주차인증을 합니다.
 
+하루 한 번만 제공되는 할인이라 차를 먼저 빼고 같은 날 다시 들어올 계획이라면 두 번째 입차를 무료로 계산하지 않습니다. 나가기 전에는 앱이나 티켓판매기에서 인증을 마쳤는지 확인하고, 체류 시간이 3시간을 넘었다면 초과분을 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="3시간 30분을 이용하면 인증 후 4,000원입니다." loading="lazy" decoding="async">
   <figcaption>3시간 30분을 이용하면 인증 후 4,000원입니다.</figcaption>

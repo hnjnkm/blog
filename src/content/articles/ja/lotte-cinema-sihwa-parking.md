@@ -22,7 +22,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sihwa-rates-en.webp" alt="入庫から最大3時間無料です。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sihwa-rates-en-single.webp" alt="入庫から最大3時間無料です。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>入庫から最大3時間無料です。</figcaption>
 </figure>
 
@@ -50,6 +50,8 @@ translationKey: "lotte-cinema-sihwa-parking"
 
 ロッテリア（롯데리아）が見える左側の通路へ入ります。右側のモバクサ・プデチゲ（모박사 부대찌개）側は別の建物です。徒歩の場合は正往駅（정왕역）1番出口から横断歩道を渡り、右へ約50m進みます。
 
+屋外駐車場は正往駅と反対側のパリバゲット（파리바게뜨）方面です。Tmapやカカオナビで「롯데시네마 시화」を検索し、登録時に駐車した場所と適用料金を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/sihwa-register.webp" alt="車両登録は3階で行います。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>車両登録は3階で行います。</figcaption>
@@ -70,10 +72,16 @@ translationKey: "lotte-cinema-sihwa-parking"
   <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
   <tbody>
     <tr><th scope="row">鉄道</th><td>정왕역 → 1番出口 → 徒歩約50m</td></tr>
+    <tr><th scope="row">バス</th><td>정왕역正面または映画館裏側（Eマート方面）→ 7・20-1・25・26・28番など</td></tr>
   </tbody>
 </table>
 
-屋外駐車場は正往駅と反対側のパリバゲット（파리바게뜨）方面です。Tmapやカカオナビで「롯데시네마 시화」を検索し、登録時に駐車した場所と適用料金を確認します。
+정왕역の1番出口前で横断歩道を渡り、右へ約50m進みます。左側の映画館の建物に入り、エレベーターで3階へ上がります。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-source-single.webp" alt="公式案内で映画館の建物と外部駐車場の位置を確認します。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>公式案内で映画館の建物と外部駐車場の位置を確認します。</figcaption>
+</figure>
 
 ## ⑤ 公式案内とアクセス
 

@@ -64,6 +64,8 @@ coverCaption: "당일 영화표를 정산할 때 제시하면 입차 기준 3시
 
 혼잡하면 입차가 안 되거나 입출차에 30분 이상 걸릴 수 있습니다. 주차장 운영시간과 차량 수용 여부는 에스앤지서비스(02-3409-5568)에 확인합니다.
 
+차량을 맡길 수 있는지 영화관에 도착한 뒤에야 확인하면 상영 시간을 놓칠 수 있습니다. 차체가 높은 차량이라면 주차 운영사에 수용 여부를 먼저 확인하거나, 지하철 5·7호선 군자역 7번 출구에서 걸어오는 편을 고려합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="군자역 7번 출구에서 도보 약 3분 거리입니다." loading="lazy" decoding="async">
   <figcaption>군자역 7번 출구에서 도보 약 3분 거리입니다.</figcaption>

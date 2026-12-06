@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Byeongjeom"
 coverCaption: "Lotte Cinema Byeongjeom da 3 h 30 min gratis si registras en la planta 8. Taean Plaza ya no tiene convenio."
@@ -40,7 +40,7 @@ Lotte Cinema Byeongjeom da 3 h 30 min gratis si registras en la planta 8. Taean 
 Compras que cumplan las condiciones en el edificio pueden añadir 2 h 30 min, hasta sumar seis horas. No se publica la tarifa ordinaria que sigue al tiempo gratuito.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de los bloques A y B de Cine Charmant." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-entry-single.webp" width="1280" height="720" alt="Usa el garaje subterráneo de los bloques A y B de Cine Charmant." loading="lazy" decoding="async">
   <figcaption>Usa el garaje subterráneo de los bloques A y B de Cine Charmant.</figcaption>
 </figure>
 
@@ -48,8 +48,10 @@ Compras que cumplan las condiciones en el edificio pueden añadir 2 h 30 min, ha
 
 Busca 효행로 1052, Hwaseong. Entra por detrás, por el lado del antiguo Lotte Super. El convenio con 태안프라자 terminó y allí se paga por separado.
 
+Si una guía antigua menciona Taean Plaza, confirma las condiciones vigentes en la página de la sucursal.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-validation.webp" width="1280" height="720" alt="En el vestíbulo de la planta 8 del bloque A." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-validation-single.webp" width="1280" height="720" alt="En el vestíbulo de la planta 8 del bloque A." loading="lazy" decoding="async">
   <figcaption>En el vestíbulo de la planta 8 del bloque A.</figcaption>
 </figure>
 
@@ -58,7 +60,7 @@ Busca 효행로 1052, Hwaseong. Entra por detrás, por el lado del antiguo Lotte
 Sube en ascensor y usa la tableta para la liquidación anticipada. Si sales sin hacerlo, se genera un cargo y la sucursal indica que es difícil obtener un reembolso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/byeongjeom-overflow.webp" width="1280" height="720" alt="Si vuelves dentro de los 30 minutos posteriores a la salida, no se aplica el descuento." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/byeongjeom-overflow-single.webp" width="1280" height="720" alt="Si vuelves dentro de los 30 minutos posteriores a la salida, no se aplica el descuento." loading="lazy" decoding="async">
   <figcaption>Si vuelves dentro de los 30 minutos posteriores a la salida, no se aplica el descuento.</figcaption>
 </figure>
 
@@ -67,7 +69,7 @@ Sube en ascensor y usa la tableta para la liquidación anticipada. Si sales sin 
 La tarifa indicada para ese segundo acceso es de 700 wones cada 10 minutos. Una estancia de 30 minutos en esas condiciones costaría 2.100 wones.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit.webp" width="1280" height="720" alt="Desde 병점역, toma el autobús 7 · 8 · 27 hasta 롯데시네마." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-single.webp" width="1280" height="720" alt="Desde 병점역, toma el autobús 7 · 8 · 27 hasta 롯데시네마." loading="lazy" decoding="async">
   <figcaption>Desde 병점역, toma el autobús 7 · 8 · 27 hasta 롯데시네마.</figcaption>
 </figure>
 
@@ -80,14 +82,12 @@ La tarifa indicada para ese segundo acceso es de 700 wones cada 10 minutos. Una 
   </tbody>
 </table>
 
-Si una guía antigua menciona Taean Plaza, confirma las condiciones vigentes en la página de la sucursal.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

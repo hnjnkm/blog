@@ -38,7 +38,7 @@ translationKey: "megabox-namyangju-space-one-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="最初の上映の30分前に開場します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/spaceone-entry-single.webp" width="1280" height="720" alt="最初の上映の30分前に開場します。" loading="lazy" decoding="async">
   <figcaption>最初の上映の30分前に開場します。</figcaption>
 </figure>
 
@@ -64,6 +64,10 @@ translationKey: "megabox-namyangju-space-one-parking"
 
 平日の営業時間外と土日祝の21時以降は地下M区画から1番ホールを利用します。現地で駐車場所が変更される場合があります。
 
+ナビは다산순환로 50に設定します。10時30分〜21時はアウトレットの通常の案内に従います。
+
+週末の朝と21時以降では案内される駐車区画が異なります。朝はSPACE Aの4番ゲートまで歩く時間を見込み、遅い回では地下M区画の1番ホールを帰りの目印にします。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="다산역の2番出口から徒歩約13分です。" loading="lazy" decoding="async">
   <figcaption>다산역の2番出口から徒歩約13分です。</figcaption>
@@ -77,8 +81,6 @@ translationKey: "megabox-namyangju-space-one-parking"
     <tr><th scope="row">鉄道</th><td>다산역 → 2番出口 → 徒歩約13分</td></tr>
   </tbody>
 </table>
-
-ナビは다산순환로 50に設定します。10時30分〜21時はアウトレットの通常の案内に従います。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>

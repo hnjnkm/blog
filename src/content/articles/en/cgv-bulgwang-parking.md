@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-editorial.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-single.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Bulgwang parking"
 coverCaption: "Show your film ticket at CGV on level 11 to buy a three-hour parking pass for ₩1,000."
@@ -38,7 +38,7 @@ Show your film ticket at CGV on level 11 to buy a three-hour parking pass for �
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/bulgwang-entry.webp" width="1280" height="720" alt="Park on B3–B8 at NC Department Store in Palm Square." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/bulgwang-entry-single.webp" width="1280" height="720" alt="Park on B3–B8 at NC Department Store in Palm Square." loading="lazy" decoding="async">
   <figcaption>Park on B3–B8 at NC Department Store in Palm Square.</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ Park on B3–B8 at NC Department Store in Palm Square. Search for 불광로 20. 
 ## ③ Validation and exit
 
 Show your film ticket at CGV on level 11, buy the pass and validate it on exit.
+
+The ₩1,000 is the price of the three-hour pass sold on level 11. Pick up the pass and keep it with your cinema ticket before leaving the auditorium level, so you have it when you reach the exit barrier.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-overflow.webp" width="1280" height="720" alt="With the pass, a 3-hour-30-minute stay costs ₩2,000 in total." loading="lazy" decoding="async">

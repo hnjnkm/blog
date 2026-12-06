@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-editorial.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Suwon Starfield"
 coverCaption: "Aparcar en Starfield Suwon es gratis durante las primeras 6 h."
@@ -47,7 +47,7 @@ Aparcar en Starfield Suwon es gratis durante las primeras 6 h. Las 6 h gratuitas
 El edificio principal tiene garaje en B3–B8. Si está lleno, el operador señala B1–B2 del parque Daeyupyeong. Fuera de 10:00 a 22:00, entra por el acceso oeste, del lado de la estación Hwaseo, y aparca en B3. Toma el ascensor de E Hall hasta la planta 7.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-validation.webp" width="1280" height="720" alt="Las 6 h gratuitas forman parte de la tarifa general del centro." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="Las 6 h gratuitas forman parte de la tarifa general del centro." loading="lazy" decoding="async">
   <figcaption>Las 6 h gratuitas forman parte de la tarifa general del centro.</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ Las 6 h gratuitas forman parte de la tarifa general del centro. El cine no indic
 ## ④ Qué conviene comprobar
 
 Una estancia de 6 h 20 min cuesta ₩1.000. Si sales tarde del cine, cuenta también el tiempo de regreso al garaje.
+
+Si también vas a comer o comprar, cuenta las seis horas desde la entrada del coche. Fuera del horario del centro, recuerda el vestíbulo E del sótano 3 y el acceso oeste, por la estación de Hwaseo. El gestor señala Daeyupyeong Park como alternativa si se llena.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="Desde 화서역, salida 4, a unos 5 min a pie." loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ Una estancia de 6 h 20 min cuesta ₩1.000. Si sales tarde del cine, cuenta tamb
 A pie, busca la puerta este 3 junto a la escultura del conejo y sigue hacia E Hall. Desde la salida 4 de Hwaseo (화서역) hay unos cinco minutos.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0062">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

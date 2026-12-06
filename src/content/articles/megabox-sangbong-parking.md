@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
+cover: "/images/covers/megabox-sangbong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 상봉 주차"
 coverCaption: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다."
@@ -36,13 +36,15 @@ coverCaption: "상영관에 들어갈 때 차량번호를 등록하면 입차부
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="안산빌딩 지하 1층 타워식 주차장입니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/sangbong-entry-single.webp" width="1280" height="720" alt="안산빌딩 지하 1층 타워식 주차장입니다." loading="lazy" decoding="async">
   <figcaption>안산빌딩 지하 1층 타워식 주차장입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
 안산빌딩 지하 1층 타워식 주차장입니다. 차체가 높은 SUV·RV는 타워를 이용할 수 없습니다. 내비에 망우로30길 3과 안산빌딩을 확인합니다. 기계식이라 입차뿐 아니라 출차도 밀릴 수 있습니다.
+
+운전할 차가 SUV나 RV라면 영화관 타워를 전제로 출발하지 않습니다. 다른 차로 바꾸기 어렵다면 중랑역에서 걷는 방법을 먼저 비교합니다. 외부 주차장을 쓰는 경우 그곳의 요금과 차량 제한을 별도로 확인합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="상영관 입장 시 차량번호를 등록하고 추가 요금은 카드로 결제합니다." loading="lazy" decoding="async">

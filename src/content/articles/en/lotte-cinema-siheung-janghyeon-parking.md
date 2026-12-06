@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Siheung Janghyeon parking"
 coverCaption: "Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the film. Park near Flandre Gate A."
@@ -40,7 +40,7 @@ Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the 
 If the system counts 3 hours and 20 minutes, extra time costs ₩2,000. The branch does not specify when the free clock starts or how partial intervals are billed.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="Turn right inside the underground car park and continue straight." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/janghyeon-entry-single.webp" width="1280" height="720" alt="Turn right inside the underground car park and continue straight." loading="lazy" decoding="async">
   <figcaption>Turn right inside the underground car park and continue straight.</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ If the system counts 3 hours and 20 minutes, extra time costs ₩2,000. The bran
 Navigate to 155 Janghyeonneunggok-ro (장현능곡로 155) or 시흥플랑드르 주차장. Park near Gate A and use the lifts to reach level 6.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/janghyeon-validation.webp" width="1280" height="720" alt="Complete registration before watching the movie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/janghyeon-validation-single.webp" width="1280" height="720" alt="Complete registration before watching the movie." loading="lazy" decoding="async">
   <figcaption>Complete registration before watching the movie.</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ The official guide takes you through Gate 2 by exit 4 of 시흥능곡역 on the 
   </tbody>
 </table>
 
-Confirm 장현능곡로 155 on the map. Lotte Cinema Sihwa is a different branch.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

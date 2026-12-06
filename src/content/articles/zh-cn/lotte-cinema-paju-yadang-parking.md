@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州野塘停车"
 coverCaption: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。"
@@ -55,8 +55,10 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 
 进入7层影厅区时，在停车登记机输入车牌号。
 
+到6楼后继续走向影厅，在7楼用登记机输入车牌。下车时记好号码，就能在开场前完成登记。超时费用的缴费位置可查看楼内指引。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="超出免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pajuyadang-overflow-single.webp" width="1280" height="720" alt="超出免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
   <figcaption>超出免费时长30分钟需付1,500韩元。</figcaption>
 </figure>
 

@@ -38,13 +38,15 @@ translationKey: "cgv-ori-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/ori-entry.webp" width="1280" height="720" alt="CGVスクエア地下2〜4階です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/ori-entry-single.webp" width="1280" height="720" alt="CGVスクエア地下2〜4階です。" loading="lazy" decoding="async">
   <figcaption>CGVスクエア地下2〜4階です。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
 
 CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱135、4階の柱93の前にあります。 ロビーへは5号機が便利です。3号機で降りると退場通路に出るので、案内表示に沿ってロビーへ向かいます。
+
+5号機を探すときは、駐車した地下階に対応する柱番号を確認します。階も控えておけば、4階ロビーでチケットを認証した後、迷わず車に戻れます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ori-validation.webp" width="1280" height="720" alt="出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。" loading="lazy" decoding="async">
@@ -65,8 +67,8 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 認証後に4時間20分停めると1,000ウォンです。認証なしで出庫すると映画割引が適用されません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ori-parking-transit.webp" width="1280" height="720" alt="오리역の6番出口から徒歩約80mです。" loading="lazy" decoding="async">
-  <figcaption>오리역の6番出口から徒歩約80mです。</figcaption>
+  <img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" width="1280" height="720" alt="오리역の6番出口から約80m直進して横断歩道を渡ります。" loading="lazy" decoding="async">
+  <figcaption>오리역の6番出口から約80m直進して横断歩道を渡ります。</figcaption>
 </figure>
 
 ## ⑤ 公共交通での行き方
@@ -74,11 +76,11 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 <table class="cinema-transit-guide">
   <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
   <tbody>
-    <tr><th scope="row">鉄道</th><td>오리역 → 6番出口 → 徒歩約80m</td></tr>
+    <tr><th scope="row">鉄道</th><td>오리역 → 6番出口 → 約80m直進 → 横断歩道 → CGVスクエア4階</td></tr>
   </tbody>
 </table>
 
-梧里駅（오리역）6番出口から約80m直進して横断歩道を渡ります。
+梧里駅の6番出口から約80m直進して横断歩道を渡ります。渡って右手に見えるCGVスクエアの4階が映画館です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0004001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/ori-validation.webp" alt="" loading="lazy"></span>
@@ -86,6 +88,6 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

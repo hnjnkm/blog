@@ -66,6 +66,8 @@ translationKey: "lotte-cinema-suji-parking"
 
 与商场或超市消费优惠合计，最多免费6小时。仅观影的免费额度为3小时30分钟。
 
+14:00入场、只用影院优惠时，免费停车到17:30。如果散场后还要吃饭或购物，结账时问清商家优惠和登记方式，最后到缴费机确认合并后的金额。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="从성복역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从성복역1号出口前往影院所在楼层。</figcaption>

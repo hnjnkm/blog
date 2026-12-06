@@ -48,6 +48,10 @@ Veinte minutos por encima del tramo gratuito cuestan ₩1.000.
 
 Gira a la izquierda entre No Brand (노브랜드) y el outlet. Busca la zona 7 de A a C. Desde B4 o B5, sube en escalera mecánica hasta B3 y cambia al ascensor.
 
+El bar está en la planta 6 y las salas, en la 7. Deja margen si vas en fin de semana.
+
+Si aparcas en los sótanos 4 o 5, sube al sótano 3 para tomar el ascensor del cine. Al entrar desde No Brand, sigue el cartel del garaje subterráneo del outlet, donde se aplica el descuento.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="Escanea el código de parking al pie del billete impreso o en 바로티켓, en la app. Hay cajeros en la planta 7, junto a los ascensores de B2–B3 y las escaleras mecánicas de B2–B5." loading="lazy" decoding="async">
   <figcaption>Escanea el código de parking al pie del billete impreso o en 바로티켓, en la app. Hay cajeros en la planta 7, junto a los ascensores de B2–B3 y las escaleras mecánicas de B2–B5.</figcaption>
@@ -80,8 +84,6 @@ El aparcamiento exterior, la torre y los parkings del mercado y del supermercado
     <tr><th scope="row">Autobús</th><td>동구동행정복지센터 → Autobús 96 · 167-1 · 6</td></tr>
   </tbody>
 </table>
-
-El bar está en la planta 6 y las salas, en la 7. Deja margen si vas en fin de semana.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>

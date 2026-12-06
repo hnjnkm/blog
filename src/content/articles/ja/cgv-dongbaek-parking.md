@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGVトンベクの駐車場"
 coverCaption: "CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時間無料です。精算から20分以内に出庫します。"
@@ -49,7 +49,7 @@ CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時�
 ナビで「동백죽전대로 444」を検索します。建物「쥬네브썬월드빌딩」はオジョン交差点近くの湖公園付近です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="鑑賞後に無人精算機で当日のチケットを読み取らせます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="鑑賞後に無人精算機で当日のチケットを読み取らせます。" loading="lazy" decoding="async">
   <figcaption>鑑賞後に無人精算機で当日のチケットを読み取らせます。</figcaption>
 </figure>
 
@@ -80,14 +80,14 @@ CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時�
   </tbody>
 </table>
 
-休館日もあるため、出発前に公式ページで希望日の上映を確認します。
+龍仁軽電鉄の어정역から竹田・城南方面へ約10分歩きます。オジョン交差点の湖公園付近にあるジュネブサンワールドビルが目印です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

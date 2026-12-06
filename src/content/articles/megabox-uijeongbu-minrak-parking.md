@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 의정부민락 주차"
 coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 영화표를 제시하면 입차부터 3시간 무료이며, 이후 30분당 1,500원입니다."
@@ -29,7 +29,7 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>30분당 1,500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>지하 1~3층에 주차하고 5층 로비로 올라갑니다. 내비에는 ‘의정부시 오목로205번길 55’ 또는 ‘메가박스 의정부민락’을 입력합니다. 건물에 도착하면 메가타워 지하 주차장 안내를 따릅니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>지하 1–3층에 주차하고 5층 로비로 올라갑니다. 내비에는 ‘의정부시 오목로205번길 55’ 또는 ‘메가박스 의정부민락’을 입력합니다. 건물에 도착하면 메가타워 지하 주차장 안내를 따릅니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>5층 통합 매표·매점에 당일 영화표를 보여줍니다. 상영관 입장층은 상영관 번호에 따라 6층 또는 8층이므로, 상영관으로 바로 올라가기 전에 5층에서 인증을 받으면 다시 내려오는 수고를 줄일 수 있습니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
   </tbody>
@@ -38,8 +38,8 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
 14시 입차 후 17시 30분 출차라면 관람 할인 적용 시 1,500원입니다. 초과요금은 신용카드만 받습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="지하 1~3층에 주차하고 5층 로비로 올라갑니다." loading="lazy" decoding="async">
-  <figcaption>지하 1~3층에 주차하고 5층 로비로 올라갑니다.</figcaption>
+  <img src="../../images/cinema/minrak-entry-single.webp" width="1280" height="720" alt="지하 1–3층에 주차하고 5층 로비로 올라갑니다." loading="lazy" decoding="async">
+  <figcaption>지하 1–3층에 주차하고 5층 로비로 올라갑니다.</figcaption>
 </figure>
 
 ## ② 메가타워 어디에 주차하나요?
@@ -79,14 +79,12 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
   </tbody>
 </table>
 
-공식 페이지의 극장정보에서 주차를, 상영시간표 탭에서 관람 회차를 확인합니다.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

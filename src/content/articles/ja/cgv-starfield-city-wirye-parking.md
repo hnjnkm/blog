@@ -33,7 +33,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
     <tr><th scope="row">超過料金</th><td>公式案内では無料で、超過料金の記載はありません。</td></tr>
     <tr><th scope="row">駐車場</th><td>映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。   22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。</td></tr>
     <tr><th scope="row">登録・精算</th><td>出庫時に映画券を読み取る必要はありません。 22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。</td></tr>
-    <tr><th scope="row">住所</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+    <tr><th scope="row">住所</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5–8층</td></tr>
   </tbody>
 </table>
 
@@ -48,6 +48,8 @@ translationKey: "cgv-starfield-city-wirye-parking"
 
 映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。
 
+遅い回を見るなら、地上の駐車位置と映画館内の4・5号エレベーターを覚えておきます。22時以降はこの2基で地上1階に下りられます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。" loading="lazy" decoding="async">
   <figcaption>出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。</figcaption>
@@ -58,7 +60,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
 出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/wirye-overflow-single.webp" width="1280" height="720" alt="正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。" loading="lazy" decoding="async">
   <figcaption>正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。</figcaption>
 </figure>
 

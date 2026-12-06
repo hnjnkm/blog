@@ -38,7 +38,7 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="使用AK Plaza地下车库。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongak-entry-single.webp" width="1280" height="720" alt="使用AK Plaza地下车库。" loading="lazy" decoding="async">
   <figcaption>使用AK Plaza地下车库。</figcaption>
 </figure>
 
@@ -77,8 +77,6 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
     <tr><th scope="row">地铁或铁路</th><td>광명역 → 1号出口 → 影院在地下1层</td></tr>
   </tbody>
 </table>
-
-乐天影院光明奥特莱斯在另一处地址。前往Megabox请核对양지로 17。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0029">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-validation.webp" alt="" loading="lazy"></span>

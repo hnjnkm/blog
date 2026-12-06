@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-editorial.jpg"
+cover: "/images/covers/cgv-sopung-parking-single.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Sopung parking"
 coverCaption: "A same-day ticket gives three hours free every day. Keep the receipt for a CGV concession purchase of at least ₩10,000 to qualify for one extra hour. Combined discounts are capped at four free hours."
@@ -33,7 +33,7 @@ A same-day ticket gives three hours free every day. Keep the receipt for a CGV c
     <tr><th scope="row">Overage</th><td>After the allowance, parking is ₩1,000 per 30 minutes.</td></tr>
     <tr><th scope="row">Car park</th><td>Use the underground garage at Bucheon Terminal Sopung. The cinema announced partial restrictions on B2 with B1 and B3 open.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>Keep your same-day ticket and any eligible concessions receipt. Ask the cinema where to apply the discount before driving out.</td></tr>
-    <tr><th scope="row">Address</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6~7층</td></tr>
+    <tr><th scope="row">Address</th><td>경기 부천시 원미구 송내대로 239, 부천터미널소풍 6–7층</td></tr>
   </tbody>
 </table>
 

@@ -40,7 +40,7 @@ En Megabox Paju Geumchon (메가박스 파주금촌), registra la matrícula en 
 Si entras a las 13:30, el descuento llega hasta las 16:30. Tras validar, salir a las 16:50 cuesta ₩1.000 por los 20 minutos extra.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-garage-ira.webp" width="1280" height="720" alt="Aparca en B1 o B2 y sube a la cuarta planta." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-garage-ira-single.webp" width="1280" height="720" alt="Aparca en B1 o B2 y sube a la cuarta planta." loading="lazy" decoding="async">
   <figcaption>Aparca en B1 o B2 y sube a la cuarta planta.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Busca 중앙로 328 en el navegador, en Paju. Aparca en el sótano del edificio,
 Facilita la matrícula en la taquilla (매표소). Ten a mano la reserva del día y confirma el registro antes de volver al coche. El exceso se paga al salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/geumchon-overflow-ira.webp" width="1280" height="720" alt="El aparcamiento público cercano tiene sus propias tarifas." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/geumchon-overflow-ira-single.webp" width="1280" height="720" alt="El aparcamiento público cercano tiene sus propias tarifas." loading="lazy" decoding="async">
   <figcaption>El aparcamiento público cercano tiene sus propias tarifas.</figcaption>
 </figure>
 

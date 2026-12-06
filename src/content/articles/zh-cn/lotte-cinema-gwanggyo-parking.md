@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光教停车"
 coverCaption: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。"
@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 停在乐天商场地下2至4层C4至C6号柱附近，乘影院电梯到4层。 10点30分前按早场指引走中央或右侧电梯；10点30分后影院营业期间可使用所有电梯。
 
+看早场时记下地下停车层和C区柱号。散场后带着电影票条码，到同一个电梯厅正面的机器缴费。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。" loading="lazy" decoding="async">
   <figcaption>在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。</figcaption>
@@ -56,7 +58,7 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="影院内不能结算。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="影院内不能结算。" loading="lazy" decoding="async">
   <figcaption>影院内不能结算。</figcaption>
 </figure>
 
@@ -77,8 +79,6 @@ translationKey: "lotte-cinema-gwanggyo-parking"
     <tr><th scope="row">地铁或铁路</th><td>광교중앙역 → 4号出口 → 步行约300米</td></tr>
   </tbody>
 </table>
-
-这里是도청로 10的乐天商场，与Galleria内的CGV光教不同。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3030">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-validation.webp" alt="" loading="lazy"></span>

@@ -53,6 +53,8 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 
 종이 또는 모바일 영화표의 주차확인 바코드를 출차 전에 사전정산기에서 읽힙니다. 6시간 20분 주차하면 영화 할인 적용 시 1,000원입니다.
 
+AK플라자에 도착하면 42·46번 기둥 근처 HALL 4를 귀가 기준점으로 기억해둡니다. 출차 전 휴대폰이나 종이표에서 주차확인 바코드를 준비하고, 사전정산기가 할인 후 금액을 표시하는지 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="공영주차장은 진입로를 찾는 표지입니다." loading="lazy" decoding="async">
   <figcaption>공영주차장은 진입로를 찾는 표지입니다.</figcaption>

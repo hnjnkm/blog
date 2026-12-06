@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwanggyo"
 coverCaption: "La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte Mall, el máximo es de 7 h 30 min."
@@ -46,6 +46,8 @@ La entrada del día da 3 h 30 min gratis desde el acceso. Con compras en Lotte M
 
 Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la planta 4. Para el acceso temprano antes de las 10:30, usa el ascensor central o el de la derecha. A partir de las 10:30 funcionan todos durante el horario del cine.
 
+Para una sesión matinal, apunta el sótano y el número de pilar de la zona C. A la vuelta, lleva el código de la entrada al terminal situado frente al mismo vestíbulo de ascensores.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="El cajero queda frente al ascensor del cine en B2–B4." loading="lazy" decoding="async">
   <figcaption>El cajero queda frente al ascensor del cine en B2–B4.</figcaption>
@@ -56,7 +58,7 @@ Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la plant
 El cajero queda frente al ascensor del cine en B2–B4. Escanea el código del billete impreso o abre 주차권 en 바로티켓.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottegwanggyo-overflow.webp" width="1280" height="720" alt="No hay pago dentro del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="No hay pago dentro del cine." loading="lazy" decoding="async">
   <figcaption>No hay pago dentro del cine.</figcaption>
 </figure>
 
@@ -77,8 +79,6 @@ No hay pago dentro del cine. Si aparcas 4 h con solo el descuento del cine, los 
     <tr><th scope="row">Metro o tren</th><td>광교중앙역 → Salida 4 → A unos 300 m a pie</td></tr>
   </tbody>
 </table>
-
-Busca 도청로 10 en el navegador. CGV Gwanggyo está en otro centro comercial, Galleria.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3030">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottegwanggyo-validation.webp" alt="" loading="lazy"></span>

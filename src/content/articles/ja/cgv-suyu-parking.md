@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
+cover: "/images/covers/cgv-suyu-parking-single.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV水踰の駐車場"
 coverCaption: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。"
@@ -38,7 +38,7 @@ translationKey: "cgv-suyu-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="建物の地下1〜3階に61台分あります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/suyu-entry-single.webp" width="1280" height="720" alt="建物の地下1〜3階に61台分あります。" loading="lazy" decoding="async">
   <figcaption>建物の地下1〜3階に61台分あります。</figcaption>
 </figure>
 
@@ -54,6 +54,8 @@ translationKey: "cgv-suyu-parking"
 ## ③ 登録と出庫
 
 1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。現金は1階の売店に問い合わせます。
+
+映画割引を使う場合、最初の3時間の駐車料金は2,000ウォンです。1階の精算機で使える決済手段を用意します。短時間の立ち寄りでは、一般車の20分無料枠も入庫時刻から数えます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="映画割引で3時間20分なら、基本2,000ウォンと超過1,000ウォンで合計3,000ウォンです。" loading="lazy" decoding="async">

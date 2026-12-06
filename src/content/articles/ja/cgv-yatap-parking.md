@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
+cover: "/images/covers/cgv-yatap-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV野塔の駐車場"
 coverCaption: "映画鑑賞後に券を認証すると、指定の地上駐車場が3時間無料です。"
@@ -63,6 +63,8 @@ translationKey: "cgv-yatap-parking"
 ## ④ 利用前の確認事項
 
 3時間30分停めると、認証後は1,000ウォンです。鑑賞前に精算すると割引が適用されないため、鑑賞後に手続きします。
+
+たとえば13時に地上駐車場に入り、鑑賞後の認証を済ませて16時に出庫すれば無料枠内です。16時30分の出庫は30分超過です。同乗者を先に降ろす場合も、割引を使う車は地上駐車場に入れます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="야탑역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">

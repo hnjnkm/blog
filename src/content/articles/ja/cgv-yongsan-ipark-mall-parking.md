@@ -46,6 +46,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 月・太陽駐車場（달/해주차장）の4〜5.5階を利用します。モール営業時間外は4階のファッションパーク（패션파크）から入り、6階へ上がります。
 
+早朝の回では、駅からの一般通路と駐車場からの経路が異なります。車で来てモールが閉まっている場合は、まず4階のファッションパークゲートを探し、6階の映画館へ上がります。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="鑑賞後にCGVアプリまたは6・7階の券売機で認証します。" loading="lazy" decoding="async">
   <figcaption>鑑賞後にCGVアプリまたは6・7階の券売機で認証します。</figcaption>

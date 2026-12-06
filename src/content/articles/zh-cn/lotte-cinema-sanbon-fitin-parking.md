@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院山本 FITIN 停车"
 coverCaption: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。"
@@ -47,13 +47,15 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 使用FITIN山本店车库。影院标明地下1至4层设有缴费机。 导航核对번영로 485与FITIN山本店。若未在9层结算，可在停车楼层的电梯旁办理。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sanbonfitin-validation.webp" width="1280" height="720" alt="在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sanbonfitin-validation-single.webp" width="1280" height="720" alt="在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。" loading="lazy" decoding="async">
   <figcaption>在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。</figcaption>
 </figure>
 
 ## ③ 登记与离场
 
 在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。
+
+散场后可先在9楼Angel-in-us咖啡店旁缴费，再回车库。如果已经下楼，就在停车层电梯旁找机器，再开向出口。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sanbonfitin-overflow.webp" width="1280" height="720" alt="如果14点进场，仅用观影优惠可免费停到17点。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 从山本站（산본역）2号口向西侧路口走约70米。商场营业时，从1层星巴克旁进楼乘电梯到9层。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3031">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/sanbonfitin-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

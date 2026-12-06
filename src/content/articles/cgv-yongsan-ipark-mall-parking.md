@@ -13,7 +13,7 @@ coverAlt: "CGV 용산아이파크몰 주차"
 coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
 ---
 
-당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다. 달·해주차장 4~5.5층을 이용합니다.
+당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다. 달·해주차장 4–5.5층을 이용합니다.
 
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
 
@@ -29,20 +29,22 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>당일 관람 후 인증하면 3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>10분당 1,500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>달·해주차장 4~5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>달·해주차장 4–5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다.</td></tr>
     <tr><th scope="row">주소</th><td>서울 용산구 한강대로23길 55, 아이파크몰 6층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="달·해주차장 4~5.5층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>달·해주차장 4~5.5층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="달·해주차장 4–5.5층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>달·해주차장 4–5.5층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 어느 주차장과 층을 이용하나요?
 
-달·해주차장 4~5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.
+달·해주차장 4–5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.
+
+이른 회차에는 용산역에서 연결된 일반 쇼핑 동선과 차량 방문 동선을 구분합니다. 차로 왔고 몰이 닫혀 있다면 차를 댄 위치에서 먼저 4층 패션파크 게이트를 찾아 6층 영화관으로 올라갑니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다." loading="lazy" decoding="async">

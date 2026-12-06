@@ -6,10 +6,10 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking-editorial.jpg"
+cover: "/images/covers/cgv-yeouido-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-single.jpg"
 coverStyle: "photo"
-coverAlt: "CGV Yeouido (IFC Mall)"
+coverAlt: "IFC Mall内CGV汝矣岛影院停车指南插图"
 coverCaption: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
 locale: "zh-cn"
 translationKey: "cgv-yeouido-parking"
@@ -22,7 +22,7 @@ translationKey: "cgv-yeouido-parking"
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-rates-en.webp" alt="验票后的3小时停车费按日期区分。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/yeouido-rates-en-single.webp" alt="验票后的3小时停车费按日期区分。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>验票后的3小时停车费按日期区分。</figcaption>
 </figure>
 
@@ -42,7 +42,7 @@ translationKey: "cgv-yeouido-parking"
 只使用观影优惠时，停车3小时30分钟，平日是4,500韩元，周末及节假日是3,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-entry.webp" alt="停车后前往商场L3层的影院。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/yeouido-entry-single.webp" alt="停车后前往商场L3层的影院。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>停车后前往商场L3层的影院。</figcaption>
 </figure>
 
@@ -51,13 +51,15 @@ translationKey: "cgv-yeouido-parking"
 1号停车场靠Parc.1（파크원），2号停车场靠One Sentinel（원센티널）。坐地铁可从汝矣岛站（여의도역）3号出口方向走地下通道。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/yeouido-ticket.webp" alt="在手机票或影院自助机上办理认证。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/yeouido-ticket-single.webp" alt="在手机票或影院自助机上办理认证。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>在手机票或影院自助机上办理认证。</figcaption>
 </figure>
 
 ## ③ 如何办理停车认证
 
 打开当天的CGV手机电影票，点击底部“주차인증”（停车认证），核对车辆与认证状态。手机操作不便时，可使用影院自助机。
+
+CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万、10万、15万韩元分别减免1至5小时。结账时请参与商户登记，并在缴费机核对最终费用。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="从여의도역3号出口步行约10分钟可到达。" width="1280" height="720" loading="lazy" decoding="async">
@@ -70,15 +72,21 @@ translationKey: "cgv-yeouido-parking"
   <thead><tr><th scope="col">交通方式</th><th scope="col">车站及后续路线</th></tr></thead>
   <tbody>
     <tr><th scope="row">地铁或铁路</th><td>여의도역 → 3号出口 → 步行约10分钟</td></tr>
+    <tr><th scope="row">公交</th><td>여의도환승센터 → 261、262、360、662路等</td></tr>
   </tbody>
 </table>
 
-CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万、10万、15万韩元分别减免1至5小时。结账时请参与商户登记，并在缴费机核对最终费用。
+从5号线或9号线여의도역往3号出口方向走，经地下通道的自动步道前往IFC Mall。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgv-yeouido-source-single.webp" alt="IFC Mall的官方价目表按消费金额列出停车优惠时长。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>IFC Mall的官方价目表按消费金额列出停车优惠时长。</figcaption>
+</figure>
 
 ## ⑤ 官方信息与路线
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0112001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-ticket.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-ticket-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>影院官方信息 ↗</strong>
     <span>可查看停车信息和放映时间。</span>
@@ -87,7 +95,7 @@ CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万�
 </a>
 
 <a class="product-link-preview" href="https://m.ifcmallseoul.com/kr/visit/park">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/yeouido-entry-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>路线与停车信息 ↗</strong>
     <span>可查看位置和停车详情。</span>

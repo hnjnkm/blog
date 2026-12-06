@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV坡州ウンジョンの駐車場"
 coverCaption: "CGV坡州ウンジョンは地下の精算機でチケットを認証すると最大6時間無料です。映画館へはメイン棟のC HALLを使います。"
@@ -40,7 +40,7 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 精算上6時間20分なら、認証後の超過料金は1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="目的地はメイン棟「빌리지 센트럴」のC HALLです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-entry-single.webp" width="1280" height="720" alt="目的地はメイン棟「빌리지 센트럴」のC HALLです。" loading="lazy" decoding="async">
   <figcaption>目的地はメイン棟「빌리지 센트럴」のC HALLです。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 「와석순환로515번길 70」をナビで検索し、地下1〜2階に停めます。別棟のC棟ではなく、C HALLの1〜4号エレベーターで4階へ向かいます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-validation.webp" width="1280" height="720" alt="鑑賞後に地下駐車場の無人精算機を使います。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-validation-single.webp" width="1280" height="720" alt="鑑賞後に地下駐車場の無人精算機を使います。" loading="lazy" decoding="async">
   <figcaption>鑑賞後に地下駐車場の無人精算機を使います。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 紙チケットかモバイルチケットを読み取らせ、2時間追加されているか確認します。認証せずに出庫して支払った料金は返金されません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-overflow.webp" width="1280" height="720" alt="10〜22時以外は車と徒歩で経路が異なります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-overflow-single.webp" width="1280" height="720" alt="10〜22時以外は車と徒歩で経路が異なります。" loading="lazy" decoding="async">
   <figcaption>10〜22時以外は車と徒歩で経路が異なります。</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
   </tbody>
 </table>
 
-出発前に最初と最後の上映時刻を公式ページで確認します。ウンジョンの別の映画館と間違えないよう住所も照合します。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

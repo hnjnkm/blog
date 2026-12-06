@@ -46,6 +46,8 @@ Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You
 
 Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, enter through the level 4 Fashion Park gate (패션파크) and go to the cinema on level 6.
 
+For an early show, the station route and the route from the garages differ. If you drive and the mall is closed, look for the Fashion Park gate on level 4, then head up to the cinema on level 6.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Validate after the film in the CGV app or at a level 6 or 7 ticket machine." loading="lazy" decoding="async">
   <figcaption>Validate after the film in the CGV app or at a level 6 or 7 ticket machine.</figcaption>

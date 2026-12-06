@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Paju Yadang parking"
 coverCaption: "Register your plate when entering level 7 for 3 hours 30 minutes free."
@@ -55,8 +55,10 @@ Navigate to Samyung Cinema (삼융시네마), 경의로 1074. Lotte’s notice d
 
 Enter your plate at the parking registration terminal on level 7 as you enter the screening area.
 
+Once you reach level 6, continue towards the auditoriums and use the registration machine on level 7. Keep your plate number handy to register before the show. The cinema identifies the registration point, while the building signs are the place to check where to pay any overage.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="A stay 30 minutes beyond the free allowance costs ₩1,500." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pajuyadang-overflow-single.webp" width="1280" height="720" alt="A stay 30 minutes beyond the free allowance costs ₩1,500." loading="lazy" decoding="async">
   <figcaption>A stay 30 minutes beyond the free allowance costs ₩1,500.</figcaption>
 </figure>
 

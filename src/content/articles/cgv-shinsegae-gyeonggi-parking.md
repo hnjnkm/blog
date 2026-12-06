@@ -42,7 +42,7 @@ coverCaption: "티켓 인증 시 입차 기준 평일 3시간 무료, 주말·�
 
 ## ② 어느 주차장과 층을 이용하나요?
 
-백화점 주차동 8층 연결통로는 백화점 6층으로 이어집니다. 거기서 9층 CGV로 올라갑니다. 영업시간 외 입차는 본관 지하주차장과 전용 엘리베이터 1~4호기를 이용합니다.
+백화점 주차동 8층 연결통로는 백화점 6층으로 이어집니다. 거기서 9층 CGV로 올라갑니다. 영업시간 외 입차는 본관 지하주차장과 전용 엘리베이터 1–4호기를 이용합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="관람 후 주차장 정산기에서 영화표 바코드를 읽힙니다." loading="lazy" decoding="async">
@@ -61,6 +61,8 @@ coverCaption: "티켓 인증 시 입차 기준 평일 3시간 무료, 주말·�
 ## ④ 할인 합산과 예외
 
 초과요금은 10분당 1,000원입니다. 토요일에 3시간 20분 주차했다면 관람 할인 적용 시 3,000원입니다.
+
+평일과 주말의 주차 시간이 같아도 첫 3시간 요금은 다릅니다. 예를 들어 오후 1시에 입차해 오후 4시에 출차하면, 티켓을 인증했을 때 평일 한시 혜택 적용 중에는 무료이고 토요일이나 공휴일에는 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="죽전역 2번 출구에서 9층 영화관으로 이동합니다." loading="lazy" decoding="async">

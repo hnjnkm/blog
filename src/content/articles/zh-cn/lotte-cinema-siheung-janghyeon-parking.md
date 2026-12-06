@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院始兴长岘停车"
 coverCaption: "乐天影院始兴长岘在观影前登记后可免费停车3小时。驶入地下后右转，前往 Flandre A门附近。"
@@ -40,7 +40,7 @@ translationKey: "lotte-cinema-siheung-janghyeon-parking"
 若系统计时3小时20分钟，超时费用为2,000韩元。官方未说明免费时长的起算方式或零头计费规则。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="进入地下停车场后右转直行。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/janghyeon-entry-single.webp" width="1280" height="720" alt="进入地下停车场后右转直行。" loading="lazy" decoding="async">
   <figcaption>进入地下停车场后右转直行。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ translationKey: "lotte-cinema-siheung-janghyeon-parking"
 导航到「장현능곡로 155」或「시흥플랑드르 주차장」。在 A Gate 附近停车后，乘电梯上6层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/janghyeon-validation.webp" width="1280" height="720" alt="请在观影前办完停车登记。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/janghyeon-validation-single.webp" width="1280" height="720" alt="请在观影前办完停车登记。" loading="lazy" decoding="async">
   <figcaption>请在观影前办完停车登记。</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ translationKey: "lotte-cinema-siheung-janghyeon-parking"
   </tbody>
 </table>
 
-地图请核对「장현능곡로 155」。始兴的乐天影院始华是另一家分店。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -38,7 +38,7 @@ Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche e
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gwangmyeongak-entry.webp" width="1280" height="720" alt="Usa el garaje de AK Plaza." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gwangmyeongak-entry-single.webp" width="1280" height="720" alt="Usa el garaje de AK Plaza." loading="lazy" decoding="async">
   <figcaption>Usa el garaje de AK Plaza.</figcaption>
 </figure>
 
@@ -77,8 +77,6 @@ A tarifa ordinaria, 40 min extra serían ₩4.000. La oficina del garaje atiende
     <tr><th scope="row">Metro o tren</th><td>광명역 → Salida 1 → Cine en B1</td></tr>
   </tbody>
 </table>
-
-Elige 양지로 17. Lotte Cinema Gwangmyeong Outlets está en otra dirección.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0029">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gwangmyeongak-validation.webp" alt="" loading="lazy"></span>

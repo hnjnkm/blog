@@ -51,7 +51,7 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
 ナビには「포천씨네파크」または「포천시 소흘읍 호국로 689」と入力します。到着したら地下1階や建物前後の駐車場の表示を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-validation.webp" width="1280" height="720" alt="紙とモバイルではコードの位置が違います。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-validation-single.webp" width="1280" height="720" alt="紙とモバイルではコードの位置が違います。" loading="lazy" decoding="async">
   <figcaption>紙とモバイルではコードの位置が違います。</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
 紙のチケットは下部のバーコード、モバイルチケットは上部のQRコードを遮断機で読み取ります。出口に並ぶ前にチケットを用意しておきます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pocheon-overflow.webp" width="1280" height="720" alt="2本以上見ても無料枠は合算されません。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pocheon-overflow-single.webp" width="1280" height="720" alt="2本以上見ても無料枠は合算されません。" loading="lazy" decoding="async">
   <figcaption>2本以上見ても無料枠は合算されません。</figcaption>
 </figure>
 
@@ -81,8 +81,6 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
     <tr><th scope="row">バス</th><td>송우리터미널 → 徒歩約4分</td></tr>
   </tbody>
 </table>
-
-目的地を選ぶときは、地図に表示される住所が「호국로 689」か確認します。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>

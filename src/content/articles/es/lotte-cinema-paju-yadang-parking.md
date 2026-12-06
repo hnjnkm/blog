@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Paju Yadang"
 coverCaption: "Registra la matrícula al acceder a la planta 7 para obtener 3 h 30 min gratis."
@@ -55,8 +55,10 @@ Busca Samyung Cinema (삼융시네마), 경의로 1074. La ficha no identifica p
 
 Al entrar en la planta 7, introduce la matrícula en el terminal de validación.
 
+Una vez en la planta 6, sigue hacia las salas y usa el terminal de registro de la planta 7. Apunta la matrícula al bajar del coche para registrarla antes de la sesión. Consulta la señalización del edificio para saber dónde abonar el exceso.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/pajuyadang-overflow.webp" width="1280" height="720" alt="Treinta minutos extra cuestan ₩1.500." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/pajuyadang-overflow-single.webp" width="1280" height="720" alt="Treinta minutos extra cuestan ₩1.500." loading="lazy" decoding="async">
   <figcaption>Treinta minutos extra cuestan ₩1.500.</figcaption>
 </figure>
 

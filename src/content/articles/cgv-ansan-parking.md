@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
+cover: "/images/covers/cgv-ansan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 안산 주차"
 coverCaption: "영화 티켓을 인증하면 3시간 무료입니다."
@@ -29,20 +29,22 @@ coverCaption: "영화 티켓을 인증하면 3시간 무료입니다."
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>영화 티켓을 인증하면 3시간 무료입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>3시간 이후 10분당 1,100원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>NC백화점 지하 2~5층을 이용하며 영화관은 A관 6층입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다. 앱 티켓은 QR을 눌러 바코드를 띄웁니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 안산시 단원구 광덕대로 194, NC백화점 A관 6층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="NC백화점 지하 2~5층을 이용하며 영화관은 A관 6층입니다." loading="lazy" decoding="async">
-  <figcaption>NC백화점 지하 2~5층을 이용하며 영화관은 A관 6층입니다.</figcaption>
+  <img src="../../images/cinema/cgvansan-entry-single.webp" width="1280" height="720" alt="NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다." loading="lazy" decoding="async">
+  <figcaption>NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-NC백화점 지하 2~5층을 이용하며 영화관은 A관 6층입니다. 내비에서 광덕대로 194와 NC백화점 A관을 확인합니다.
+NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다. 내비에서 광덕대로 194와 NC백화점 A관을 확인합니다.
+
+백화점이 닫힌 시간에는 A관 정문을 출발점으로 잡으면 다시 돌아가게 됩니다. 이 시간에 걸어서 도착한다면 A관 후문을 찾고, 차로 왔다면 주차한 지하 층을 기억해 뒀다가 관람이 끝난 뒤 그 층에서 티켓을 인증합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다." loading="lazy" decoding="async">

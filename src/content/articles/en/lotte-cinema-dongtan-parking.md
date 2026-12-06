@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Dongtan parking"
 coverCaption: "Validate a same-day movie ticket for three hours free. Shopping discounts can bring the total to seven hours."
@@ -46,14 +46,18 @@ Validate a same-day movie ticket for three hours free. Shopping discounts can br
 
 Use the Lotte Department Store garage. For the cinema, take a D2 or E2 lift on B2–B5, or D2 on B6. Zones D1–3 and E1–3 are convenient for the cinema. If the department store escalators are out of service, use a lift.
 
+Use 동탄역로 160. Nearby Megabox Dongtan Station has a separate garage at 동탄오산로 29.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="In the Lotte app, open 무료주차권/사전할인 in the parking ticket." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottedongtan-validation-single.webp" width="1280" height="720" alt="In the Lotte app, open 무료주차권/사전할인 in the parking ticket." loading="lazy" decoding="async">
   <figcaption>In the Lotte app, open 무료주차권/사전할인 in the parking ticket.</figcaption>
 </figure>
 
 ## ③ Validation and exit
 
 In the Lotte app, open 무료주차권/사전할인 in the parking ticket. Or scan the barcode in a lift or escalator lobby on B4–B6.
+
+For app validation, open the parking voucher on your same-day movie ticket. For a kiosk, go down to a lift or escalator lobby on B4, B5 or B6. This gives you time to confirm the discount before reaching the barrier.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="There is no pay station in the cinema on level 7." loading="lazy" decoding="async">
@@ -78,10 +82,8 @@ There is no pay station in the cinema on level 7. With the film allowance alone,
   </tbody>
 </table>
 
-Use 동탄역로 160. Nearby Megabox Dongtan Station has a separate garage at 동탄오산로 29.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3048">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

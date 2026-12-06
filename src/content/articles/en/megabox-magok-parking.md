@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
+cover: "/images/covers/megabox-magok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Magok parking"
 coverCaption: "Validate at the level 4 box office for three hours free from arrival."
@@ -38,13 +38,15 @@ Validate at the level 4 box office for three hours free from arrival. Pay ₩500
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="Use the Queens Park Nine underground garage." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/magok-entry-single.webp" width="1280" height="720" alt="Use the Queens Park Nine underground garage." loading="lazy" decoding="async">
   <figcaption>Use the Queens Park Nine underground garage.</figcaption>
 </figure>
 
 ## ② From the garage to the cinema
 
 Use the Queens Park Nine underground garage. The cinema is on level 4 of Building B; the notice gives no specific parking level. Check the address 공항대로 247 and the building name 퀸즈파크나인 in navigation. Follow the signs to Building B for the cinema.
+
+After parking downstairs, head for Building B. The Queens Park Nine name covers the complex, so look for the building letter before taking a lift to the level 4 ticket counter. Note the entrance you used as well as your parking spot for the return trip.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="Ask for parking validation at the level 4 box office, then settle any balance at the exit machine." loading="lazy" decoding="async">
@@ -75,6 +77,7 @@ With validation, 3 hours 20 minutes from arrival costs ₩1,000. The branch list
   <thead><tr><th scope="col">Mode</th><th scope="col">Station or stop and onward route</th></tr></thead>
   <tbody>
     <tr><th scope="row">Rail</th><td>발산역 → Exit 9 → 300 m on foot</td></tr>
+    <tr><th scope="row">Bus</th><td>Near 발산역 exit 9 → routes 6630, 6632, 6645, 6648 and N65</td></tr>
   </tbody>
 </table>
 

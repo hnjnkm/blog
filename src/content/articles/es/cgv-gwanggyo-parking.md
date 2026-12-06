@@ -64,6 +64,8 @@ Tras la película, valida en la app CGV o en un quiosco de la planta 10. El reci
 
 A la tarifa publicada, 20 min extra cuestan ₩2.000. Las compras válidas pueden sumar dos horas a las tres del cine. A pie y fuera del horario comercial, baja por la escalera entre los grandes almacenes y el centro de convenciones, frente a Elport (엘포트), y entra por B1.
 
+Dos películas seguidas siguen dando tres horas de descuento del cine. Si vas a quedarte cinco horas contando la comida, consulta en el local de los grandes almacenes si su descuento se puede sumar. Los recibos del mostrador del cine no cuentan.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="Desde 광교중앙역, salida 4, a unos 740 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 광교중앙역, salida 4, a unos 740 m a pie.</figcaption>

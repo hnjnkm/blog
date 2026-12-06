@@ -46,6 +46,8 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 停在月亮或太阳停车场（달/해주차장）的4至5.5层。商场打烊后从4层时尚区（패션파크）入口进入，再上6层。
 
+看早场时，车库和车站采用不同的进场路线。开车到达且商场未开门时，先找4楼Fashion Park入口，再上到6楼影院。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="观影后在CGV应用或6、7层售票机验证。" loading="lazy" decoding="async">
   <figcaption>观影后在CGV应用或6、7层售票机验证。</figcaption>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV東大門の駐車場"
 coverCaption: "基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。"
@@ -33,12 +33,12 @@ translationKey: "cgv-dongdaemun-parking"
     <tr><th scope="row">超過料金</th><td>超過は10分800ウォンです。</td></tr>
     <tr><th scope="row">駐車場</th><td>現代シティアウトレット地下3〜6階を利用します。22時30分以降に出庫する場合は地下3・4階に停めます。</td></tr>
     <tr><th scope="row">登録・精算</th><td>鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。</td></tr>
-    <tr><th scope="row">住所</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+    <tr><th scope="row">住所</th><td>서울 중구 장충단로13길 20, 현대시티타워 10–11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="現代シティアウトレット地下3〜6階を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongdaemun-entry-single.webp" width="1280" height="720" alt="現代シティアウトレット地下3〜6階を利用します。" loading="lazy" decoding="async">
   <figcaption>現代シティアウトレット地下3〜6階を利用します。</figcaption>
 </figure>
 

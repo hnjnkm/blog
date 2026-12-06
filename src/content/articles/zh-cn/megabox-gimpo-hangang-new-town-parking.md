@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-editorial.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 金浦汉江新城停车"
 coverCaption: "观影从入场起免费3小时。通过应用购票也要在10层的停车电脑登记。"
@@ -47,13 +47,15 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 使用Doowon Tower（두원타워）地下1至3层车库。 导航输入김포한강9로75번길 180。影院地址标注8层，车辆登记在10层。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="进入10层影厅前，在停车电脑自助登记车辆。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gimpohangang-validation-single.webp" width="1280" height="720" alt="进入10层影厅前，在停车电脑自助登记车辆。" loading="lazy" decoding="async">
   <figcaption>进入10层影厅前，在停车电脑自助登记车辆。</figcaption>
 </figure>
 
 ## ③ 登记与离场
 
 进入10层影厅前，在停车电脑自助登记车辆。在售票机取票也需要登记。
+
+地址上影院在8楼，但停车登记电脑位于10楼影厅入口一带。手机订票或自助取票不会自动给车辆登记，入场时要准备好车牌号。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="停车3小时40分钟需付3,000韩元，含前30分钟2,000韩元和之后10分钟1,000韩元。" loading="lazy" decoding="async">
@@ -79,10 +81,8 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
   </tbody>
 </table>
 
-导航时确认完整分店名김포한강신도시。车位有限，影院建议使用公共交通。
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4152">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

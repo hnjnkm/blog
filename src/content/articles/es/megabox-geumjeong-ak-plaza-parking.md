@@ -55,6 +55,8 @@ Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영
 
 Antes de salir, escanea el código de parking de la entrada impresa o digital. Con validación, 6 h 20 min cuestan ₩1.000.
 
+Usa HALL 4, junto a los pilares 42 y 46, como referencia para volver al coche. Antes de salir, prepara el código de aparcamiento del móvil o la entrada impresa y comprueba el importe con el descuento en el terminal.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="El parking público sirve de referencia para encontrar el giro." loading="lazy" decoding="async">
   <figcaption>El parking público sirve de referencia para encontrar el giro.</figcaption>

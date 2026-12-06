@@ -6,10 +6,10 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-editorial.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-editorial.jpg"
+cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
 coverStyle: "photo"
-coverAlt: "Megabox Hongdae (Anime)"
+coverAlt: "メガボックス弘大の駐車案内イラスト"
 coverCaption: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
 locale: "ja"
 translationKey: "megabox-hongdae-parking"
@@ -22,7 +22,7 @@ translationKey: "megabox-hongdae-parking"
 </aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-rates-en.webp" alt="無料時間は入庫から計算します。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-rates-en-single.webp" alt="無料時間は入庫から計算します。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>無料時間は入庫から計算します。</figcaption>
 </figure>
 
@@ -42,7 +42,7 @@ translationKey: "megabox-hongdae-parking"
 13時30分に入庫し、15時30分に出庫すると、登録済みの場合は6,000ウォンです。16時に出ると9,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-entry.webp" alt="アイレックスの地下2〜4階に停めます。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-entry-single.webp" alt="アイレックスの地下2〜4階に停めます。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>アイレックスの地下2〜4階に停めます。</figcaption>
 </figure>
 
@@ -51,7 +51,7 @@ translationKey: "megabox-hongdae-parking"
 ナビでは「아일렉스 주차장」か「양화로 147」を検索し、駐車後にエレベーターで7階のロビーへ向かいます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="無料クーポンは7階のPCで登録します。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="無料クーポンは7階のPCで登録します。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>無料クーポンは7階のPCで登録します。</figcaption>
 </figure>
 
@@ -75,10 +75,15 @@ translationKey: "megabox-hongdae-parking"
 
 指定の代替駐車場は公式案内に記載されていません。別の有料駐車場を使う場合はその料金と映画割引の有無を確認します。徒歩なら弘大入口駅（홍대입구역）1番出口が便利です。
 
+<figure class="section-illustration">
+  <img src="../../../images/cinema/megabox-hongdae-source-single.webp" alt="アイレックスの住所は양화로 147です。" width="1280" height="720" loading="lazy" decoding="async">
+  <figcaption>アイレックスの住所は양화로 147です。</figcaption>
+</figure>
+
 ## ⑤ 公式案内とアクセス
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1212">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc.webp?v=ticket" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-pc-single.webp?v=ticket" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>映画館の公式案内 ↗</strong>
     <span>駐車情報と上映時間を確認できます。</span>
@@ -87,7 +92,7 @@ translationKey: "megabox-hongdae-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>アクセスと駐車案内 ↗</strong>
     <span>所在地と駐車情報を確認できます。</span>

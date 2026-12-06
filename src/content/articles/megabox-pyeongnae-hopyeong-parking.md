@@ -45,7 +45,7 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 영화관이 있는 메인시네마타워 지하주차장입니다. 세부 층은 공식 안내에 표시되어 있지 않습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongnae-validation.webp" width="1280" height="720" alt="키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/pyeongnae-validation-single.webp" width="1280" height="720" alt="키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
   <figcaption>키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다.</figcaption>
 </figure>
 
@@ -61,6 +61,8 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 ## ④ 이용 전 확인할 조건
 
 3시간 20분을 주차하면 인증 후 1,000원입니다. 건물 내 다른 점포 할인과 중복 적용할 수 없습니다.
+
+예매 화면만 열어둔 채로 주차장에 내려가지 않도록, 모바일 예매자는 영화관에서 종이표를 받아두는 편이 좋습니다. 극장 할인과 다른 점포 할인을 합칠 수 없으므로 식사를 함께 할 때는 각 혜택의 적용 시간을 비교한 뒤 하나를 선택합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="평내호평역 1번 출구에서 영화관으로 이동합니다." loading="lazy" decoding="async">
@@ -79,7 +81,7 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 경춘선 평내호평역 1번 출구가 지점에서 안내하는 도보 경로입니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/pyeongnae-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/pyeongnae-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Dongbaek"
 coverCaption: "CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en 20 minutos tras liquidar."
@@ -49,7 +49,7 @@ Si liquidas a las 17:10, sal antes de las 17:30. Después, la sucursal indica 50
 Busca 동백죽전대로 444. El complejo 쥬네브썬월드빌딩 queda cerca del parque del lago, junto a la intersección 어정삼거리.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongbaek-validation.webp" width="1280" height="720" alt="Valida la entrada del día en la máquina después de la película." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="Valida la entrada del día en la máquina después de la película." loading="lazy" decoding="async">
   <figcaption>Valida la entrada del día en la máquina después de la película.</figcaption>
 </figure>
 
@@ -80,14 +80,14 @@ El tiempo gratuito varía por comercio. Consulta las condiciones si también vas
   </tbody>
 </table>
 
-Consulta las sesiones en la página oficial antes de ir, en particular si vas un día con posibles cierres.
+Toma la línea ligera de Yongin hasta 어정역 y camina unos 10 minutos en dirección a Jukjeon y Seongnam. Busca el edificio Juneve Sunworld junto al parque del lago, cerca del cruce de Eojeong.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

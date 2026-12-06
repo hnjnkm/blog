@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Dongtan"
 coverCaption: "Valida la entrada del día para tener 3 h gratis. Con compras en los grandes almacenes, el máximo es de 7 h."
@@ -46,14 +46,18 @@ Valida la entrada del día para tener 3 h gratis. Con compras en los grandes alm
 
 Usa el garaje de los grandes almacenes Lotte. En B2–B5 hay ascensores en D2 y E2; en B6, usa D2. Las zonas D1–3 y E1–3 quedan cerca del camino al cine. Si las escaleras mecánicas están cerradas, usa un ascensor.
 
+Busca 동탄역로 160. Megabox Dongtan Station tiene otro garaje en 동탄오산로 29.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lottedongtan-validation.webp" width="1280" height="720" alt="En el pase de la app, elige 무료주차권/사전할인." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lottedongtan-validation-single.webp" width="1280" height="720" alt="En el pase de la app, elige 무료주차권/사전할인." loading="lazy" decoding="async">
   <figcaption>En el pase de la app, elige 무료주차권/사전할인.</figcaption>
 </figure>
 
 ## ③ Validación y salida
 
 En el pase de la app, elige 무료주차권/사전할인. También puedes escanear el código en el vestíbulo de los ascensores o escaleras de B4–B6.
+
+Para validar desde la aplicación, abre el vale de aparcamiento de la entrada del día. Si prefieres un terminal, baja al vestíbulo de los ascensores o escaleras mecánicas de los sótanos 4 a 6. Así puedes comprobar el descuento antes de llegar a la barrera.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottedongtan-overflow.webp" width="1280" height="720" alt="No hay cajero en el cine de la planta 7." loading="lazy" decoding="async">
@@ -78,10 +82,8 @@ No hay cajero en el cine de la planta 7. Con solo el descuento de cine, 3 h 20 m
   </tbody>
 </table>
 
-Busca 동탄역로 160. Megabox Dongtan Station tiene otro garaje en 동탄오산로 29.
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3048">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lottedongtan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

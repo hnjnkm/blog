@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-editorial.jpg"
+cover: "/images/covers/megabox-magok-parking-single.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス麻谷の駐車場"
 coverCaption: "4階の窓口で認証すると入庫から3時間無料です。"
@@ -38,13 +38,15 @@ translationKey: "megabox-magok-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/magok-entry.webp" width="1280" height="720" alt="クイーンズパークナイン地下駐車場を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/magok-entry-single.webp" width="1280" height="720" alt="クイーンズパークナイン地下駐車場を利用します。" loading="lazy" decoding="async">
   <figcaption>クイーンズパークナイン地下駐車場を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
 
 クイーンズパークナイン地下駐車場を利用します。映画館はB棟4階で、指定の駐車階は案内されていません。 ナビで공항대로 247と建物名퀸즈파크나인を確認します。映画館はB棟です。
+
+地下に駐車したらB棟へ向かいます。クイーンズパークナインは施設全体の名前なので、4階の窓口へ上がる前に棟の表示を確認します。帰りのために駐車位置と使った出入口を覚えておくと便利です。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/magok-validation.webp" width="1280" height="720" alt="4階の窓口で認証します。" loading="lazy" decoding="async">
@@ -75,6 +77,7 @@ translationKey: "megabox-magok-parking"
   <thead><tr><th scope="col">交通手段</th><th scope="col">駅・停留所と行き方</th></tr></thead>
   <tbody>
     <tr><th scope="row">鉄道</th><td>발산역 → 9番出口 → 徒歩約300m</td></tr>
+    <tr><th scope="row">バス</th><td>발산역9番出口付近 → 6630・6632・6645・6648・N65</td></tr>
   </tbody>
 </table>
 

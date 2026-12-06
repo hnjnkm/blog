@@ -58,7 +58,7 @@ Busca 광명 G타워 o 소하로 190. Si aparcas en B3 o B4, atraviesa la puerta
 Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la matrícula.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/soha-overflow.webp" width="1280" height="720" alt="Las salas 1 a 6 tienen su salida en B2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/soha-overflow-single.webp" width="1280" height="720" alt="Las salas 1 a 6 tienen su salida en B2." loading="lazy" decoding="async">
   <figcaption>Las salas 1 a 6 tienen su salida en B2.</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la 
 Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejaste el coche. El cine no indica un aparcamiento alternativo con el mismo descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit.webp" width="1280" height="720" alt="Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크." loading="lazy" decoding="async">
   <figcaption>Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크.</figcaption>
 </figure>
 
@@ -79,8 +79,6 @@ Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejast
     <tr><th scope="row">Tren + autobús</th><td>석수역중앙 → Autobús 101 → 광명테크노파크 → A unos 1 min a pie</td></tr>
   </tbody>
 </table>
-
-Comprueba que el mapa indique 소하로 190. Megabox Gwangmyeong AK Plaza está en otro edificio.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>

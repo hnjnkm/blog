@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院加阳停车"
 coverCaption: "在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。"
@@ -47,13 +47,15 @@ translationKey: "lotte-cinema-gayang-parking"
 使用Geumbu Tower（금부타워）停车场。从上岩方向来，可走加阳站8号口右侧小路绕行进车库。 导航输入양천로 476并核对금부타워。从麻谷方向来，经过阳川乡校站后约1公里走右侧入口。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="在4层登记车牌，离场时在1层出口用信用卡付超时费。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gayang-validation-single.webp" width="1280" height="720" alt="在4层登记车牌，离场时在1层出口用信用卡付超时费。" loading="lazy" decoding="async">
   <figcaption>在4层登记车牌，离场时在1层出口用信用卡付超时费。</figcaption>
 </figure>
 
 ## ③ 登记与离场
 
 在4层登记车牌，离场时在1层出口用信用卡付超时费。
+
+下到1楼出口前，先在4楼小卖部确认车牌已登记。散场后还要吃饭时，结账时可询问商户是否能追加停车优惠时长。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="仅用影院优惠停3小时20分钟需付2,000韩元。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ translationKey: "lotte-cinema-gayang-parking"
 地铁9号线加阳站（가양역）9号口直走约50米，从左侧大楼进入。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9094">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

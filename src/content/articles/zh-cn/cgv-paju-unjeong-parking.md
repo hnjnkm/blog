@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-editorial.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 坡州云井停车"
 coverCaption: "CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。影院入口在星空村主楼的 C HALL。"
@@ -40,7 +40,7 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 若系统计时6小时20分钟，验证后的超时费为1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="请找主楼 Village Central 的 C HALL。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-entry-single.webp" width="1280" height="720" alt="请找主楼 Village Central 的 C HALL。" loading="lazy" decoding="async">
   <figcaption>请找主楼 Village Central 的 C HALL。</figcaption>
 </figure>
 
@@ -49,7 +49,7 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 导航输入「와석순환로515번길 70」，停在地下1至2层。走主楼 C HALL 的1至4号电梯到4层，别走到独立的C栋。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-validation.webp" width="1280" height="720" alt="散场后到地下停车场自助缴费机验证。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-validation-single.webp" width="1280" height="720" alt="散场后到地下停车场自助缴费机验证。" loading="lazy" decoding="async">
   <figcaption>散场后到地下停车场自助缴费机验证。</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 使用纸票或手机票领取额外2小时。开车出场前核对是否已应用。未经验证已付的费用不退。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvunjeong-overflow.webp" width="1280" height="720" alt="商场营业时间为10:00至22:00，时间外人车入口不同。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvunjeong-overflow-single.webp" width="1280" height="720" alt="商场营业时间为10:00至22:00，时间外人车入口不同。" loading="lazy" decoding="async">
   <figcaption>商场营业时间为10:00至22:00，时间外人车入口不同。</figcaption>
 </figure>
 
@@ -80,15 +80,13 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
   </tbody>
 </table>
 
-出发前在分店官网查看首场和末场，在地图核对地址，以免选到云井的其他品牌影院。
-
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

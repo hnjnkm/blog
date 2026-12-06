@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 
 停在AK&器兴（AK&기흥）地下2层A至E区。乘C5至C6柱前的电梯到5层影院。
 
+车站换乘停车场（환승주차장）是另一处停车场。导航请核对기흥역로 63和AK&기흥。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="在影厅入口平板输入车牌后四位并使用优惠码。" loading="lazy" decoding="async">
   <figcaption>在影厅入口平板输入车牌后四位并使用优惠码。</figcaption>
@@ -64,6 +66,8 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 
 与商场消费优惠合计每天最多免费5小时30分钟。重新入场或一天看两部也不会提高上限。
 
+13:00驶入AK&器兴停车场，只凭电影票优惠可停到16:00。还要在商场停留时，向实际消费的商户确认优惠。器兴站换乘停车场是另一处停车场。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="从기흥역3 · 4号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从기흥역3 · 4号出口前往影院所在楼层。</figcaption>
@@ -77,8 +81,6 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
     <tr><th scope="row">地铁或铁路</th><td>기흥역 → 3 · 4号出口 → 影院在5层</td></tr>
   </tbody>
 </table>
-
-车站换乘停车场（환승주차장）是另一处停车场。导航请核对기흥역로 63和AK&기흥。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>

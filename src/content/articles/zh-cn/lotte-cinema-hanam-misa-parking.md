@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 
 使用现代知识产业中心二期地下停车场。影院在C栋（C동）地下1层。 导航核对미사대로 520。到达后跟随C栋标识，乘电梯或扶梯到地下1层。
 
+园区有多栋楼。找地下一层的影院之前，先跟着C栋指示走；回车库时可按记下的停车层和附近入口找车。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/hanammisa-validation-editorial.webp" width="1280" height="720" alt="官方指引未注明登记车牌或缴费设备的位置。" loading="lazy" decoding="async">
   <figcaption>官方指引未注明登记车牌或缴费设备的位置。</figcaption>
@@ -56,7 +58,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 官方指引未注明登记车牌或缴费设备的位置。离场前可向影院确认。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/hanammisa-overflow.webp" width="1280" height="720" alt="超过免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/hanammisa-overflow-single.webp" width="1280" height="720" alt="超过免费时长30分钟需付1,500韩元。" loading="lazy" decoding="async">
   <figcaption>超过免费时长30分钟需付1,500韩元。</figcaption>
 </figure>
 

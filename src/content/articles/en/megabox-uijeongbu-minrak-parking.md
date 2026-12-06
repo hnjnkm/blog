@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-editorial.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Uijeongbu Minrak parking"
 coverCaption: "Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket validation. Then ₩1,500 per 30 minutes."
@@ -40,7 +40,7 @@ Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket vali
 After validation, entering at 2 p.m. and leaving at 5:30 p.m. costs ₩1,500. Payment is by credit card only.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="Park on B1, B2 or B3 and go to level 5." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/minrak-entry-single.webp" width="1280" height="720" alt="Park on B1, B2 or B3 and go to level 5." loading="lazy" decoding="async">
   <figcaption>Park on B1, B2 or B3 and go to level 5.</figcaption>
 </figure>
 
@@ -81,14 +81,12 @@ Check the posted rates for any other lot. The cinema recommends transit or walki
   </tbody>
 </table>
 
-On the official page, use 극장정보 for parking and 상영시간표 for showtimes.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

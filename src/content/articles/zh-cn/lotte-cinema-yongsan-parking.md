@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院龙山停车"
 coverCaption: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。"
@@ -33,7 +33,7 @@ translationKey: "lotte-cinema-yongsan-parking"
     <tr><th scope="row">超时费</th><td>未登记会产生费用。影院未公布验证后的超时费率，请查看现场标价。</td></tr>
     <tr><th scope="row">停车场</th><td>电子商城6层屋顶停车场离影院最近，车道在主楼GATE 12旁。</td></tr>
     <tr><th scope="row">登记与结算</th><td>散场后在4层停车登记电脑上登记车牌。</td></tr>
-    <tr><th scope="row">地址</th><td>서울 용산구 청파로 74, 용산전자랜드 4~5층</td></tr>
+    <tr><th scope="row">地址</th><td>서울 용산구 청파로 74, 용산전자랜드 4–5층</td></tr>
   </tbody>
 </table>
 
@@ -46,8 +46,10 @@ translationKey: "lotte-cinema-yongsan-parking"
 
 电子商城6层屋顶停车场离影院最近，车道在主楼GATE 12旁。 从屋顶乘影院专用电梯可到4至5层。屋顶停满时，可查看主楼停车场或新楼地下车库。
 
+导航搜索롯데시네마 용산 옥상 주차장或청파로 74。它与龙山站I’Park Mall的CGV地址不同。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="散场后在4层停车登记电脑上登记车牌。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="散场后在4层停车登记电脑上登记车牌。" loading="lazy" decoding="async">
   <figcaption>散场后在4层停车登记电脑上登记车牌。</figcaption>
 </figure>
 
@@ -64,6 +66,8 @@ translationKey: "lotte-cinema-yongsan-parking"
 
 主楼和地下车库仅在电子商城10点至20点营业时可进场。若14点进场，仅用观影优惠可免费停到17点。
 
+预计20:00后到达时，先核对本馆和新馆地下车库的进场时间。即使停在屋顶，散场后也要先到4楼电脑登记车牌，再乘电梯回去。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="从용산역3号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从용산역3号出口前往影院。</figcaption>
@@ -79,10 +83,8 @@ translationKey: "lotte-cinema-yongsan-parking"
   </tbody>
 </table>
 
-导航搜索롯데시네마 용산 옥상 주차장或청파로 74。它与龙山站I’Park Mall的CGV地址不同。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=1014">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 

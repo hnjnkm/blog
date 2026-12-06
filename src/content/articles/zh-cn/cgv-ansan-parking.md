@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
+cover: "/images/covers/cgv-ansan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 安山停车"
 coverCaption: "验证电影票后可免费停车3小时。"
@@ -38,13 +38,15 @@ translationKey: "cgv-ansan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="使用NC百货地下2至5层车库，影院在A馆6层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvansan-entry-single.webp" width="1280" height="720" alt="使用NC百货地下2至5层车库，影院在A馆6层。" loading="lazy" decoding="async">
   <figcaption>使用NC百货地下2至5层车库，影院在A馆6层。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
 
 使用NC百货地下2至5层车库，影院在A馆6层。 导航核对광덕대로 194与NC百货A馆。
+
+百货店打烊后，步行到达的观众可从A馆后门进入。开车前来时记下停车的地下楼层，散场后回到该层验证电影票。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="在停车楼层的缴费机扫描纸质票底部条码。" loading="lazy" decoding="async">

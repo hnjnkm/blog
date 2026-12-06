@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ安山中央の駐車場"
 coverCaption: "当日の映画券で認証すると入庫から4時間無料です。"
@@ -55,8 +55,10 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 
 地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。
 
+紙のチケットは車に戻る前に下部の駐車用バーコードを確認します。アプリでは駐車券を開き、地下のエレベーターホールで読み取らせます。紙に印字がなければ、7階を離れる前に売店で確認します。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="認証後に4時間30分停めると1,000ウォンです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteansan-overflow-single.webp" width="1280" height="720" alt="認証後に4時間30分停めると1,000ウォンです。" loading="lazy" decoding="async">
   <figcaption>認証後に4時間30分停めると1,000ウォンです。</figcaption>
 </figure>
 
@@ -78,8 +80,6 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
     <tr><th scope="row">バス</th><td>중앙초등학교 / 센트럴푸르지오 → バス 11 · 22 · 52 → 徒歩約200m</td></tr>
   </tbody>
 </table>
-
-地図で大同ジョイワールド7階を確認します。出庫前に駐車階の精算機で割引の適用を確認します。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3012">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteansan-validation.webp" alt="" loading="lazy"></span>

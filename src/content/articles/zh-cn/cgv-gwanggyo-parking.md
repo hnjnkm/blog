@@ -64,6 +64,8 @@ translationKey: "cgv-gwanggyo-parking"
 
 按公示费率超时20分钟为2,000韩元。叠加百货店铺2小时优惠后最多5小时。 商场打烊后步行入场时，从Elport（엘포트）对面、百货与会展中心之间的楼梯下到地下1层入口。
 
+连看两场，影院优惠仍是3小时。如果加上吃饭预计停5小时，请到百货内实际消费的店铺确认可抵扣时长及能否叠加；影院小卖部票据不计入。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="从광교중앙역4号出口步行约740米可到达。" loading="lazy" decoding="async">
   <figcaption>从광교중앙역4号出口步行约740米可到达。</figcaption>

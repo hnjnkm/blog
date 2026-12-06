@@ -46,6 +46,8 @@ Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace
 
 Pon CGV 중계 o 동일로204가길 12 en el navegador. El garaje que indica el cine es el de Homeplus Junggye (홈플러스 중계점).
 
+Antes de entrar, comprueba que el destino del navegador sea Homeplus Junggye. La indicación de aparcamiento gratuito se refiere a las plantas 2 a 4 de ese edificio. Los garajes de pago cercanos tienen sus propias tarifas.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="No tienes que registrar la matrícula en la app ni escanear la entrada al salir." loading="lazy" decoding="async">
   <figcaption>No tienes que registrar la matrícula en la app ni escanear la entrada al salir.</figcaption>

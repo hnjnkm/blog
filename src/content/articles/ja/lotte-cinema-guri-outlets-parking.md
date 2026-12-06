@@ -48,6 +48,10 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 
 ノーブランド（노브랜드）とアウトレットの間を左折します。地下2〜5階のA〜Cの7区画が便利です。地下4・5階からは地下3階でエレベーターへ乗り換えます。
 
+売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。
+
+地下4・5階に駐車した場合は、地下3階まで上がって映画館行きのエレベーターを探します。ノーブランド側から入る際は、映画割引が使えるアウトレット地下駐車場の表示を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。" loading="lazy" decoding="async">
   <figcaption>アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。</figcaption>
@@ -80,8 +84,6 @@ translationKey: "lotte-cinema-guri-outlets-parking"
     <tr><th scope="row">バス</th><td>동구동행정복지센터 → バス 96 · 167-1 · 6</td></tr>
   </tbody>
 </table>
-
-売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>

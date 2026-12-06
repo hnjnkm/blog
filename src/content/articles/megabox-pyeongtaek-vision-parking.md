@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-editorial.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 평택비전 주차"
 coverCaption: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 뉴코아와 애슐리 건물 주차장에 적용됩니다."
@@ -29,20 +29,22 @@ coverCaption: "매표소 태블릿에서 등록하면 입차부터 4시간 무�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 뉴코아와 애슐리 건물 주차장에 적용됩니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>4시간 이후 10분당 1,000원입니다. 다른 할인과 합산해 하루 최대 5시간까지 가능합니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2~6층에 주차할 수 있습니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2–6층에 주차할 수 있습니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>10층 영화관 매표소 태블릿에서 할인 등록합니다. 영화표 하단 바코드로는 할인되지 않으며 초과 요금은 주차장 정산기에서 카드로 결제합니다.</td></tr>
     <tr><th scope="row">주소</th><td>경기 평택시 경기대로 279, 뉴코아아울렛 10층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2~6층에 주차할 수 있습니다." loading="lazy" decoding="async">
-  <figcaption>뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2~6층에 주차할 수 있습니다.</figcaption>
+  <img src="../../images/cinema/pyeongtaekvision-entry.webp" width="1280" height="720" alt="뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2–6층에 주차할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2–6층에 주차할 수 있습니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2~6층에 주차할 수 있습니다. 조조 예매를 했다면 내비 목적지에 도착했을 때 뉴코아 개점 시각을 먼저 확인합니다. 개점 전 지정 대안은 맞은편 애슐리 건물입니다.
+뉴코아가 오전 10시 30분에 열기 전에는 맞은편 애슐리 건물에, 개점 후에는 뉴코아 지하 2–6층에 주차할 수 있습니다. 조조 예매를 했다면 내비 목적지에 도착했을 때 뉴코아 개점 시각을 먼저 확인합니다. 개점 전 지정 대안은 맞은편 애슐리 건물입니다.
+
+경기대로 279 뉴코아아울렛이 영화관 주소입니다. 주차 후 10층으로 올라가 등록 위치를 확인합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/pyeongtaekvision-validation-editorial.webp" width="1280" height="720" alt="10층 영화관 매표소 태블릿에서 할인 등록합니다." loading="lazy" decoding="async">
@@ -76,10 +78,8 @@ coverCaption: "매표소 태블릿에서 등록하면 입차부터 4시간 무�
   </tbody>
 </table>
 
-경기대로 279 뉴코아아울렛이 영화관 주소입니다. 주차 후 10층으로 올라가 등록 위치를 확인합니다.
-
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0064">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/pyeongtaekvision-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/pyeongtaekvision-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-editorial.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス水原スターフィールドの駐車場"
 coverCaption: "スターフィールド水原の駐車場は6時間まで無料です。"
@@ -47,7 +47,7 @@ translationKey: "megabox-suwon-starfield-parking"
 本館地下3〜8階を利用します。混雑時は大有坪公園地下1・2階が案内されています。 10〜22時以外は華西駅側の西入口から地下3階に入り、Eホールのエレベーターで7階に上がります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megasuwon-validation.webp" width="1280" height="720" alt="最初の6時間はモールの基本無料時間です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="最初の6時間はモールの基本無料時間です。" loading="lazy" decoding="async">
   <figcaption>最初の6時間はモールの基本無料時間です。</figcaption>
 </figure>
 
@@ -63,6 +63,8 @@ translationKey: "megabox-suwon-starfield-parking"
 ## ④ 利用前の確認事項
 
 6時間20分停めると1,000ウォンです。夜の上映では、終了後に駐車場まで戻る時間も見込んでおきます。
+
+食事や買い物もするなら、6時間は入庫時刻から数えます。営業時間外に本館へ車で来る場合は、地下3階のEホールと華西駅側の西入口を確認します。満車時は運営者が別途案内する大有坪公園駐車場もあります。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="화서역の4番出口から徒歩約5分です。" loading="lazy" decoding="async">
@@ -81,7 +83,7 @@ translationKey: "megabox-suwon-starfield-parking"
 徒歩はウサギ像のある東3番ゲートからEホールへ進みます。華西駅（화서역）4番出口から約5分です。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0062">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megasuwon-validation-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 

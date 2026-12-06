@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking-editorial.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-single.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス水原南門の駐車場"
 coverCaption: "メガボックス水原南門は売店で映画のチケットを提示すると入庫から3時間無料です。超過は10分ごとに500ウォンです。"
@@ -58,7 +58,7 @@ translationKey: "megabox-suwon-nammun-parking"
 車を出す前に登録します。未登録で発生した料金は映画館では払い戻せないと案内しています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/nammun-overflow.webp" width="1280" height="720" alt="チケットを買うだけなら30分無料です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/nammun-overflow-single.webp" width="1280" height="720" alt="チケットを買うだけなら30分無料です。" loading="lazy" decoding="async">
   <figcaption>チケットを買うだけなら30分無料です。</figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ translationKey: "megabox-suwon-nammun-parking"
 当日分や後日のチケットを買いに来た場合は30分無料です。映画を見た場合は売店で鑑賞者向けの登録をします。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit.webp" width="1280" height="720" alt="매교역でバス20 · 25 · 64に乗り換え、팔달문で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit-single.webp" width="1280" height="720" alt="매교역でバス20 · 25 · 64に乗り換え、팔달문で降ります。" loading="lazy" decoding="async">
   <figcaption>매교역でバス20 · 25 · 64に乗り換え、팔달문で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-suwon-nammun-parking"
 公式の劇場情報で駐車条件を確認できます。公共交通では梅橋駅からバスに乗り換え、八達門（팔달문）で降りる経路があります。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-editorial.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-single.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Siheung Jeongwang"
 coverCaption: "Megabox Siheung Jeongwang da 3 horas gratis al validar en la décima planta. Después cobra ₩1.000 por cada 10 minutos."
@@ -40,7 +40,7 @@ Megabox Siheung Jeongwang da 3 horas gratis al validar en la décima planta. Des
 Si el sistema cuenta 3 horas y 20 minutos, pagas 2.000 wones por el exceso. El cine no indica cuándo empieza el periodo gratuito ni cómo cobra las fracciones.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="Hay plazas en B1 y en las plantas 6 a 8." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jeongwang-entry-single.webp" width="1280" height="720" alt="Hay plazas en B1 y en las plantas 6 a 8." loading="lazy" decoding="async">
   <figcaption>Hay plazas en B1 y en las plantas 6 a 8.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Busca 성담스퀘어 o 정왕대로 210. Si el sótano está lleno, comprueba l
 Las salas y el puesto de comida también están en esa planta. Valida antes de regresar al coche.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/jeongwang-overflow.webp" width="1280" height="720" alt="Los descuentos de otros comercios pueden ampliar el máximo a cinco horas diarias." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/jeongwang-overflow-single.webp" width="1280" height="720" alt="Los descuentos de otros comercios pueden ampliar el máximo a cinco horas diarias." loading="lazy" decoding="async">
   <figcaption>Los descuentos de otros comercios pueden ampliar el máximo a cinco horas diarias.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ La entrada del cine da tres horas. Consulta los requisitos en la tienda y compru
 Consulta las condiciones en la web oficial. La salida 1 de la estación Jeongwang (정왕역) queda a unos 700 metros a pie.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

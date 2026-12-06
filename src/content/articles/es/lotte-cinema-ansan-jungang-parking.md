@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Ansan Jungang"
 coverCaption: "Valida la entrada del día para tener 4 h gratis desde el acceso."
@@ -55,8 +55,10 @@ Entra por detrás de Daedong Joy World (대동조이월드) y aparca en B1 o B2.
 
 En el cajero del vestíbulo de B1 o B2, escanea el código al pie de la entrada o abre 주차권 arriba en 바로티켓.
 
+Comprueba si la entrada impresa lleva el código de aparcamiento antes de volver al coche. En la aplicación, abre el vale antes de usar el terminal del vestíbulo subterráneo. Si falta el código impreso, pregunta en el Sweet Shop antes de dejar la planta 7.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotteansan-overflow.webp" width="1280" height="720" alt="Con validación, 4 h 30 min cuestan ₩1.000." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotteansan-overflow-single.webp" width="1280" height="720" alt="Con validación, 4 h 30 min cuestan ₩1.000." loading="lazy" decoding="async">
   <figcaption>Con validación, 4 h 30 min cuestan ₩1.000.</figcaption>
 </figure>
 
@@ -78,8 +80,6 @@ Con validación, 4 h 30 min cuestan ₩1.000. Si la entrada impresa no trae cód
     <tr><th scope="row">Autobús</th><td>중앙초등학교 / 센트럴푸르지오 → Autobús 11 · 22 · 52 → A unos 200 m a pie</td></tr>
   </tbody>
 </table>
-
-En el mapa, comprueba la planta 7 de Daedong Joy World. Antes de salir, revisa que el cajero muestre el descuento.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3012">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteansan-validation.webp" alt="" loading="lazy"></span>

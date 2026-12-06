@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-editorial.jpg"
+cover: "/images/covers/cgv-suyu-parking-single.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 수유 주차"
 coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다."
@@ -29,20 +29,20 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>이후 10분당 500원입니다. 일반 차량은 입차 후 20분까지 무료이며 이후 10분당 500원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>건물 지하 1~3층에 61면이 있습니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>건물 지하 1–3층에 61면이 있습니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다. 현금은 1층 매점에 문의합니다.</td></tr>
     <tr><th scope="row">주소</th><td>서울 강북구 도봉로 399</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/suyu-entry.webp" width="1280" height="720" alt="건물 지하 1~3층에 61면이 있습니다." loading="lazy" decoding="async">
-  <figcaption>건물 지하 1~3층에 61면이 있습니다.</figcaption>
+  <img src="../../images/cinema/suyu-entry-single.webp" width="1280" height="720" alt="건물 지하 1–3층에 61면이 있습니다." loading="lazy" decoding="async">
+  <figcaption>건물 지하 1–3층에 61면이 있습니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-건물 지하 1~3층에 61면이 있습니다. 평일 오후나 주말·공휴일에는 61면이 빠르게 찰 수 있다고 지점이 안내합니다. 별도 할인 주차장은 안내에 나와 있지 않습니다.
+건물 지하 1–3층에 61면이 있습니다. 평일 오후나 주말·공휴일에는 61면이 빠르게 찰 수 있다고 지점이 안내합니다. 별도 할인 주차장은 안내에 나와 있지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/suyu-validation.webp" width="1280" height="720" alt="1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다." loading="lazy" decoding="async">
@@ -52,6 +52,8 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 ## ③ 등록과 출차 전 확인
 
 1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다. 현금은 1층 매점에 문의합니다.
+
+영화 할인을 받을 때 2,000원은 첫 3시간에 적용되는 주차비입니다. 1층 정산기에 쓸 결제 수단을 준비하고, 짧은 일정이라 일반 차량 20분 무료 기준까지 비교하려면 입차 시각부터 계산합니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/suyu-overflow.webp" width="1280" height="720" alt="영화 할인으로 3시간 20분을 주차하면 3,000원입니다." loading="lazy" decoding="async">

@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-editorial.jpg"
+cover: "/images/covers/cgv-yatap-parking-single.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yatap parking"
 coverCaption: "Validate after the film for three free hours in the designated above-ground garage."
@@ -63,6 +63,8 @@ After watching, choose 주차인증 at the parking kiosk and scan the ticket’s
 ## ④ Conditions to check before visiting
 
 A validated stay of 3 hours 30 minutes costs ₩1,000. Advance payment before watching does not apply the discount.
+
+Enter the above-ground car park at 1 p.m. and leave at 4 p.m. after validation to stay within the three-hour allowance. Leaving at 4:30 p.m. adds one 30-minute charge. If you drop someone off first, drive into the above-ground car park to qualify for the cinema discount.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="Use 야탑역, exit 4 for the cinema." loading="lazy" decoding="async">

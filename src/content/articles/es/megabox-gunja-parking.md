@@ -66,6 +66,8 @@ Muestra la entrada del día al pagar. Si entras a las 14:00 y sales a las 17:30,
 
 Cuando hay mucha demanda, pueden cerrar el acceso y la maniobra puede superar los 30 minutos. Consulta horarios y acceso con el operador en el 02-3409-5568.
 
+Si el coche es alto, pregunta al operador antes de salir para evitar retrasos al llegar. También puedes tomar las líneas 5 o 7 hasta 군자역 y caminar desde la salida 7.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="Desde 군자역, salida 7, a unos 3 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 군자역, salida 7, a unos 3 min a pie.</figcaption>

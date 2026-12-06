@@ -46,6 +46,8 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 
 AK&器興（AK&기흥）の地下2階A〜E区画を使います。C5・C6の柱前のエレベーターで5階の映画館へ上がります。
 
+駅の乗換駐車場（환승주차장）は別です。ナビでは기흥역로 63とAK&기흥を確認します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="上映室入口の端末で車両番号の末尾4桁を入力し、割引コードを適用します。" loading="lazy" decoding="async">
   <figcaption>上映室入口の端末で車両番号の末尾4桁を入力し、割引コードを適用します。</figcaption>
@@ -64,6 +66,8 @@ AK&器興（AK&기흥）の地下2階A〜E区画を使います。C5・C6の柱�
 
 買い物と合算すると1日最長5時間30分です。再入庫や2本鑑賞でも上限は延びません。
 
+13時にAK&器興へ入庫した場合、映画の割引だけなら16時までです。それ以降も滞在するなら購入先の店舗で割引を確認します。器興駅の乗り換え駐車場は別の施設です。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="기흥역の3 · 4番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>기흥역の3 · 4番出口から映画館のある階へ向かいます。</figcaption>
@@ -77,8 +81,6 @@ AK&器興（AK&기흥）の地下2階A〜E区画を使います。C5・C6の柱�
     <tr><th scope="row">鉄道</th><td>기흥역 → 3 · 4番出口 → 映画館は5階</td></tr>
   </tbody>
 </table>
-
-駅の乗換駐車場（환승주차장）は別です。ナビでは기흥역로 63とAK&기흥を確認します。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>

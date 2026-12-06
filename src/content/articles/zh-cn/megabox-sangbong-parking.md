@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-editorial.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-editorial.jpg"
+cover: "/images/covers/megabox-sangbong-parking-single.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 上凤停车"
 coverCaption: "进入影厅区时登记车牌，可从入场起免费3小时。"
@@ -38,13 +38,15 @@ translationKey: "megabox-sangbong-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/sangbong-entry.webp" width="1280" height="720" alt="安山大楼（안산빌딩）地下1层为机械车库，高车身SUV或RV不能进入车塔。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/sangbong-entry-single.webp" width="1280" height="720" alt="安山大楼（안산빌딩）地下1层为机械车库，高车身SUV或RV不能进入车塔。" loading="lazy" decoding="async">
   <figcaption>安山大楼（안산빌딩）地下1层为机械车库，高车身SUV或RV不能进入车塔。</figcaption>
 </figure>
 
 ## ② 从停车场到影院
 
 安山大楼（안산빌딩）地下1层为机械车库，高车身SUV或RV不能进入车塔。 导航核对망우로30길 3。机械车库在存车和取车时都可能排队。
+
+开SUV或RV时，可先考虑从中浪站走到影院。若改停外部停车场，请另行查询其费用和车型限制。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sangbong-validation.webp" width="1280" height="720" alt="进入影厅区时登记车牌，超时费用刷卡支付。" loading="lazy" decoding="async">

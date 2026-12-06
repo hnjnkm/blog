@@ -64,6 +64,8 @@ After the film, scan the ticket barcode at a garage pay station. Concession rece
 
 Extra time costs ₩1,000 per 10 minutes. A 3-hour-20-minute Saturday stay with validation costs ₩3,000.
 
+The three-hour allowance costs a different amount depending on the day. A 1 p.m. arrival and 4 p.m. departure costs nothing on a weekday while the promotion is active, and ₩1,000 on a Saturday or public holiday, with validation.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="From 죽전역, exit 2, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 죽전역, exit 2, follow the signs to the cinema.</figcaption>

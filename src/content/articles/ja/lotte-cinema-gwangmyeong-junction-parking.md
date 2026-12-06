@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ光明交差点の駐車場"
 coverCaption: "当日の映画券と駐車券を一緒に提示すると3時間無料です。"
@@ -56,7 +56,7 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 駐車券と当日の映画券を用意します。窓口や精算機の指定はないため、出庫前に映画館で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/gmjunction-overflow.webp" width="1280" height="720" alt="認証後3時間30分なら2,000ウォンです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/gmjunction-overflow-single.webp" width="1280" height="720" alt="認証後3時間30分なら2,000ウォンです。" loading="lazy" decoding="async">
   <figcaption>認証後3時間30分なら2,000ウォンです。</figcaption>
 </figure>
 

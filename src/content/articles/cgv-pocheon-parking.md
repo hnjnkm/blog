@@ -49,7 +49,7 @@ CGV 포천 주차는 요일과 관계없이 영화 티켓을 차단기에서 인
 내비에서 ‘포천씨네파크’ 또는 ‘경기 포천시 소흘읍 호국로 689’를 검색합니다. 공식 안내는 지하 1층과 건물 앞뒤 주차장을 안내합니다. 차로 접근할 때는 주차장별 현장 진입 표지를 따릅니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pocheon-validation.webp" width="1280" height="720" alt="종이 티켓과 모바일 티켓에서 스캔 위치가 다릅니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/pocheon-validation-single.webp" width="1280" height="720" alt="종이 티켓과 모바일 티켓에서 스캔 위치가 다릅니다." loading="lazy" decoding="async">
   <figcaption>종이 티켓과 모바일 티켓에서 스캔 위치가 다릅니다.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ CGV 포천 주차는 요일과 관계없이 영화 티켓을 차단기에서 인
 종이 티켓은 하단 바코드, 모바일 티켓은 상단 QR을 차단기에 스캔합니다. 출차 줄에 들어서기 전에 스캔할 화면을 열어두면 차단기 앞에서 예매 내역을 다시 찾을 일이 줄어듭니다.
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/pocheon-overflow.webp" width="1280" height="720" alt="연속 관람 시에도 무료 시간은 합산되지 않습니다." loading="lazy" decoding="async">
+  <img src="../../images/cinema/pocheon-overflow-single.webp" width="1280" height="720" alt="연속 관람 시에도 무료 시간은 합산되지 않습니다." loading="lazy" decoding="async">
   <figcaption>연속 관람 시에도 무료 시간은 합산되지 않습니다.</figcaption>
 </figure>
 
@@ -79,8 +79,6 @@ CGV는 두 편 이상을 봐도 주차 혜택을 중복 적용할 수 없다고 
     <tr><th scope="row">버스</th><td>송우리터미널 → 도보 약 4분</td></tr>
   </tbody>
 </table>
-
-CGV 공식 지점 안내에서 주차 조건과 상영시간을 확인합니다. 지도에서는 비슷한 이름의 다른 시설과 구분할 수 있도록 주소를 함께 확인합니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
   <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>

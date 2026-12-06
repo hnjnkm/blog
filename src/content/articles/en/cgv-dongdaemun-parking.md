@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Dongdaemun parking"
 coverCaption: "The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours. Eligible Hyundai City Outlet use can bring total free time to four hours."
@@ -33,12 +33,12 @@ The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a
     <tr><th scope="row">Overage</th><td>Extra time costs ₩800 per 10 minutes.</td></tr>
     <tr><th scope="row">Car park</th><td>Use B3–B6 at Hyundai City Outlet. If leaving after 10:30 p.m., park on B3 or B4.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts.</td></tr>
-    <tr><th scope="row">Address</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+    <tr><th scope="row">Address</th><td>서울 중구 장충단로13길 20, 현대시티타워 10–11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="Use B3–B6 at Hyundai City Outlet." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/dongdaemun-entry-single.webp" width="1280" height="720" alt="Use B3–B6 at Hyundai City Outlet." loading="lazy" decoding="async">
   <figcaption>Use B3–B6 at Hyundai City Outlet.</figcaption>
 </figure>
 

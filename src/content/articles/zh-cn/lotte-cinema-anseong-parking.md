@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-editorial.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-ira-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院安城停车"
 coverCaption: "乐天影院安城的晚场观众可优先选择一楼停车场。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-anseong-parking"
 官方没有指定备用停车场。若一楼满位且要看晚场，在二楼停车前向现场工作人员或查看指示牌，确认散场后如何取车。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit.webp" width="1280" height="720" alt="从평택역换乘70 · 50 · 380路公交，到롯데마트 안성점下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit-single.webp" width="1280" height="720" alt="从평택역换乘70 · 50 · 380路公交，到롯데마트 안성점下车。" loading="lazy" decoding="async">
   <figcaption>从평택역换乘70 · 50 · 380路公交，到롯데마트 안성점下车。</figcaption>
 </figure>
 
@@ -80,14 +80,12 @@ translationKey: "lotte-cinema-anseong-parking"
   </tbody>
 </table>
 
-从乐天玛特安城店（롯데마트 안성점）的车道进入，场次可在影院官网查询。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

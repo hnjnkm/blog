@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-editorial.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 동대문 주차"
 coverCaption: "입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다."
@@ -29,20 +29,20 @@ coverCaption: "입차 기본 30분에 영화 관람 인증 2시간 30분을 더�
   <tbody>
     <tr><th scope="row">관람객 할인</th><td>입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다.</td></tr>
     <tr><th scope="row">초과요금</th><td>이후 10분당 800원입니다.</td></tr>
-    <tr><th scope="row">주차장</th><td>현대시티아울렛 지하 3~6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>현대시티아울렛 지하 3–6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다.</td></tr>
     <tr><th scope="row">등록 및 정산</th><td>영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다.</td></tr>
-    <tr><th scope="row">주소</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+    <tr><th scope="row">주소</th><td>서울 중구 장충단로13길 20, 현대시티타워 10–11층</td></tr>
   </tbody>
 </table>
 
 <figure class="section-illustration">
-  <img src="../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="현대시티아울렛 지하 3~6층을 이용합니다." loading="lazy" decoding="async">
-  <figcaption>현대시티아울렛 지하 3~6층을 이용합니다.</figcaption>
+  <img src="../../images/cinema/dongdaemun-entry-single.webp" width="1280" height="720" alt="현대시티아울렛 지하 3–6층을 이용합니다." loading="lazy" decoding="async">
+  <figcaption>현대시티아울렛 지하 3–6층을 이용합니다.</figcaption>
 </figure>
 
 ## ② 주차장과 영화관 동선
 
-현대시티아울렛 지하 3~6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다. 지하주차장에서는 9·10호기 엘리베이터를 탑니다. 22시 30분에 지하 5·6층이 폐쇄되므로 늦게 끝나면 처음부터 지하 3·4층으로 갑니다.
+현대시티아울렛 지하 3–6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다. 지하주차장에서는 9·10호기 엘리베이터를 탑니다. 22시 30분에 지하 5·6층이 폐쇄되므로 늦게 끝나면 처음부터 지하 3·4층으로 갑니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다." loading="lazy" decoding="async">

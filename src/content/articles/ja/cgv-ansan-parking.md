@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-editorial.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-editorial.jpg"
+cover: "/images/covers/cgv-ansan-parking-single.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "CGV安山の駐車場"
 coverCaption: "映画券を認証すると3時間無料です。"
@@ -38,13 +38,15 @@ translationKey: "cgv-ansan-parking"
 </table>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgvansan-entry.webp" width="1280" height="720" alt="NC百貨店地下2〜5階を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgvansan-entry-single.webp" width="1280" height="720" alt="NC百貨店地下2〜5階を利用します。" loading="lazy" decoding="async">
   <figcaption>NC百貨店地下2〜5階を利用します。</figcaption>
 </figure>
 
 ## ② 駐車場から映画館まで
 
 NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナビで광덕대로 194とNC百貨店A館を確認します。
+
+百貨店の営業時間外に徒歩で来る場合は、A館の裏口を利用します。車で来た場合は駐車した地下階を覚えておき、鑑賞後はその階でチケットを認証します。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="駐車階の精算機で紙の券の下のバーコードを読み取ります。" loading="lazy" decoding="async">

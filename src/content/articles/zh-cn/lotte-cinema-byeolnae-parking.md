@@ -6,8 +6,8 @@ category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking-editorial.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-editorial.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-single.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-single.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院别内停车"
 coverCaption: "乐天影院别内在小卖部登记车牌后，从进场起免费3小时。车辆从一层 GATE 2 进出。"
@@ -40,7 +40,7 @@ translationKey: "lotte-cinema-byeolnae-parking"
 14:00进场、17:30出场，登记后的超时费为1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="地上1至3层停车，影院在地下2层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lb-entry-single.webp" width="1280" height="720" alt="地上1至3层停车，影院在地下2层。" loading="lazy" decoding="async">
   <figcaption>地上1至3层停车，影院在地下2层。</figcaption>
 </figure>
 
@@ -58,13 +58,15 @@ translationKey: "lotte-cinema-byeolnae-parking"
 在「스위트샵」办完车辆登记再出场。未验证而支付的停车费不予退还。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lb-overflow.webp" width="1280" height="720" alt="可以叠加楼内符合条件的商家优惠。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lb-overflow-single.webp" width="1280" height="720" alt="可以叠加楼内符合条件的商家优惠。" loading="lazy" decoding="async">
   <figcaption>可以叠加楼内符合条件的商家优惠。</figcaption>
 </figure>
 
 ## ④ 能叠加其他商家的优惠吗？
 
 影院提供最多3小时，额外优惠以各店说明为准。车位紧张时，影院建议乘坐公共交通。
+
+确认导航指向别内中央路10号，从I Place地面1楼GATE 2驶入。经过地下2层小卖部时先登记车牌，再开往出口车道。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="从별내역2号出口步行约5分钟可到达。" loading="lazy" decoding="async">
@@ -80,15 +82,13 @@ translationKey: "lotte-cinema-byeolnae-parking"
   </tbody>
 </table>
 
-Megabox 别内在「두물로 19」，是另一栋楼。导航前核对影院品牌和地址。
-
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-editorial.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
