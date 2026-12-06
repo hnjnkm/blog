@@ -1,0 +1,55 @@
+---
+import { archiveNavigation, type Locale } from '../lib/locales';
+import { archivePagePath } from '../lib/routes';
+import { sitePath } from '../lib/site-path';
+
+interface Props {
+  listing: { basePath: string; locale: Locale; page: number; pageCount: number };
+}
+
+const { basePath, locale, page, pageCount } = Astro.props.listing;
+const labels = archiveNavigation[locale];
+const first = Math.max(1, Math.min(page - 2, pageCount - 4));
+const numbers = Array.from({ length: Math.min(5, pageCount) }, (_, index) => first + index);
+const href = (number: number) => sitePath(archivePagePath(basePath, number));
+---
+{pageCount > 1 && (
+  <nav class="archive-pagination" aria-label={labels.label}>
+    {page > 1 && <a class="control smoothed" href={href(page - 1)} rel="prev" aria-label={labels.previous} title={labels.previous}>‹</a>}
+    {numbers.map((number) => number === page ? (
+      <span class="control smoothed current" aria-current="page">
+        <span class="sr-only">{labels.page(number)}</span><span aria-hidden="true">{number}</span>
+      </span>
+    ) : <a class="control smoothed" href={href(number)} aria-label={labels.page(number)}>{number}</a>)}
+    {page < pageCount && <a class="control smoothed" href={href(page + 1)} rel="next" aria-label={labels.next} title={labels.next}>›</a>}
+  </nav>
+)}
+
+<style>
+  .archive-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin-block-start: clamp(26px, 5vw, 44px);
+    letter-spacing: 0;
+  }
+
+  .control {
+    --corner-radius: var(--control-radius);
+    display: inline-grid;
+    place-items: center;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    padding-inline: 6px;
+  }
+
+  a.control:hover { background: var(--button-fill); }
+  .control.current { background: var(--text); color: var(--page); }
+  .control[rel] { font-size: 1.5rem; line-height: 1; }
+
+  @media (max-width: 480px) {
+    .control { min-inline-size: 36px; }
+  }
+</style>

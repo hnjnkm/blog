@@ -16,6 +16,14 @@ export const copy = {
   es: { light: 'Modo claro', dark: 'Modo oscuro', intro: 'Una revista independiente sobre tecnología y hogar.', skip: 'Saltar al contenido', nav: 'Categorías', languages: 'Idioma', back: 'Volver a los artículos', empty: 'Aún no hay artículos en esta categoría.', all: 'Todo', sections: ['Lo último', 'Tecnología', 'Hogar', 'Electrodomésticos', 'Guías', 'Ofertas'], types: ['Novedades', 'Guía de compra', 'Tutorial', 'Oferta'] },
 };
 
+export const archiveNavigation = {
+  ko: { label: '목록 페이지', previous: '이전 페이지', next: '다음 페이지', page: (number: number) => `${number}페이지` },
+  en: { label: 'Article list pages', previous: 'Previous page', next: 'Next page', page: (number: number) => `Page ${number}` },
+  'zh-cn': { label: '文章列表分页', previous: '上一页', next: '下一页', page: (number: number) => `第 ${number} 页` },
+  ja: { label: '記事一覧のページ', previous: '前のページ', next: '次のページ', page: (number: number) => `${number}ページ` },
+  es: { label: 'Páginas de la lista de artículos', previous: 'Página anterior', next: 'Página siguiente', page: (number: number) => `Página ${number}` },
+};
+
 export function localePath(locale: Locale, path: string) {
   return locale === 'ko' ? path : `/${locale}${path}`;
 }

@@ -3,8 +3,9 @@ import Shell from '../layouts/Shell.astro';
 import LatestComments from '../components/LatestComments.astro';
 import ArticleList from '../components/ArticleList.astro';
 import ArticlePage from '../components/ArticlePage.astro';
+import ArchivePagination from '../components/ArchivePagination.astro';
 import { articleKey, getArticles } from '../lib/articles';
-import { siteName, copy } from '../lib/locales';
+import { siteName, copy, archiveNavigation } from '../lib/locales';
 import { archiveRoutes } from '../lib/routes';
 import { sections } from '../lib/sections';
 import { topics } from '../lib/topics';
@@ -20,16 +21,14 @@ const props = Astro.props;
 const topicListing = props.kind === 'topic' ? props : null;
 const topicHeading = topicListing && topics[topicListing.topic][topicListing.locale];
 const listing = props.kind === 'listing' ? props : null;
-const articles = listing ? await getArticles(listing.section ?? 'latest', listing.locale) : [];
-const isHome = listing?.section === null;
-const feedArticles = isHome
-  ? [
-      ...articles.filter(({ data }) => data.topic !== 'cinema-parking'),
-      ...articles.filter(({ data }) => data.topic === 'cinema-parking'),
-    ]
-  : articles;
+const firstHomePage = listing?.section === null && listing.page === 1;
+const articles = firstHomePage ? await getArticles('latest', listing.locale) : [];
+const collection = listing ?? topicListing;
+const withPage = (title: string) => collection && collection.page > 1
+  ? `${title} · ${archiveNavigation[collection.locale].page(collection.page)}`
+  : title;
 const popularKeys = ['bambu-lab-a1-mini-review', 'winter-window-condensation', 'energy-voucher-eligibility', 'chatgpt-pricing'];
-const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 3) : [];
+const popular = popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 3);
 const popularLabels = { ko: '주드룸 추천 글', en: 'Editor’s picks', 'zh-cn': '编辑推荐', ja: '編集部のおすすめ', es: 'Selección editorial' };
 const popularPageLabel = { ko: '추천 글', en: 'Editor’s pick', 'zh-cn': '推荐文章', ja: 'おすすめ記事', es: 'Artículo destacado' };
 const t = listing && copy[listing.locale];
@@ -44,14 +43,16 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
 ---
 {props.kind === 'article' && <ArticlePage article={props.article} paths={props.paths} />}
 {listing && t && heading && (
-  <Shell title={listing.section ? `${heading} / ${siteName()}` : siteName()} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
+  <Shell title={listing.section ? `${withPage(heading)} / ${siteName()}` : withPage(siteName())} description={t.intro} active={listing.section} locale={listing.locale} paths={listing.paths}>
     {listing.section ? (
       <header class="listing-heading">
-        <h1>{heading}</h1>
-        <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>
+        <h1>{withPage(heading)}</h1>
+        {listing.page === 1 && <p>{sectionIntro[listing.locale][Object.keys(sections).indexOf(listing.section)]}</p>}
       </header>
-    ) : <h1 class="sr-only">{siteName()}</h1>}
-    <div class:list={[listing.section ? 'category-feed' : 'home-feed']}>
+    ) : firstHomePage ? <h1 class="sr-only">{siteName()}</h1> : (
+      <header class="listing-heading"><h1>{withPage(heading)}</h1></header>
+    )}
+    <div class:list={[firstHomePage ? 'home-feed' : 'category-feed']}>
       {popular.length > 0 && (
         <section class="home-popular-carousel" aria-labelledby="popular-heading" data-popular-carousel>
           <h2 id="popular-heading" class="sr-only">{popularLabels[listing.locale]}</h2>
@@ -63,15 +64,17 @@ const heading = listing?.section && t ? t.sections[Object.keys(sections).indexOf
           </div>}
         </section>
       )}
-      <ArticleList articles={feedArticles} locale={listing.locale} />
-      {isHome && <LatestComments articles={articles} locale={listing.locale} />}
+      <ArticleList articles={listing.articles} locale={listing.locale} />
+      <ArchivePagination listing={listing} />
+      {firstHomePage && <LatestComments articles={articles} locale={listing.locale} />}
     </div>
   </Shell>
 )}
 {topicListing && topicHeading && (
-  <Shell title={`${topicHeading} / ${siteName()}`} description={topicListing.articles[0].data.description} locale={topicListing.locale} paths={topicListing.paths}>
-    <header class="listing-heading"><h1>{topicHeading}</h1></header>
+  <Shell title={`${withPage(topicHeading)} / ${siteName()}`} description={topicListing.articles[0].data.description} locale={topicListing.locale} paths={topicListing.paths}>
+    <header class="listing-heading"><h1>{withPage(topicHeading)}</h1></header>
     <ArticleList articles={topicListing.articles} locale={topicListing.locale} />
+    <ArchivePagination listing={topicListing} />
   </Shell>
 )}
 
