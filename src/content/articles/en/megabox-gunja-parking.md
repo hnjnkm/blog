@@ -1,0 +1,80 @@
+---
+title: "Megabox Gunja parking | ₩4,000 for 3 hours and vehicle limits"
+description: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
+cardSummary: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-gunja-parking.webp"
+shareImage: "/images/og/covers/megabox-gunja-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Gunja parking | ₩4,000 for 3 hours and vehicle limits"
+coverCaption: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
+locale: "en"
+translationKey: "megabox-gunja-parking"
+---
+
+Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gunja-rates-en.webp" width="1280" height="720" alt="Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park." loading="lazy" decoding="async">
+  <figcaption>Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park.</figcaption>
+</figure>
+
+## ① Parking rates
+
+Allow time for the parking lift before and after the film.
+
+| Item | Details |
+| --- | --- |
+| Parking | Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park. |
+| Navigation | 메가박스 군자 · 능동로 289 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="Set navigation to 능동로 289. The garage uses a mechanical lift and cannot take tall SUVs or RVs. Ask the operator about your specific model." loading="lazy" decoding="async">
+  <figcaption>Set navigation to 능동로 289. The garage uses a mechanical lift and cannot take tall SUVs or RVs. Ask the operator about your specific model.</figcaption>
+</figure>
+
+## ② From the car park to the cinema
+
+Set navigation to 능동로 289. The garage uses a mechanical lift and cannot take tall SUVs or RVs. Ask the operator about your specific model.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gunja-validation.webp" width="1280" height="720" alt="Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and leave at 5:30 p.m., you pay ₩6,000." loading="lazy" decoding="async">
+  <figcaption>Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and leave at 5:30 p.m., you pay ₩6,000.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and leave at 5:30 p.m., you pay ₩6,000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gunja-overflow.webp" width="1280" height="720" alt="The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access." loading="lazy" decoding="async">
+  <figcaption>The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access.</figcaption>
+</figure>
+
+## ④ Exceptions to plan for
+
+The garage may stop accepting cars when busy, and moving your car in or out can take over 30 minutes. Call S&G Service at 02-3409-5568 for hours and access.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gunja-directions.webp" width="1280" height="720" alt="Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University." loading="lazy" decoding="async">
+  <figcaption>Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University.</figcaption>
+</figure>
+
+## ⑤ Official information and public transport
+
+Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1431">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B5%B0%EC%9E%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

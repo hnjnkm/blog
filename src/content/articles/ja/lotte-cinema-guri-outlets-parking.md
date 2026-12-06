@@ -1,0 +1,80 @@
+---
+title: "ロッテシネマ九里アウトレットの駐車場｜地下2〜5階で3時間無料"
+description: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
+cardSummary: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+coverStyle: "photo"
+coverAlt: "ロッテシネマ九里アウトレットの駐車場"
+coverCaption: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
+locale: "ja"
+translationKey: "lotte-cinema-guri-outlets-parking"
+---
+
+当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-rates-en.webp" width="1280" height="720" alt="当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。" loading="lazy" decoding="async">
+  <figcaption>当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。</figcaption>
+</figure>
+
+## ① 駐車料金
+
+映画の無料枠を20分超えると1,000ウォンです。
+
+| 項目 | 条件 |
+| --- | --- |
+| 駐車料金 | 当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。 |
+| ナビ検索 | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="ノーブランド（노브랜드）とアウトレットの間を左折します。地下2〜5階のA〜Cの7区画が便利です。地下4・5階からは地下3階でエレベーターへ乗り換えます。" loading="lazy" decoding="async">
+  <figcaption>ノーブランド（노브랜드）とアウトレットの間を左折します。地下2〜5階のA〜Cの7区画が便利です。地下4・5階からは地下3階でエレベーターへ乗り換えます。</figcaption>
+</figure>
+
+## ② 駐車場から映画館まで
+
+ノーブランド（노브랜드）とアウトレットの間を左折します。地下2〜5階のA〜Cの7区画が便利です。地下4・5階からは地下3階でエレベーターへ乗り換えます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。" loading="lazy" decoding="async">
+  <figcaption>アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。</figcaption>
+</figure>
+
+## ③ 駐車割引と出庫
+
+アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-overflow.webp" width="1280" height="720" alt="屋外や立体駐車場、市場・スーパーの駐車場は対象外です。アウトレットの買い物分を合算すると最長6時間です。" loading="lazy" decoding="async">
+  <figcaption>屋外や立体駐車場、市場・スーパーの駐車場は対象外です。アウトレットの買い物分を合算すると最長6時間です。</figcaption>
+</figure>
+
+## ④ 利用前に確認したいこと
+
+屋外や立体駐車場、市場・スーパーの駐車場は対象外です。アウトレットの買い物分を合算すると最長6時間です。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。" loading="lazy" decoding="async">
+  <figcaption>売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。</figcaption>
+</figure>
+
+## ⑤ 公式案内と公共交通
+
+売店は6階、上映室は7階です。週末は入庫待ちも見込んで出発します。
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

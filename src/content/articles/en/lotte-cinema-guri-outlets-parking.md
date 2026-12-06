@@ -1,0 +1,80 @@
+---
+title: "Lotte Cinema Guri Outlets parking | 3 hours free in B2–B5"
+description: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
+cardSummary: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Lotte Cinema Guri Outlets parking | 3 hours free in B2–B5"
+coverCaption: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
+locale: "en"
+translationKey: "lotte-cinema-guri-outlets-parking"
+---
+
+Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-rates-en.webp" width="1280" height="720" alt="Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes." loading="lazy" decoding="async">
+  <figcaption>Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes.</figcaption>
+</figure>
+
+## ① Parking rates
+
+Twenty minutes beyond the film allowance costs ₩1,000.
+
+| Item | Details |
+| --- | --- |
+| Parking | Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes. |
+| Navigation | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7. From B4 or B5, take the escalator to B3 and change to the lift." loading="lazy" decoding="async">
+  <figcaption>Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7. From B4 or B5, take the escalator to B3 and change to the lift.</figcaption>
+</figure>
+
+## ② From the car park to the cinema
+
+Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7. From B4 or B5, take the escalator to B3 and change to the lift.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-validation.webp" width="1280" height="720" alt="Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators." loading="lazy" decoding="async">
+  <figcaption>Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-overflow.webp" width="1280" height="720" alt="The outdoor lot, parking tower, market and supermarket lots are outside the offer. Outlet purchase credits can bring the total to six hours." loading="lazy" decoding="async">
+  <figcaption>The outdoor lot, parking tower, market and supermarket lots are outside the offer. Outlet purchase credits can bring the total to six hours.</figcaption>
+</figure>
+
+## ④ Exceptions to plan for
+
+The outdoor lot, parking tower, market and supermarket lots are outside the offer. Outlet purchase credits can bring the total to six hours.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/guri-directions.webp" width="1280" height="720" alt="The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues." loading="lazy" decoding="async">
+  <figcaption>The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.</figcaption>
+</figure>
+
+## ⑤ Official information and public transport
+
+The concession counter is on level 6 and screens are on level 7. Allow time for weekend queues.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

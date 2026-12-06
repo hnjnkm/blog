@@ -1,0 +1,78 @@
+---
+title: "롯데시네마 구리아울렛 주차｜3시간 무료, 지하 2~5층만 할인"
+description: "당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
+cardSummary: "당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+coverStyle: "photo"
+coverAlt: "롯데시네마 구리아울렛 주차"
+coverCaption: "당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
+---
+
+당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/guri-rates-ko.webp" width="1280" height="720" alt="당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다." loading="lazy" decoding="async">
+  <figcaption>당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다.</figcaption>
+</figure>
+
+## ① 주차 요금
+
+무료 시간보다 20분 더 주차했다면 영화 할인만으로는 1,000원입니다.
+
+| 항목 | 조건 |
+| --- | --- |
+| 주차 요금 | 당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다. |
+| 내비 검색 | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/guri-entry.webp" width="1280" height="720" alt="지하 4–5층은 지하 3층에서 환승합니다." loading="lazy" decoding="async">
+  <figcaption>지하 4–5층은 지하 3층에서 환승합니다.</figcaption>
+</figure>
+
+## ② 주차장과 영화관으로 가는 길
+
+노브랜드 건물과 아울렛 사이로 좌회전합니다. 지하 2–5층 A~C 7구역이 영화관과 가깝습니다. 지하 4–5층에서는 에스컬레이터로 지하 3층까지 올라와 엘리베이터를 탑니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/guri-validation.webp" width="1280" height="720" alt="영화표 하단의 주차 바코드를 사용합니다." loading="lazy" decoding="async">
+  <figcaption>영화표 하단의 주차 바코드를 사용합니다.</figcaption>
+</figure>
+
+## ③ 차량 등록과 출차
+
+앱 바로티켓 하단 또는 종이 티켓 하단의 주차권 바코드를 사용합니다. 사전정산기는 7층, 지하 2–3층 엘리베이터 앞과 지하 2–5층 에스컬레이터 앞에 있습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/guri-overflow.webp" width="1280" height="720" alt="외부 주차장은 영화 할인이 적용되지 않습니다." loading="lazy" decoding="async">
+  <figcaption>외부 주차장은 영화 할인이 적용되지 않습니다.</figcaption>
+</figure>
+
+## ④ 이용 시간이 달라질 때
+
+옥외와 타워, 구리유통종합시장 및 마트 주차장은 영화 할인이 적용되지 않습니다. 아울렛 구매분 합산 시 최대 6시간입니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/guri-directions.webp" width="1280" height="720" alt="상영관은 7층입니다." loading="lazy" decoding="async">
+  <figcaption>상영관은 7층입니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 대중교통
+
+매점은 6층이고 상영관은 7층입니다. 주말에는 주차 대기 시간을 따로 잡아둡니다.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

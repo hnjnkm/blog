@@ -1,0 +1,80 @@
+---
+title: "Parking de CGV Starfield City Wirye | Gratis y ascensores nocturnos"
+description: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
+cardSummary: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de CGV Starfield City Wirye | Gratis y ascensores nocturnos"
+coverCaption: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
+locale: "es"
+translationKey: "cgv-starfield-city-wirye-parking"
+---
+
+El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-rates-en.webp" width="1280" height="720" alt="El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6." loading="lazy" decoding="async">
+  <figcaption>El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6.</figcaption>
+</figure>
+
+## ① Tarifas de aparcamiento
+
+La ficha oficial no indica límite de tiempo ni recargo.
+
+| Concepto | Condiciones |
+| --- | --- |
+| Tarifa | El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6. |
+| Navegación | CGV 스타필드시티위례 · 위례대로 200 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie." loading="lazy" decoding="async">
+  <figcaption>El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie.</figcaption>
+</figure>
+
+## ② Del aparcamiento al cine
+
+El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1." loading="lazy" decoding="async">
+  <figcaption>Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.</figcaption>
+</figure>
+
+## ③ Validación y salida
+
+Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana." loading="lazy" decoding="async">
+  <figcaption>La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana.</figcaption>
+</figure>
+
+## ④ Casos que conviene prever
+
+La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos." loading="lazy" decoding="async">
+  <figcaption>Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos.</figcaption>
+</figure>
+
+## ⑤ Información oficial y transporte público
+
+Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

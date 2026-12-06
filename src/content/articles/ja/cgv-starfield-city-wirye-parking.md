@@ -1,0 +1,80 @@
+---
+title: "CGVスターフィールドシティ慰礼の駐車場｜無料・夜間のエレベーター"
+description: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
+cardSummary: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGVスターフィールドシティ慰礼の駐車場"
+coverCaption: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
+locale: "ja"
+translationKey: "cgv-starfield-city-wirye-parking"
+---
+
+駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-rates-en.webp" width="1280" height="720" alt="駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。" loading="lazy" decoding="async">
+  <figcaption>駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。</figcaption>
+</figure>
+
+## ① 駐車料金
+
+公式案内には無料時間の上限や超過料金の記載がありません。
+
+| 項目 | 条件 |
+| --- | --- |
+| 駐車料金 | 駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。 |
+| ナビ検索 | CGV 스타필드시티위례 · 위례대로 200 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。" loading="lazy" decoding="async">
+  <figcaption>映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。</figcaption>
+</figure>
+
+## ② 駐車場から映画館まで
+
+映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-validation.webp" width="1280" height="720" alt="出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。" loading="lazy" decoding="async">
+  <figcaption>出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。</figcaption>
+</figure>
+
+## ③ 駐車割引と出庫
+
+出庫時に映画券を読み取る必要はありません。22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-overflow.webp" width="1280" height="720" alt="正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。" loading="lazy" decoding="async">
+  <figcaption>正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。</figcaption>
+</figure>
+
+## ④ 利用前に確認したいこと
+
+正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/wirye-directions.webp" width="1280" height="720" alt="バス停28532から徒歩約1分、28604から約2分です。" loading="lazy" decoding="async">
+  <figcaption>バス停28532から徒歩約1分、28604から約2分です。</figcaption>
+</figure>
+
+## ⑤ 公式案内と公共交通
+
+バス停28532から徒歩約1分、28604から約2分です。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

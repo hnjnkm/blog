@@ -1,0 +1,80 @@
+---
+title: "ロッテシネマ水枝の駐車場｜3時間30分無料・HALL5"
+description: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
+cardSummary: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-suji-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+coverStyle: "photo"
+coverAlt: "ロッテシネマ水枝の駐車場"
+coverCaption: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
+locale: "ja"
+translationKey: "lotte-cinema-suji-parking"
+---
+
+当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-rates-en.webp" width="1280" height="720" alt="当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。" loading="lazy" decoding="async">
+  <figcaption>当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。</figcaption>
+</figure>
+
+## ① 駐車料金
+
+映画割引だけで4時間駐車すると、超過30分は1,500ウォンです。
+
+| 項目 | 条件 |
+| --- | --- |
+| 駐車料金 | 当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。 |
+| ナビ検索 | 롯데시네마 수지 · 성복2로 38 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="ロッテモール水枝店のHALL5付近に停め、同じホールのエレベーターで5階へ上がります。" loading="lazy" decoding="async">
+  <figcaption>ロッテモール水枝店のHALL5付近に停め、同じホールのエレベーターで5階へ上がります。</figcaption>
+</figure>
+
+## ② 駐車場から映画館まで
+
+ロッテモール水枝店のHALL5付近に停め、同じホールのエレベーターで5階へ上がります。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-validation.webp" width="1280" height="720" alt="紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。" loading="lazy" decoding="async">
+  <figcaption>紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。</figcaption>
+</figure>
+
+## ③ 駐車割引と出庫
+
+紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-overflow.webp" width="1280" height="720" alt="モールやマートの買い物分を合算すると最長6時間無料です。映画だけなら3時間30分を目安にします。" loading="lazy" decoding="async">
+  <figcaption>モールやマートの買い物分を合算すると最長6時間無料です。映画だけなら3時間30分を目安にします。</figcaption>
+</figure>
+
+## ④ 利用前に確認したいこと
+
+モールやマートの買い物分を合算すると最長6時間無料です。映画だけなら3時間30分を目安にします。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。" loading="lazy" decoding="async">
+  <figcaption>週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。</figcaption>
+</figure>
+
+## ⑤ 公式案内と公共交通
+
+週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

@@ -1,0 +1,80 @@
+---
+title: "Parking de Lotte Cinema Suji | 3 h 30 min gratis y ascensor HALL5"
+description: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
+cardSummary: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-suji-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de Lotte Cinema Suji | 3 h 30 min gratis y ascensor HALL5"
+coverCaption: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
+locale: "es"
+translationKey: "lotte-cinema-suji-parking"
+---
+
+Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-rates-en.webp" width="1280" height="720" alt="Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min." loading="lazy" decoding="async">
+  <figcaption>Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min.</figcaption>
+</figure>
+
+## ① Tarifas de aparcamiento
+
+Con solo el descuento del cine, aparcar cuatro horas cuesta ₩1.500.
+
+| Concepto | Condiciones |
+| --- | --- |
+| Tarifa | Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min. |
+| Navegación | 롯데시네마 수지 · 성복2로 38 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="Aparca cerca de HALL5 en Lotte Mall Suji y toma el ascensor del mismo vestíbulo hasta la planta 5." loading="lazy" decoding="async">
+  <figcaption>Aparca cerca de HALL5 en Lotte Mall Suji y toma el ascensor del mismo vestíbulo hasta la planta 5.</figcaption>
+</figure>
+
+## ② Del aparcamiento al cine
+
+Aparca cerca de HALL5 en Lotte Mall Suji y toma el ascensor del mismo vestíbulo hasta la planta 5.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-validation.webp" width="1280" height="720" alt="Escanea el código de parking de la entrada física o móvil en el cajero. Comprueba el descuento antes de salir." loading="lazy" decoding="async">
+  <figcaption>Escanea el código de parking de la entrada física o móvil en el cajero. Comprueba el descuento antes de salir.</figcaption>
+</figure>
+
+## ③ Validación y salida
+
+Escanea el código de parking de la entrada física o móvil en el cajero. Comprueba el descuento antes de salir.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-overflow.webp" width="1280" height="720" alt="Al combinarlo con compras del centro comercial o del supermercado, el máximo es de 6 horas. Si solo vas al cine, cuenta con 3 h 30 min." loading="lazy" decoding="async">
+  <figcaption>Al combinarlo con compras del centro comercial o del supermercado, el máximo es de 6 horas. Si solo vas al cine, cuenta con 3 h 30 min.</figcaption>
+</figure>
+
+## ④ Casos que conviene prever
+
+Al combinarlo con compras del centro comercial o del supermercado, el máximo es de 6 horas. Si solo vas al cine, cuenta con 3 h 30 min.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/suji-directions.webp" width="1280" height="720" alt="En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial." loading="lazy" decoding="async">
+  <figcaption>En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial.</figcaption>
+</figure>
+
+## ⑤ Información oficial y transporte público
+
+En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
