@@ -12,28 +12,25 @@ export function getStaticPaths() {
 }
 
 const { page } = Astro.props;
-const isAbout = Astro.params.page === 'about';
 const sections: readonly InfoSection[] = page.sections;
 const illustration = 'illustration' in page ? page.illustration : undefined;
 const paths = { ko: `/info/${Astro.params.page}/` };
 ---
 <Shell title={`${page.title} / ${siteName()}`} description={page.description} locale="ko" paths={paths} reading>
   <article class="story info-page">
-    <div class:list={{ 'story-copy': isAbout }}>
-      {isAbout ? (
-        <header class="story-heading">
-          <div class="card-chips"><span class="card-chip smoothed">{page.title}</span></div>
-          <h1>{page.title}</h1>
-        </header>
-      ) : <h1>{page.title}</h1>}
+    <div class="story-copy">
+      <header class="story-heading">
+        <div class="card-chips"><span class="card-chip smoothed">{page.title}</span></div>
+        <h1>{page.title}</h1>
+      </header>
       {illustration && (
-        <figure class:list={['info-illustration', { 'info-illustration-spaced': !isAbout }]}>
+        <figure class="info-illustration">
           <div class="illustration-frame smoothed" style={{ backgroundColor: illustration.background }}>
             <img src={sitePath(illustration.src)} alt={illustration.alt} width={illustration.width} height={illustration.height} />
           </div>
         </figure>
       )}
-      <div class:list={{ prose: isAbout }}>
+      <div class="prose">
         {sections.map(([heading, text, email, links]) => heading ? (
           <section>
             <h2>{heading}</h2>
@@ -50,10 +47,6 @@ const paths = { ko: `/info/${Astro.params.page}/` };
 </Shell>
 
 <style>
-  .info-illustration-spaced {
-    margin-block: 18px 28px;
-  }
-
   .info-page h2 {
     font-size: 1.125rem;
   }
