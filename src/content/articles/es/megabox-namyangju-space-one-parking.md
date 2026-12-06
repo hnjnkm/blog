@@ -1,0 +1,78 @@
+---
+title: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
+description: "Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.000 por 10 min extra. El acceso temprano depende del día."
+cardSummary: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-namyangju-space-one-parking.webp"
+shareImage: "/images/og/covers/megabox-namyangju-space-one-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
+coverCaption: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
+locale: "es"
+translationKey: "megabox-namyangju-space-one-parking"
+---
+
+Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.000 por 10 min extra. El acceso temprano depende del día. El aparcamiento abre 30 min antes de la primera sesión.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="Comprueba cuánto tiempo cubre el descuento del cine." loading="lazy" decoding="async">
+  <figcaption>Comprueba cuánto tiempo cubre el descuento del cine.</figcaption>
+</figure>
+
+## ① ¿Cuánto cuesta aparcar?
+
+| Concepto | Detalles |
+| --- | --- |
+| Tarifa | Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.000 por 10 min extra. El acceso temprano depende del día. |
+| Navegación | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">
+  <figcaption>La planta del parking puede ser distinta de la del cine.</figcaption>
+</figure>
+
+## ② ¿Qué garaje y planta convienen?
+
+El aparcamiento abre 30 min antes de la primera sesión. En fines de semana y festivos, antes de las 10:30, aparca en superficie cerca de SPACE B y camina a la puerta 4 de SPACE A.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="Ten a mano la entrada para validar." loading="lazy" decoding="async">
+  <figcaption>Ten a mano la entrada para validar.</figcaption>
+</figure>
+
+## ③ ¿Dónde se valida el descuento?
+
+Tras la película, valida la entrada del día en el cajero antes de salir. Cada entrada cubre un coche. Con validación, 3 h 20 min cuestan ₩2.000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="En algunos horarios cambia el acceso o el descuento." loading="lazy" decoding="async">
+  <figcaption>En algunos horarios cambia el acceso o el descuento.</figcaption>
+</figure>
+
+## ④ Descuentos y excepciones
+
+Fuera del horario comercial entre semana, o después de las 21:00 en festivos y fines de semana, usa la zona subterránea M y el vestíbulo 1. Sigue las indicaciones del personal si cambia la zona.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="El mapa muestra el edificio en el que está el cine." loading="lazy" decoding="async">
+  <figcaption>El mapa muestra el edificio en el que está el cine.</figcaption>
+</figure>
+
+## ⑤ Cómo llegar e información oficial
+
+Pon 다산순환로 50 en el navegador. Entre las 10:30 y las 21:00, sigue la señalización habitual del outlet.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%82%A8%EC%96%91%EC%A3%BC%ED%98%84%EB%8C%80%EC%95%84%EC%9A%B8%EB%A0%9B%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%9B%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

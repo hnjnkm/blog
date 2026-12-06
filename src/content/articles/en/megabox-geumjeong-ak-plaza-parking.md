@@ -1,0 +1,78 @@
+---
+title: "Megabox Geumjeong AK Plaza parking | 6 hours free and garage entrance"
+description: "Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min."
+cardSummary: "Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-geumjeong-ak-plaza-parking.webp"
+shareImage: "/images/og/covers/megabox-geumjeong-ak-plaza-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Geumjeong AK Plaza parking | 6 hours free and garage entrance"
+coverCaption: "Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min."
+locale: "en"
+translationKey: "megabox-geumjeong-ak-plaza-parking"
+---
+
+Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min. Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
+  <figcaption>Check how much time the cinema discount covers.</figcaption>
+</figure>
+
+## ① How much does parking cost?
+
+| Item | Details |
+| --- | --- |
+| Rate | Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min. |
+| Navigation | 메가박스 금정AK플라자 · 엘에스로 143 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
+  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+</figure>
+
+## ② Which garage and level should I use?
+
+Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in. Use HALL 4 by pillars 42 and 46 on B2 or B3.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
+  <figcaption>Keep the film ticket handy for validation.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+Scan the parking barcode on your paper or mobile ticket at the pay station before exit. With validation, a 6-hour-20-minute stay costs ₩1,000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
+  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+</figure>
+
+## ④ Discount combinations and exceptions
+
+The public lot is a landmark for the turning. The cinema directs drivers to the building’s underground garage for the discount.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
+  <figcaption>The map locates the building that houses the cinema.</figcaption>
+</figure>
+
+## ⑤ Directions and official information
+
+From exit 2 of Geumjeong Station (금정역), lines 1 and 4, cross to AK Plaza level 1.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0035">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B8%88%EC%A0%95AK%ED%94%8C%EB%9D%BC%EC%9E%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

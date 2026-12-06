@@ -1,0 +1,78 @@
+---
+title: "CGV Yongsan I’Park Mall parking | 3 hours free and app validation"
+description: "Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You get 3 hours free, then pay ₩1,500 per 10 min."
+cardSummary: "CGV Yongsan I’Park Mall parking | 3 hours free and app validation"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Yongsan I’Park Mall parking | 3 hours free and app validation"
+coverCaption: "CGV Yongsan I’Park Mall parking | 3 hours free and app validation"
+locale: "en"
+translationKey: "cgv-yongsan-ipark-mall-parking"
+---
+
+Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You get 3 hours free, then pay ₩1,500 per 10 min. Use Moon or Sun parking (달/해주차장), levels 4–5.5.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yongsan-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
+  <figcaption>Check how much time the cinema discount covers.</figcaption>
+</figure>
+
+## ① How much does parking cost?
+
+| Item | Details |
+| --- | --- |
+| Rate | Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You get 3 hours free, then pay ₩1,500 per 10 min. |
+| Navigation | CGV 용산아이파크몰 · 한강대로23길 55 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
+  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+</figure>
+
+## ② Which garage and level should I use?
+
+Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, enter through the level 4 Fashion Park gate (패션파크) and go to the cinema on level 6.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
+  <figcaption>Keep the film ticket handy for validation.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+Validate the same-day ticket in the app or at a ticket machine. With the film discount alone, a 3-hour-20-minute stay costs ₩3,000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
+  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+</figure>
+
+## ④ Discount combinations and exceptions
+
+Two films still give you only three free hours. Other shop discounts can add up to two hours. For late screenings, you can validate against the screening date until 6 a.m. the next morning; ask staff after that.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
+  <figcaption>The map locates the building that houses the cinema.</figcaption>
+</figure>
+
+## ⑤ Directions and official information
+
+Yongsan Station (용산역) on Line 1 connects directly to the mall. Exit 4 of Sinyongsan (신용산역) is about five minutes away on foot.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

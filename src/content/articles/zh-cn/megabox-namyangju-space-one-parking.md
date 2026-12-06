@@ -1,0 +1,78 @@
+---
+title: "Megabox 南杨州 SPACE ONE 停车｜免费3小时与早场入口"
+description: "用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。"
+cardSummary: "用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-namyangju-space-one-parking.webp"
+shareImage: "/images/og/covers/megabox-namyangju-space-one-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox 南杨州 SPACE ONE 停车"
+coverCaption: "用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。"
+locale: "zh-cn"
+translationKey: "megabox-namyangju-space-one-parking"
+---
+
+用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。 停车场在首场电影开场前30分钟开放。周末与节假日10点30分前，请停SPACE B附近的地面停车区，再走到SPACE A的4号门。.
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
+  <figcaption>先确认观影停车优惠时长。</figcaption>
+</figure>
+
+## ① 停车怎么收费？
+
+| 项目 | 说明 |
+| --- | --- |
+| 费用 | 用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。 |
+| 导航 | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
+  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+</figure>
+
+## ② 该停在哪座停车场、哪一层？
+
+停车场在首场电影开场前30分钟开放。周末与节假日10点30分前，请停SPACE B附近的地面停车区，再走到SPACE A的4号门。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
+  <figcaption>保留电影票便于验证。</figcaption>
+</figure>
+
+## ③ 离场前去哪里验证？
+
+观影后、离场前在停车缴费机验证当天电影票，一票限一辆车。验证后停3小时20分钟需付2,000韩元。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
+  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+</figure>
+
+## ④ 优惠叠加和例外
+
+平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。现场有调整时请按引导停车。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/spaceone-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
+  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+</figure>
+
+## ⑤ 路线与官方信息
+
+导航核对다산순환로 50。10点30分至21点按奥特莱斯的常规停车指引行驶。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%82%A8%EC%96%91%EC%A3%BC%ED%98%84%EB%8C%80%EC%95%84%EC%9A%B8%EB%A0%9B%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%9B%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

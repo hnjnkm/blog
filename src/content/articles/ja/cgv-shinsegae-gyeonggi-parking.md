@@ -1,0 +1,78 @@
+---
+title: "CGV新世界京畿の駐車場｜平日と週末の料金"
+description: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
+cardSummary: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-shinsegae-gyeonggi-parking.webp"
+shareImage: "/images/og/covers/cgv-shinsegae-gyeonggi-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV新世界京畿の駐車場"
+coverCaption: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
+locale: "ja"
+translationKey: "cgv-shinsegae-gyeonggi-parking"
+---
+
+映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。 駐車棟8階の連絡通路は百貨店6階につながります。そこから映画館の9階へ上がります。営業時間外は本館地下と専用エレベーター1〜4号機を利用します。.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
+  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+</figure>
+
+## ① 駐車料金はいくらですか？
+
+| 項目 | 案内 |
+| --- | --- |
+| 料金 | 映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。 |
+| ナビ検索 | CGV 신세계경기 · 포은대로 536 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
+  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+</figure>
+
+## ② どの駐車場・階を使いますか？
+
+駐車棟8階の連絡通路は百貨店6階につながります。そこから映画館の9階へ上がります。営業時間外は本館地下と専用エレベーター1〜4号機を利用します。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
+  <figcaption>精算に備えて映画券を用意します。</figcaption>
+</figure>
+
+## ③ どこで駐車割引を受けますか？
+
+鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。売店レシートの合算や、認証せず出庫した後の返金はできません。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
+  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+</figure>
+
+## ④ 割引の合算と例外
+
+超過は10分1,000ウォンです。土曜日に3時間20分停めて認証した場合は合計3,000ウォンです。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
+  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+</figure>
+
+## ⑤ アクセスと公式案内
+
+水仁・盆唐線の竹田駅（죽전역）2番出口を利用します。特典の更新は映画館の案内で確認できます。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0055001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8B%A0%EC%84%B8%EA%B3%84%EA%B2%BD%EA%B8%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

@@ -1,0 +1,78 @@
+---
+title: "CGV Shinsegae Gyeonggi parking | Weekday and weekend rates"
+description: "With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays. Weekday free parking is promotional."
+cardSummary: "CGV Shinsegae Gyeonggi parking | Weekday and weekend rates"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-shinsegae-gyeonggi-parking.webp"
+shareImage: "/images/og/covers/cgv-shinsegae-gyeonggi-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Shinsegae Gyeonggi parking | Weekday and weekend rates"
+coverCaption: "CGV Shinsegae Gyeonggi parking | Weekday and weekend rates"
+locale: "en"
+translationKey: "cgv-shinsegae-gyeonggi-parking"
+---
+
+With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays. Weekday free parking is promotional. Parking tower level 8 connects to department store level 6.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
+  <figcaption>Check how much time the cinema discount covers.</figcaption>
+</figure>
+
+## ① How much does parking cost?
+
+| Item | Details |
+| --- | --- |
+| Rate | With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays. Weekday free parking is promotional. |
+| Navigation | CGV 신세계경기 · 포은대로 536 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
+  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+</figure>
+
+## ② Which garage and level should I use?
+
+Parking tower level 8 connects to department store level 6. Continue to CGV on level 9. After store hours, use the main building’s underground garage and CGV lifts 1–4.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
+  <figcaption>Keep the film ticket handy for validation.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+After the film, scan the ticket barcode at a garage pay station. Concession receipts cannot add time. If you drive out without validation, there is no refund.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
+  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+</figure>
+
+## ④ Discount combinations and exceptions
+
+Extra time costs ₩1,000 per 10 minutes. A 3-hour-20-minute Saturday stay with validation costs ₩3,000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/sinsegye-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
+  <figcaption>The map locates the building that houses the cinema.</figcaption>
+</figure>
+
+## ⑤ Directions and official information
+
+Use exit 2 of Jukjeon Station (죽전역), Suin–Bundang Line. Check the cinema’s listing for any change to the promotion.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0055001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8B%A0%EC%84%B8%EA%B3%84%EA%B2%BD%EA%B8%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

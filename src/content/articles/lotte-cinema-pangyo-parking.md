@@ -1,0 +1,76 @@
+---
+title: "롯데시네마 판교 주차｜4시간 무료, 파미어스몰 C1·C2 정산"
+description: "당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다."
+cardSummary: "당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-pangyo-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-pangyo-parking.jpg"
+coverStyle: "photo"
+coverAlt: "롯데시네마 판교 주차"
+coverCaption: "당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다."
+---
+
+당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다. 영화관은 파미어스몰 P1 지하 1층입니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/pangyo-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
+  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+</figure>
+
+## ① 요금은 얼마인가요?
+
+| 항목 | 안내 |
+| --- | --- |
+| 요금 | 당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다. |
+| 내비 검색 | 롯데시네마 판교 · 창업로 18 |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
+  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+</figure>
+
+## ② 어느 주차장과 층을 이용하나요?
+
+영화관은 파미어스몰 P1 지하 1층입니다. P1 지하 2~4층에 주차할 수 있습니다. 지하 5층 Dears 전용구역은 영화 할인이 적용되지 않습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/pangyo-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
+  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+</figure>
+
+## ③ 출차 전에 어디서 인증하나요?
+
+모바일 또는 종이 티켓 하단의 바코드를 차단기 앞이 아닌 지하 사전정산기에서 읽힙니다. C1에 주차했다면 C1, C2에 주차했다면 C2에서 정산합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/pangyo-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
+  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+</figure>
+
+## ④ 할인 합산과 예외
+
+주차장이 붐비면 맞은편 파미어스몰 2동(C2) 지하 2층을 이용할 수 있습니다. 출차 후 1시간 이내 재입차하면 할인이 적용되지 않습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/pangyo-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+4시간 30분 주차하면 영화 할인만으로는 2,500원입니다. 타 매장과 합산하면 최대 6시간이고, 영화만 연달아 볼 때는 최대 4시간입니다.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%90%EA%B5%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

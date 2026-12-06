@@ -1,0 +1,78 @@
+---
+title: "Lotte Cinema Yongin Giheung parking | 3 hours free in B2"
+description: "Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify."
+cardSummary: "Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-yongin-giheung-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Lotte Cinema Yongin Giheung parking | 3 hours free in B2"
+coverCaption: "Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify."
+locale: "en"
+translationKey: "lotte-cinema-yongin-giheung-parking"
+---
+
+Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify. Use the AK& Giheung garage (AK&기흥), level B2, zones A–E.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/giheung-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
+  <figcaption>Check how much time the cinema discount covers.</figcaption>
+</figure>
+
+## ① How much does parking cost?
+
+| Item | Details |
+| --- | --- |
+| Rate | Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify. |
+| Navigation | 롯데시네마 용인기흥 · 기흥역로 63 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
+  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+</figure>
+
+## ② Which garage and level should I use?
+
+Use the AK& Giheung garage (AK&기흥), level B2, zones A–E. The lift by pillars C5–C6 goes to the cinema on level 5.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/giheung-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
+  <figcaption>Keep the film ticket handy for validation.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+Enter the last four digits of your plate on the entrance tablet and apply the discount code. With the cinema discount alone, 3 h 20 min costs ₩2,000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/giheung-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
+  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+</figure>
+
+## ④ Discount combinations and exceptions
+
+Combine shopping credits for up to 5 h 30 min free in a day. Leaving and returning or seeing two films does not extend that daily cap.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/giheung-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
+  <figcaption>The map locates the building that houses the cinema.</figcaption>
+</figure>
+
+## ⑤ Directions and official information
+
+The station park-and-ride (환승주차장) is a separate garage. Use 기흥역로 63 and AK&기흥 to identify the right location.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EA%B8%B0%ED%9D%A5">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

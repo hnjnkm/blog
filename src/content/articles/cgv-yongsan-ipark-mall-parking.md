@@ -1,0 +1,76 @@
+---
+title: "CGV 용산아이파크몰 주차｜3시간 무료, 달·해주차장과 앱 인증"
+description: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
+cardSummary: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 용산아이파크몰 주차"
+coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
+---
+
+당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다. 달·해주차장 4~5.5층을 이용합니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/yongsan-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
+  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+</figure>
+
+## ① 요금은 얼마인가요?
+
+| 항목 | 안내 |
+| --- | --- |
+| 요금 | 당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다. |
+| 내비 검색 | CGV 용산아이파크몰 · 한강대로23길 55 |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
+  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+</figure>
+
+## ② 어느 주차장과 층을 이용하나요?
+
+달·해주차장 4~5.5층을 이용합니다. 몰 영업시간 밖에는 4층 패션파크 게이트로 들어가 6층 영화관으로 올라갑니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
+  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+</figure>
+
+## ③ 출차 전에 어디서 인증하나요?
+
+당일 영화표를 앱 또는 현장 티켓판매기에서 인증합니다. 3시간 20분을 주차하면 영화 할인만 적용했을 때 3,000원입니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/yongsan-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
+  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+</figure>
+
+## ④ 할인 합산과 예외
+
+두 편을 봐도 영화 할인은 3시간입니다. 타 매장 할인은 최대 2시간을 더할 수 있습니다. 심야 관람일 인증은 다음 날 오전 6시 전까지 가능하며 이후에는 직원에게 문의합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/yongsan-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+1호선 용산역에서 몰로 연결됩니다. 신용산역 4번 출구에서도 걸어서 약 5분입니다.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

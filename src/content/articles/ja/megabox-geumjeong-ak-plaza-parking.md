@@ -1,0 +1,78 @@
+---
+title: "メガボックス金井AKプラザの駐車場｜6時間無料と入口"
+description: "鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。"
+cardSummary: "鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-geumjeong-ak-plaza-parking.webp"
+shareImage: "/images/og/covers/megabox-geumjeong-ak-plaza-parking.jpg"
+coverStyle: "photo"
+coverAlt: "メガボックス金井AKプラザの駐車場"
+coverCaption: "鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。"
+locale: "ja"
+translationKey: "megabox-geumjeong-ak-plaza-parking"
+---
+
+鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。 金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。地下2・3階の柱42・46付近のHALL 4を使います。.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-rates-en.webp" width="1280" height="720" alt="映画の駐車割引時間を確認します。" loading="lazy" decoding="async">
+  <figcaption>映画の駐車割引時間を確認します。</figcaption>
+</figure>
+
+## ① 駐車料金はいくらですか？
+
+| 項目 | 案内 |
+| --- | --- |
+| 料金 | 鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。 |
+| ナビ検索 | 메가박스 금정AK플라자 · 엘에스로 143 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">
+  <figcaption>駐車階と映画館の階を確認します。</figcaption>
+</figure>
+
+## ② どの駐車場・階を使いますか？
+
+金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。地下2・3階の柱42・46付近のHALL 4を使います。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-validation.webp" width="1280" height="720" alt="精算に備えて映画券を用意します。" loading="lazy" decoding="async">
+  <figcaption>精算に備えて映画券を用意します。</figcaption>
+</figure>
+
+## ③ どこで駐車割引を受けますか？
+
+紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。認証後、6時間20分なら1,000ウォンです。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-overflow.webp" width="1280" height="720" alt="時間帯や利用条件で駐車方法が変わります。" loading="lazy" decoding="async">
+  <figcaption>時間帯や利用条件で駐車方法が変わります。</figcaption>
+</figure>
+
+## ④ 割引の合算と例外
+
+公営駐車場は入口を探す目印です。鑑賞割引を利用する場合は案内された建物地下に停めます。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/geumjeong-directions.webp" width="1280" height="720" alt="地図で映画館の入る建物を確認できます。" loading="lazy" decoding="async">
+  <figcaption>地図で映画館の入る建物を確認できます。</figcaption>
+</figure>
+
+## ⑤ アクセスと公式案内
+
+1・4号線の金井駅（금정역）2番出口から道路を渡るとAKプラザ1階に着きます。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0035">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B8%88%EC%A0%95AK%ED%94%8C%EB%9D%BC%EC%9E%90">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
