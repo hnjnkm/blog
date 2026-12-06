@@ -21,7 +21,9 @@ const paths = { ko: `/info/${Astro.params.page}/` };
     <h1>{page.title}</h1>
     {illustration && (
       <figure class="info-illustration">
-        <img src={sitePath(illustration.src)} alt={illustration.alt} width="1280" height="720" />
+        <div class="info-illustration-frame smoothed" style={{ backgroundColor: illustration.background }}>
+          <img src={sitePath(illustration.src)} alt={illustration.alt} width={illustration.width} height={illustration.height} />
+        </div>
         <figcaption>{illustration.caption}</figcaption>
       </figure>
     )}
@@ -41,6 +43,22 @@ const paths = { ko: `/info/${Astro.params.page}/` };
 <style>
   .info-illustration {
     margin-block: 18px 28px;
+  }
+
+  .info-illustration-frame {
+    --corner-radius: 24px;
+    position: relative;
+    aspect-ratio: 16 / 9;
+  }
+
+  .info-illustration-frame img {
+    position: absolute;
+    inset: 12%;
+    width: 76%;
+    height: 76%;
+    object-fit: contain;
+    border-radius: 0;
+    clip-path: none;
   }
 
   .info-page h2 {

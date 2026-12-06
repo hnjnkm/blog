@@ -12,9 +12,13 @@ export const infoPages = {
     title: '블로그 소개',
     description: '디자이너 주드가 생활용품, 디지털 도구, 일상에 필요한 제도를 다루는 리빙·테크 블로그입니다.',
     illustration: {
-      src: '/images/info/about.webp',
-      alt: '스탠드 조명과 노트북, 메모장이 놓인 책상 일러스트',
-      caption: '글을 쓰고 자료를 정리하는 작업대를 그렸습니다.',
+      // https://www.irasutoya.com/2016/12/blog-post_233.html
+      src: '/images/info/about-blogger.webp',
+      width: 774,
+      height: 800,
+      background: '#e9eff5',
+      alt: '노트북으로 블로그 글을 쓰는 사람 일러스트',
+      caption: '노트북으로 블로그 글을 쓰는 모습을 담았습니다.',
     },
     sections: [
       [null, 'juderoom은 디자이너 주드가 운영하는 리빙·테크 블로그입니다. 집과 작업 공간에서 쓰는 물건, 디지털 도구의 요금과 사용법, 일상에 필요한 제도와 신청 절차를 다룹니다.'],
@@ -25,8 +29,12 @@ export const infoPages = {
     title: '문의',
     description: 'juderoom의 운영 문의, 게시물 정정·삭제 요청과 광고·협업 문의를 안내합니다.',
     illustration: {
-      src: '/images/info/contact.webp',
-      alt: '편지가 들어 있는 청록색 봉투와 연필 일러스트',
+      // https://www.irasutoya.com/2016/03/e.html
+      src: '/images/info/contact-email.webp',
+      width: 757,
+      height: 757,
+      background: '#f3ebde',
+      alt: '이메일을 뜻하는 골뱅이 표시가 담긴 편지 봉투 일러스트',
       caption: '글에 대한 의견과 협업 제안을 이메일로 받습니다.',
     },
     sections: [
