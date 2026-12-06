@@ -48,6 +48,11 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 
 UB21和UB25在地下4层和7层都有。只记柱号容易走错楼层，拍照时可把楼层标识也拍进去。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-gwangmyeong-ak-plaza.jpg" width="911" height="595" alt="Megabox影院位于这座AK Plaza光明店的地下1层。" loading="lazy" decoding="async">
+  <figcaption>Megabox影院位于这座AK Plaza光明店的地下1层。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/4054332">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="在地下1层影厅入口出示电影票并登记车牌。" loading="lazy" decoding="async">
   <figcaption>在地下1层影厅入口出示电影票并登记车牌。</figcaption>

@@ -48,6 +48,11 @@ translationKey: "cgv-ansan-parking"
 
 百货店打烊后，步行到达的观众可从A馆后门进入。开车前来时记下停车的地下楼层，散场后回到该层验证电影票。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-ansan.jpg" width="940" height="705" alt="从道路方向看到的安山古栈NC百货外观，CGV安山店位于这座楼内。" loading="lazy" decoding="async">
+  <figcaption>从道路方向看到的安山古栈NC百货外观，CGV安山店位于这座楼内。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931765">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="在停车楼层的缴费机扫描纸质票底部条码。" loading="lazy" decoding="async">
   <figcaption>在停车楼层的缴费机扫描纸质票底部条码。</figcaption>

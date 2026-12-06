@@ -48,6 +48,11 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 看早场时，车库和车站采用不同的进场路线。开车到达且商场未开门时，先找4楼Fashion Park入口，再上到6楼影院。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yongsan-ipark-mall.webp" width="900" height="600" alt="从道路方向看到的龙山I’Park Mall外观，摄于2019年。" loading="lazy" decoding="async">
+  <figcaption>从道路方向看到的龙山I’Park Mall外观，摄于2019年。 <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U04303Dc10107">Seoul Landscape Photography Survey 2019, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="观影后在CGV应用或6、7层售票机验证。" loading="lazy" decoding="async">
   <figcaption>观影后在CGV应用或6、7层售票机验证。</figcaption>

@@ -48,6 +48,11 @@ Fuera del horario comercial, entra al garaje en superficie del edificio principa
 
 Busca 서동대로 3930-39. Lotte Cinema Anseong está en otra dirección.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-anseong-starfield.webp" width="940" height="706" alt="Señales de las zonas J, K y L junto al paso peatonal del parking subterráneo de Starfield Anseong." loading="lazy" decoding="async">
+  <figcaption>Señales de las zonas J, K y L junto al paso peatonal del parking subterráneo de Starfield Anseong. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3351398">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="La ficha anuncia parking gratuito y no indica que haya que validar entradas ni comprar un pase." loading="lazy" decoding="async">
   <figcaption>La ficha anuncia parking gratuito y no indica que haya que validar entradas ni comprar un pase.</figcaption>

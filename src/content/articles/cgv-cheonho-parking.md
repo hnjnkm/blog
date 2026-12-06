@@ -46,6 +46,11 @@ CGV 천호는 영화 관람 후 4층 로비 QR로 할인 결제하면 3시간에
 
 내비에 ‘CGV 천호’ 또는 ‘서울 강동구 양재대로 1571’을 입력합니다. 주차장 높이 제한은 2.1m이며, 주말과 공휴일에도 출입할 수 있습니다. 영화관 로비는 4층입니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-cheonho.jpg" width="940" height="674" alt="CGV 천호가 입점한 홈플러스 강동점 건물의 외관입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 천호가 입점한 홈플러스 강동점 건물의 외관입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2922473">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="관람 후 4층 로비 엘리베이터 앞 배너에서 QR코드를 찾습니다." loading="lazy" decoding="async">
   <figcaption>관람 후 4층 로비 엘리베이터 앞 배너에서 QR코드를 찾습니다.</figcaption>

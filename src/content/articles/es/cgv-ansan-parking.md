@@ -48,6 +48,11 @@ Usa B2–B5 de los grandes almacenes NC. El cine está en la planta 6 del edific
 
 Fuera del horario de los grandes almacenes, los peatones acceden por la entrada trasera del edificio A. Si llegas en coche, apunta en qué sótano has aparcado para validar allí la entrada después de la sesión.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-ansan.jpg" width="940" height="705" alt="Fachada a la calle de los grandes almacenes NC Ansan Gojan, donde está CGV Ansan." loading="lazy" decoding="async">
+  <figcaption>Fachada a la calle de los grandes almacenes NC Ansan Gojan, donde está CGV Ansan. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931765">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Antes de salir, escanea el código al pie de la entrada en el cajero de tu planta." loading="lazy" decoding="async">
   <figcaption>Antes de salir, escanea el código al pie de la entrada en el cajero de tu planta.</figcaption>

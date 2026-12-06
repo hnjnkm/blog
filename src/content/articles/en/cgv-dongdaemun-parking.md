@@ -46,6 +46,11 @@ CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet
 
 Use B3–B6 at Hyundai City Outlet. If leaving after 10:30 p.m., park on B3 or B4. Use underground lifts 9 or 10. B5 and B6 close at 10:30 p.m., so start on B3 or B4 for a late film.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongdaemun.jpg" width="940" height="705" alt="Hyundai City Outlets houses CGV Dongdaemun on level 10." loading="lazy" decoding="async">
+  <figcaption>Hyundai City Outlets houses CGV Dongdaemun on level 10. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/2958682">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts." loading="lazy" decoding="async">
   <figcaption>After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts.</figcaption>

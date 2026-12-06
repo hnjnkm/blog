@@ -48,6 +48,11 @@ A 1 p.m. entry and a 4:20 p.m. exit cost ₩5,000 after validation. The free tur
 
 Use 동소문로 106 or CGV 성신여대입구 in your navigation app, then follow the signs for the basement garage. The branch lists the kiosk levels separately from the garage description and does not give a full parking level range.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-sungshin-womens-university.webp" width="653" height="980" alt="Yuta Mall from the intersection by Sungshin Women’s University Station, photographed in 2009." loading="lazy" decoding="async">
+  <figcaption>Yuta Mall from the intersection by Sungshin Women’s University Station, photographed in 2009. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80_%EC%82%AC%EA%B1%B0%EB%A6%AC_%EC%9C%A0%ED%83%80%EB%AA%B0_-_panoramio.jpg">우한길(HK Woo) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-sungshin-womens-university-validation.webp" width="1280" height="720" alt="Basement kiosks accept the barcode on paper and mobile tickets." loading="lazy" decoding="async">
   <figcaption>Basement kiosks accept the barcode on paper and mobile tickets.</figcaption>

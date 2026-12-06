@@ -46,6 +46,11 @@ Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall
 
 For a lift to the cinema on level 5, use J4, K4, L4 or M4 on B1, or A4–E4 on levels 1 and 2. There is also a Megabox near Gwangmyeong Station. For Lotte Cinema, use 일직로 17 and note the level and pillar where you park.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwangmyeong-outlets.jpg" width="940" height="627" alt="The rounded frontage of Lotte Mall Gwangmyeong, where the cinema is located." loading="lazy" decoding="async">
+  <figcaption>The rounded frontage of Lotte Mall Gwangmyeong, where the cinema is located. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3007215">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app." loading="lazy" decoding="async">
   <figcaption>At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app.</figcaption>

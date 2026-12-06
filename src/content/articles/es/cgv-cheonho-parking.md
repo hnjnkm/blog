@@ -48,6 +48,11 @@ Si el sistema cuenta 3 horas y 20 minutos, con el descuento pagas 5.000 wones en
 
 Busca 양재대로 1571, en Gangdong-gu, Seúl. El garaje abre también los fines de semana y festivos. El vestíbulo del cine está en la cuarta planta.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-cheonho.jpg" width="940" height="674" alt="Fachada de Homeplus Gangdong, el edificio donde está CGV Cheonho." loading="lazy" decoding="async">
+  <figcaption>Fachada de Homeplus Gangdong, el edificio donde está CGV Cheonho. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2922473">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="Al salir de la sesión, busca el cartel con QR frente a los ascensores de la cuarta planta." loading="lazy" decoding="async">
   <figcaption>Al salir de la sesión, busca el cartel con QR frente a los ascensores de la cuarta planta.</figcaption>

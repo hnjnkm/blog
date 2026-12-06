@@ -48,6 +48,11 @@ CGVトンベクは鑑賞後に当日のチケットを認証すると最大3時�
 
 ナビで「동백죽전대로 444」を検索します。建物「쥬네브썬월드빌딩」はオジョン交差点近くの湖公園付近です。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongbaek.jpg" width="940" height="705" alt="ジュネーブサンワールドの外壁にEマートとCGVの看板が見えます。" loading="lazy" decoding="async">
+  <figcaption>ジュネーブサンワールドの外壁にEマートとCGVの看板が見えます。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931667">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="鑑賞後に無人精算機で当日のチケットを読み取らせます。" loading="lazy" decoding="async">
   <figcaption>鑑賞後に無人精算機で当日のチケットを読み取らせます。</figcaption>

@@ -48,6 +48,11 @@ CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时
 
 导航输入「동백죽전대로 444」。影院所在的「쥬네브썬월드빌딩」在御井三岔路附近的湖公园旁。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongbaek.jpg" width="940" height="705" alt="在Juneve Sunworld大楼的外墙可以同时看到E-Mart和CGV的招牌。" loading="lazy" decoding="async">
+  <figcaption>在Juneve Sunworld大楼的外墙可以同时看到E-Mart和CGV的招牌。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931667">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="散场后在自助缴费机扫描当天的电影票。" loading="lazy" decoding="async">
   <figcaption>散场后在自助缴费机扫描当天的电影票。</figcaption>

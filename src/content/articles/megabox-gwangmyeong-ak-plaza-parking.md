@@ -46,6 +46,11 @@ AK플라자 광명점 지하주차장입니다. 지하 4층 UB21·25, 5층 UB19�
 
 UB21과 UB25는 지하 4층과 7층 안내에 모두 나옵니다. 기둥 번호만 기억하면 돌아올 때 층을 혼동할 수 있으니, 기둥 표기를 찍을 때 층이 함께 나오게 남겨두면 편합니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/megabox-gwangmyeong-ak-plaza.jpg" width="911" height="595" alt="메가박스가 지하 1층에 있는 AK플라자 광명점의 외관입니다." loading="lazy" decoding="async">
+  <figcaption>메가박스가 지하 1층에 있는 AK플라자 광명점의 외관입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/4054332">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="지하 1층 상영관 입구에서 영화표를 제시하고 차량번호를 등록합니다." loading="lazy" decoding="async">
   <figcaption>지하 1층 상영관 입구에서 영화표를 제시하고 차량번호를 등록합니다.</figcaption>

@@ -48,6 +48,11 @@ translationKey: "megabox-anseong-starfield-parking"
 
 ナビで서동대로 3930-39を確認します。近隣のロッテシネマ安城とは住所が異なります。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-anseong-starfield.webp" width="940" height="706" alt="スターフィールド安城の地下駐車場にあるJ・K・L区画の表示と歩行通路です。" loading="lazy" decoding="async">
+  <figcaption>スターフィールド安城の地下駐車場にあるJ・K・L区画の表示と歩行通路です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3351398">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="無料で利用でき、映画券の認証や駐車券の購入手続きは案内されていません。" loading="lazy" decoding="async">
   <figcaption>無料で利用でき、映画券の認証や駐車券の購入手続きは案内されていません。</figcaption>

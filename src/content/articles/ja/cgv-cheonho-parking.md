@@ -48,6 +48,11 @@ CGV千戸は鑑賞後に4階のQRコードから割引決済すると3時間3,00
 
 ナビに「양재대로 1571」と入力します。土日祝日も入出庫できます。映画館のロビーは4階です。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-cheonho.jpg" width="940" height="674" alt="CGV千戸が入るホームプラス江東店の外観です。" loading="lazy" decoding="async">
+  <figcaption>CGV千戸が入るホームプラス江東店の外観です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2922473">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="鑑賞後に4階ロビーのエレベーター前にあるQRコードを使います。" loading="lazy" decoding="async">
   <figcaption>鑑賞後に4階ロビーのエレベーター前にあるQRコードを使います。</figcaption>

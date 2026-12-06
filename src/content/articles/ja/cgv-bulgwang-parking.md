@@ -46,6 +46,11 @@ translationKey: "cgv-bulgwang-parking"
 
 パームスクエアのNC百貨店地下3〜8階を利用します。 ナビは불광로 20に設定します。映画館と駐車券の購入場所はいずれも11階です。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-bulgwang.jpg" width="940" height="529" alt="CGV仏光が11階に入るパームスクエアのNC百貨店入口です。" loading="lazy" decoding="async">
+  <figcaption>CGV仏光が11階に入るパームスクエアのNC百貨店入口です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2918172">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。" loading="lazy" decoding="async">
   <figcaption>11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。</figcaption>

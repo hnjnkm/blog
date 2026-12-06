@@ -44,6 +44,11 @@ coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 두 편�
 
 갤러리아 광교 주차장을 이용합니다. 지점 안내에 지정 주차층은 표시되어 있지 않습니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-gwanggyo.jpg" width="940" height="705" alt="도로에서 본 갤러리아 광교 외관입니다. CGV 광교는 10층에 있습니다." loading="lazy" decoding="async">
+  <figcaption>도로에서 본 갤러리아 광교 외관입니다. CGV 광교는 10층에 있습니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2843518">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="영화가 끝나면 10층 티켓판매기나 CGV 앱에서 당일 영화표로 인증합니다." loading="lazy" decoding="async">
   <figcaption>영화가 끝나면 10층 티켓판매기나 CGV 앱에서 당일 영화표로 인증합니다.</figcaption>

@@ -46,6 +46,11 @@ coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니�
 
 조조에 방문한다면 주차한 층과 C구역 기둥 번호를 도착할 때 기억해둡니다. 돌아갈 때는 관람권 바코드를 챙겨 같은 엘리베이터 홀 앞에서 정산하면 됩니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/lotte-cinema-gwanggyo.jpg" width="940" height="627" alt="롯데몰 광교 건물 외벽에 ‘롯데아울렛’과 ‘롯데시네마’ 표기가 함께 보입니다." loading="lazy" decoding="async">
+  <figcaption>롯데몰 광교 건물 외벽에 ‘롯데아울렛’과 ‘롯데시네마’ 표기가 함께 보입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2926530">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다." loading="lazy" decoding="async">
   <figcaption>지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다.</figcaption>

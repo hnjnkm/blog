@@ -46,6 +46,11 @@ CGV公布的免费时长共3小时，含入场后最初30分钟。现代城市�
 
 使用现代城市奥特莱斯地下3至6层。22点30分后离场请停在地下3或4层。 地下车库乘9号或10号电梯。地下5、6层22点30分关闭，晚场请一开始就停地下3或4层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongdaemun.jpg" width="940" height="705" alt="CGV东大门位于这座现代城市奥特莱斯的10层。" loading="lazy" decoding="async">
+  <figcaption>CGV东大门位于这座现代城市奥特莱斯的10层。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/2958682">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="散场后在售票机或10层电梯前的自助机验证。" loading="lazy" decoding="async">
   <figcaption>散场后在售票机或10层电梯前的自助机验证。</figcaption>

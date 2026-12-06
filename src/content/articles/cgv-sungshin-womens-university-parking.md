@@ -46,6 +46,11 @@ CGV 성신여대입구 주차는 영화표를 인증하면 3시간 3,000원입�
 
 내비에 ‘동소문로 106’ 또는 ‘CGV 성신여대입구’를 입력합니다. 쇼핑몰에 도착하면 지하주차장 표지를 따릅니다. 정산기가 설치된 층은 확인되지만, 지점이 안내한 전체 주차 층 범위는 따로 표시되어 있지 않습니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-sungshin-womens-university.webp" width="653" height="980" alt="성신여대입구 사거리에서 본 유타몰 건물입니다. 2009년 촬영 사진입니다." loading="lazy" decoding="async">
+  <figcaption>성신여대입구 사거리에서 본 유타몰 건물입니다. 2009년 촬영 사진입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80_%EC%82%AC%EA%B1%B0%EB%A6%AC_%EC%9C%A0%ED%83%80%EB%AA%B0_-_panoramio.jpg">우한길(HK Woo) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/cgv-sungshin-womens-university-validation.webp" width="1280" height="720" alt="지하 무인정산기는 종이표와 모바일 티켓 바코드를 모두 인식합니다." loading="lazy" decoding="async">
   <figcaption>지하 무인정산기는 종이표와 모바일 티켓 바코드를 모두 인식합니다.</figcaption>

@@ -48,6 +48,11 @@ Settle at 5:10 p.m. and drive out by 5:30 p.m. The branch lists an extra ₩500 
 
 Navigate to 동백죽전대로 444 in Yongin. The cinema describes the building as near the lake park by Eojeong Junction (어정삼거리).
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongbaek.jpg" width="940" height="705" alt="The E-Mart and CGV signs share the exterior of the Juneve Sunworld building." loading="lazy" decoding="async">
+  <figcaption>The E-Mart and CGV signs share the exterior of the Juneve Sunworld building. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931667">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="Use the self-service machine after the film." loading="lazy" decoding="async">
   <figcaption>Use the self-service machine after the film.</figcaption>

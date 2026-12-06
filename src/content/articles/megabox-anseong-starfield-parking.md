@@ -46,6 +46,11 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 
 내비에 서동대로 3930-39를 확인합니다. 같은 공도읍에 있는 롯데시네마 안성은 다른 주소입니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/megabox-anseong-starfield.webp" width="940" height="706" alt="스타필드 안성 지하주차장에 표시된 J·K·L 구역과 보행 통로입니다." loading="lazy" decoding="async">
+  <figcaption>스타필드 안성 지하주차장에 표시된 J·K·L 구역과 보행 통로입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3351398">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">공공누리 제1유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다." loading="lazy" decoding="async">
   <figcaption>무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다.</figcaption>

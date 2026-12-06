@@ -48,6 +48,11 @@ Enter at 2 p.m. and exit at 6:20 p.m. and the cinema-only allowance leaves ₩1,
 
 Navigate to 33 Gangsong-ro (강송로 33). Park on B2 to B4 of Bellacitta in Yojin Y City, then take the lift by pillar B503 to level 2 of the main mall building.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-baekseok-bellacitta.webp" width="940" height="705" alt="The purple pillar numbered 705 stands beside accessible parking in the Bellacitta garage." loading="lazy" decoding="async">
+  <figcaption>The purple pillar numbered 705 stands beside accessible parking in the Bellacitta garage. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2911472">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="Use the self-service tablet in the level 2 lobby." loading="lazy" decoding="async">
   <figcaption>Use the self-service tablet in the level 2 lobby.</figcaption>

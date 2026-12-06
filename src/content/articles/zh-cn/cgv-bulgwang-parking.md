@@ -46,6 +46,11 @@ translationKey: "cgv-bulgwang-parking"
 
 停在Palm Square内NC百货地下3至8层。 导航输入불광로 20。影院和停车券购买点都在11层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-bulgwang.jpg" width="940" height="529" alt="Palm Square的NC百货入口，CGV佛光店位于这座楼的11层。" loading="lazy" decoding="async">
+  <figcaption>Palm Square的NC百货入口，CGV佛光店位于这座楼的11层。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2918172">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="在11层影院验证电影票并购买停车券，离场时再验证停车券。" loading="lazy" decoding="async">
   <figcaption>在11层影院验证电影票并购买停车券，离场时再验证停车券。</figcaption>

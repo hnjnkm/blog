@@ -48,6 +48,11 @@ CGV 诚信女子大学入口停车验证电影票后，3小时3,000韩元。散�
 
 导航输入“동소문로 106”或“CGV 성신여대입구”，然后跟随地下停车场指示。影院公布了缴费机楼层，但未列出完整的停车楼层范围。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-sungshin-womens-university.webp" width="653" height="980" alt="从诚信女大入口站路口看到的Yuta Mall大楼，摄于2009年。" loading="lazy" decoding="async">
+  <figcaption>从诚信女大入口站路口看到的Yuta Mall大楼，摄于2009年。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80_%EC%82%AC%EA%B1%B0%EB%A6%AC_%EC%9C%A0%ED%83%80%EB%AA%B0_-_panoramio.jpg">우한길(HK Woo) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-sungshin-womens-university-validation.webp" width="1280" height="720" alt="纸质票和手机电子票的条码均可用于地下缴费机。" loading="lazy" decoding="async">
   <figcaption>纸质票和手机电子票的条码均可用于地下缴费机。</figcaption>

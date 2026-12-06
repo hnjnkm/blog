@@ -48,6 +48,11 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 看早场时记下地下停车层和C区柱号。散场后带着电影票条码，到同一个电梯厅正面的机器缴费。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwanggyo.jpg" width="940" height="627" alt="光教乐天购物中心的外墙上可以同时看到乐天奥特莱斯和乐天影院的标识。" loading="lazy" decoding="async">
+  <figcaption>光教乐天购物中心的外墙上可以同时看到乐天奥特莱斯和乐天影院的标识。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2926530">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。" loading="lazy" decoding="async">
   <figcaption>在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。</figcaption>

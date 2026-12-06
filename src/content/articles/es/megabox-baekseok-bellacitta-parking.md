@@ -48,6 +48,11 @@ Si entras a las 14:00 y sales a las 18:20, el exceso cuesta 1.000 wones con el d
 
 Introduce 강송로 33. Aparca en B2, B3 o B4 y toma el ascensor junto al pilar B503 hasta la segunda planta del edificio principal.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-baekseok-bellacitta.webp" width="940" height="705" alt="La columna morada 705 está junto a las plazas accesibles del parking subterráneo de Bellacitta." loading="lazy" decoding="async">
+  <figcaption>La columna morada 705 está junto a las plazas accesibles del parking subterráneo de Bellacitta. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2911472">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="Usa la tableta del vestíbulo de la segunda planta antes de entrar en la sala." loading="lazy" decoding="async">
   <figcaption>Usa la tableta del vestíbulo de la segunda planta antes de entrar en la sala.</figcaption>

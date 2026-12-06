@@ -48,6 +48,11 @@ Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5. 
 
 En las sesiones tempranas, el recorrido desde el garaje es distinto del acceso desde la estación. Si llegas en coche con el centro cerrado, busca la puerta de Fashion Park en la planta 4 antes de subir al cine en la 6.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yongsan-ipark-mall.webp" width="900" height="600" alt="Vista desde la calle del I’Park Mall de Yongsan. Foto de 2019." loading="lazy" decoding="async">
+  <figcaption>Vista desde la calle del I’Park Mall de Yongsan. Foto de 2019. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U04303Dc10107">Seoul Landscape Photography Survey 2019, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7." loading="lazy" decoding="async">
   <figcaption>Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7.</figcaption>

@@ -48,6 +48,11 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 
 导航输入首尔江东区「양재대로 1571」。周末和公共假日也可进出。影院大厅在4层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-cheonho.jpg" width="940" height="674" alt="CGV千户店所在的Homeplus江东店大楼外观。" loading="lazy" decoding="async">
+  <figcaption>CGV千户店所在的Homeplus江东店大楼外观。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2922473">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="散场后，到4层大厅电梯前扫横幅上的二维码。" loading="lazy" decoding="async">
   <figcaption>散场后，到4层大厅电梯前扫横幅上的二维码。</figcaption>

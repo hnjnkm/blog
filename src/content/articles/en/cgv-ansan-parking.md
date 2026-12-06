@@ -48,6 +48,11 @@ Use B2–B5 of NC Department Store. The cinema is on level 6 of Building A. Navi
 
 When the department store is closed, pedestrians should go to the rear entrance of Building A. If you drive, note your basement level so you can validate the ticket there after the film.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-ansan.jpg" width="940" height="705" alt="Street-facing exterior of the NC department store that houses CGV Ansan." loading="lazy" decoding="async">
+  <figcaption>Street-facing exterior of the NC department store that houses CGV Ansan. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931765">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="Before exit, scan the paper ticket barcode at the machine on your parking level." loading="lazy" decoding="async">
   <figcaption>Before exit, scan the paper ticket barcode at the machine on your parking level.</figcaption>

@@ -46,6 +46,11 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 
 5階の映画館へは地下1階のJ4・K4・L4・M4、地上1・2階のA4〜E4付近が便利です。 光明駅周辺にはメガボックスもあります。ロッテシネマに行く場合は일직로 17を検索し、駐車階と柱を覚えておきます。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwangmyeong-outlets.jpg" width="940" height="627" alt="ロッテシネマが入るロッテモール光明店の丸みを帯びた外観です。" loading="lazy" decoding="async">
+  <figcaption>ロッテシネマが入るロッテモール光明店の丸みを帯びた外観です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3007215">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。</figcaption>

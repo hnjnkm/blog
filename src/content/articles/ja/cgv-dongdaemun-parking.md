@@ -46,6 +46,11 @@ CGVでは最初の30分を含めて3時間無料と案内しています。現�
 
 現代シティアウトレット地下3〜6階を利用します。22時30分以降に出庫する場合は地下3・4階に停めます。 地下では9・10号機を利用します。地下5・6階は22時30分に閉鎖されるため、遅い上映なら地下3・4階を選びます。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongdaemun.jpg" width="940" height="705" alt="CGV東大門が10階に入る現代シティアウトレットの外観です。" loading="lazy" decoding="async">
+  <figcaption>CGV東大門が10階に入る現代シティアウトレットの外観です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/2958682">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。" loading="lazy" decoding="async">
   <figcaption>鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。</figcaption>

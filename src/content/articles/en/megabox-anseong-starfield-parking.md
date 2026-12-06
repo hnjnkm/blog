@@ -48,6 +48,11 @@ Outside mall hours, enter the main building’s above-ground garage and park by 
 
 Navigate to 서동대로 3930-39. Lotte Cinema Anseong in the same district has a different address.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-anseong-starfield.webp" width="940" height="706" alt="The signs for zones J, K and L mark this pedestrian route through Starfield Anseong’s underground car park." loading="lazy" decoding="async">
+  <figcaption>The signs for zones J, K and L mark this pedestrian route through Starfield Anseong’s underground car park. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3351398">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="The branch lists free parking without a film-ticket validation step or parking pass." loading="lazy" decoding="async">
   <figcaption>The branch lists free parking without a film-ticket validation step or parking pass.</figcaption>

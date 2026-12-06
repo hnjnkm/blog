@@ -48,6 +48,11 @@ Park near C4–C6 on B2–B4 of Lotte Mall and take the cinema lift to level 4. 
 
 For a morning show, note your basement level and the pillar number in zone C. On your way back to the car, take the ticket barcode to the machine in front of the same lift lobby.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwanggyo.jpg" width="940" height="627" alt="Both the Lotte Outlets and Lotte Cinema signs are visible on the building that houses Lotte Mall Gwanggyo." loading="lazy" decoding="async">
+  <figcaption>Both the Lotte Outlets and Lotte Cinema signs are visible on the building that houses Lotte Mall Gwanggyo. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2926530">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="Use the parking pay station facing the cinema lift on B2–B4." loading="lazy" decoding="async">
   <figcaption>Use the parking pay station facing the cinema lift on B2–B4.</figcaption>

@@ -46,6 +46,11 @@ translationKey: "cgv-gwanggyo-parking"
 
 ギャラリア光教店の駐車場を使います。映画館の指定階は案内されていません。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-gwanggyo.jpg" width="940" height="705" alt="道路から見たギャラリア光教の外観です。CGVは10階にあります。" loading="lazy" decoding="async">
+  <figcaption>道路から見たギャラリア光教の外観です。CGVは10階にあります。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2843518">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="鑑賞後、10階の券売機かCGVアプリで認証します。" loading="lazy" decoding="async">
   <figcaption>鑑賞後、10階の券売機かCGVアプリで認証します。</figcaption>

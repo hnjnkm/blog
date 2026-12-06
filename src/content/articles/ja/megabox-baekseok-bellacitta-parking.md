@@ -48,6 +48,11 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 
 ナビに「강송로 33」と入力します。地下2〜4階に停め、B503の柱の近くのエレベーターで本館2階へ上がります。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-baekseok-bellacitta.webp" width="940" height="705" alt="ベラシタの地下駐車場にある紫色の705番柱と車いす利用者用駐車区画です。" loading="lazy" decoding="async">
+  <figcaption>ベラシタの地下駐車場にある紫色の705番柱と車いす利用者用駐車区画です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2911472">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="上映室に入る前に2階ロビーのタブレットを使います。" loading="lazy" decoding="async">
   <figcaption>上映室に入る前に2階ロビーのタブレットを使います。</figcaption>

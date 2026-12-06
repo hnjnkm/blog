@@ -46,6 +46,11 @@ NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다. 내
 
 백화점이 닫힌 시간에는 A관 정문을 출발점으로 잡으면 다시 돌아가게 됩니다. 이 시간에 걸어서 도착한다면 A관 후문을 찾고, 차로 왔다면 주차한 지하 층을 기억해 뒀다가 관람이 끝난 뒤 그 층에서 티켓을 인증합니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-ansan.jpg" width="940" height="705" alt="CGV 안산이 입점한 NC백화점 안산고잔점의 도로 쪽 외관입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 안산이 입점한 NC백화점 안산고잔점의 도로 쪽 외관입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931765">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
   <figcaption>출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다.</figcaption>

@@ -48,6 +48,11 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 朝の回なら地下の駐車階とC区画の柱番号を覚えておきます。帰りはチケットのバーコードを用意し、同じエレベーターホール前の精算機を使います。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwanggyo.jpg" width="940" height="627" alt="ロッテモール光教の建物に「ロッテアウトレット」と「ロッテシネマ」の表示が見えます。" loading="lazy" decoding="async">
+  <figcaption>ロッテモール光教の建物に「ロッテアウトレット」と「ロッテシネマ」の表示が見えます。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2926530">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>地下2〜4階の映画館用エレベーター正面の無人精算機で、紙の券または바로티켓の주차권のバーコードを読み取ります。</figcaption>

@@ -48,6 +48,11 @@ Use the AK Plaza garage. For a lift, look for UB21/25 on B4, UB19/22 on B5, UB17
 
 The guide lists UB21 and UB25 on both B4 and B7. A pillar number alone may send you back to the wrong level, so include the floor marker if you take a photo for the return trip.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-gwangmyeong-ak-plaza.jpg" width="911" height="595" alt="AK Plaza Gwangmyeong houses Megabox on level B1." loading="lazy" decoding="async">
+  <figcaption>AK Plaza Gwangmyeong houses Megabox on level B1. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/4054332">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="Show the ticket and register your plate at the B1 screen entrance." loading="lazy" decoding="async">
   <figcaption>Show the ticket and register your plate at the B1 screen entrance.</figcaption>

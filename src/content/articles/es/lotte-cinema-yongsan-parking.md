@@ -48,6 +48,11 @@ La azotea de la planta 6 queda más cerca. La rampa está junto a GATE 12 del ed
 
 Busca 롯데시네마 용산 옥상 주차장 o 청파로 74. El CGV de la estación Yongsan está en otra dirección.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-yongsan.webp" width="900" height="600" alt="El edificio nuevo de Yongsan ET Land y su torre de aparcamiento, vistos desde Cheongpa-ro en 2020." loading="lazy" decoding="async">
+  <figcaption>El edificio nuevo de Yongsan ET Land y su torre de aparcamiento, vistos desde Cheongpa-ro en 2020. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U03408Dc20000">Seoul Landscape Photography Survey 2020, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="Después de la película, registra la matrícula en el ordenador de parking de la planta 4." loading="lazy" decoding="async">
   <figcaption>Después de la película, registra la matrícula en el ordenador de parking de la planta 4.</figcaption>

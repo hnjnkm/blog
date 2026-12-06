@@ -48,6 +48,11 @@ Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, 
 
 For an early show, the station route and the route from the garages differ. If you drive and the mall is closed, look for the Fashion Park gate on level 4, then head up to the cinema on level 6.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yongsan-ipark-mall.webp" width="900" height="600" alt="Street-facing exterior of Yongsan I’Park Mall, photographed in 2019." loading="lazy" decoding="async">
+  <figcaption>Street-facing exterior of Yongsan I’Park Mall, photographed in 2019. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U04303Dc10107">Seoul Landscape Photography Survey 2019, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="Validate after the film in the CGV app or at a level 6 or 7 ticket machine." loading="lazy" decoding="async">
   <figcaption>Validate after the film in the CGV app or at a level 6 or 7 ticket machine.</figcaption>

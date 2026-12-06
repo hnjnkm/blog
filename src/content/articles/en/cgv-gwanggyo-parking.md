@@ -46,6 +46,11 @@ Validate after a same-day screening for three hours free. A second film does not
 
 Use the Galleria Gwanggyo garage. The cinema does not list a dedicated parking level.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-gwanggyo.jpg" width="940" height="705" alt="Street view of Galleria Gwanggyo, with the CGV cinema on level 10." loading="lazy" decoding="async">
+  <figcaption>Street view of Galleria Gwanggyo, with the CGV cinema on level 10. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2843518">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="After the film, use the CGV app or a level 10 ticket machine." loading="lazy" decoding="async">
   <figcaption>After the film, use the CGV app or a level 10 ticket machine.</figcaption>

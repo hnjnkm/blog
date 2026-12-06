@@ -48,6 +48,11 @@ AKプラザ地下駐車場を利用します。エレベーターは地下4階UB
 
 UB21とUB25は地下4階・7階の両方にあります。帰りに間違えないよう、柱番号を撮るなら階の表示も一緒に写します。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-gwangmyeong-ak-plaza.jpg" width="911" height="595" alt="メガボックスが地下1階に入るAKプラザ光明店の外観です。" loading="lazy" decoding="async">
+  <figcaption>メガボックスが地下1階に入るAKプラザ光明店の外観です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/4054332">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="地下1階の上映室入口で映画券を提示し、車両番号を登録します。" loading="lazy" decoding="async">
   <figcaption>地下1階の上映室入口で映画券を提示し、車両番号を登録します。</figcaption>

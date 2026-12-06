@@ -46,6 +46,11 @@ Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las
 
 Usa el garaje de Galleria Gwanggyo. El cine no señala una planta reservada.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-gwanggyo.jpg" width="940" height="705" alt="Fachada de Galleria Gwanggyo desde la calle. El cine CGV está en la planta 10." loading="lazy" decoding="async">
+  <figcaption>Fachada de Galleria Gwanggyo desde la calle. El cine CGV está en la planta 10. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2843518">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="Tras la película, valida en la app CGV o en un quiosco de la planta 10." loading="lazy" decoding="async">
   <figcaption>Tras la película, valida en la app CGV o en un quiosco de la planta 10.</figcaption>

@@ -48,6 +48,11 @@ CGV誠信女子大入口では、映画チケットの認証で3時間3,000ウ�
 
 ナビには「동소문로 106」または「CGV 성신여대입구」を入力し、地下駐車場の表示に従います。公式案内で確認できるのは精算機の階で、駐車できる全フロアの範囲は明記されていません。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-sungshin-womens-university.webp" width="653" height="980" alt="誠信女子大入口駅の交差点から見たユタモールです。2009年撮影。" loading="lazy" decoding="async">
+  <figcaption>誠信女子大入口駅の交差点から見たユタモールです。2009年撮影。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80_%EC%82%AC%EA%B1%B0%EB%A6%AC_%EC%9C%A0%ED%83%80%EB%AA%B0_-_panoramio.jpg">우한길(HK Woo) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-sungshin-womens-university-validation.webp" width="1280" height="720" alt="地下の精算機では紙・モバイルどちらのチケットも使えます。" loading="lazy" decoding="async">
   <figcaption>地下の精算機では紙・モバイルどちらのチケットも使えます。</figcaption>

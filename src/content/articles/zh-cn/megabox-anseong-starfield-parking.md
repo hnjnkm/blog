@@ -48,6 +48,11 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 
 导航核对서동대로 3930-39。同一地区的乐天影院安城不在该地址。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-anseong-starfield.webp" width="940" height="706" alt="这是安城Starfield地下停车场的J、K、L区标识与行人通道。" loading="lazy" decoding="async">
+  <figcaption>这是安城Starfield地下停车场的J、K、L区标识与行人通道。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3351398">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megaanseong-validation.webp" width="1280" height="720" alt="车库免费，影院指引未要求验证电影票或购买停车券。" loading="lazy" decoding="async">
   <figcaption>车库免费，影院指引未要求验证电影票或购买停车券。</figcaption>

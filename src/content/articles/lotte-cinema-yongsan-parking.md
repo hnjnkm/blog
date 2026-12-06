@@ -46,6 +46,11 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 
 내비에 ‘롯데시네마 용산 옥상 주차장’ 또는 청파로 74를 입력합니다. 용산역 아이파크몰의 CGV와 주소가 다릅니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/lotte-cinema-yongsan.webp" width="900" height="600" alt="청파로에서 본 용산전자랜드 신관과 주차타워입니다. 2020년 촬영 사진입니다." loading="lazy" decoding="async">
+  <figcaption>청파로에서 본 용산전자랜드 신관과 주차타워입니다. 2020년 촬영 사진입니다. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U03408Dc20000">서울경관기록화 사업 2020, 서울특별시</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다." loading="lazy" decoding="async">
   <figcaption>영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다.</figcaption>

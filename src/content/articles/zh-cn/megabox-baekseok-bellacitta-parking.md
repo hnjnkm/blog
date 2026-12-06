@@ -48,6 +48,11 @@ Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小�
 
 导航输入「강송로 33」。停在地下2至4层后，找 B503 柱旁的电梯到商场主楼2层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-baekseok-bellacitta.webp" width="940" height="705" alt="贝拉西塔地下停车场中的紫色705号立柱与无障碍停车位。" loading="lazy" decoding="async">
+  <figcaption>贝拉西塔地下停车场中的紫色705号立柱与无障碍停车位。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2911472">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="进影厅前，在2层大厅的平板自助登记。" loading="lazy" decoding="async">
   <figcaption>进影厅前，在2层大厅的平板自助登记。</figcaption>

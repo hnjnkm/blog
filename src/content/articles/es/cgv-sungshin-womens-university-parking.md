@@ -48,6 +48,11 @@ Si entras a las 13:00 y sales a las 16:20 tras validar, pagarías 5.000 wones. L
 
 Busca «동소문로 106» o «CGV 성신여대입구» y sigue las señales del garaje subterráneo. El cine indica las plantas de los terminales, pero no publica una lista completa de plantas con plazas.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-sungshin-womens-university.webp" width="653" height="980" alt="Edificio de Yuta Mall desde el cruce junto a la estación Sungshin Women’s University. Foto de 2009." loading="lazy" decoding="async">
+  <figcaption>Edificio de Yuta Mall desde el cruce junto a la estación Sungshin Women’s University. Foto de 2009. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80_%EC%82%AC%EA%B1%B0%EB%A6%AC_%EC%9C%A0%ED%83%80%EB%AA%B0_-_panoramio.jpg">우한길(HK Woo) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgv-sungshin-womens-university-validation.webp" width="1280" height="720" alt="Los terminales aceptan el código de la entrada en papel o en el móvil." loading="lazy" decoding="async">
   <figcaption>Los terminales aceptan el código de la entrada en papel o en el móvil.</figcaption>

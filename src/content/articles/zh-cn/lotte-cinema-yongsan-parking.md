@@ -48,6 +48,11 @@ translationKey: "lotte-cinema-yongsan-parking"
 
 导航搜索롯데시네마 용산 옥상 주차장或청파로 74。它与龙山站I’Park Mall的CGV地址不同。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-yongsan.webp" width="900" height="600" alt="从青坡路看到的龙山电子乐园新馆和停车楼，摄于2020年。" loading="lazy" decoding="async">
+  <figcaption>从青坡路看到的龙山电子乐园新馆和停车楼，摄于2020年。 <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U03408Dc20000">Seoul Landscape Photography Survey 2020, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="散场后在4层停车登记电脑上登记车牌。" loading="lazy" decoding="async">
   <figcaption>散场后在4层停车登记电脑上登记车牌。</figcaption>

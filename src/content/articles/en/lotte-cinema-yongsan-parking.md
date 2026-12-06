@@ -48,6 +48,11 @@ Level 6 rooftop parking is closest. The ramp is beside GATE 12 at the Electronic
 
 Search for 롯데시네마 용산 옥상 주차장 or 청파로 74. This is a different address from CGV at Yongsan Station.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-yongsan.webp" width="900" height="600" alt="The newer wing of Yongsan ET Land and its parking tower, seen from Cheongpa-ro in 2020." loading="lazy" decoding="async">
+  <figcaption>The newer wing of Yongsan ET Land and its parking tower, seen from Cheongpa-ro in 2020. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U03408Dc20000">Seoul Landscape Photography Survey 2020, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="After watching, register your vehicle at the parking PC on level 4." loading="lazy" decoding="async">
   <figcaption>After watching, register your vehicle at the parking PC on level 4.</figcaption>

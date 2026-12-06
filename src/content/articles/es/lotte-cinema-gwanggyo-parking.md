@@ -48,6 +48,11 @@ Aparca cerca de C4–C6 en B2–B4 y sube en el ascensor del cine hasta la plant
 
 Para una sesión matinal, apunta el sótano y el número de pilar de la zona C. A la vuelta, lleva el código de la entrada al terminal situado frente al mismo vestíbulo de ascensores.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwanggyo.jpg" width="940" height="627" alt="La fachada del Lotte Mall de Gwanggyo muestra los rótulos de Lotte Outlets y Lotte Cinema." loading="lazy" decoding="async">
+  <figcaption>La fachada del Lotte Mall de Gwanggyo muestra los rótulos de Lotte Outlets y Lotte Cinema. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2926530">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-validation.webp" width="1280" height="720" alt="El cajero queda frente al ascensor del cine en B2–B4." loading="lazy" decoding="async">
   <figcaption>El cajero queda frente al ascensor del cine en B2–B4.</figcaption>

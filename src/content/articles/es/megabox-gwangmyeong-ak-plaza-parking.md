@@ -48,6 +48,11 @@ Usa el garaje de AK Plaza. Los ascensores quedan cerca de UB21/25 en B4, UB19/22
 
 UB21 y UB25 aparecen tanto en el sótano 4 como en el 7. Si haces una foto para encontrar el coche, incluye el indicador de planta además del número del pilar.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-gwangmyeong-ak-plaza.jpg" width="911" height="595" alt="Fachada del AK Plaza de Gwangmyeong, con el cine Megabox en la planta B1." loading="lazy" decoding="async">
+  <figcaption>Fachada del AK Plaza de Gwangmyeong, con el cine Megabox en la planta B1. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/4054332">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="Muestra la entrada y registra la matrícula en el acceso a las salas, en B1." loading="lazy" decoding="async">
   <figcaption>Muestra la entrada y registra la matrícula en el acceso a las salas, en B1.</figcaption>

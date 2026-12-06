@@ -46,6 +46,11 @@ Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Pre
 
 Aparca en B3–B8 de los grandes almacenes NC en Palm Square. Busca 불광로 20. El cine y el punto de venta del pase están en la planta 11.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-bulgwang.jpg" width="940" height="529" alt="Entrada de los grandes almacenes NC en Palm Square. CGV Bulgwang está en la planta 11." loading="lazy" decoding="async">
+  <figcaption>Entrada de los grandes almacenes NC en Palm Square. CGV Bulgwang está en la planta 11. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2918172">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir." loading="lazy" decoding="async">
   <figcaption>Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir.</figcaption>

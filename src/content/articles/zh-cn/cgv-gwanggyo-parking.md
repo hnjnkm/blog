@@ -46,6 +46,11 @@ translationKey: "cgv-gwanggyo-parking"
 
 使用Galleria光教店停车场。影院没有标明专用停车楼层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-gwanggyo.jpg" width="940" height="705" alt="从道路看到的广教Galleria百货外观，CGV影院位于10层。" loading="lazy" decoding="async">
+  <figcaption>从道路看到的广教Galleria百货外观，CGV影院位于10层。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2843518">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwanggyo-validation.webp" width="1280" height="720" alt="观影后用CGV应用或10层售票机验证。" loading="lazy" decoding="async">
   <figcaption>观影后用CGV应用或10层售票机验证。</figcaption>

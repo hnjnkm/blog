@@ -44,6 +44,11 @@ coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,
 
 팜스퀘어 NC백화점 지하 3–8층을 이용합니다. 내비에 불광로 20을 입력합니다. 영화관은 11층이며 주차권도 이 층에서 구매합니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-bulgwang.jpg" width="940" height="529" alt="CGV 불광이 11층에 있는 팜스퀘어의 NC백화점 출입구입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 불광이 11층에 있는 팜스퀘어의 NC백화점 출입구입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2918172">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="11층 CGV에서 영화표를 인증하고 주차권을 구매합니다." loading="lazy" decoding="async">
   <figcaption>11층 CGV에서 영화표를 인증하고 주차권을 구매합니다.</figcaption>

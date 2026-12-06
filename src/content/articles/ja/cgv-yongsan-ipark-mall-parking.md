@@ -48,6 +48,11 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 早朝の回では、駅からの一般通路と駐車場からの経路が異なります。車で来てモールが閉まっている場合は、まず4階のファッションパークゲートを探し、6階の映画館へ上がります。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yongsan-ipark-mall.webp" width="900" height="600" alt="道路から見た龍山アイパークモールの外観です。2019年撮影。" loading="lazy" decoding="async">
+  <figcaption>道路から見た龍山アイパークモールの外観です。2019年撮影。 <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U04303Dc10107">Seoul Landscape Photography Survey 2019, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="鑑賞後にCGVアプリまたは6・7階の券売機で認証します。" loading="lazy" decoding="async">
   <figcaption>鑑賞後にCGVアプリまたは6・7階の券売機で認証します。</figcaption>

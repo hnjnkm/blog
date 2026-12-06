@@ -46,6 +46,11 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
 
 내비에 ‘용인시 기흥구 동백죽전대로 444’를 입력합니다. 지점은 어정삼거리 앞 호수공원 근처의 ‘쥬네브썬월드빌딩’을 안내합니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-dongbaek.jpg" width="940" height="705" alt="쥬네브썬월드 외벽에서 이마트와 CGV 간판을 함께 볼 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>쥬네브썬월드 외벽에서 이마트와 CGV 간판을 함께 볼 수 있습니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931667">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다." loading="lazy" decoding="async">
   <figcaption>영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다.</figcaption>

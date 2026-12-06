@@ -48,6 +48,11 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 
 百貨店の営業時間外に徒歩で来る場合は、A館の裏口を利用します。車で来た場合は駐車した地下階を覚えておき、鑑賞後はその階でチケットを認証します。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-ansan.jpg" width="940" height="705" alt="CGV安山が入るNC百貨店安山古桟店の道路側の外観です。" loading="lazy" decoding="async">
+  <figcaption>CGV安山が入るNC百貨店安山古桟店の道路側の外観です。 <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931765">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvansan-validation.webp" width="1280" height="720" alt="駐車階の精算機で紙の券の下のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>駐車階の精算機で紙の券の下のバーコードを読み取ります。</figcaption>

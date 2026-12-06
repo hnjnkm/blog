@@ -46,6 +46,11 @@ Show your film ticket at CGV on level 11 to buy a three-hour parking pass for �
 
 Park on B3–B8 at NC Department Store in Palm Square. Search for 불광로 20. The cinema and the parking-pass sales counter are both on level 11.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-bulgwang.jpg" width="940" height="529" alt="The NC department store entrance at Palm Square, where CGV Bulgwang is on level 11." loading="lazy" decoding="async">
+  <figcaption>The NC department store entrance at Palm Square, where CGV Bulgwang is on level 11. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2918172">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/bulgwang-validation.webp" width="1280" height="720" alt="Show your film ticket at CGV on level 11, buy the pass and validate it on exit." loading="lazy" decoding="async">
   <figcaption>Show your film ticket at CGV on level 11, buy the pass and validate it on exit.</figcaption>

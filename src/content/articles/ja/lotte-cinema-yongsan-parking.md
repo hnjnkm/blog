@@ -48,6 +48,11 @@ translationKey: "lotte-cinema-yongsan-parking"
 
 ナビに롯데시네마 용산 옥상 주차장または청파로 74を入力します。龍山駅のCGVとは別の場所です。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-yongsan.webp" width="900" height="600" alt="チョンパ路から見た龍山電子ランドの新館と立体駐車場です。2020年撮影。" loading="lazy" decoding="async">
+  <figcaption>チョンパ路から見た龍山電子ランドの新館と立体駐車場です。2020年撮影。 <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U03408Dc20000">Seoul Landscape Photography Survey 2020, Seoul Metropolitan Government</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lotteyongsan-validation-single.webp" width="1280" height="720" alt="鑑賞後、4階の駐車登録パソコンで車両を登録します。" loading="lazy" decoding="async">
   <figcaption>鑑賞後、4階の駐車登録パソコンで車両を登録します。</figcaption>

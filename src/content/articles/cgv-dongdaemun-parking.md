@@ -44,6 +44,11 @@ CGV는 기본 30분을 포함해 3시간 무료라고 안내합니다. 현대시
 
 현대시티아울렛 지하 3–6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다. 지하주차장에서는 9·10호기 엘리베이터를 탑니다. 22시 30분에 지하 5·6층이 폐쇄되므로 늦게 끝나면 처음부터 지하 3·4층으로 갑니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-dongdaemun.jpg" width="940" height="705" alt="10층에 CGV 동대문이 있는 현대시티아울렛의 외관입니다." loading="lazy" decoding="async">
+  <figcaption>10층에 CGV 동대문이 있는 현대시티아울렛의 외관입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/2958682">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다." loading="lazy" decoding="async">
   <figcaption>영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다.</figcaption>

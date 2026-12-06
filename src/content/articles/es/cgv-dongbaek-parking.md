@@ -48,6 +48,11 @@ Si liquidas a las 17:10, sal antes de las 17:30. Después, la sucursal indica 50
 
 Busca 동백죽전대로 444. El complejo 쥬네브썬월드빌딩 queda cerca del parque del lago, junto a la intersección 어정삼거리.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongbaek.jpg" width="940" height="705" alt="Los rótulos de E-Mart y CGV se ven en la fachada de Juneve Sunworld." loading="lazy" decoding="async">
+  <figcaption>Los rótulos de E-Mart y CGV se ven en la fachada de Juneve Sunworld. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2931667">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-validation-single.webp" width="1280" height="720" alt="Valida la entrada del día en la máquina después de la película." loading="lazy" decoding="async">
   <figcaption>Valida la entrada del día en la máquina después de la película.</figcaption>

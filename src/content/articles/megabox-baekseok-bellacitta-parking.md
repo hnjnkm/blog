@@ -46,6 +46,11 @@ coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 �
 
 내비에는 ‘고양시 일산동구 강송로 33’을 입력합니다. 요진Y시티 벨라시타 상가 지하 2–4층에 주차하고, 해당 층 B503 기둥 쪽 엘리베이터로 쇼핑몰 본동 2층에 갑니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/megabox-baekseok-bellacitta.webp" width="940" height="705" alt="벨라시타 지하주차장의 보라색 705번 기둥과 장애인 주차 구역입니다." loading="lazy" decoding="async">
+  <figcaption>벨라시타 지하주차장의 보라색 705번 기둥과 장애인 주차 구역입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2911472">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType1.do">공공누리 제1유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/bellacitta-validation-single.webp" width="1280" height="720" alt="2층 로비 태블릿에서 셀프 주차 등록을 합니다." loading="lazy" decoding="async">
   <figcaption>2층 로비 태블릿에서 셀프 주차 등록을 합니다.</figcaption>

@@ -46,6 +46,11 @@ CGV indica tres horas gratis, incluidos los primeros 30 minutos. Hyundai City Ou
 
 Usa B3–B6 de Hyundai City Outlet. Si vas a salir después de las 22:30, aparca en B3 o B4. Usa los ascensores 9 o 10 del garaje. B5 y B6 cierran a las 22:30; elige B3 o B4 si la sesión acaba tarde.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-dongdaemun.jpg" width="940" height="705" alt="Fachada de Hyundai City Outlets, donde CGV Dongdaemun ocupa la planta 10." loading="lazy" decoding="async">
+  <figcaption>Fachada de Hyundai City Outlets, donde CGV Dongdaemun ocupa la planta 10. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/eng/shopping/2958682">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="Tras la película, valida en un quiosco de entradas o en el terminal junto a los ascensores de la planta 10." loading="lazy" decoding="async">
   <figcaption>Tras la película, valida en un quiosco de entradas o en el terminal junto a los ascensores de la planta 10.</figcaption>

@@ -46,6 +46,11 @@ Con la entrada tienes 3 h desde el acceso. Una compra de ₩10.000 o más en Lot
 
 Para subir al cine en la planta 5, aparca cerca de J4, K4, L4 o M4 en B1, o de A4 a E4 en las plantas 1 y 2. También hay un Megabox cerca de la estación. Para Lotte Cinema, busca 일직로 17 y anota la planta y la columna.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/lotte-cinema-gwangmyeong-outlets.jpg" width="940" height="627" alt="Fachada curva del Lotte Mall de Gwangmyeong, donde está el cine." loading="lazy" decoding="async">
+  <figcaption>Fachada curva del Lotte Mall de Gwangmyeong, donde está el cine. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3007215">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓." loading="lazy" decoding="async">
   <figcaption>Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓.</figcaption>

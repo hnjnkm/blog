@@ -44,6 +44,11 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 롯데몰
 
 5층 영화관 엘리베이터는 지하 1층 J4·K4·L4·M4, 지상 1–2층 A4–E4 구역에서 가기 편합니다. 광명역 인근에는 메가박스 광명AK플라자도 있습니다. 롯데시네마는 일직로 17을 검색한 뒤 주차층과 기둥을 기억해둡니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/lotte-cinema-gwangmyeong-outlets.jpg" width="940" height="627" alt="롯데시네마 광명아울렛이 입점한 롯데몰 광명점의 둥근 외관입니다." loading="lazy" decoding="async">
+  <figcaption>롯데시네마 광명아울렛이 입점한 롯데몰 광명점의 둥근 외관입니다. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/3007215">한국관광공사 TourAPI</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">공공누리 제3유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/gwangmyeongout-validation-single.webp" width="1280" height="720" alt="앱 바로티켓 왼쪽 위 ‘주차권’ 또는 종이 티켓 하단 바코드를 지하 1층–지상 2층 엘리베이터 옆 사전정산기에서 읽힙니다." loading="lazy" decoding="async">
   <figcaption>앱 바로티켓 왼쪽 위 ‘주차권’ 또는 종이 티켓 하단 바코드를 지하 1층–지상 2층 엘리베이터 옆 사전정산기에서 읽힙니다.</figcaption>

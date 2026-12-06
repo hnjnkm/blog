@@ -48,6 +48,11 @@ If the system counts 3 hours and 20 minutes, the validated rate totals ₩5,000.
 
 Navigate to 1571 Yangjae-daero (양재대로 1571), Gangdong-gu, Seoul. The garage is accessible on weekends and public holidays. The cinema lobby is on level 4.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-cheonho.jpg" width="940" height="674" alt="Exterior of Homeplus Gangdong, the building that houses CGV Cheonho." loading="lazy" decoding="async">
+  <figcaption>Exterior of Homeplus Gangdong, the building that houses CGV Cheonho. <span class="cinema-photo-credit"><a href="https://www.ktriptips.com/kor/shopping/2922473">Korea Tourism Organization (TourAPI)</a> · <a href="https://www.kogl.or.kr/info/licenseType3.do">KOGL Type 3</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-validation-single.webp" width="1280" height="720" alt="After the film, find the QR banner by the lifts in the level 4 lobby." loading="lazy" decoding="async">
   <figcaption>After the film, find the QR banner by the lifts in the level 4 lobby.</figcaption>

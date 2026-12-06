@@ -46,6 +46,11 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 
 이른 회차에는 용산역에서 연결된 일반 쇼핑 동선과 차량 방문 동선을 구분합니다. 차로 왔고 몰이 닫혀 있다면 차를 댄 위치에서 먼저 4층 패션파크 게이트를 찾아 6층 영화관으로 올라갑니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-yongsan-ipark-mall.webp" width="900" height="600" alt="도로 쪽에서 본 용산 아이파크몰 외관입니다. 2019년 촬영 사진입니다." loading="lazy" decoding="async">
+  <figcaption>도로 쪽에서 본 용산 아이파크몰 외관입니다. 2019년 촬영 사진입니다. <span class="cinema-photo-credit"><a href="https://data.si.re.kr/photo/06U04303Dc10107">서울경관기록화 사업 2019, 서울특별시</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/yongsan-validation.webp" width="1280" height="720" alt="당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다." loading="lazy" decoding="async">
   <figcaption>당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다.</figcaption>
