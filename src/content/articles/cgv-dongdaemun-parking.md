@@ -1,0 +1,82 @@
+---
+title: "CGV 동대문 주차｜기본 포함 3시간 무료, 22시 30분 이후 출차"
+description: "입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다. 이후 10분당 800원입니다."
+cardSummary: "입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-dongdaemun-parking.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 동대문 주차"
+coverCaption: "입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다."
+---
+
+입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다. 영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongdaemun-rates-ko.webp" width="1280" height="720" alt="입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>관람객에게 적용되는 주차 시간을 확인합니다.</figcaption>
+</figure>
+
+## ① 주차비와 무료 시간
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차 기본 30분에 영화 관람 인증 2시간 30분을 더해 총 3시간 무료입니다. 현대시티아울렛 이용 시 최대 4시간까지 적용할 수 있습니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>이후 10분당 800원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>현대시티아울렛 지하 3~6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>서울 중구 장충단로13길 20, 현대시티타워 10~11층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongdaemun-entry.webp" width="1280" height="720" alt="주차장에서 영화관으로 올라가는 길을 확인합니다." loading="lazy" decoding="async">
+  <figcaption>주차장에서 영화관으로 올라가는 길을 확인합니다.</figcaption>
+</figure>
+
+## ② 주차장과 영화관 동선
+
+현대시티아울렛 지하 3~6층을 이용합니다. 22시 30분 이후 출차할 예정이면 지하 3·4층에 주차합니다. 지하주차장에서는 9·10호기 엘리베이터를 탑니다. 22시 30분에 지하 5·6층이 폐쇄되므로 늦게 끝나면 처음부터 지하 3·4층으로 갑니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongdaemun-validation.webp" width="1280" height="720" alt="주차 할인은 지점별 방법으로 확인합니다." loading="lazy" decoding="async">
+  <figcaption>주차 할인은 지점별 방법으로 확인합니다.</figcaption>
+</figure>
+
+## ③ 등록과 출차 전 확인
+
+영화가 끝난 뒤 티켓판매기 또는 10층 엘리베이터 앞 주차 키오스크에서 셀프 인증합니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="예외 조건이 있는지 미리 확인합니다." loading="lazy" decoding="async">
+  <figcaption>예외 조건이 있는지 미리 확인합니다.</figcaption>
+</figure>
+
+## ④ 이용 전 확인할 조건
+
+3시간 20분을 주차하면 영화 할인만 적용할 때 1,600원입니다. 두 편을 봐도 영화 할인과 기본 시간을 합쳐 3시간까지만 무료입니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongdaemun-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾습니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 영화관이 있는 건물을 찾습니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+동대문역 8번 출구에서 약 5분, 동대문역사문화공원역 14번 출구에서 약 6분입니다.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0252001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/dongdaemun-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%8C%80%EB%AC%B8">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/dongdaemun-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

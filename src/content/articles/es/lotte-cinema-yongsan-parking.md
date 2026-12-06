@@ -1,0 +1,84 @@
+---
+title: "Parking de Lotte Cinema Yongsan – 3 h gratis y entrada a la azotea"
+description: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo. Sin registro se cobra el parking. El cine no publica la tarifa por exceso tras validar; consulta el precio en el garaje."
+cardSummary: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-yongsan-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de Lotte Cinema Yongsan"
+coverCaption: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo."
+locale: "es"
+translationKey: "lotte-cinema-yongsan-parking"
+---
+
+Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo. Después de la película, registra la matrícula en el ordenador de parking de la planta 4.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotteyongsan-rates-en.webp" width="1280" height="720" alt="Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo." loading="lazy" decoding="async">
+  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+</figure>
+
+## ① Tarifa y tiempo gratuito
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Sin registro se cobra el parking. El cine no publica la tarifa por exceso tras validar; consulta el precio en el garaje.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>La azotea de la planta 6 queda más cerca. La rampa está junto a GATE 12 del edificio principal de Electronics Land.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Después de la película, registra la matrícula en el ordenador de parking de la planta 4.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 용산구 청파로 74, 용산전자랜드 4~5층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotteyongsan-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
+  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+</figure>
+
+## ② Del garaje al cine
+
+La azotea de la planta 6 queda más cerca. La rampa está junto a GATE 12 del edificio principal de Electronics Land. Desde la azotea, toma el ascensor del cine a las plantas 4 y 5. Si no hay sitio, comprueba el parking del edificio principal o el subterráneo del nuevo edificio.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotteyongsan-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
+  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+</figure>
+
+## ③ Validación y salida
+
+Después de la película, registra la matrícula en el ordenador de parking de la planta 4.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotteyongsan-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
+  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+</figure>
+
+## ④ Qué conviene comprobar
+
+Esas dos alternativas aceptan entrada solo de 10:00 a 20:00. Si entras a las 14:00, solo el descuento del cine cubre hasta las 17:00.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/lotteyongsan-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
+  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+</figure>
+
+## ⑤ Información oficial y cómo llegar
+
+Busca 롯데시네마 용산 옥상 주차장 o 청파로 74. El CGV de la estación Yongsan está en otra dirección.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=1014">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotteyongsan-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
