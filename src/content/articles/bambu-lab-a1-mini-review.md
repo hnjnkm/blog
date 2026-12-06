@@ -27,13 +27,18 @@ coverCredit: "Bambu Lab"
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/bambu-a1/bed-size.webp" width="1280" height="720" alt="두 모델의 가로·세로 출력 크기" loading="lazy" decoding="async">
-  <figcaption>A1 mini의 베드 너비는 180mm, A1은 256mm입니다.</figcaption>
+  <img src="../../images/bambu-a1/a1.webp" width="1600" height="987" alt="뱀부랩 A1 제품과 베드 주변이 보이는 제조사 이미지" loading="lazy" decoding="async">
+  <figcaption>A1 · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
 ## ① A1과 A1 mini의 차이는 출력 크기에서 가장 큽니다.
 
 A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 트레이를 한 판으로 뽑으려면 A1이 맞습니다. 케이블 클립이나 작은 홀더를 하나씩 뽑는다면 A1 mini의 18cm 베드로도 충분합니다.
+
+<figure>
+  <img src="../../images/bambu-a1/bed-size.webp" width="1280" height="720" alt="두 모델의 가로·세로 출력 크기" loading="lazy" decoding="async">
+  <figcaption>A1 mini의 베드 너비는 180mm, A1은 256mm입니다.</figcaption>
+</figure>
 
 <div class="a1-comparison">
 
@@ -58,19 +63,22 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
 </a>
 
 <figure class="section-illustration">
-  <img src="../../images/bambu-a1/slicer-fit.webp" width="1280" height="720" alt="Bambu Studio에서 크기 확인하기" loading="lazy" decoding="async">
-  <figcaption>출력물과 브림, 서포트가 모두 베드에 들어가는지 확인합니다.</figcaption>
+  <img src="../../images/bambu-a1/studio.webp" width="1490" height="972" alt="뱀부랩의 프린터와 Bambu Studio, Bambu Handy를 함께 보여주는 공식 이미지" loading="lazy" decoding="async">
+  <figcaption>Bambu Studio와 Handy · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
 ## ② 사기 전에 뽑을 파일부터 열어봅니다.
 
 저라면 제일 먼저 만들 파일을 Bambu Studio에서 A1 mini로 설정해 열어봅니다. 물건이 18cm 안에 들어가도 바닥에 붙이는 브림이나 서포트 때문에 자리가 더 필요할 수 있습니다. 길쭉한 물건은 대각선으로 놓아보고, 그래도 자주 쪼개야 한다면 A1을 고를 이유가 생깁니다.
 
+<figure>
+  <img src="../../images/bambu-a1/slicer-fit.webp" width="1280" height="720" alt="Bambu Studio에서 크기 확인하기" loading="lazy" decoding="async">
+  <figcaption>출력물과 브림, 서포트가 모두 베드에 들어가는지 확인합니다.</figcaption>
+</figure>
+
 <figure class="section-illustration">
-  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
-    <img src="../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="붉은 부품을 출력하는 3D 프린터 일러스트" loading="lazy" decoding="async">
-  </div>
-  <figcaption>3D 프린터가 부품을 출력하는 모습을 그렸습니다.</figcaption>
+  <img src="../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="한쪽 기둥과 작은 출력 베드를 갖춘 뱀부랩 A1 mini 제조사 이미지" loading="lazy" decoding="async">
+  <figcaption>A1 mini · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
 ## ③ A1 mini로 시작해도 성능은 아쉽지 않았습니다.
@@ -78,13 +86,18 @@ A1의 베드 면적은 A1 mini의 약 두 배입니다. 20cm짜리 정사각형 
 A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가지 않을 때였습니다. 베드에 들어가는 물건이라면 기본 성능 때문에 A1으로 바꿔야겠다는 생각은 들지 않았습니다. 두 모델의 기본 노즐 지름과 툴헤드 최고 속도도 같습니다. 실제 출력 시간은 모델과 설정에 따라 달라집니다.
 
 <figure class="section-illustration">
-  <img src="../../images/bambu-a1/combo.webp" width="1280" height="720" alt="본체 구성과 Combo 비교" loading="lazy" decoding="async">
-  <figcaption>Combo에는 여러 색을 쓰는 데 필요한 AMS lite가 포함됩니다.</figcaption>
+  <img src="../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="뱀부랩이 다색 출력을 설명하는 데 사용한 공식 이미지" loading="lazy" decoding="async">
+  <figcaption>다색 출력 예시 · Bambu Lab 공식 이미지</figcaption>
 </figure>
 
 ## ④ 다색 출력이 필요하면 Combo를 봅니다.
 
 두 모델 모두 AMS lite를 붙이면 다색 출력이 됩니다. Combo는 이 장치가 포함된 구성입니다. 처음 뽑을 게 단색 부품이라면 본체로 시작해도 됩니다. 다색 출력이 목적이라면 필라멘트와 AMS lite를 둘 자리도 같이 봅니다.
+
+<figure>
+  <img src="../../images/bambu-a1/combo.webp" width="1280" height="720" alt="본체 구성과 Combo 비교" loading="lazy" decoding="async">
+  <figcaption>Combo에는 여러 색을 쓰는 데 필요한 AMS lite가 포함됩니다.</figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/bambu-a1/vibration.webp" width="1280" height="720" alt="프린터 밑 진동 방지판 배치" loading="lazy" decoding="async">
@@ -127,8 +140,10 @@ A1 mini를 쓰면서 크기가 아쉬울 때는 출력물이 베드에 들어가
 A1 mini는 자리 옮기기도, 안 쓸 때 넣어두기도 수월했습니다. A1은 출력할 때 넓은 베드가 장점이지만 쉬는 동안에도 같은 자리를 차지합니다. 가끔 꺼내 쓰는 제게는 작은 몸집 자체가 꽤 큰 장점이었습니다.
 
 <figure class="section-illustration">
-  <img src="../../images/bambu-a1/restart.webp" width="1280" height="720" alt="한동안 쉬었다가 다시 출력한 경험" loading="lazy" decoding="async">
-  <figcaption>보관해 둔 프린터를 꺼내 다시 출력한 순서입니다.</figcaption>
+  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
+    <img src="../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="붉은 부품을 출력하는 3D 프린터 일러스트" loading="lazy" decoding="async">
+  </div>
+  <figcaption>3D 프린터가 부품을 출력하는 모습을 그렸습니다.</figcaption>
 </figure>
 
 ## ⑧ 한동안 안 쓰고 다시 켜도 잘 뽑혔습니다.

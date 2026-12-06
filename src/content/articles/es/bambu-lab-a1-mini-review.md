@@ -18,13 +18,18 @@ coverCredit: "Bambu Lab"
 Elegí la Bambu Lab A1 mini como primera impresora 3D. Su cama de 180 mm me bastaba para las piezas pequeñas que quería hacer y podía guardarla entre proyectos. Comparo mi experiencia en casa con las especificaciones de la A1 publicadas por Bambu Lab.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="Ancho de las camas" loading="lazy" decoding="async">
-  <figcaption>La cama de la A1 mini mide 180 mm de ancho y la de la A1, 256 mm.</figcaption>
+  <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
+  <figcaption>A1 · Imagen oficial de Bambu Lab</figcaption>
 </figure>
 
 ## ① La gran diferencia está en el tamaño de impresión.
 
 La cama de la A1 tiene aproximadamente el doble de superficie. Para una bandeja cuadrada de 20 cm en una sola pieza elegiría la A1. Para clips de cable y soportes pequeños, los 18 cm de la A1 mini me bastan.
+
+<figure>
+  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="Ancho de las camas" loading="lazy" decoding="async">
+  <figcaption>La cama de la A1 mini mide 180 mm de ancho y la de la A1, 256 mm.</figcaption>
+</figure>
 
 <div class="a1-comparison">
 
@@ -40,19 +45,22 @@ La cama de la A1 tiene aproximadamente el doble de superficie. Para una bandeja 
 </div>
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="Comprueba si cabe la pieza" loading="lazy" decoding="async">
-  <figcaption>Comprueba que la pieza, el borde de adhesión y los soportes caben en la cama.</figcaption>
+  <img src="../../../images/bambu-a1/studio.webp" width="1490" height="972" alt="Bambu Studio · Bambu Handy · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
+  <figcaption>Bambu Studio · Bambu Handy · Imagen oficial de Bambu Lab</figcaption>
 </figure>
 
 ## ② Abre el archivo antes de comprar.
 
 Yo cargaría el modelo en Bambu Studio con el perfil de la A1 mini. Aunque el objeto quepa, el borde de adhesión o los soportes pueden ocupar más espacio. Si es una pieza alargada, prueba a colocarla en diagonal.
 
+<figure>
+  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="Comprueba si cabe la pieza" loading="lazy" decoding="async">
+  <figcaption>Comprueba que la pieza, el borde de adhesión y los soportes caben en la cama.</figcaption>
+</figure>
+
 <figure class="section-illustration">
-  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
-    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Ilustración de una impresora 3D fabricando una pieza roja" loading="lazy" decoding="async">
-  </div>
-  <figcaption>La ilustración muestra cómo una impresora 3D fabrica una pieza.</figcaption>
+  <img src="../../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="A1 mini · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
+  <figcaption>A1 mini · Imagen oficial de Bambu Lab</figcaption>
 </figure>
 
 ## ③ La A1 mini me bastó para empezar.
@@ -60,13 +68,18 @@ Yo cargaría el modelo en Bambu Studio con el perfil de la A1 mini. Aunque el ob
 Con las piezas que cabían en la cama, no sentí que necesitara cambiar de impresora por rendimiento. Ambas traen una boquilla de 0,4 mm y anuncian la misma velocidad máxima del cabezal. El tiempo real depende del modelo y de los ajustes.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="Impresora o Combo" loading="lazy" decoding="async">
-  <figcaption>El Combo incluye AMS lite para imprimir en varios colores.</figcaption>
+  <img src="../../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="AMS lite · Imagen oficial de Bambu Lab" loading="lazy" decoding="async">
+  <figcaption>AMS lite · Imagen oficial de Bambu Lab</figcaption>
 </figure>
 
 ## ④ El Combo tiene sentido si vas a imprimir en varios colores.
 
 Las dos admiten impresión multicolor con AMS lite, incluido en el Combo. Si lo primero que quieres son piezas de un color, puedes empezar con la impresora y una bobina. Para varios colores, reserva sitio para el AMS lite.
+
+<figure>
+  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="Impresora o Combo" loading="lazy" decoding="async">
+  <figcaption>El Combo incluye AMS lite para imprimir en varios colores.</figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../../images/bambu-a1/en/vibration.webp" width="1280" height="720" alt="Montaje antivibración" loading="lazy" decoding="async">
@@ -98,8 +111,10 @@ En ambas impresoras la cama va hacia delante y hacia atrás. Que la base quepa e
 Me resultó fácil mover la A1 mini o guardarla. La saco cuando tengo algo que hacer y agradezco que ocupe poco el resto del tiempo.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/restart.webp" width="1280" height="720" alt="Volver a imprimir" loading="lazy" decoding="async">
-  <figcaption>Así volví a imprimir después de sacar la máquina de donde la guardo.</figcaption>
+  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
+    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Ilustración de una impresora 3D fabricando una pieza roja" loading="lazy" decoding="async">
+  </div>
+  <figcaption>La ilustración muestra cómo una impresora 3D fabrica una pieza.</figcaption>
 </figure>
 
 ## ⑧ Volví a imprimir después de dejarla parada.

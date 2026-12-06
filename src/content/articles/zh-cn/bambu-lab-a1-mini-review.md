@@ -18,13 +18,18 @@ coverCredit: "Bambu Lab"
 我选了 Bambu Lab A1 mini 作为第一台 3D 打印机。我主要打印小零件，180 mm 的平台够用，机器闲置时也方便收纳。下面结合我在家的使用体验和厂商公布的规格，比较它与 A1 的打印尺寸和安装空间。
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="打印平台宽度" loading="lazy" decoding="async">
-  <figcaption>A1 mini 的打印平台宽 180 mm，A1 的平台宽 256 mm。</figcaption>
+  <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Bambu Lab 官方图片" loading="lazy" decoding="async">
+  <figcaption>A1 · Bambu Lab 官方图片</figcaption>
 </figure>
 
 ## ① 最大的区别是打印尺寸。
 
 A1 的打印平台面积约为 A1 mini 的两倍。要一次打印边长 20 厘米的方形托盘，我会选 A1。要是只打印理线夹或小支架，A1 mini 的 18 厘米平台就够我用了。
+
+<figure>
+  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="打印平台宽度" loading="lazy" decoding="async">
+  <figcaption>A1 mini 的打印平台宽 180 mm，A1 的平台宽 256 mm。</figcaption>
+</figure>
 
 <div class="a1-comparison">
 
@@ -40,19 +45,22 @@ A1 的打印平台面积约为 A1 mini 的两倍。要一次打印边长 20 厘�
 </div>
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="检查模型能否放下" loading="lazy" decoding="async">
-  <figcaption>检查模型、裙边和支撑是否都能放进打印平台。</figcaption>
+  <img src="../../../images/bambu-a1/studio.webp" width="1490" height="972" alt="Bambu Studio · Bambu Handy · Bambu Lab 官方图片" loading="lazy" decoding="async">
+  <figcaption>Bambu Studio · Bambu Handy · Bambu Lab 官方图片</figcaption>
 </figure>
 
 ## ② 买之前先打开想打印的模型。
 
 我会在 Bambu Studio 里选 A1 mini，再导入第一个想打印的模型。零件本身放得下，裙边或支撑结构也可能需要更多空间。细长的零件还可以试试斜着放。
 
+<figure>
+  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="检查模型能否放下" loading="lazy" decoding="async">
+  <figcaption>检查模型、裙边和支撑是否都能放进打印平台。</figcaption>
+</figure>
+
 <figure class="section-illustration">
-  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
-    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="正在打印红色零件的 3D 打印机插画" loading="lazy" decoding="async">
-  </div>
-  <figcaption>插画展示了 3D 打印机制作零件的过程。</figcaption>
+  <img src="../../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="A1 mini · Bambu Lab 官方图片" loading="lazy" decoding="async">
+  <figcaption>A1 mini · Bambu Lab 官方图片</figcaption>
 </figure>
 
 ## ③ A1 mini 的性能足够我入门。
@@ -60,13 +68,18 @@ A1 的打印平台面积约为 A1 mini 的两倍。要一次打印边长 20 厘�
 只要零件放得进平台，我就没觉得有必要为了性能换成 A1。两台机器的标配喷嘴和工具头最高速度都一样，实际打印时间仍取决于模型和设置。
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="主机与 Combo 对比" loading="lazy" decoding="async">
-  <figcaption>Combo 套装包含用于多色打印的 AMS lite。</figcaption>
+  <img src="../../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="AMS lite · Bambu Lab 官方图片" loading="lazy" decoding="async">
+  <figcaption>AMS lite · Bambu Lab 官方图片</figcaption>
 </figure>
 
 ## ④ 需要多色打印再考虑 Combo。
 
 两款都能搭配 AMS lite 打印多种颜色，Combo 套装包含这套设备。如果第一批零件都是单色，用主机加一卷耗材就能开始。想做多色打印，就要给 AMS lite 和耗材留出位置。
+
+<figure>
+  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="主机与 Combo 对比" loading="lazy" decoding="async">
+  <figcaption>Combo 套装包含用于多色打印的 AMS lite。</figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../../images/bambu-a1/en/vibration.webp" width="1280" height="720" alt="减振垫的摆放" loading="lazy" decoding="async">
@@ -98,8 +111,10 @@ A1 的打印平台面积约为 A1 mini 的两倍。要一次打印边长 20 厘�
 A1 mini 换地方或收起来都比较方便。我通常有东西要做才会拿出来用，闲置时少占一点地方，对我很实用。
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/restart.webp" width="1280" height="720" alt="闲置后恢复打印" loading="lazy" decoding="async">
-  <figcaption>这是我取出闲置的打印机并恢复打印的步骤。</figcaption>
+  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
+    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="正在打印红色零件的 3D 打印机插画" loading="lazy" decoding="async">
+  </div>
+  <figcaption>插画展示了 3D 打印机制作零件的过程。</figcaption>
 </figure>
 
 ## ⑧ 放了一阵子，再开机也能接着用。

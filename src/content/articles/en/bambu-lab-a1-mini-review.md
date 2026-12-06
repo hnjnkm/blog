@@ -18,13 +18,18 @@ coverCredit: "Bambu Lab"
 I chose the Bambu Lab A1 mini as my first 3D printer. Its 180 mm bed was enough for the small parts I wanted to make, and the printer was easy to put away between projects. I compare my experience using the mini at home with the A1 specifications published by Bambu Lab.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="Build plate width" loading="lazy" decoding="async">
-  <figcaption>The A1 mini has a 180 mm bed, and the A1 has a 256 mm bed.</figcaption>
+  <img src="../../../images/bambu-a1/a1.webp" width="1600" height="987" alt="A1 · Official Bambu Lab image" loading="lazy" decoding="async">
+  <figcaption>A1 · Official Bambu Lab image</figcaption>
 </figure>
 
 ## ① The biggest difference is build size.
 
 The A1 has roughly twice the bed area of the A1 mini. I'd pick the A1 for a 200 mm square tray that needs to come off the bed in one piece. For cable clips and small holders, I can get by with the 180 mm bed.
+
+<figure>
+  <img src="../../../images/bambu-a1/en/bed-size.webp" width="1280" height="720" alt="Build plate width" loading="lazy" decoding="async">
+  <figcaption>The A1 mini has a 180 mm bed, and the A1 has a 256 mm bed.</figcaption>
+</figure>
 
 <div class="a1-comparison">
 
@@ -40,19 +45,22 @@ The A1 has roughly twice the bed area of the A1 mini. I'd pick the A1 for a 200 
 </div>
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="Check model fit" loading="lazy" decoding="async">
-  <figcaption>Check that the part, brim, and supports all fit on the bed.</figcaption>
+  <img src="../../../images/bambu-a1/studio.webp" width="1490" height="972" alt="Bambu Studio · Bambu Handy · Official Bambu Lab image" loading="lazy" decoding="async">
+  <figcaption>Bambu Studio · Bambu Handy · Official Bambu Lab image</figcaption>
 </figure>
 
 ## ② Open your first model before buying.
 
 I'd load the file in Bambu Studio with the A1 mini selected. A model that fits on paper can still need extra space for a brim or supports. For a long part, try rotating it diagonally before you rule out the smaller printer.
 
+<figure>
+  <img src="../../../images/bambu-a1/en/slicer-fit.webp" width="1280" height="720" alt="Check model fit" loading="lazy" decoding="async">
+  <figcaption>Check that the part, brim, and supports all fit on the bed.</figcaption>
+</figure>
+
 <figure class="section-illustration">
-  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
-    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Illustration of a 3D printer making a red part" loading="lazy" decoding="async">
-  </div>
-  <figcaption>The illustration shows a 3D printer making a part.</figcaption>
+  <img src="../../../images/bambu-a1/a1-mini.webp" width="1600" height="978" alt="A1 mini · Official Bambu Lab image" loading="lazy" decoding="async">
+  <figcaption>A1 mini · Official Bambu Lab image</figcaption>
 </figure>
 
 ## ③ The A1 mini was plenty for a first printer.
@@ -60,13 +68,18 @@ I'd load the file in Bambu Studio with the A1 mini selected. A model that fits o
 When a part fit on the bed, I rarely felt the need for a bigger machine. Both have a 0.4 mm stock nozzle and the same maximum toolhead speed. A particular job will still take more or less time depending on the model and settings.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="Printer or Combo" loading="lazy" decoding="async">
-  <figcaption>The Combo includes AMS lite for multicolor printing.</figcaption>
+  <img src="../../../images/bambu-a1/multicolor.webp" width="1300" height="938" alt="AMS lite · Official Bambu Lab image" loading="lazy" decoding="async">
+  <figcaption>AMS lite · Official Bambu Lab image</figcaption>
 </figure>
 
 ## ④ Get the Combo if you want multiple colors.
 
 Both models support multicolor printing with AMS lite, which is included in the Combo. For single-color parts, I'd start with the printer and one spool. If you want multiple colors, leave a spot for AMS lite and the spools.
+
+<figure>
+  <img src="../../../images/bambu-a1/en/combo.webp" width="1280" height="720" alt="Printer or Combo" loading="lazy" decoding="async">
+  <figcaption>The Combo includes AMS lite for multicolor printing.</figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../../images/bambu-a1/en/vibration.webp" width="1280" height="720" alt="Vibration-damping setup" loading="lazy" decoding="async">
@@ -98,8 +111,10 @@ The bed moves forward and back on both printers. A shelf that fits the base can 
 I found the A1 mini easy to move or put away. I use it when I have something to make, and in the stretches in between I'm glad I'm not giving up more room to it.
 
 <figure class="section-illustration">
-  <img src="../../../images/bambu-a1/en/restart.webp" width="1280" height="720" alt="Restarting after a break" loading="lazy" decoding="async">
-  <figcaption>These are the steps I followed when I took the printer out again.</figcaption>
+  <div class="illustration-frame smoothed" style="background-color: #e9eff5">
+    <img src="../../../images/bambu-a1/printing-illustration.webp" width="800" height="756" alt="Illustration of a 3D printer making a red part" loading="lazy" decoding="async">
+  </div>
+  <figcaption>The illustration shows a 3D printer making a part.</figcaption>
 </figure>
 
 ## ⑧ How it printed after sitting idle
