@@ -26,12 +26,18 @@ Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小�
 
 ## ① 超时怎么付费？
 
-14:00进场、17:30出场，完成验证后需付1,500韩元。只接受信用卡。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>Megatower 的车库位于地下1至3层。 导航输入「오목로205번길 55」，沿「메가타워」地下停车标志驶入，再上5层大厅。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在5层售票与小卖部的联合柜台办理。 出示当天电影票。 影厅入口在6层或8层，先进5层办理可以少走一趟。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 当天观影并验证 | 进场起免费3小时。 |
-| 超时 | 每30分钟1,500韩元。 |
+14:00进场、17:30出场，完成验证后需付1,500韩元。只接受信用卡。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="Megatower 的车库位于地下1至3层。" loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-west-suwon-parking"
 
 ## ① 3時間を超えるといくらですか？
 
-精算上3時間40分なら、超過料金は1,500ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>最初の30分1,000ウォン、以降10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>リーダーズビルの裏側から入庫します。 ナビには「금곡로 219」と入力します。 地下1〜3階に停め、エレベーターで映画館の9〜10階に上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>10階売店のタブレットに4桁を入力します。 上映室に行く前に「스위트샵」で登録します。 映画館は9階にもありますが、案内にある端末は10階です。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 当日の映画鑑賞と登録 | 3時間無料です。 |
-| 超過 | 最初の30分1,000ウォン、以降10分ごとに500ウォンです。 |
+精算上3時間40分なら、超過料金は1,500ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/seosuwon-entry.webp" width="1280" height="720" alt="リーダーズビルの裏側から入庫します。" loading="lazy" decoding="async">

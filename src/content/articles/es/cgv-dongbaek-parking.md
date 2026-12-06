@@ -26,12 +26,18 @@ CGV Dongbaek da hasta 3 horas gratis al validar después de la película. Sal en
 
 ## ① ¿Qué diferencia hay entre el tiempo gratis y el plazo de salida?
 
-Si liquidas a las 17:10, sal antes de las 17:30. Después, la sucursal indica 500 wones por cada 10 minutos.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Hasta tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Sal en 20 minutos desde el pago. Después son ₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa los sótanos B2 a B4 de Juneve Sunworld. Busca 동백죽전대로 444. El complejo 쥬네브썬월드빌딩 queda cerca del parque del lago, junto a la intersección 어정삼거리.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Valida la entrada del día en la máquina después de la película. Si liquidas antes de ver la película, el descuento no se aplica. Termina tus compras antes de liquidar para poder salir a tiempo.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 기흥구 동백죽전대로 444</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condición |
-| --- | --- |
-| Validación tras la película | Hasta tres horas gratis. |
-| Salida tras liquidar | 20 minutos. Luego, 500 wones cada 10 minutos. |
+Si liquidas a las 17:10, sal antes de las 17:30. Después, la sucursal indica 500 wones por cada 10 minutos.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="Usa los sótanos B2 a B4 de Juneve Sunworld." loading="lazy" decoding="async">

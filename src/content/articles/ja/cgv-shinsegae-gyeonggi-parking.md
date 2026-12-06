@@ -26,10 +26,16 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。 |
-| ナビ検索 | CGV 신세계경기 · 포은대로 536 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。 平日の無料駐車は期間限定です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>駐車棟8階の連絡通路は百貨店6階につながります。 そこから映画館の9階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。 売店レシートの合算や、認証せず出庫した後の返金はできません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 용인시 수지구 포은대로 536, 신세계백화점 9층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

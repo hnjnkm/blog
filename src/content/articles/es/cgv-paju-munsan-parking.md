@@ -26,12 +26,18 @@ CGV Paju Munsan da 3 horas gratis desde la entrada si validas. Después cobra �
 
 ## ① ¿Cuánto cuesta el tiempo adicional?
 
-Entra a las 14:00 y sal a las 17:30. Tras validar, la media hora adicional cuesta 1.000 wones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa B1 o B2 y sube a la tercera planta para ir al cine. Busca CGV 파주문산 o 방촌로 1719-10. Sigue las señales del aparcamiento subterráneo al llegar.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Después de la película, usa la app de CGV o la máquina de entradas. Valida con la entrada de ese día antes de salir. Si pagas sin validar, la sucursal indica que el cargo no es reembolsable.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 문산읍 방촌로 1719-10, 3층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con validación | Tres horas gratis desde la entrada. |
-| Tiempo adicional | 1.000 wones por cada 30 minutos. |
+Entra a las 14:00 y sal a las 17:30. Tras validar, la media hora adicional cuesta 1.000 wones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="Usa B1 o B2 y sube a la tercera planta para ir al cine." loading="lazy" decoding="async">

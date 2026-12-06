@@ -26,12 +26,18 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 
 ## ① 超過料金はいくらですか？
 
-14時に入庫し17時30分に出庫すると、超過30分の料金は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>地下1・2階に停め、3階の映画館に向かいます。 ナビには「CGV 파주문산」または「방촌로 1719-10」と入力します。 建物に着いたら地下駐車場の表示を確認します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後にアプリか券売機で手続きします。 当日のチケットで、出庫前に手続きを済ませます。 認証せずに出庫して支払った料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 파주시 문산읍 방촌로 1719-10, 3층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞後に認証 | 入庫から3時間無料です。 |
-| 超過 | 30分ごとに1,000ウォンです。 |
+14時に入庫し17時30分に出庫すると、超過30分の料金は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="地下1・2階に停め、3階の映画館に向かいます。" loading="lazy" decoding="async">

@@ -26,13 +26,18 @@ translationKey: "lotte-cinema-hyangnam-parking"
 
 ## ① 未登録だといくらですか？
 
-未登録で40分停めると、最初の30分が2,000ウォン、次の10分が700ウォンで計2,700ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>鑑賞と車両登録 · 3時間無料です。 館内他店との合算 · 最大5時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>公式案内に超過料金の記載はありません。 未登録 · 最初の30分2,000ウォン、以降10分ごとに700ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>映画館が入る建物の裏手にあります。 「롯데시네마 향남」か「상신하길로298번길 7-21」をナビで検索します。 駐車後はエレベーターで7階へ進みます。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>7階の売店で当日の映画チケットを提示します。 「스위트샵」で車両登録を頼み、完了したか確認します。 未登録で支払った通常料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 화성시 향남읍 상신하길로298번길 7-21, 7층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞と車両登録 | 3時間無料です。 |
-| 未登録 | 最初の30分2,000ウォン、以降10分ごとに700ウォンです。 |
-| 館内他店との合算 | 最大5時間無料です。 |
+未登録で40分停めると、最初の30分が2,000ウォン、次の10分が700ウォンで計2,700ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="映画館が入る建物の裏手にあります。" loading="lazy" decoding="async">

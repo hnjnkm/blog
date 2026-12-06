@@ -24,10 +24,16 @@ coverCaption: "당일 영화 관람 후 바코드를 사전 정산기에 인식�
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 당일 영화 관람 후 바코드를 사전 정산기에 인식하면 입차 기준 6시간 무료입니다. 이후 10분당 500원입니다. |
-| 내비 검색 | 메가박스 금정AK플라자 · 엘에스로 143 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>관람객은 입차부터 6시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>금정역 제1공영주차장과 힐스테이트 사이 도로로 들어가 약 50m 앞 왼쪽 오피스텔 주차장 입구를 이용합니다. 지하 2·3층 42·46번 기둥 주변 HALL 4에서 엘리베이터를 탑니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>종이 또는 모바일 영화표의 주차확인 바코드를 출차 전에 사전정산기에서 읽힙니다. 6시간 20분 주차하면 영화 할인 적용 시 1,000원입니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 군포시 엘에스로 143, AK플라자 금정 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">

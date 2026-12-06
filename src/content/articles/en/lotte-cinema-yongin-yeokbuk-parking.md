@@ -26,10 +26,16 @@ Register at the entrance to the screens for 4 hours free with a same-day film. E
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Register at the entrance to the screens for 4 hours free with a same-day film. Extra parking costs ₩500 per 10 min. |
-| Navigation | 롯데시네마 용인역북 · 중부대로 1294 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Register at the entrance to the screens for 4 hours free with a same-day film.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>At The Y Square (더와이스퀘어), park near pillars 001–028 on levels B1–B4. Take the HALL 3 lift to the cinema on level 5.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Register your plate on the tablet to the left of the screen entrance. The garage pay station cannot add the cinema discount.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 처인구 중부대로 1294, 더와이스퀘어 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

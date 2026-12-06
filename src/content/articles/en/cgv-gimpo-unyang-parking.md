@@ -26,12 +26,18 @@ CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking c
 
 ## ① How much is extra time and how do I pay?
 
-A four-hour stay costs ₩3,000 beyond the validated allowance. Pay at the card machine as you exit. Cash is not accepted.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,500 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Ace Plaza has 90 spaces across B1 through B3. Navigate to 김포한강11로 288-31, Gimpo, and follow the building’s basement parking signs.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Turn left out of the lift in the level 7 lobby. Use the self-service parking computer to validate with your same-day movie ticket. Confirm the discount before heading to the exit.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Same-day ticket validation | Three hours free. |
-| Extra time | ₩1,500 per 30 minutes. |
+A four-hour stay costs ₩3,000 beyond the validated allowance. Pay at the card machine as you exit. Cash is not accepted.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza has 90 spaces across B1 through B3." loading="lazy" decoding="async">

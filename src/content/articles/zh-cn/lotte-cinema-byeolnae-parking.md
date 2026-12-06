@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-byeolnae-parking"
 
 ## ① 超时怎么收费？
 
-14:00进场、17:30出场，登记后的超时费为1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起最多免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>地上1至3层停车，影院在地下2层。 导航到南杨州市「별내중앙로 10」。 iPlace 一层 GATE 2 是车辆共用出入口。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>请地下2层小卖部工作人员登记。 在「스위트샵」办完车辆登记再出场。 未验证而支付的停车费不予退还。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 남양주시 별내중앙로 10, 아이플레이스 지하 2층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并登记 | 进场起最多免费3小时。 |
-| 超时 | 每30分钟1,000韩元。 |
+14:00进场、17:30出场，登记后的超时费为1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="地上1至3层停车，影院在地下2层。" loading="lazy" decoding="async">

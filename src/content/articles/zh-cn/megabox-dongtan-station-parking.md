@@ -26,10 +26,16 @@ translationKey: "megabox-dongtan-station-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。 |
-| 导航 | 메가박스 동탄역 · 동탄오산로 29 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>观影前在影厅入口通道登记，可从入场起享4小时优惠。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。 公寓和办公住宅楼车位不参加优惠。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>入场后、电影开始前在通道（입장로）的电脑上登记。 地下2层缴费机无法验证优惠。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 화성시 동탄오산로 29</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

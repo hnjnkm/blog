@@ -24,10 +24,16 @@ coverCaption: "홈플러스 중계점 2~4층에 주차하면 별도 차량 인�
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 홈플러스 중계점 2~4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다. |
-| 내비 검색 | CGV 중계 · 동일로204가길 12 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>홈플러스 중계점 2~4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>공식 안내 기준 무료이며 별도 초과 요금은 명시되어 있지 않습니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>홈플러스 중계점 2~4층을 이용합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>영화표나 앱으로 차량을 등록할 필요가 없습니다. 입출차 때 주차 인증 절차를 따로 요구하지 않는다고 안내합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>서울 노원구 동일로204가길 12</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">

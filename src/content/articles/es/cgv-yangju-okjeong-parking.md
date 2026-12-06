@@ -26,12 +26,18 @@ CGV Yangju Okjeong ofrece 3 horas gratis. Puedes validar desde 15 minutos antes 
 
 ## ① ¿Cuánto cuesta pasar de tres horas?
 
-Una estancia computada de 3 horas y 40 minutos supone 2.000 wones de exceso.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Primeros 30 minutos por 1.000 wones. Luego, 1.000 wones por 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El aparcamiento ocupa B1 a B3 de Cinema MD Plaza. Busca 옥정로 200 o 씨네마엠디프라자. Hay 117 plazas y las instalaciones del cine están en las plantas 7 y 8.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>La validación se abre 15 minutos antes de la sesión. Para una sesión a las 15:00, puedes validar desde las 14:45. Escanea la entrada del día en la máquina de la planta 7 o abre 주차인증 debajo de la entrada móvil.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada validada | Tres horas gratis. |
-| Tiempo adicional | Primeros 30 minutos por 1.000 wones. Luego, 1.000 wones por 10 minutos. |
+Una estancia computada de 3 horas y 40 minutos supone 2.000 wones de exceso.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="El aparcamiento ocupa B1 a B3 de Cinema MD Plaza." loading="lazy" decoding="async">

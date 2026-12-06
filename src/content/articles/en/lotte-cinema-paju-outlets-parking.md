@@ -26,12 +26,18 @@ Lotte Cinema Paju Lotte Outlets offers three hours of free parking to same-day m
 
 ## ① How long is parking free?
 
-The cinema publishes the free allowance separately from the outlet’s opening hours.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day moviegoers get 3 hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>The branch does not publish a rate.</td></tr>
+    <tr><th scope="row">Car park</th><td>The cinema is on level 4 above the B1 and B2 car park. Enter 284 Munbal-ro, Paju (파주시 문발로 284) in your navigation app. At the outlet, follow the signs for 패션빌 B동 to reach the cinema building’s underground car park.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Keep your same-day booking handy when you ask about validation. The official guide gives the same-day condition. It does not say whether you need to enter your plate or where the three-hour clock starts.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 문발로 284, 패션빌 B동 4층</td></tr>
+  </tbody>
+</table>
 
-| Item | Parking terms |
-| --- | --- |
-| Free allowance | Three hours with a same-day movie visit. |
-| Extra time | The branch does not publish a rate. |
+The cinema publishes the free allowance separately from the outlet’s opening hours.
 
 If the parking system counts a stay of 3 hours and 40 minutes, that is 40 minutes beyond the allowance. Ask how that extra time is charged before planning a longer visit.
 

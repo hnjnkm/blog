@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-suji-parking"
 
 ## ① 停车费用
 
-仅使用观影优惠停车4小时，超出30分钟需付1,500韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影免费3小时30分钟。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停在乐天购物中心水枝店HALL5附近，乘同一厅的电梯到5层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在自助缴费机扫描纸质票或手机票上的停车条码，确认优惠已生效再开车离场。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 수지구 성복2로 38, 롯데몰 5층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 停车费 | 当天观影可免费停车3小时30分钟。离场前扫描停车条码，超时每10分钟500韩元。 |
-| 导航搜索 | 롯데시네마 수지 · 성복2로 38 |
+仅使用观影优惠停车4小时，超出30分钟需付1,500韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="停在乐天购物中心水枝店HALL5附近，乘同一厅的电梯到5层。" loading="lazy" decoding="async">

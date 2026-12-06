@@ -26,12 +26,18 @@ Megabox Misa Riverside offers 3 hours free from entry after plate registration o
 
 ## ① How much is extra parking?
 
-Enter at 2 p.m. and leave at 5:20 p.m. and the extra 20 minutes cost ₩1,000 with the discount.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Follow the garage signs at 미사강변중앙로 218. The official notice does not give specific parking levels.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>The ticket counter is on level 4 and the auditoriums are on level 5. Stop at the level 4 ticket counter with your plate number before going up to the film. Without registration the cinema allowance does not apply.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 하남시 미사강변중앙로 218</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Movie visit and registration | Three hours free from entry. |
-| Extra time | ₩500 per 10 minutes. |
+Enter at 2 p.m. and leave at 5:20 p.m. and the extra 20 minutes cost ₩1,000 with the discount.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-entry.webp" width="1280" height="720" alt="Navigate to 218 Misagangbyeon Jungang-ro in Hanam." loading="lazy" decoding="async">

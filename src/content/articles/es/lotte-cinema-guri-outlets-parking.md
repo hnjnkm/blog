@@ -26,12 +26,18 @@ Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barra
 
 ## ① Tarifas de aparcamiento
 
-Veinte minutos por encima del tramo gratuito cuestan ₩1.000.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Gira a la izquierda entre No Brand (노브랜드) y el outlet. Busca la zona 7 de A a C.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Escanea el código de parking al pie del billete impreso o en 바로티켓, en la app. Hay cajeros en la planta 7, junto a los ascensores de B2–B3 y las escaleras mecánicas de B2–B5.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 구리시 동구릉로136번길 47, 롯데아울렛 7층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condiciones |
-| --- | --- |
-| Tarifa | Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras. El exceso cuesta ₩500 por 10 min. |
-| Navegación | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+Veinte minutos por encima del tramo gratuito cuestan ₩1.000.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="Gira a la izquierda entre No Brand (노브랜드) y el outlet. Busca la zona 7 de A a C. Desde B4 o B5, sube en escalera mecánica hasta B3 y cambia al ascensor." loading="lazy" decoding="async">

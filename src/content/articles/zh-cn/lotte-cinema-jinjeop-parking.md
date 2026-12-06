@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-jinjeop-parking"
 
 ## ① 超时怎么收费？
 
-如果系统计时3小时30分钟，验证后的超时费为2,000韩元。官方未公布免费时长的起算和零头计费规则。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每15分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>车停在 Raeil Star 地下，影院在9层。 导航输入「롯데시네마 진접」或「해밀예당1로 36」。 下车后随身带上停车券。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>请带停车券到9层小卖部。 官方说明电影票条码无法验证停车。 回车库前先到9层的「스위트샵」办理。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 남양주시 진접읍 해밀예당1로 36, 래일스타 9층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并验券 | 免费3小时。 |
-| 超时 | 每15分钟1,000韩元。 |
+如果系统计时3小时30分钟，验证后的超时费为2,000韩元。官方未公布免费时长的起算和零头计费规则。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="车停在 Raeil Star 地下，影院在9层。" loading="lazy" decoding="async">

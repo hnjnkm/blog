@@ -26,12 +26,18 @@ translationKey: "megabox-suwon-nammun-parking"
 
 ## ① 3時間を超えるといくらですか？
 
-14時に入庫し17時20分に出庫すると、認証後の超過20分は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>建物の1階とヘンウン駐車場を利用できます。 ナビには「행궁로 71」と入力します。 1階に空きがなければ公式案内にある「행운주차장」を探します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>2階の売店で映画のチケットを提示します。 車を出す前に登録します。 未登録で発生した料金は映画館では払い戻せないと案内しています。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 수원시 팔달구 행궁로 71</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画鑑賞 | 3時間無料です。 |
-| 超過 | 10分ごとに500ウォンです。 |
+14時に入庫し17時20分に出庫すると、認証後の超過20分は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/nammun-entry.webp" width="1280" height="720" alt="建物の1階とヘンウン駐車場を利用できます。" loading="lazy" decoding="async">

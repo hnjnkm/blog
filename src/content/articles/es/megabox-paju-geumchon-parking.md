@@ -26,11 +26,16 @@ En Megabox Paju Geumchon (메가박스 파주금촌), registra la matrícula en 
 
 ## ① Tiempo gratuito y exceso
 
-| Concepto | Detalle |
-| --- | --- |
-| Descuento | Hasta 3 horas desde la entrada, tras validar. |
-| Exceso | ₩500 cada 10 minutos, con pago al salir. |
-| Garaje | B1 y B2 del edificio. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Hasta 3 horas desde la entrada, tras validar.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩500 cada 10 minutos, con pago al salir.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>B1 y B2 del edificio.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Registra la matrícula en taquilla. Facilita la matrícula en la taquilla (매표소). Ten a mano la reserva del día y confirma el registro antes de volver al coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 중앙로 328, 4층</td></tr>
+  </tbody>
+</table>
 
 Si entras a las 13:30, el descuento llega hasta las 16:30. Tras validar, salir a las 16:50 cuesta ₩1.000 por los 20 minutos extra.
 

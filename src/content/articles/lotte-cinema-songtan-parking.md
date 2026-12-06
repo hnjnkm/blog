@@ -24,12 +24,18 @@ coverCaption: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태�
 
 ## ① 무료 시간 뒤에는 얼마인가요?
 
-정산 기준으로 3시간 40분 주차했다면 처음 30분 500원과 다음 10분 300원을 합쳐 800원입니다. 건물 내 다른 매장 무료 시간은 합산할 수 없습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>최초 30분 500원, 이후 10분당 300원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>1층 공차 매장 아래쪽 입구를 이용합니다. 내비에 ‘평택시 관광특구로 19’를 입력합니다. 입차와 출차는 같은 입구를 쓰고, 주차장은 지하 1~3층입니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>차량번호 4자리를 입력하고 3시간 무료를 선택합니다. 태블릿은 8층 매점 뒤 벽면과 6층 상영관 입장로에 있습니다. 차량번호를 입력한 뒤 ‘3시간 무료’를 골라 적용합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 평택시 관광특구로 19, 8층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 당일 관람 후 등록 | 3시간 무료입니다. |
-| 무료 시간 초과 | 최초 30분 500원, 이후 10분당 300원입니다. |
+정산 기준으로 3시간 40분 주차했다면 처음 30분 500원과 다음 10분 300원을 합쳐 800원입니다. 건물 내 다른 매장 무료 시간은 합산할 수 없습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/songtan-entry.webp" width="1280" height="720" alt="1층 공차 매장 아래쪽 입구를 이용합니다." loading="lazy" decoding="async">

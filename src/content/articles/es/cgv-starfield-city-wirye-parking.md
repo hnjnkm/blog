@@ -26,12 +26,18 @@ El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascen
 
 ## ① Tarifas de aparcamiento
 
-La ficha oficial no indica límite de tiempo ni recargo.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>El parking es gratuito y no requiere validación.</td></tr>
+    <tr><th scope="row">Recargo</th><td>La ficha del cine indica que es gratis y no publica recargos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensores 4 y 5 del cine para bajar a la planta 1.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condiciones |
-| --- | --- |
-| Tarifa | El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6. |
-| Navegación | CGV 스타필드시티위례 · 위례대로 200 |
+La ficha oficial no indica límite de tiempo ni recargo.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="El cine ocupa las plantas 5 a 8. CGV recomienda el aparcamiento en superficie." loading="lazy" decoding="async">

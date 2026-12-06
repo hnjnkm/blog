@@ -26,12 +26,18 @@ Con entrada del día, son ₩4.000 por 3 h desde el acceso y ₩1.000 por cada 1
 
 ## ① Tarifas de aparcamiento
 
-Reserva tiempo para dejar y recoger el coche en el sistema mecánico.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con entrada del día, hasta 3 h desde el acceso cuestan ₩4.000.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 por cada 15 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Pon 능동로 289 en el navegador. El aparcamiento es mecánico y no admite vehículos altos.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Muestra la entrada del día al pagar. Si entras a las 14:00 y sales a las 17:30, pagarás ₩6.000 en total.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 광진구 능동로 289</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condiciones |
-| --- | --- |
-| Tarifa | Con entrada del día, son ₩4.000 por 3 h desde el acceso y ₩1.000 por cada 15 min extra. No se admiten SUV ni RV altos. |
-| Navegación | 메가박스 군자 · 능동로 289 |
+Reserva tiempo para dejar y recoger el coche en el sistema mecánico.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="Pon 능동로 289 en el navegador. El aparcamiento es mecánico y no admite vehículos altos. Consulta al operador si tienes dudas sobre tu modelo." loading="lazy" decoding="async">

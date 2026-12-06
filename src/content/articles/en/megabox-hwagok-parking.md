@@ -26,12 +26,18 @@ Megabox Hwagok gives 3 hours free from entry if you show your ticket at the leve
 
 ## ① How much does extra time cost?
 
-If you enter at 2 p.m. and leave at 5:30 p.m., the extra half hour costs ₩2,000. One movie ticket covers one vehicle.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩2,000 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the basement garage in the Mega Square building. Navigate to 142 Hwagok-ro (화곡로 142), Gangseo-gu, Seoul. The branch says parking on surrounding roads is prohibited, so follow the building’s parking signs.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Show it at the level 1 parking booth as you drive out. The cinema lobby is on level 4. Keep the ticket handy for the exit booth when you return to your car.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 강서구 화곡로 142, 메가스퀘어</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Show a movie ticket on exit | Three hours free from entry. |
-| Extra time | ₩2,000 per 30 minutes. |
+If you enter at 2 p.m. and leave at 5:30 p.m., the extra half hour costs ₩2,000. One movie ticket covers one vehicle.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="Use the basement garage in the Mega Square building." loading="lazy" decoding="async">

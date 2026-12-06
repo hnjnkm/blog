@@ -26,10 +26,16 @@ Register at the cinema before the film for a four-hour parking discount from ent
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Register at the cinema before the film for a four-hour parking discount from entry. Overage costs ₩1,000 per 10 min. |
-| Navigation | 메가박스 동탄역 · 동탄오산로 29 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Register at the cinema before the film for a four-hour parking discount from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Search for 동탄역 메가박스 in navigation and use the B2 retail garage (상가 주차장). Apartment and officetel garages do not qualify.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>After entering the screening area, register on the laptop in the corridor (입장로) before the film. The B2 pay station cannot validate parking.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 화성시 동탄오산로 29</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

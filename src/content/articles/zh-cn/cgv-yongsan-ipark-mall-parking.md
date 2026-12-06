@@ -26,10 +26,16 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 观影后在CGV应用或6、7层售票机验证，可免费停车3小时，超时每10分钟1,500韩元。 |
-| 导航 | CGV 용산아이파크몰 · 한강대로23길 55 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影并完成验证可免费停车3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停在月亮或太阳停车场（달/해주차장）的4至5.5层。 商场打烊后从4层时尚区（패션파크）入口进入，再上6层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>观影后在CGV应用或6、7层售票机验证。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 용산구 한강대로23길 55, 아이파크몰 6층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

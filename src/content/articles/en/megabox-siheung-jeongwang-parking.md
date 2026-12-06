@@ -26,12 +26,18 @@ Megabox Siheung Jeongwang gives 3 hours free with level 10 ticket validation. Ex
 
 ## ① What will extra time cost?
 
-A system-recorded stay of 3 hours and 20 minutes costs ₩2,000 beyond the cinema allowance. The branch does not specify the clock start or how partial intervals are rounded.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Parking is on B1 and above-ground levels 6 to 8. Search Seongdam Square (성담스퀘어) or 210 Jeongwang-daero (정왕대로 210). Try the upper parking floors if B1 is full.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the self-service parking machine on level 10. The cinema and concessions are on level 10. Validate there before going back to the parking floor.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie ticket | Three hours free. |
-| Extra time | ₩1,000 per 10 minutes. |
+A system-recorded stay of 3 hours and 20 minutes costs ₩2,000 beyond the cinema allowance. The branch does not specify the clock start or how partial intervals are rounded.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="Parking is on B1 and above-ground levels 6 to 8." loading="lazy" decoding="async">

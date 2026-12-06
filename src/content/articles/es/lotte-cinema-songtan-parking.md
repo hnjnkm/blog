@@ -26,12 +26,18 @@ Lotte Cinema Songtan da 3 horas gratis al registrar el coche en la planta 6 u 8.
 
 ## ① ¿Cuánto cuesta superar las tres horas?
 
-Si el sistema cuenta 3 horas y 40 minutos, el exceso suma 800 wones. No se puede acumular tiempo gratuito de otros comercios del edificio.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Primeros 30 min por 500 wones. Luego 300 wones cada 10 min.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El acceso está en el lado de Gong Cha (공차), a pie de calle. Navega a 관광특구로 19, Pyeongtaek. La entrada y la salida usan el mismo acceso.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Introduce los cuatro dígitos y elige tres horas gratis. Hay tabletas detrás del puesto de comida de la planta 8 y en el acceso a las salas en la planta 6. Selecciona «3시간 무료» antes de salir.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 평택시 관광특구로 19, 8층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con registro y entrada del día | Tres horas gratis. |
-| Tiempo adicional | Primeros 30 min por 500 wones. Luego 300 wones cada 10 min. |
+Si el sistema cuenta 3 horas y 40 minutos, el exceso suma 800 wones. No se puede acumular tiempo gratuito de otros comercios del edificio.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/songtan-entry.webp" width="1280" height="720" alt="El acceso está en el lado de Gong Cha (공차), a pie de calle." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ En CGV Pocheon (CGV 포천) puedes aparcar 3 horas y 30 minutos gratis cualquier
 
 ## ① ¿Cuánto cuesta aparcar?
 
-La oferta es igual entre semana y los fines de semana. Si sales sin validar, se cobra el aparcamiento.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con la entrada validada tienes 3 h 30 min gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Hay plazas en el sótano y al aire libre. Busca 포천씨네파크 o 포천시 소흘읍 호국로 689 en el navegador. Al llegar, sigue las señales hacia B1 o hacia los aparcamientos de delante y detrás del edificio.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Las entradas impresas y móviles colocan el código en sitios distintos. En la barrera, escanea el código de barras de la parte inferior de la entrada en papel o el QR que aparece arriba en la entrada móvil. Ten la entrada lista antes de hacer cola.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 포천시 소흘읍 호국로 689, 포천씨네파크</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condición |
-| --- | --- |
-| Tiempo gratuito | 3 h 30 min con la entrada validada. |
-| Tiempo adicional | 500 wones por cada 30 minutos. |
+La oferta es igual entre semana y los fines de semana. Si sales sin validar, se cobra el aparcamiento.
 
 Una estancia de cuatro horas deja exactamente 30 minutos de pago y cuesta 500 wones con la validación. El cine no indica cómo cobra las fracciones de media hora.
 

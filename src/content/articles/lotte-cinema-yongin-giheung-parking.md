@@ -24,10 +24,16 @@ coverCaption: "당일 관람객은 입장로 태블릿에 등록하면 3시간 �
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 당일 관람객은 입장로 태블릿에 등록하면 3시간 무료입니다. 이후 10분당 1,000원이며 지하 1층 환승주차장은 할인 대상에서 제외됩니다. |
-| 내비 검색 | 롯데시네마 용인기흥 · 기흥역로 63 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 관람 후 등록하면 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>AK&amp;기흥 지하 2층 A~E구역에 주차합니다. C5~C6 기둥 앞 엘리베이터를 타면 5층 영화관으로 갈 수 있습니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>상영관 입장로의 태블릿에 차량번호 뒤 네 자리를 입력하고 할인 코드를 적용합니다. 영화 할인만으로 3시간 20분 주차하면 2,000원입니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 용인시 기흥구 기흥역로 63, AK&amp;기흥 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">

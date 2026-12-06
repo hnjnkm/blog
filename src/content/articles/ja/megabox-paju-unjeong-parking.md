@@ -26,12 +26,18 @@ translationKey: "megabox-paju-unjeong-parking"
 
 ## ① 無料時間はいつから数えますか？
 
-14時に入庫した場合は17時まで無料枠です。17時30分に出庫すると30分超過します。超過料金の単価は案内に記載されていません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>現地で追加料金を確認します。</td></tr>
+    <tr><th scope="row">駐車場</th><td>映画館の建物の裏側にある駐車棟を使います。 ナビには坡州市「경의로 989」と入力します。 公式案内によると駐車場は320台分です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>3階のチケット窓口で登録します。 窓口で車両番号を伝えて照会してもらいます。 上映室は4階にあるため、先に3階に寄ります。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 파주시 경의로 989</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 映画鑑賞と登録 | 入庫から3時間無料です。 |
-| 超過 | 現地で追加料金を確認します。 |
+14時に入庫した場合は17時まで無料枠です。17時30分に出庫すると30分超過します。超過料金の単価は案内に記載されていません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="映画館の建物の裏側にある駐車棟を使います。" loading="lazy" decoding="async">

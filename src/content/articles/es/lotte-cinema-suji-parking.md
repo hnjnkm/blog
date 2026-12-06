@@ -26,12 +26,18 @@ Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir
 
 ## ① Tarifas de aparcamiento
 
-Con solo el descuento del cine, aparcar cuatro horas cuesta ₩1.500.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>La entrada del día da 3 h 30 min gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Aparca cerca de HALL5 en Lotte Mall Suji y toma el ascensor del mismo vestíbulo hasta la planta 5.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Escanea el código de parking de la entrada física o móvil en el cajero. Comprueba el descuento antes de salir.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 수지구 성복2로 38, 롯데몰 5층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condiciones |
-| --- | --- |
-| Tarifa | Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min. |
-| Navegación | 롯데시네마 수지 · 성복2로 38 |
+Con solo el descuento del cine, aparcar cuatro horas cuesta ₩1.500.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="Aparca cerca de HALL5 en Lotte Mall Suji y toma el ascensor del mismo vestíbulo hasta la planta 5." loading="lazy" decoding="async">

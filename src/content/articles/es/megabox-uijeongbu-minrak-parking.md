@@ -26,12 +26,18 @@ Megabox Uijeongbu Minrak ofrece 3 horas gratis desde la entrada si validas en la
 
 ## ① ¿Cuánto cuesta y cómo se paga?
 
-Si entras a las 14:00 y sales a las 17:30 con el descuento, pagas 1.500 wones. Solo se admite tarjeta de crédito.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde el acceso.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.500 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Se usan los sótanos B1 a B3 de Megatower. Busca 오목로205번길 55. Sigue las señales de 메가타워 y sube a la quinta planta para llegar al vestíbulo.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Valida en el mostrador de entradas y comida de la planta 5. Muestra tu entrada del día. El acceso a las salas queda en la sexta u octava planta.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada validada | Tres horas gratis desde el acceso. |
-| Tiempo adicional | 1.500 wones por cada 30 minutos. |
+Si entras a las 14:00 y sales a las 17:30 con el descuento, pagas 1.500 wones. Solo se admite tarjeta de crédito.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="Se usan los sótanos B1 a B3 de Megatower." loading="lazy" decoding="async">

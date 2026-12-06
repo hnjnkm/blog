@@ -26,13 +26,18 @@ Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小�
 
 ## ① 停超时怎么收费？
 
-14:00进场、18:20出场，只用电影优惠时超出20分钟，费用为1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>入场前登记 · 进场起免费4小时。 叠加楼内商家优惠 · 最多免费10小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>走高阳综合客运站对面的 Bellacitta 商场车库入口。 导航输入「강송로 33」。 停在地下2至4层后，找 B503 柱旁的电梯到商场主楼2层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>进影厅前，在2层大厅的平板自助登记。 提前记下车牌号，在去影厅前完成登记。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 고양시 일산동구 강송로 33, 벨라시타</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 入场前登记 | 进场起免费4小时。 |
-| 超时 | 每10分钟500韩元。 |
-| 叠加楼内商家优惠 | 最多免费10小时。 |
+14:00进场、18:20出场，只用电影优惠时超出20分钟，费用为1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="走高阳综合客运站对面的 Bellacitta 商场车库入口。" loading="lazy" decoding="async">

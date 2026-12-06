@@ -24,12 +24,18 @@ coverCaption: "롯데시네마 별내는 매점에서 차량번호를 등록하�
 
 ## ① 무료 시간 이후에는 얼마인가요?
 
-14시에 들어가 17시 30분에 나오면 영화 할인 적용 후 초과요금은 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 최대 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>차는 지상 1~3층에 주차하고 영화관은 지하 2층으로 이동합니다. 내비에 ‘남양주시 별내중앙로 10’을 입력합니다. 아이플레이스 1층 GATE 2가 입차와 출차에 쓰이는 차량 통로입니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>스위트샵에서 직원에게 차량번호 등록을 요청합니다. 영화관이 있는 지하 2층 매점에 들러 인증을 완료합니다. 등록 없이 출차해 결제한 주차요금은 환불되지 않습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 남양주시 별내중앙로 10, 아이플레이스 지하 2층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 관람 및 차량 등록 | 입차부터 최대 3시간 무료입니다. |
-| 초과 | 30분당 1,000원입니다. |
+14시에 들어가 17시 30분에 나오면 영화 할인 적용 후 초과요금은 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/lb-entry.webp" width="1280" height="720" alt="차는 지상 1~3층에 주차하고 영화관은 지하 2층으로 이동합니다." loading="lazy" decoding="async">

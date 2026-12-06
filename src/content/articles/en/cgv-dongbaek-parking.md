@@ -26,12 +26,18 @@ CGV Dongbaek offers up to 3 hours free if you scan the ticket after the film. Ex
 
 ## ① How do the three hours and exit window work?
 
-Settle at 5:10 p.m. and drive out by 5:30 p.m. The branch lists an extra ₩500 per 10 minutes after the exit window.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Up to three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>Exit within 20 minutes of payment. After that it is ₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use B2 to B4 under Juneve Sunworld (쥬네브썬월드빌딩). Navigate to 동백죽전대로 444 in Yongin. The cinema describes the building as near the lake park by Eojeong Junction (어정삼거리).</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the self-service machine after the film. Scan your same-day ticket and settle after watching. Settlement before the screening does not apply the cinema discount.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 기흥구 동백죽전대로 444</td></tr>
+  </tbody>
+</table>
 
-| Item | Terms |
-| --- | --- |
-| Post-film validation | Up to three hours free. |
-| Exit after settlement | Within 20 minutes. Then ₩500 per 10 minutes. |
+Settle at 5:10 p.m. and drive out by 5:30 p.m. The branch lists an extra ₩500 per 10 minutes after the exit window.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="Use B2 to B4 under Juneve Sunworld (쥬네브썬월드빌딩)." loading="lazy" decoding="async">

@@ -26,13 +26,18 @@ Lotte Cinema Hyangnam offers 3 hours free with level 7 registration. Re-entry wi
 
 ## ① What if I forget to register?
 
-An unregistered stay of 40 minutes costs ₩2,700: ₩2,000 for the first half hour and ₩700 for the next ten minutes.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Registered movie visit · Three hours free. Combined store discounts · Up to five hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>The branch does not publish an overage rate. Without registration · ₩2,000 for the first 30 min, then ₩700 per 10 min.</td></tr>
+    <tr><th scope="row">Car park</th><td>Drive in at the back of the cinema building. Navigate to 롯데시네마 향남 or 상신하길로298번길 7-21 in Hwaseong. After parking, take the lift to level 7.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Show your same-day ticket at the level 7 Sweet Shop. Ask the staff at 스위트샵 to register the car and check it has gone through before leaving. The cinema does not refund normal parking charges if you forget.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 화성시 향남읍 상신하길로298번길 7-21, 7층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Registered movie visit | Three hours free. |
-| Without registration | ₩2,000 for the first 30 min, then ₩700 per 10 min. |
-| Combined store discounts | Up to five hours free. |
+An unregistered stay of 40 minutes costs ₩2,700: ₩2,000 for the first half hour and ₩700 for the next ten minutes.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="Drive in at the back of the cinema building." loading="lazy" decoding="async">

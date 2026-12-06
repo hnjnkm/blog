@@ -26,12 +26,18 @@ CGV Baegot 在售票机或App验证电影票后可免费停车3小时。超时�
 
 ## ① 超时怎么收费？
 
-如果系统计时为3小时20分钟，超时费为2,000韩元。官方未说明免费时间起算点或不足计费单位时的处理方式。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>走通往乐天玛特停车场的道路。 导航搜索「CGV 배곧」或「베니스스퀘어」。 跟着乐天玛特方向驶入，但影院指定停车层是威尼斯广场地下1至2层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>可使用售票机或CGV手机App验证。 纸票在售票机选择「주차인증」并扫描底部条形码。 电子票则在CGV App的电影票页面打开停车验证。</td></tr>
+    <tr><th scope="row">地址</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7~8층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 电影票验证 | 免费3小时。 |
-| 超时 | 每10分钟1,000韩元。 |
+如果系统计时为3小时20分钟，超时费为2,000韩元。官方未说明免费时间起算点或不足计费单位时的处理方式。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/baegot-entry.webp" width="1280" height="720" alt="走通往乐天玛特停车场的道路。" loading="lazy" decoding="async">

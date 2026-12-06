@@ -26,12 +26,18 @@ Megabox Hwagok da 3 horas gratis desde la entrada si validas en la caseta de la 
 
 ## ① ¿Cuánto cuesta el exceso?
 
-Si entras a las 14:00 y sales a las 17:30, la media hora adicional cuesta 2.000 wones. Cada entrada cubre un solo vehículo.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde el acceso.</td></tr>
+    <tr><th scope="row">Recargo</th><td>2.000 wones cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el garaje subterráneo de Mega Square. Navega a 화곡로 142, en Gangseo-gu, Seúl. El cine advierte de que está prohibido aparcar en las calles cercanas.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Preséntala en la caseta de aparcamiento de la primera planta al salir con el coche. El vestíbulo del cine está en la cuarta planta. Ten a mano la entrada antes de llegar a la caseta.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 강서구 화곡로 142, 메가스퀘어</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada del cine presentada al salir | Tres horas gratis desde el acceso. |
-| Exceso | 2.000 wones cada 30 minutos. |
+Si entras a las 14:00 y sales a las 17:30, la media hora adicional cuesta 2.000 wones. Cada entrada cubre un solo vehículo.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de Mega Square." loading="lazy" decoding="async">

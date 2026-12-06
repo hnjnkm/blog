@@ -24,12 +24,18 @@ coverCaption: "당일 영화 관람객은 3시간 30분 무료입니다. 주차�
 
 ## ① 주차 요금
 
-영화 할인만 적용해 4시간 주차하면 초과 30분 요금은 1,500원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 관람 시 3시간 30분 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>롯데몰 수지점 HALL5 근처에 주차하고 같은 홀의 엘리베이터로 5층에 올라갑니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>종이 티켓이나 모바일 티켓의 주차권 바코드를 무인정산기에서 읽힙니다. 차량을 빼기 전에 할인 적용을 확인합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 용인시 수지구 성복2로 38, 롯데몰 5층</td></tr>
+  </tbody>
+</table>
 
-| 항목 | 조건 |
-| --- | --- |
-| 주차 요금 | 당일 영화 관람객은 3시간 30분 무료입니다. 주차권 바코드로 사전 정산하며 초과 시 10분당 500원입니다. |
-| 내비 검색 | 롯데시네마 수지 · 성복2로 38 |
+영화 할인만 적용해 4시간 주차하면 초과 30분 요금은 1,500원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/suji-entry.webp" width="1280" height="720" alt="HALL5에서 영화관으로 바로 올라갑니다." loading="lazy" decoding="async">

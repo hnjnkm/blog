@@ -26,11 +26,16 @@ At Megabox Paju Geumchon (메가박스 파주금촌), register your plate at the
 
 ## ① Free time and overage
 
-| Item | Details |
-| --- | --- |
-| Cinema discount | Up to 3 hours from entry after validation. |
-| Overage | ₩500 per 10 minutes, payable on exit. |
-| Garage | B1 and B2 of the cinema building. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Up to 3 hours from entry after validation.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes, payable on exit.</td></tr>
+    <tr><th scope="row">Car park</th><td>B1 and B2 of the cinema building.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Register your licence plate at the box office. Have the licence plate and booking details handy at the box office (매표소). Confirm the discount before leaving the cinema and settle any balance on exit.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 중앙로 328, 4층</td></tr>
+  </tbody>
+</table>
 
 Enter at 1:30 p.m. and the free period runs to 4:30 p.m. Leaving at 4:50 p.m. costs ₩1,000 after validation.
 

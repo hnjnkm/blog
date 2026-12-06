@@ -26,12 +26,18 @@ CGV Gyeonggi Gwangju offers 3 hours free after ticket validation on level 2. Ext
 
 ## ① What does extra time cost?
 
-If the system counts 3 hours and 20 minutes after applying the offer, the extra charge is ₩2,000. CGV does not state when the free clock starts or how partial intervals are billed.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>The cinema building has 115 spaces on B1 through B3. Navigate to 89-6 Jungang-ro, Gwangju-si, Gyeonggi-do (경기 광주시 중앙로 89-6), then follow the basement parking signs.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>The parking machine is to the left of the ticket machine on level 2. Scan the barcode at the bottom of a printed ticket or the QR code on your mobile ticket in the CGV app. Make this stop before heading down to the car.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 광주시 중앙로 89-6</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Movie visit | Three hours free. |
-| Extra time | ₩1,000 per 10 minutes. |
+If the system counts 3 hours and 20 minutes after applying the offer, the extra charge is ₩2,000. CGV does not state when the free clock starts or how partial intervals are billed.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ggwangju-entry.webp" width="1280" height="720" alt="The cinema building has 115 spaces on B1 through B3." loading="lazy" decoding="async">

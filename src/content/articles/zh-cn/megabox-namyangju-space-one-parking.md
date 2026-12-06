@@ -26,10 +26,16 @@ translationKey: "megabox-namyangju-space-one-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 用当天电影票验证，入场起免费3小时，超时每10分钟1,000韩元。早场停车区域因日期而异。 |
-| 导航 | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>验证当天电影票可从入场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停车场在首场电影开场前30分钟开放。 周末与节假日10点30分前，请停SPACE B附近的地面停车区，再走到SPACE A的4号门。 平日商场营业时间外，或周末、节假日21点后，使用地下M区的1号厅。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>观影后、离场前在停车缴费机验证当天电影票，一票限一辆车。 验证后停3小时20分钟需付2,000韩元。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 남양주시 다산순환로 50, 현대프리미엄아울렛 스페이스원</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

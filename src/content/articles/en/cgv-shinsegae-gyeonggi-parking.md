@@ -26,10 +26,16 @@ With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on we
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays. Weekday free parking is promotional. |
-| Navigation | CGV 신세계경기 · 포은대로 536 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>With validation, 3 hours from entry are free on weekdays and cost ₩1,000 on weekends and holidays. The weekday offer is temporary.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Parking tower level 8 connects to department store level 6. Continue to CGV on level 9.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>After the film, scan the ticket barcode at a garage pay station. Concession receipts cannot add time.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 수지구 포은대로 536, 신세계백화점 9층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

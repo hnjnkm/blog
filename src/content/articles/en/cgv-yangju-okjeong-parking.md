@@ -26,12 +26,18 @@ CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile 
 
 ## ① How much is extra time?
 
-If the system counts 3 hours and 40 minutes, the extra time costs ₩2,000.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 for the first 30 minutes, then ₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use B1 through B3 in Cinema MD Plaza. Navigate to 200 Okjeong-ro (옥정로 200) in Yangju. The car park has 117 spaces, and CGV occupies levels 7 and 8.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Validation opens 15 minutes before showtime. For a 3 p.m. screening, you can validate from 2:45 p.m. Scan your same-day ticket at the level 7 machine or choose 주차인증 under your CGV mobile ticket.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| With movie validation | Three hours free. |
-| Extra time | ₩1,000 for the first 30 minutes, then ₩1,000 per 10 minutes. |
+If the system counts 3 hours and 40 minutes, the extra time costs ₩2,000.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="Use B1 through B3 in Cinema MD Plaza." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ CGV 京畿广州观影后可在2层自助缴费机验证电影票，享受3小�
 
 ## ① 超时怎么收费？
 
-若系统计算停车3小时20分钟，优惠后的超时费为2,000韩元。官方未公布免费时长的起算方式或不足计费单位时的规则。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>影院楼内地下1至3层有115个车位。 导航输入「경기 광주시 중앙로 89-6」。 到达后跟随影院楼的地下停车标识。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>使用2层售票机左边的自助缴费机。 纸票扫底部的条形码，CGV App电子票扫二维码。 取车前先在2层完成验证。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 광주시 중앙로 89-6</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影 | 免费3小时。 |
-| 超时 | 每10分钟1,000韩元。 |
+若系统计算停车3小时20分钟，优惠后的超时费为2,000韩元。官方未公布免费时长的起算方式或不足计费单位时的规则。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ggwangju-entry.webp" width="1280" height="720" alt="影院楼内地下1至3层有115个车位。" loading="lazy" decoding="async">

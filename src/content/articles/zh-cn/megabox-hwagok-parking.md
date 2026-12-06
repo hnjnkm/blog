@@ -26,12 +26,18 @@ Megabox 禾谷出场时在一层收费亭出示电影票，可从进场起免费
 
 ## ① 停车超过3小时怎么收费？
 
-14:00进场、17:30出场，超出的30分钟收费2,000韩元。一张电影票只能为一辆车验证。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟2,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用 Mega Square 大楼的地下车库。 导航到首尔江西区「화곡로 142」，也可搜索「메가박스 화곡」。 根据影院提示，附近道路禁停，请沿楼内停车标识行驶。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>开车离场时在一层停车收费亭出示。 影院大厅在4层，停车验票处在一层出口。 回车库前把电影票准备好。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 강서구 화곡로 142, 메가스퀘어</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 出场时出示电影票 | 进场起免费3小时。 |
-| 超时 | 每30分钟2,000韩元。 |
+14:00进场、17:30出场，超出的30分钟收费2,000韩元。一张电影票只能为一辆车验证。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="使用 Mega Square 大楼的地下车库。" loading="lazy" decoding="async">

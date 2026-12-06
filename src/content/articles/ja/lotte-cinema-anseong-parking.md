@@ -26,11 +26,16 @@ translationKey: "lotte-cinema-anseong-parking"
 
 ## ① 料金と出庫
 
-| 項目 | 内容 |
-| --- | --- |
-| 精算 | 精算せず出庫できます。 |
-| 駐車階 | ロッテマートの1階・2階。 |
-| 夜の上映 | 21時以降は1階を推奨。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>鑑賞客向けの割引時間は案内に記載されていません。</td></tr>
+    <tr><th scope="row">超過料金</th><td>公式案内に超過料金の記載はありません。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ロッテマートの1階・2階。 21時以降は1階を推奨。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>精算せず出庫できます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 안성시 공도읍 서동대로 4478, 롯데마트 1층</td></tr>
+  </tbody>
+</table>
 
 映画鑑賞による無料時間や長時間駐車の条件は別途示されていません。長く停める場合は現地の掲示を確認します。
 

@@ -26,13 +26,18 @@ Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si
 
 ## ① ¿Cuánto cuesta si no registro el coche?
 
-Sin registro, 40 minutos cuestan 2.700 wones: 2.000 por la primera media hora y 700 por los diez minutos siguientes.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con registro · Tres horas gratis. Con descuentos de comercios · Hasta cinco horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>El cine no publica una tarifa por exceso. Sin registro · Primeros 30 minutos por 2.000 wones. Luego 700 wones cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>La entrada del garaje está detrás del edificio del cine. Busca 롯데시네마 향남 o 상신하길로298번길 7-21, en Hwaseong. Tras aparcar, sube en ascensor a la séptima planta.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Presenta la entrada del día en el Sweet Shop de la planta 7. Pide el registro en 스위트샵 y comprueba que se haya aplicado antes de salir. No se reembolsan los cargos por salir sin registrar.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 화성시 향남읍 상신하길로298번길 7-21, 7층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con registro | Tres horas gratis. |
-| Sin registro | Primeros 30 minutos por 2.000 wones. Luego 700 wones cada 10 minutos. |
-| Con descuentos de comercios | Hasta cinco horas gratis. |
+Sin registro, 40 minutos cuestan 2.700 wones: 2.000 por la primera media hora y 700 por los diez minutos siguientes.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="La entrada del garaje está detrás del edificio del cine." loading="lazy" decoding="async">

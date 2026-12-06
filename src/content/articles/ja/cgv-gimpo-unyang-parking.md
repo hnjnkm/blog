@@ -26,12 +26,18 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
 
 ## ① 超過料金と支払い方法は？
 
-割引後、駐車時間が4時間なら超過料金は3,000ウォンです。出庫時に無人カード精算機で支払います。現金は使えません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>エースプラザの地下1〜3階に90台分あります。 ナビで「김포한강11로 288-31」を検索し、地下駐車場の表示に従います。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>7階のエレベーターを降りて左側にあります。 ロビーの駐車用端末で当日のチケットを認証し、車を出す前に割引を確認します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 当日のチケット認証 | 3時間無料です。 |
-| 超過 | 30分ごとに1,500ウォンです。 |
+割引後、駐車時間が4時間なら超過料金は3,000ウォンです。出庫時に無人カード精算機で支払います。現金は使えません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="エースプラザの地下1〜3階に90台分あります。" loading="lazy" decoding="async">

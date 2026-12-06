@@ -24,10 +24,16 @@ coverCaption: "당일 영화표로 주차권을 사전 정산하면 입차 기�
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 15분도 포함되며 초과 30분당 2,500원입니다. |
-| 내비 검색 | 롯데시네마 판교 · 창업로 18 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 영화표로 주차권을 사전 정산하면 입차 기준 4시간 무료입니다. 기본 무료 15분을 포함합니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 2,500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>영화관은 파미어스몰 P1 지하 1층입니다. P1 지하 2~4층에 주차할 수 있습니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>모바일 또는 종이 티켓 하단의 바코드를 차단기 앞이 아닌 지하 사전정산기에서 읽힙니다. C1에 주차했다면 C1, C2에 주차했다면 C2에서 정산합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 성남시 수정구 창업로 18, 파미어스몰 P1 지하 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">

@@ -26,10 +26,16 @@ Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge wi
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket. |
-| Navigation | CGV 중계 · 동일로204가길 12 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Use levels 2–4 of Homeplus Junggye.</td></tr>
+    <tr><th scope="row">Overage</th><td>Parking is free in the branch guidance, which lists no overage charge.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use levels 2–4 at Homeplus Junggye (홈플러스 중계점).</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>You do not have to register your plate in the app or scan your film ticket before exit.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 노원구 동일로204가길 12</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

@@ -28,12 +28,16 @@ translationKey: "cgv-yeouido-parking"
 
 ## ① 停车费与优惠时长
 
-| 项目 | 详情 |
-| --- | --- |
-| 观影优惠 | 平日3小时1,500韩元，周末和节假日3小时免费。 |
-| 超时费用 | 超时后每10分钟1,000韩元。 |
-| 停车地点 | 首尔永登浦区国际金融路10号（국제금융로 10），IFC Mall地下5至7层。 |
-| 认证方式 | 在CGV手机电影票或自助机选择“주차인증”。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>平日3小时1,500韩元，周末和节假日3小时免费。</td></tr>
+    <tr><th scope="row">超时费</th><td>超时后每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>首尔永登浦区国际金融路10号（국제금융로 10），IFC Mall地下5至7层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在CGV手机电影票或自助机选择“주차인증”。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 영등포구 국제금융로 10, IFC몰 L3</td></tr>
+  </tbody>
+</table>
 
 只使用观影优惠时，停车3小时30分钟，平日是4,500韩元，周末及节假日是3,000韩元。
 

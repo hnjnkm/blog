@@ -26,10 +26,16 @@ Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The 
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Register at the cinema entrance for 3 hours free, then ₩1,000 per 10 min. The B1 station car park does not qualify. |
-| Navigation | 롯데시네마 용인기흥 · 기흥역로 63 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day viewers get 3 hours free when they register.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the AK&amp; Giheung garage (AK&amp;기흥), level B2, zones A–E. The lift by pillars C5–C6 goes to the cinema on level 5.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Enter the last four digits of your plate on the entrance tablet and apply the discount code. With the cinema discount alone, 3 h 20 min costs ₩2,000.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 기흥구 기흥역로 63, AK&amp;기흥 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

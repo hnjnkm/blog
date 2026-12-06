@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-jinjeop-parking"
 
 ## ① 追加料金はいくらですか？
 
-精算上3時間30分なら、超過料金は2,000ウォンです。無料時間の起算と端数の扱いは公式案内に明記されていません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>15分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>レイルスターの地下に停め、9階へ上がります。 ナビには「롯데시네마 진접」または「해밀예당1로 36」と入力します。 車を離れる際に駐車券を持っていきます。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>駐車券を9階の売店に持参します。 映画チケットのバーコードでは駐車認証できないと案内されています。 車に戻る前に9階の「스위트샵」で手続きします。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 남양주시 진접읍 해밀예당1로 36, 래일스타 9층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞後の認証 | 3時間無料です。 |
-| 超過 | 15分ごとに1,000ウォンです。 |
+精算上3時間30分なら、超過料金は2,000ウォンです。無料時間の起算と端数の扱いは公式案内に明記されていません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="レイルスターの地下に停め、9階へ上がります。" loading="lazy" decoding="async">

@@ -28,12 +28,16 @@ En CGV Yeouido (CGV 여의도), en el IFC Mall de Seúl, al validar la entrada t
 
 ## ① Tarifas y tiempo de aparcamiento
 
-| Concepto | Detalles |
-| --- | --- |
-| Descuento de cine | 3 horas por ₩1.500 entre semana o gratis los fines de semana y festivos. |
-| Tiempo adicional | ₩1.000 cada 10 minutos de exceso. |
-| Aparcamiento | IFC Mall, B5–B7, 10 Gukjegeumyung-ro (국제금융로 10), Yeongdeungpo-gu, Seúl. |
-| Validación | Selecciona «주차인증» en la entrada móvil de CGV o en el quiosco. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>3 horas por ₩1.500 entre semana o gratis los fines de semana y festivos.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 cada 10 minutos de exceso.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>IFC Mall, B5–B7, 10 Gukjegeumyung-ro (국제금융로 10), Yeongdeungpo-gu, Seúl.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Selecciona «주차인증» en la entrada móvil de CGV o en el quiosco.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 영등포구 국제금융로 10, IFC몰 L3</td></tr>
+  </tbody>
+</table>
 
 Si solo aplicas el descuento de cine y aparcas 3 horas y 30 minutos, pagarás ₩4.500 entre semana o ₩3.000 en fin de semana o festivo.
 

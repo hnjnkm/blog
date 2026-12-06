@@ -26,12 +26,18 @@ Lotte Cinema Byeongjeom offers 3.5 hours free after level 8 registration. Taean 
 
 ## ① How much free time is included?
 
-Eligible purchases in the cinema building can add another 2 hours and 30 minutes, for a total of six hours. The branch does not list the ordinary rate after 3.5 hours.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day movie visit and registration · Three hours and 30 minutes free. Eligible store use · Two hours and 30 minutes can be added.</td></tr>
+    <tr><th scope="row">Overage</th><td>Re-entry within 30 minutes costs ₩700 per 10 minutes. The normal overage rate is unspecified.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the basement garage under Cine Charmant blocks A and B. Navigate to 1052 Hyohaeng-ro (효행로 1052). The driveway is at the rear, on the former Lotte Super side.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the self-service tablet in the level 8 hall of Block A. Settle or register in advance on the tablet. If you leave without doing so, parking fees apply and the branch says refunds are difficult.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 화성시 효행로 1052, 씨네샤르망 A동 8층</td></tr>
+  </tbody>
+</table>
 
-| Item | Allowance |
-| --- | --- |
-| Same-day movie visit and registration | Three hours and 30 minutes free. |
-| Eligible store use | Two hours and 30 minutes can be added. |
+Eligible purchases in the cinema building can add another 2 hours and 30 minutes, for a total of six hours. The branch does not list the ordinary rate after 3.5 hours.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="Use the basement garage under Cine Charmant blocks A and B." loading="lazy" decoding="async">

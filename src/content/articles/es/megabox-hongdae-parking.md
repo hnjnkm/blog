@@ -28,12 +28,16 @@ En Megabox Hongdae (메가박스 홍대), en Seúl, la **primera hora desde la e
 
 ## ① Tarifas y tiempo de aparcamiento
 
-| Concepto | Detalles |
-| --- | --- |
-| Descuento de cine | Una hora gratis desde la entrada tras registrar el cupón. |
-| Tiempo adicional | ₩3.000 por cada 30 minutos adicionales. |
-| Aparcamiento | Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seúl. |
-| Validación | Registra el cupón en el ordenador (주차인증 PC) de la séptima planta y paga al salir. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Una hora gratis desde la entrada tras registrar el cupón.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩3.000 por cada 30 minutos adicionales.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seúl.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Registra el cupón en el ordenador (주차인증 PC) de la séptima planta y paga al salir.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 마포구 양화로 147, 아일렉스 7층</td></tr>
+  </tbody>
+</table>
 
 Si entras a las 13:30 y sales a las 15:30, pagarás ₩6.000 tras validar. Si sales a las 16:00, serán ₩9.000.
 

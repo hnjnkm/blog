@@ -24,13 +24,18 @@ coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 �
 
 ## ① 4시간을 넘으면 얼마인가요?
 
-14시 입차 후 18시 20분에 출차하면 영화 할인만 적용했을 때 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입장 전 차량 등록 · 입차부터 4시간 무료입니다. 다른 매장 할인 합산 · 최대 10시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>고양종합터미널 맞은편 벨라시타 상가 주차장으로 들어갑니다. 내비에는 ‘고양시 일산동구 강송로 33’을 입력합니다. 요진Y시티 벨라시타 상가 지하 2~4층에 주차하고, 해당 층 B503 기둥 쪽 엘리베이터로 쇼핑몰 본동 2층에 갑니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>2층 로비 태블릿에서 셀프 주차 등록을 합니다. 공식 안내는 영화 시작 전 로비에서 등록하는 순서를 제시합니다. 차량번호를 확인해 두고, 입장 전에 태블릿에서 등록을 마칩니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 고양시 일산동구 강송로 33, 벨라시타</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 입장 전 차량 등록 | 입차부터 4시간 무료입니다. |
-| 초과 | 10분당 500원입니다. |
-| 다른 매장 할인 합산 | 최대 10시간 무료입니다. |
+14시 입차 후 18시 20분에 출차하면 영화 할인만 적용했을 때 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="고양종합터미널 맞은편 벨라시타 상가 주차장으로 들어갑니다." loading="lazy" decoding="async">

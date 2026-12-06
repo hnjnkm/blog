@@ -26,11 +26,16 @@ Lotte Cinema Anseong (롯데시네마 안성) indica que se puede salir sin paga
 
 ## ① Tarifa y salida
 
-| Concepto | Detalle |
-| --- | --- |
-| Salida | La ficha indica que no hay que pasar por caja. |
-| Plantas | 1 y 2 de Lotte Mart. |
-| Sesiones nocturnas | Para funciones después de las 21:00, se recomienda la planta 1. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>La ficha no indica un periodo de descuento específico para espectadores.</td></tr>
+    <tr><th scope="row">Recargo</th><td>El cine no publica una tarifa por exceso.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>1 y 2 de Lotte Mart. Para funciones después de las 21:00, se recomienda la planta 1.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>La ficha indica que no hay que pasar por caja.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 안성시 공도읍 서동대로 4478, 롯데마트 1층</td></tr>
+  </tbody>
+</table>
 
 El cine no publica un periodo de descuento ni condiciones de estancia prolongada. Si prevés dejar el coche bastante tiempo, consulta las señales del recinto.
 

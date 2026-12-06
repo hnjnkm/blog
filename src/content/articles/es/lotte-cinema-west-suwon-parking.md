@@ -26,12 +26,18 @@ Lotte Cinema Oeste de Suwon da 3 horas gratis si registras los cuatro dígitos d
 
 ## ① ¿Cuánto se paga por superar tres horas?
 
-Si el sistema cuenta 3 horas y 40 minutos, el exceso cuesta 1.500 wones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Primeros 30 min por 1.000 wones. Luego 500 wones cada 10 min.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>La entrada está detrás de Leaders Building. Busca 금곡로 219 en el navegador. Se aparca entre B1 y B3 y se sube en ascensor a las plantas 9 o 10.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Introduce los cuatro dígitos en la tableta del Sweet Shop de la planta 10. Pasa por 스위트샵 al llegar a la sesión. Aunque haya salas en la planta 9, la tableta indicada está en la 10.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada y registro | Tres horas gratis. |
-| Exceso | Primeros 30 min por 1.000 wones. Luego 500 wones cada 10 min. |
+Si el sistema cuenta 3 horas y 40 minutos, el exceso cuesta 1.500 wones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/seosuwon-entry.webp" width="1280" height="720" alt="La entrada está detrás de Leaders Building." loading="lazy" decoding="async">

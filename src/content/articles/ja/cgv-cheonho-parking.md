@@ -26,12 +26,18 @@ CGV千戸は鑑賞後に4階のQRコードから割引決済すると3時間3,00
 
 ## ① 超過料金はいくらですか？
 
-認証後、精算上3時間20分なら合計5,000ウォンです。支払いはカードのみです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間3,000ウォンです。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ホームプラスの建物の地下3〜6階で、高さ制限は2.1mです。 ナビに「양재대로 1571」と入力します。 土日祝日も入出庫できます。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後に4階ロビーのエレベーター前にあるQRコードを使います。 車両を検索し、ウェブで割引料金を支払ってから出庫します。 割引を適用せずに通常料金を払った場合は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 강동구 양재대로 1571, 홈플러스 4층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞後の割引決済 | 3時間3,000ウォンです。 |
-| 超過 | 10分ごとに1,000ウォンです。 |
+認証後、精算上3時間20分なら合計5,000ウォンです。支払いはカードのみです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="ホームプラスの建物の地下3〜6階で、高さ制限は2.1mです。" loading="lazy" decoding="async">

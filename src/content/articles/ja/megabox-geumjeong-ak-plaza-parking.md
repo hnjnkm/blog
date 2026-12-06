@@ -26,10 +26,16 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 鑑賞後に事前精算機で券のバーコードを認証すると入庫から6時間無料で、超過は10分500ウォンです。 |
-| ナビ検索 | 메가박스 금정AK플라자 · 엘에스로 143 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>鑑賞割引で入庫から6時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>金井駅第1公営駐車場（금정역 제1공영주차장）とヒルステートの間を約50m進み、左のオフィステル駐車場へ入ります。 地下2・3階の柱42・46付近のHALL 4を使います。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>紙またはモバイル券の駐車用バーコードを出庫前に読み取ります。 認証後、6時間20分なら1,000ウォンです。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 군포시 엘에스로 143, AK플라자 금정 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

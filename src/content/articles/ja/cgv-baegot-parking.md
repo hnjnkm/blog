@@ -26,12 +26,18 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 
 ## ① 3時間を超えるといくらですか？
 
-精算上3時間20分なら、超過料金は2,000ウォンです。無料時間の起算点と端数の扱いは公式案内に記載がありません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ロッテマート駐車場へ向かう道路を使います。 「CGV 배곧」か「베니스스퀘어」を検索します。 駐車するのはベニススクエアの地下1〜2階です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>券売機でもアプリでも認証できます。 紙の場合は券売機の「주차인증」で下部のバーコードを読み取ります。 モバイルの場合はCGVアプリのチケットから駐車認証を開きます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7~8층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画チケット認証 | 3時間無料です。 |
-| 超過 | 10分ごとに1,000ウォンです。 |
+精算上3時間20分なら、超過料金は2,000ウォンです。無料時間の起算点と端数の扱いは公式案内に記載がありません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/baegot-entry.webp" width="1280" height="720" alt="ロッテマート駐車場へ向かう道路を使います。" loading="lazy" decoding="async">

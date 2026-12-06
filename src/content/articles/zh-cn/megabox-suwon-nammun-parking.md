@@ -26,12 +26,18 @@ Megabox 水原南门在小卖部出示电影票并登记后，从入场起免费
 
 ## ① 停超过3小时要多少钱？
 
-14:00进场、17:20出场，完成验证后，超出的20分钟费用为1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>除了影院一层停车场，还可以停幸运停车场。 导航到「행궁로 71」。 影院一层无空位时，查询官方列出的「행운주차장」。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在二层小卖部出示电影票。 必须在出场前登记。 影院明确说明，未登记产生的费用不予补偿。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 수원시 팔달구 행궁로 71</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影 | 免费3小时。 |
-| 超时 | 每10分钟500韩元。 |
+14:00进场、17:20出场，完成验证后，超出的20分钟费用为1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/nammun-entry.webp" width="1280" height="720" alt="除了影院一层停车场，还可以停幸运停车场。" loading="lazy" decoding="async">

@@ -26,10 +26,16 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 当天观影，在影厅入口平板登记可免费3小时，超时每10分钟1,000韩元。地下1层换乘停车场不参加优惠。 |
-| 导航 | 롯데시네마 용인기흥 · 기흥역로 63 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影并登记车辆可免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停在AK&amp;器兴（AK&amp;기흥）地下2层A至E区。 乘C5至C6柱前的电梯到5层影院。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在影厅入口平板输入车牌后四位并使用优惠码。 仅用观影优惠停3小时20分钟，需要2,000韩元。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 기흥구 기흥역로 63, AK&amp;기흥 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

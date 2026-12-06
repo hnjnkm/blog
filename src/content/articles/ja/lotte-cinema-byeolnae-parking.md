@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-byeolnae-parking"
 
 ## ① 超過料金はいくらですか？
 
-14時に入庫して17時30分に出庫した場合、認証後の超過料金は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から最大3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>車は地上1〜3階で、映画館は地下2階です。 ナビには南楊州市「별내중앙로 10」と入力します。 アイプレイス1階のGATE 2が車両の出入口です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>地下2階の売店「스위트샵」でスタッフに伝えます。 出庫前に車両登録を済ませます。 認証なしで支払った料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 남양주시 별내중앙로 10, 아이플레이스 지하 2층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画鑑賞と登録 | 入庫から最大3時間無料です。 |
-| 超過 | 30分ごとに1,000ウォンです。 |
+14時に入庫して17時30分に出庫した場合、認証後の超過料金は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="車は地上1〜3階で、映画館は地下2階です。" loading="lazy" decoding="async">

@@ -26,10 +26,16 @@ Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Validate after your film in the CGV app or at a level 6 or 7 ticket machine. You get 3 hours free, then pay ₩1,500 per 10 min. |
-| Navigation | CGV 용산아이파크몰 · 한강대로23길 55 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day viewing with validation includes 3 hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use Moon or Sun parking (달/해주차장), levels 4–5.5. Outside mall hours, enter through the level 4 Fashion Park gate (패션파크) and go to the cinema on level 6.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Validate after the film in the CGV app or at a level 6 or 7 ticket machine.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 용산구 한강대로23길 55, 아이파크몰 6층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

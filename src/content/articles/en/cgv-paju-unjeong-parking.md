@@ -26,13 +26,18 @@ CGV Paju Unjeong offers up to 6 hours free after ticket validation. Use Hall C i
 
 ## ① How do the six free hours work?
 
-If the system records 6 hours and 20 minutes with the discount applied, the extra charge is ₩1,000.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Mall allowance · Four hours free. After movie validation · Two more hours, up to six in total.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use Hall C in Village Central, the main building. Navigate to 70 Waseok Sunhwan-ro 515beon-gil (와석순환로515번길 70), and park on B1 or B2. Hall C lifts 1–4 take you to the cinema on level 4.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the self-service machines in the basement after the film. Use the mobile or paper movie ticket to claim the extra two hours. Check that the allowance appears before driving out.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 와석순환로515번길 70, 스타필드빌리지 운정 4층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Mall allowance | Four hours free. |
-| After movie validation | Two more hours, up to six in total. |
-| Extra time | ₩500 per 10 minutes. |
+If the system records 6 hours and 20 minutes with the discount applied, the extra charge is ₩1,000.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="Use Hall C in Village Central, the main building." loading="lazy" decoding="async">

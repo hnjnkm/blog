@@ -26,12 +26,18 @@ CGV Paju Munsan offers 3 hours free from entry with app or machine validation. T
 
 ## ① How much is extra time?
 
-Enter at 2 p.m. and leave at 5:30 p.m. and the extra 30 minutes cost ₩1,000 after validation.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park on B1 or B2 and go to level 3 for the cinema. Search for CGV 파주문산 or 1719-10 Bangchon-ro (방촌로 1719-10). Follow the basement parking signs at the building.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>After the film, use the CGV app or a ticket machine. Use your same-day movie ticket before driving out. The branch says it cannot refund a charge already paid on exit without validation.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 문산읍 방촌로 1719-10, 3층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie visit | Three hours free from entry. |
-| Extra time | ₩1,000 per 30 minutes. |
+Enter at 2 p.m. and leave at 5:30 p.m. and the extra 30 minutes cost ₩1,000 after validation.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="Park on B1 or B2 and go to level 3 for the cinema." loading="lazy" decoding="async">

@@ -26,13 +26,18 @@ CGV Gimpo gives 3 hours free from entry with validation on level 5 or in the app
 
 ## ① How much is extra time?
 
-Enter at 2 p.m. and leave at 5:20 p.m. and the excess costs ₩1,000 after validation. The exit machine takes credit or debit cards.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use retail parking on B1 or B2. Search 128 Pungmu-ro (풍무로 128) or 김포풍무웰라움퍼펙트시티. B3 through B5 are reserved for residents.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the level 5 ticket machine or your CGV mobile ticket. In the app, select 주차인증 on the mobile ticket. The exit machine accepts payment but cannot register the free allowance.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 김포시 풍무로 128, 5층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie ticket | Three hours free from entry. |
-| Extra time | ₩500 per 10 minutes. |
-| Quick exit without validation | Building allowance of 20 minutes. |
+Enter at 2 p.m. and leave at 5:20 p.m. and the excess costs ₩1,000 after validation. The exit machine takes credit or debit cards.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pungmu-entry.webp" width="1280" height="720" alt="Use retail parking on B1 or B2." loading="lazy" decoding="async">

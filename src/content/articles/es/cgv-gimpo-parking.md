@@ -26,13 +26,18 @@ CGV Gimpo da 3 horas gratis desde la entrada al validar en la planta 5 o en la a
 
 ## ① ¿Cuánto cuesta superar las tres horas?
 
-Si entras a las 14:00 y sales a las 17:20, el exceso cuesta 1.000 wones. En la máquina de salida puedes pagar con tarjeta de crédito o débito.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde el acceso.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa las plazas comerciales de B1 o B2. Busca 풍무로 128 o 김포풍무웰라움퍼펙트시티 en el navegador. B3 a B5 están reservadas a residentes.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Valida en la máquina de entradas de la quinta planta o en la app de CGV. En el móvil, abre 주차인증 en la entrada. La máquina de salida cobra el exceso, pero no registra las horas gratis.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 김포시 풍무로 128, 5층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada de cine validada | Tres horas gratis desde el acceso. |
-| Exceso | 500 wones por cada 10 minutos. |
-| Parada breve | El edificio permite salir gratis en 20 minutos. |
+Si entras a las 14:00 y sales a las 17:20, el exceso cuesta 1.000 wones. En la máquina de salida puedes pagar con tarjeta de crédito o débito.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pungmu-entry.webp" width="1280" height="720" alt="Usa las plazas comerciales de B1 o B2." loading="lazy" decoding="async">

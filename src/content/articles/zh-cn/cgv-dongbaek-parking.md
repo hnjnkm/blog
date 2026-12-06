@@ -26,12 +26,18 @@ CGV 东柏散场后在自助机验证当天电影票，最多免费停车3小时
 
 ## ① 免费时间和出场期限有什么区别？
 
-例如17:10完成结算，应在17:30之前出场。根据影院公告，之后每10分钟另收500韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>最多免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>结算后20分钟内离场，超出后每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>车库位于 Juneve Sunworld 地下2至4层。 导航输入「동백죽전대로 444」。 影院所在的「쥬네브썬월드빌딩」在御井三岔路附近的湖公园旁。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>散场后在自助缴费机扫描当天的电影票。 观影前结算不能使用影院优惠。 建议办完楼内其他事情后再结算，方便按时出场。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 기흥구 동백죽전대로 444</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 观影后验证 | 最多免费3小时。 |
-| 结算后出场 | 20分钟内出场，之后每10分钟500韩元。 |
+例如17:10完成结算，应在17:30之前出场。根据影院公告，之后每10分钟另收500韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongbaek-entry.webp" width="1280" height="720" alt="车库位于 Juneve Sunworld 地下2至4层。" loading="lazy" decoding="async">

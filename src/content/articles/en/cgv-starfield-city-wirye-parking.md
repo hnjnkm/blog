@@ -26,12 +26,18 @@ Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for 
 
 ## ① Parking rates
 
-The cinema lists no time cap or overage rate.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Parking is free without validation.</td></tr>
+    <tr><th scope="row">Overage</th><td>Parking is free in the branch guidance, which lists no overage charge.</td></tr>
+    <tr><th scope="row">Car park</th><td>The cinema occupies floors 5–8. CGV recommends the above-ground car park. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>You can drive out without scanning a movie ticket. After 10 p.m., use cinema lifts 4 and 5 if you need street level (1F).</td></tr>
+    <tr><th scope="row">Address</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+  </tbody>
+</table>
 
-| Item | Details |
-| --- | --- |
-| Parking | Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6. |
-| Navigation | CGV 스타필드시티위례 · 위례대로 200 |
+The cinema lists no time cap or overage rate.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="The cinema occupies floors 5–8. CGV recommends the above-ground car park." loading="lazy" decoding="async">

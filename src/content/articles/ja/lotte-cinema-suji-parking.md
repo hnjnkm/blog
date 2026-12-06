@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-suji-parking"
 
 ## ① 駐車料金
 
-映画割引だけで4時間駐車すると、超過30分は1,500ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の鑑賞で3時間30分無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ロッテモール水枝店のHALL5付近に停め、同じホールのエレベーターで5階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 용인시 수지구 성복2로 38, 롯데몰 5층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 駐車料金 | 当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。 |
-| ナビ検索 | 롯데시네마 수지 · 성복2로 38 |
+映画割引だけで4時間駐車すると、超過30分は1,500ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="ロッテモール水枝店のHALL5付近に停め、同じホールのエレベーターで5階へ上がります。" loading="lazy" decoding="async">

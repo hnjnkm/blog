@@ -26,12 +26,18 @@ Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícu
 
 ## ① ¿Desde cuándo se cuentan las tres horas?
 
-Si entras a las 14:00, el tiempo gratuito termina a las 17:00. Si sales a las 17:30 superas el límite en 30 minutos. El cine no publica el precio del exceso.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Consulta la tarifa publicada en el garaje.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el edificio de aparcamiento que queda detrás del cine. Introduce 경의로 989, Paju. La ficha oficial indica 320 plazas.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>La taquilla está en la tercera planta. Da al personal la matrícula para que pueda localizarla y aplicar el descuento. Las salas están en la cuarta planta, así que pasa primero por la taquilla.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 경의로 989</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condición |
-| --- | --- |
-| Con entrada y registro | Tres horas gratis desde la entrada. |
-| Exceso | Consulta la tarifa publicada en el garaje. |
+Si entras a las 14:00, el tiempo gratuito termina a las 17:00. Si sales a las 17:30 superas el límite en 30 minutos. El cine no publica el precio del exceso.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="Usa el edificio de aparcamiento que queda detrás del cine." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the leve
 
 ## ① What does extra time cost?
 
-If the system counts 3 hours and 30 minutes, the extra charge is ₩2,000 after validation. The official guide does not state when the allowance starts or how partial intervals are rounded.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 15 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park underneath Raeil Star and go up to level 9. Search 롯데시네마 진접 or 36 Haemilyedang 1-ro (해밀예당1로 36), Namyangju. Take the parking slip with you when you leave the car.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Bring the parking slip to the Sweet Shop on level 9. The cinema says the movie-ticket barcode cannot validate parking here. Stop at 스위트샵 before going back down to the car.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 남양주시 진접읍 해밀예당1로 36, 래일스타 9층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie visit | Three hours free. |
-| Extra time | ₩1,000 per 15 minutes. |
+If the system counts 3 hours and 30 minutes, the extra charge is ₩2,000 after validation. The official guide does not state when the allowance starts or how partial intervals are rounded.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="Park underneath Raeil Star and go up to level 9." loading="lazy" decoding="async">

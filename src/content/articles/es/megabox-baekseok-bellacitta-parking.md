@@ -26,13 +26,18 @@ Megabox Baekseok Bellacitta da 4 horas gratis desde la entrada al registrar en l
 
 ## ① ¿Cuánto cuesta superar las cuatro horas?
 
-Si entras a las 14:00 y sales a las 18:20, el exceso cuesta 1.000 wones con el descuento del cine.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Registro antes de la sesión · Cuatro horas gratis desde la entrada. Con descuentos de tiendas · Hasta diez horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Enfrente de la terminal de autobuses de Goyang está el acceso del centro comercial Bellacitta. Introduce 강송로 33. Aparca en B2, B3 o B4 y toma el ascensor junto al pilar B503 hasta la segunda planta del edificio principal.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Usa la tableta del vestíbulo de la segunda planta antes de entrar en la sala. Ten a mano la matrícula y completa el registro en la tableta antes de la sesión.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 고양시 일산동구 강송로 33, 벨라시타</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Registro antes de la sesión | Cuatro horas gratis desde la entrada. |
-| Exceso | 500 wones por cada 10 minutos. |
-| Con descuentos de tiendas | Hasta diez horas gratis. |
+Si entras a las 14:00 y sales a las 18:20, el exceso cuesta 1.000 wones con el descuento del cine.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="Enfrente de la terminal de autobuses de Goyang está el acceso del centro comercial Bellacitta." loading="lazy" decoding="async">

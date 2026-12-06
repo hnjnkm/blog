@@ -26,10 +26,16 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 当天观影，在影厅入口登记车辆可免费停车4小时。超时每10分钟500韩元。 |
-| 导航 | 롯데시네마 용인역북 · 중부대로 1294 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影，在影厅入口登记车辆可免费停车4小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停在The Y Square（더와이스퀘어）地下1至4层001至028号柱附近，乘HALL 3电梯到5层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在影厅入口左侧停车登记平板输入车牌。 地下缴费机无法补办观影优惠。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 처인구 중부대로 1294, 더와이스퀘어 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

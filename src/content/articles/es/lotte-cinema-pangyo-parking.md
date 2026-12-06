@@ -26,10 +26,16 @@ Valida la entrada del día para tener 4 h desde el acceso, incluidos los primero
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min. El exceso cuesta ₩2.500 por 30 min. |
-| Navegación | 롯데시네마 판교 · 창업로 18 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min. Incluye los primeros 15 minutos.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩2.500 por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El cine está en B1 de P1 en Famious Mall (파미어스몰). Aparca en B2–B4; B5 es exclusivo de Dears y queda fuera del descuento.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Escanea el código de la entrada en un cajero subterráneo, antes de llegar a la barrera. Valida en C1 o C2, según dónde hayas aparcado.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 성남시 수정구 창업로 18, 파미어스몰 P1 지하 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

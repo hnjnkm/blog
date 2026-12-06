@@ -26,13 +26,18 @@ translationKey: "lotte-cinema-hyangnam-parking"
 
 ## ① 没登记怎么收费？
 
-未登记停车40分钟，首30分钟2,000韩元，之后10分钟700韩元，共2,700韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>观影并登记 · 免费3小时。 叠加楼内商家优惠 · 最多免费5小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方停车指引未公布超时费率。 未登记 · 首30分钟2,000韩元，之后每10分钟700韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停车场入口在影院楼后方。 导航输入「롯데시네마 향남」或「상신하길로298번길 7-21」。 从楼后开进停车场，再乘电梯到7层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>向7层小卖部出示当天的电影票。 在「스위트샵」请店员登记车辆，离开前确认登记成功。 未登记产生的正常停车费不能退。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 화성시 향남읍 상신하길로298번길 7-21, 7층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并登记 | 免费3小时。 |
-| 未登记 | 首30分钟2,000韩元，之后每10分钟700韩元。 |
-| 叠加楼内商家优惠 | 最多免费5小时。 |
+未登记停车40分钟，首30分钟2,000韩元，之后10分钟700韩元，共2,700韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hyangnam-entry.webp" width="1280" height="720" alt="停车场入口在影院楼后方。" loading="lazy" decoding="async">

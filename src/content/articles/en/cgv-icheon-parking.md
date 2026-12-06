@@ -26,10 +26,16 @@ At CGV Icheon (CGV 이천), the barcode on a same-day **paper movie ticket** unl
 
 ## ① Rates and free time
 
-| Item | Rate |
-| --- | --- |
-| Movie discount | Up to three hours free from entry. |
-| Standard rate | ₩1,000 for 30 minutes, then ₩500 per 10 minutes. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Up to three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>Standard rate · ₩1,000 for 30 minutes, then ₩500 per 10 minutes. The branch does not specify how the standard rate applies after the cinema allowance.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the building’s underground garage or the outdoor lot listed by CGV.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Scan the barcode at the bottom of your printed ticket. One ticket covers one vehicle.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 이천시 중리천로 58, 4층</td></tr>
+  </tbody>
+</table>
 
 Arrive at 1:20 p.m. and the validated window runs until 4:20 p.m. The cinema does not specify how it applies the standard rate after that window. Check the kiosk before leaving.
 

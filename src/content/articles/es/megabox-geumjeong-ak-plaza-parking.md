@@ -26,10 +26,16 @@ Escanea el código de la entrada en el cajero para tener 6 h gratis desde el acc
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Escanea el código de la entrada en el cajero para tener 6 h gratis desde el acceso. Después son ₩500 por 10 min. |
-| Navegación | 메가박스 금정AK플라자 · 엘에스로 143 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>La entrada de cine da 6 h gratis desde el acceso.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Entra en la calle entre el parking público 1 de Geumjeong (금정역 제1공영주차장) y Hillstate. Tras unos 50 m, gira al parking del edificio a la izquierda.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Antes de salir, escanea el código de parking de la entrada impresa o digital. Con validación, 6 h 20 min cuestan ₩1.000.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 군포시 엘에스로 143, AK플라자 금정 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

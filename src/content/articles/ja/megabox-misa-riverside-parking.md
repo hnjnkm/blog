@@ -26,12 +26,18 @@ translationKey: "megabox-misa-riverside-parking"
 
 ## ① 超過料金はいくらですか？
 
-14時に入庫し17時20分に出庫すると、超過料金は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>미사강변중앙로 218の現地の標識に従います。公式案内に詳しい駐車階の記載はありません。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>5階の上映室へ行く前に4階のチケット窓口に寄ります。 車両番号を伝え、登録できたか確認します。 車両番号を登録しない場合は無料サービスが適用されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 하남시 미사강변중앙로 218</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画鑑賞・車両登録 | 入庫から3時間無料です。 |
-| 超過 | 10分ごとに500ウォンです。 |
+14時に入庫し17時20分に出庫すると、超過料金は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-entry.webp" width="1280" height="720" alt="目的地は河南市「미사강변중앙로 218」です。" loading="lazy" decoding="async">

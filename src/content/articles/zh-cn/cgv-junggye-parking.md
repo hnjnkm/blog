@@ -26,10 +26,16 @@ translationKey: "cgv-junggye-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。 |
-| 导航 | CGV 중계 · 동일로204가길 12 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方指引注明停车免费，未列出超时费。</td></tr>
+    <tr><th scope="row">停车场</th><td>请停在Homeplus中溪店（홈플러스 중계점）2至4层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>离场前无须用应用登记车牌，也不必扫描电影票。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 노원구 동일로204가길 12</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

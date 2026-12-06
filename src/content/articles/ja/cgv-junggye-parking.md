@@ -26,10 +26,16 @@ translationKey: "cgv-junggye-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | ホームプラス中渓店の2〜4階に無料で駐車できます。出庫の認証は不要です。 |
-| ナビ検索 | CGV 중계 · 동일로204가길 12 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>ホームプラス中渓店の2〜4階に無料で駐車できます。</td></tr>
+    <tr><th scope="row">超過料金</th><td>公式案内では無料で、超過料金の記載はありません。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ホームプラス中渓店（홈플러스 중계점）の2〜4階を利用します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 노원구 동일로204가길 12</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

@@ -28,12 +28,16 @@ translationKey: "lotte-cinema-sihwa-parking"
 
 ## ① 停车费与优惠时长
 
-| 项目 | 详情 |
-| --- | --- |
-| 观影优惠 | 登记后从入场起最多免费3小时。 |
-| 超时费用 | 官方页面没有标明超时费，请登记时确认。 |
-| 停车地点 | 始兴市马游路418号街10号（마유로418번길 10）地下车库。 |
-| 认证方式 | 三楼售票处或小卖部（매표소·매점）。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>登记后从入场起最多免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方页面没有标明超时费，请登记时确认。</td></tr>
+    <tr><th scope="row">停车场</th><td>始兴市马游路418号街10号（마유로418번길 10）地下车库。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>三楼售票处或小卖部（매표소·매점）。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 시흥시 마유로418번길 10, 3층</td></tr>
+  </tbody>
+</table>
 
 例如13:40进场，免费时段到16:40。电影开场前的等待也算入停车时间。
 

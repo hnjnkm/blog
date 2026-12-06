@@ -24,12 +24,18 @@ coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를
 
 ## ① 무료 시간은 언제부터 계산하나요?
 
-14시 입차라면 17시까지가 무료 범위입니다. 17시 30분 출차라면 30분이 초과되며, 공식 지점 안내에는 초과요금 금액이 나와 있지 않습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>추가요금이 발생할 수 있어 현장 확인이 필요합니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>지점은 본 건물 뒤편의 주차 건물을 안내합니다. 내비에서 ‘경기도 파주시 경의로 989’ 또는 ‘메가박스 파주운정’을 검색합니다. 공식 안내의 주차 규모는 320대입니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>3층 매표소에서 차량번호를 조회해 할인을 적용합니다. 상영관은 4층에 있으므로 입장하기 전에 3층 매표소에 들릅니다. 차량번호가 맞는지 확인하고 등록을 요청합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 파주시 경의로 989</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 조건 |
-| --- | --- |
-| 관람 및 주차 등록 | 입차부터 3시간 무료입니다. |
-| 초과 | 추가요금이 발생할 수 있어 현장 확인이 필요합니다. |
+14시 입차라면 17시까지가 무료 범위입니다. 17시 30분 출차라면 30분이 초과되며, 공식 지점 안내에는 초과요금 금액이 나와 있지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="지점은 본 건물 뒤편의 주차 건물을 안내합니다." loading="lazy" decoding="async">

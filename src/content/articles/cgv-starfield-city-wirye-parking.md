@@ -24,12 +24,18 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
 
 ## ① 주차 요금
 
-지점 안내상 별도 제한 시간이나 초과 단가는 표시돼 있지 않습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>주차비는 무료이며 차량 등록 없이 출차할 수 있습니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>공식 안내 기준 무료이며 별도 초과 요금은 명시되어 있지 않습니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>영화관은 스타필드시티 위례 5–8층입니다. CGV는 지상 주차장 이용을 권장합니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>영화표로 주차 인증을 할 필요가 없습니다. 밤 10시 이후 지상 1층으로 갈 때는 영화관 내부 4·5호기를 이용합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+  </tbody>
+</table>
 
-| 항목 | 조건 |
-| --- | --- |
-| 주차 요금 | 주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다. |
-| 내비 검색 | CGV 스타필드시티위례 · 위례대로 200 |
+지점 안내상 별도 제한 시간이나 초과 단가는 표시돼 있지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="CGV는 지상 주차장 이용을 권장합니다." loading="lazy" decoding="async">

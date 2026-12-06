@@ -26,12 +26,18 @@ Lotte Cinema Byeolnae gives 3 hours free from entry with plate registration. Use
 
 ## ① How much is the extra time?
 
-Enter at 2 p.m. and leave at 5:30 p.m. and the extra half hour costs ₩1,000 after validation.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Up to three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park on levels 1–3 and go to B2 for the cinema. Enter 10 Byeollaejungang-ro (별내중앙로 10), Namyangju. Use Gate 2 on level 1 of iPlace to drive in and out.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Ask a staff member at the Sweet Shop. Go to the cinema’s concessions counter (스위트샵) on B2 to complete registration. Charges paid without validation are not refundable.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 남양주시 별내중앙로 10, 아이플레이스 지하 2층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Movie visit and registration | Up to three hours free from entry. |
-| Extra time | ₩1,000 per 30 minutes. |
+Enter at 2 p.m. and leave at 5:30 p.m. and the extra half hour costs ₩1,000 after validation.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="Park on levels 1–3 and go to B2 for the cinema." loading="lazy" decoding="async">

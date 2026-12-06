@@ -26,12 +26,18 @@ CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15�
 
 ## ① 超时怎么收费？
 
-如果系统计时为3小时40分钟，超时费用合计2,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>前30分钟1,000韩元，之后每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>可停在影院所在楼的地下1至3层。 导航输入「옥정로 200」或「씨네마엠디프라자」。 车库有117个车位，影院位于7至8层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>开场前15分钟起可验证。 15:00开场的电影可以从14:45开始办理。 到7层售票机扫当天电影票的条码，或选择CGV手机票底部的「주차인증」。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并验证 | 免费3小时。 |
-| 超时 | 前30分钟1,000韩元，之后每10分钟1,000韩元。 |
+如果系统计时为3小时40分钟，超时费用合计2,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="可停在影院所在楼的地下1至3层。" loading="lazy" decoding="async">

@@ -26,10 +26,16 @@ Scan a same-day ticket before exit for 4 hours free from entry, including the fi
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Scan a same-day ticket before exit for 4 hours free from entry, including the first 15 minutes. Overage is ₩2,500 per 30 min. |
-| Navigation | 롯데시네마 판교 · 창업로 18 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Scan a same-day ticket before exit for 4 hours free from entry, including the first 15 minutes. The four hours include the initial 15 minutes.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩2,500 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>The cinema is on P1 level B1 at Famious Mall (파미어스몰). Park on B2–B4; level B5 is reserved for Dears residents and excludes cinema discounts.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Scan the barcode at the underground pay station, before reaching the exit barrier. Use the machine in C1 or C2 according to where you parked.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 성남시 수정구 창업로 18, 파미어스몰 P1 지하 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

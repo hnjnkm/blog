@@ -26,12 +26,18 @@ Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. 
 
 ## ① ¿Cuánto cuesta el tiempo adicional?
 
-Si validas y aparcas cuatro horas y media, pagas 1.000 wones en la máquina del aparcamiento.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Cuatro horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Aparca bajo Gwangmyeong G Tower. En B3 o B4, usa el ascensor frente a la columna D14.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Haz el registro en B1 antes de entrar en la sala. Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la matrícula.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 광명시 소하로 190, 광명 G타워 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada de cine | Cuatro horas gratis. |
-| Tiempo adicional | 1.000 wones por cada 30 minutos. |
+Si validas y aparcas cuatro horas y media, pagas 1.000 wones en la máquina del aparcamiento.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="La puerta del ascensor está frente al pilar D14." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费�
 
 ## ① 超时怎么收费？
 
-14:00进场，17:30出场，验证后超出的30分钟收费1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停车场在地下1至2层，影院在3层。 导航输入「CGV 파주문산」或「방촌로 1719-10」。 到楼下后按地下停车场标志进入。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>观影后用影院App或售票机验证。 使用当天电影票，并在开车出场前完成验证。 未经验证出场已缴纳的停车费不退。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 파주시 문산읍 방촌로 1719-10, 3층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并验证 | 进场起免费3小时。 |
-| 超时 | 每30分钟1,000韩元。 |
+14:00进场，17:30出场，验证后超出的30分钟收费1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="停车场在地下1至2层，影院在3层。" loading="lazy" decoding="async">

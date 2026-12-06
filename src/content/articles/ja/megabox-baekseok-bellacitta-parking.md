@@ -26,13 +26,18 @@ translationKey: "megabox-baekseok-bellacitta-parking"
 
 ## ① 超過料金はいくらですか？
 
-14時に入庫して18時20分に出庫すると、映画の割引だけなら超過は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入場前に車両登録 · 入庫から4時間無料です。 館内他店との合算 · 最大10時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>高陽総合ターミナル向かいの商業施設用駐車場を使います。 ナビに「강송로 33」と入力します。 地下2〜4階に停め、B503の柱の近くのエレベーターで本館2階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映室に入る前に2階ロビーのタブレットを使います。 車両番号を控え、入場前にセルフ登録します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 고양시 일산동구 강송로 33, 벨라시타</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 入場前に車両登録 | 入庫から4時間無料です。 |
-| 超過 | 10分ごとに500ウォンです。 |
-| 館内他店との合算 | 最大10時間無料です。 |
+14時に入庫して18時20分に出庫すると、映画の割引だけなら超過は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="高陽総合ターミナル向かいの商業施設用駐車場を使います。" loading="lazy" decoding="async">

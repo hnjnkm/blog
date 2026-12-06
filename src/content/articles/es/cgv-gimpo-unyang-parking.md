@@ -26,12 +26,18 @@ CGV Gimpo Unyang da 3 horas gratis con validación en la planta 7. El exceso cue
 
 ## ① ¿Cuánto cuesta el exceso y cómo se paga?
 
-Una estancia de cuatro horas cuesta 3.000 wones tras aplicar el descuento. Paga con tarjeta en la máquina de salida. No se acepta efectivo.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.500 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Ace Plaza tiene 90 plazas en los sótanos B1 a B3. Busca 김포한강11로 288-31 en el navegador y sigue las señales del aparcamiento subterráneo.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Al salir del ascensor en la planta 7, gira a la izquierda. Valida tu entrada de ese día en el equipo del vestíbulo. Comprueba el descuento antes de volver al coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada del día validada | Tres horas gratis. |
-| Exceso | 1.500 wones por cada 30 minutos. |
+Una estancia de cuatro horas cuesta 3.000 wones tras aplicar el descuento. Paga con tarjeta en la máquina de salida. No se acepta efectivo.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza tiene 90 plazas en los sótanos B1 a B3." loading="lazy" decoding="async">

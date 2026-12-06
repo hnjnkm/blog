@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-siheung-janghyeon-parking"
 
 ## ① 超时怎么收费？
 
-若系统计时3小时20分钟，超时费用为2,000韩元。官方未说明免费时长的起算方式或零头计费规则。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>进入地下停车场后右转直行。 导航到「장현능곡로 155」或「시흥플랑드르 주차장」。 在 A Gate 附近停车后，乘电梯上6层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>请在观影前办完停车登记。 到达6层影院后，在进影厅前确认登记位置。 官方说明未登记而支付的停车费不予退还。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 시흥시 장현능곡로 155, 플랑드르 6층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影前登记 | 免费3小时。 |
-| 超时 | 每10分钟1,000韩元。 |
+若系统计时3小时20分钟，超时费用为2,000韩元。官方未说明免费时长的起算方式或零头计费规则。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="进入地下停车场后右转直行。" loading="lazy" decoding="async">

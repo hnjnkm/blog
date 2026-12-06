@@ -26,13 +26,18 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 
 ## ① 6小时免费怎么来的？
 
-若系统计时6小时20分钟，验证后的超时费为1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>商场基础 · 免费4小时。 电影票验证 · 另加2小时，共最多6小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>请找主楼 Village Central 的 C HALL。 导航输入「와석순환로515번길 70」，停在地下1至2层。 走主楼 C HALL 的1至4号电梯到4层，别走到独立的C栋。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>散场后到地下停车场自助缴费机验证。 使用纸票或手机票领取额外2小时。 开车出场前核对是否已应用。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 파주시 와석순환로515번길 70, 스타필드빌리지 운정 4층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 商场基础 | 免费4小时。 |
-| 电影票验证 | 另加2小时，共最多6小时。 |
-| 超时 | 每10分钟500韩元。 |
+若系统计时6小时20分钟，验证后的超时费为1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="请找主楼 Village Central 的 C HALL。" loading="lazy" decoding="async">

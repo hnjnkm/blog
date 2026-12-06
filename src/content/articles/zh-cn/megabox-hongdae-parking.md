@@ -28,12 +28,16 @@ translationKey: "megabox-hongdae-parking"
 
 ## ① 停车费与优惠时长
 
-| 项目 | 详情 |
-| --- | --- |
-| 观影优惠 | 注册优惠券后，从入场起免费1小时。 |
-| 超时费用 | 每30分钟3,000韩元。 |
-| 停车地点 | 首尔麻浦区杨花路147号（양화로 147），Ilex地下2至4层。 |
-| 认证方式 | 在7楼停车认证电脑（주차인증 PC）登记，离场时缴费。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>注册优惠券后，从入场起免费1小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟3,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>首尔麻浦区杨花路147号（양화로 147），Ilex地下2至4层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在7楼停车认证电脑（주차인증 PC）登记，离场时缴费。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 마포구 양화로 147, 아일렉스 7층</td></tr>
+  </tbody>
+</table>
 
 例如13:30进场、15:30出场，登记后收费6,000韩元；16:00离场则收费9,000韩元。
 

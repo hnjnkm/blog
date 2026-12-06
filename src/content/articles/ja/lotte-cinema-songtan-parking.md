@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-songtan-parking"
 
 ## ① 3時間を過ぎるといくらですか？
 
-精算上3時間40分なら、超過料金は500ウォンと300ウォンで計800ウォンです。館内他店との無料時間の合算はできません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>最初の30分500ウォン、以降10分ごとに300ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>1階Gong Cha（공차）側から入庫します。 ナビには「관광특구로 19」と入力します。 出入口は共通です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>車両番号の4桁を入力して3時間無料を選びます。 端末は8階売店裏の壁側と6階の上映室入口にあります。 「3시간 무료」を選んでから出庫します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 평택시 관광특구로 19, 8층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 当日の鑑賞・登録 | 3時間無料です。 |
-| 超過 | 最初の30分500ウォン、以降10分ごとに300ウォンです。 |
+精算上3時間40分なら、超過料金は500ウォンと300ウォンで計800ウォンです。館内他店との無料時間の合算はできません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/songtan-entry.webp" width="1280" height="720" alt="1階Gong Cha（공차）側から入庫します。" loading="lazy" decoding="async">

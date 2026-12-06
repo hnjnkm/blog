@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-west-suwon-parking"
 
 ## ① 超时怎么收费？
 
-系统计时3小时40分钟，超时费为1,500韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>首30分钟1,000韩元，之后每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>入口位于 Leaders Building 后方。 导航输入「금곡로 219」。 停入地下1至3层，乘电梯到9至10层影院。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在10层小卖部的平板输入车牌4位数字。 入场时在「스위트샵」登记。 影院也有9层，但官方指定的登记设备在10层。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并登记 | 免费3小时。 |
-| 超时 | 首30分钟1,000韩元，之后每10分钟500韩元。 |
+系统计时3小时40分钟，超时费为1,500韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/seosuwon-entry.webp" width="1280" height="720" alt="入口位于 Leaders Building 后方。" loading="lazy" decoding="async">

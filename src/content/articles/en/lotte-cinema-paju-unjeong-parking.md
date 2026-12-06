@@ -26,12 +26,18 @@ Lotte Cinema Paju Unjeong offers 3 hours free with validation. Park above ground
 
 ## ① How much does parking cost?
 
-With just the cinema offer, a recorded stay of 3 hours and 30 minutes costs ₩1,000. The branch lists an initial 30 minutes free and a combined mall discount of up to six hours.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>The current branch guide directs drivers to above-ground parking only. Navigate to 17 Cheongam-ro 17beon-gil (청암로17번길 17). The Homeplus area is not operating and the basement is unavailable.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Scan the parking barcode at the bottom of the ticket. Machines are in the level 3 lobby, by the level 4 auditorium entrance and at the parking-floor entrances. On mobile, use the parking barcode at the bottom of 바로티켓.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 청암로17번길 17</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie visit | Three hours free. |
-| Extra time | ₩1,000 per 30 minutes. |
+With just the cinema offer, a recorded stay of 3 hours and 30 minutes costs ₩1,000. The branch lists an initial 30 minutes free and a combined mall discount of up to six hours.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unjeong-entry.webp" width="1280" height="720" alt="The current branch guide directs drivers to above-ground parking only." loading="lazy" decoding="async">

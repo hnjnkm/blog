@@ -26,12 +26,18 @@ Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小�
 
 ## ① 免费时间从几点算？
 
-14:00进场可免费停到17:00。17:30出场会超出30分钟。官方未列明超时单价。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>请核对车库现场收费。</td></tr>
+    <tr><th scope="row">停车场</th><td>走影院建筑后方的停车楼。 导航输入坡州市「경의로 989」。 官方列出320个车位。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在3层售票处办理停车优惠。 把车牌号告诉工作人员，由其查找登记。 影厅在4层，先到3层办理再上楼。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 파주시 경의로 989</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 观影并登记 | 进场起免费3小时。 |
-| 超时 | 请核对车库现场收费。 |
+14:00进场可免费停到17:00。17:30出场会超出30分钟。官方未列明超时单价。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="走影院建筑后方的停车楼。" loading="lazy" decoding="async">

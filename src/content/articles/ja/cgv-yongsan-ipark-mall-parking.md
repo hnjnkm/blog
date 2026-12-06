@@ -26,10 +26,16 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 鑑賞後にアプリか6・7階の券売機で認証すると3時間無料です。超過は10分1,500ウォンです。 |
-| ナビ検索 | CGV 용산아이파크몰 · 한강대로23길 55 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日鑑賞後の認証で3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>月・太陽駐車場（달/해주차장）の4〜5.5階を利用します。 モール営業時間外は4階のファッションパーク（패션파크）から入り、6階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後にCGVアプリまたは6・7階の券売機で認証します。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 용산구 한강대로23길 55, 아이파크몰 6층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

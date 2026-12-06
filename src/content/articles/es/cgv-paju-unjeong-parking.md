@@ -26,13 +26,18 @@ CGV Paju Unjeong da hasta 6 horas gratis al validar. Entra por el Hall C del edi
 
 ## ① ¿Cómo se consiguen seis horas gratis?
 
-Si el sistema cuenta 6 horas y 20 minutos, el exceso tras validar cuesta 1.000 wones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Centro comercial · Cuatro horas gratis. Con entrada validada · Dos horas adicionales, hasta seis en total.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el Hall C de Village Central, el edificio principal. Navega a 와석순환로515번길 70. Aparca en B1 o B2 y toma los ascensores 1 a 4 del Hall C hasta la cuarta planta.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Después de la película, usa la máquina del aparcamiento subterráneo. Valida con la entrada impresa o móvil y confirma que se sumen dos horas antes de salir. Los cargos ya pagados sin validar no se reembolsan.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 와석순환로515번길 70, 스타필드빌리지 운정 4층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Centro comercial | Cuatro horas gratis. |
-| Con entrada validada | Dos horas adicionales, hasta seis en total. |
-| Exceso | 500 wones por cada 10 minutos. |
+Si el sistema cuenta 6 horas y 20 minutos, el exceso tras validar cuesta 1.000 wones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="Usa el Hall C de Village Central, el edificio principal." loading="lazy" decoding="async">

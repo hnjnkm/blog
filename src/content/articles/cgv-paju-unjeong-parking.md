@@ -24,13 +24,18 @@ CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최�
 
 ## ① 6시간 무료는 어떻게 적용되나요?
 
-할인 적용 후 정산 시간이 6시간 20분이면 초과요금은 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>스타필드빌리지 기본 · 4시간 무료입니다. 영화 티켓 인증 · 2시간을 추가해 최대 6시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>영화관은 빌리지 센트럴 메인동의 C HALL에서 들어갑니다. 내비에 ‘파주시 와석순환로515번길 70’을 입력하고 지하 1~2층에 주차합니다. 별도 건물인 C동 대신 메인동 C HALL의 1~4호기 엘리베이터를 타고 4층으로 갑니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>영화 관람 후 지하 주차장 무인정산기를 이용합니다. 모바일이나 종이 영화표로 추가 2시간을 인증합니다. 정산기에 할인이 적용됐는지 확인하고 출차합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 파주시 와석순환로515번길 70, 스타필드빌리지 운정 4층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 주차요금 |
-| --- | --- |
-| 스타필드빌리지 기본 | 4시간 무료입니다. |
-| 영화 티켓 인증 | 2시간을 추가해 최대 6시간 무료입니다. |
-| 초과 | 10분당 500원입니다. |
+할인 적용 후 정산 시간이 6시간 20분이면 초과요금은 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="영화관은 빌리지 센트럴 메인동의 C HALL에서 들어갑니다." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 
 ## ① 無料時間と追加割引は？
 
-館内の対象店舗を利用すると2時間30分を追加登録でき、合計6時間です。通常の超過料金は公式案内に記載がありません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の鑑賞と登録 · 3時間30分無料です。 対象店舗の利用 · 2時間30分を追加できます。</td></tr>
+    <tr><th scope="row">超過料金</th><td>出庫後30分以内の再入庫は10分700ウォンです。通常の超過料は記載されていません。</td></tr>
+    <tr><th scope="row">駐車場</th><td>シネシャルマンA・B棟の地下駐車場を利用します。 ナビには華城市「효행로 1052」と入力します。 入口は建物裏の旧ロッテスーパー側です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>A棟8階のホールにあります。 エレベーターで8階へ行き、駐車用タブレットで事前精算をします。 精算せずに出庫すると駐車料金が発生し、返金は難しいと案内されています。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 화성시 효행로 1052, 씨네샤르망 A동 8층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 当日の鑑賞と登録 | 3時間30分無料です。 |
-| 対象店舗の利用 | 2時間30分を追加できます。 |
+館内の対象店舗を利用すると2時間30分を追加登録でき、合計6時間です。通常の超過料金は公式案内に記載がありません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="シネシャルマンA・B棟の地下駐車場を利用します。" loading="lazy" decoding="async">

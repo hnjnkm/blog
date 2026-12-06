@@ -26,13 +26,18 @@ Megabox Baekseok Bellacitta offers 4 hours free from entry with lobby registrati
 
 ## ① What does extra time cost?
 
-Enter at 2 p.m. and exit at 6:20 p.m. and the cinema-only allowance leaves ₩1,000 to pay.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Register before entering the screening · Four hours free from entry. With eligible store discounts · Up to ten hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the Bellacitta retail garage opposite Goyang Bus Terminal. Navigate to 33 Gangsong-ro (강송로 33). Park on B2 to B4 of Bellacitta in Yojin Y City, then take the lift by pillar B503 to level 2 of the main mall building.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the self-service tablet in the level 2 lobby. Have your plate number handy and register on the lobby tablet before entering the auditorium.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 고양시 일산동구 강송로 33, 벨라시타</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Register before entering the screening | Four hours free from entry. |
-| Extra time | ₩500 per 10 minutes. |
-| With eligible store discounts | Up to ten hours free. |
+Enter at 2 p.m. and exit at 6:20 p.m. and the cinema-only allowance leaves ₩1,000 to pay.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/bellacitta-entry.webp" width="1280" height="720" alt="Use the Bellacitta retail garage opposite Goyang Bus Terminal." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ Megabox 始兴正往在10层自助机验证电影票后可免费停车3小时。
 
 ## ① 超过3小时怎么收费？
 
-如果系统计时为3小时20分钟，超时费是2,000韩元。官方未说明免费时长何时起算或不足计费单位时如何收费。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>地下1层及地面6至8层可停车。 地图搜索「성담스퀘어」或「정왕대로 210」。 地下没有空位时可以看看地上停车层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在10层的停车自助缴费机验证。 影厅和小卖部都在10层，可以看完电影后先在这一层完成验证，再回停车场。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 电影票验证 | 免费3小时。 |
-| 超时 | 每10分钟1,000韩元。 |
+如果系统计时为3小时20分钟，超时费是2,000韩元。官方未说明免费时长何时起算或不足计费单位时如何收费。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="地下1层及地面6至8层可停车。" loading="lazy" decoding="async">

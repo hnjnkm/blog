@@ -26,12 +26,18 @@ Lotte Cinema Byeongjeom da 3 h 30 min gratis si registras en la planta 8. Taean 
 
 ## ① ¿Cuánto tiempo gratis incluye el cine?
 
-Compras que cumplan las condiciones en el edificio pueden añadir 2 h 30 min, hasta sumar seis horas. No se publica la tarifa ordinaria que sigue al tiempo gratuito.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Entrada del día y registro · Tres horas y 30 minutos gratis. Compras que cumplan las condiciones · Pueden sumar 2 horas y 30 minutos.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Si vuelves en 30 minutos, son ₩700 por cada 10 minutos. La tarifa ordinaria no figura.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el garaje subterráneo de los bloques A y B de Cine Charmant. Busca 효행로 1052, Hwaseong. Entra por detrás, por el lado del antiguo Lotte Super.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>En el vestíbulo de la planta 8 del bloque A. Sube en ascensor y usa la tableta para la liquidación anticipada. Si sales sin hacerlo, se genera un cargo y la sucursal indica que es difícil obtener un reembolso.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 화성시 효행로 1052, 씨네샤르망 A동 8층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condición |
-| --- | --- |
-| Entrada del día y registro | Tres horas y 30 minutos gratis. |
-| Compras que cumplan las condiciones | Pueden sumar 2 horas y 30 minutos. |
+Compras que cumplan las condiciones en el edificio pueden añadir 2 h 30 min, hasta sumar seis horas. No se publica la tarifa ordinaria que sigue al tiempo gratuito.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo de los bloques A y B de Cine Charmant." loading="lazy" decoding="async">

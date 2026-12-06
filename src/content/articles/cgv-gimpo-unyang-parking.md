@@ -24,12 +24,18 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
 
 ## ① 초과요금은 어떻게 내나요?
 
-할인 적용 후 정산 시간이 4시간이면 초과요금은 3,000원입니다. 출차 시 무인 카드정산기에서 결제하며 현금은 받지 않습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 1,500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>에이스프라자 지하 1~3층을 이용합니다. 내비에 ‘김포시 김포한강11로 288-31’을 넣습니다. 에이스프라자에 도착하면 현장 지하 주차장 표지를 확인합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>7층에서 내려 왼쪽 로비 주차 PC로 갑니다. 당일 영화표로 셀프 인증을 완료합니다. 출차 때 카드정산기에 도착하기 전에 할인이 적용됐는지 확인해 두면 됩니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 당일 영화표 인증 | 3시간 무료입니다. |
-| 초과 | 30분당 1,500원입니다. |
+할인 적용 후 정산 시간이 4시간이면 초과요금은 3,000원입니다. 출차 시 무인 카드정산기에서 결제하며 현금은 받지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="에이스프라자 지하 1~3층을 이용합니다." loading="lazy" decoding="async">

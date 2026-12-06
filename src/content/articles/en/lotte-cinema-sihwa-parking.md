@@ -28,12 +28,16 @@ Lotte Cinema Sihwa (롯데시네마 시화), near Jeongwang Station in Siheung, 
 
 ## ① Parking rates
 
-| Item | Details |
-| --- | --- |
-| Cinema discount | Up to 3 hours free from entry after validation. |
-| Overage | The cinema does not publish the overage rate. Ask at the level 3 counter. |
-| Parking location | Underground garage at 10 Mayu-ro 418beon-gil, Siheung (마유로418번길 10). |
-| Validation | Level 3 ticket or concessions counter (매표소·매점). |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Up to 3 hours free from entry after validation.</td></tr>
+    <tr><th scope="row">Overage</th><td>The cinema does not publish the overage rate. Ask at the level 3 counter.</td></tr>
+    <tr><th scope="row">Car park</th><td>Underground garage at 10 Mayu-ro 418beon-gil, Siheung (마유로418번길 10).</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Level 3 ticket or concessions counter (매표소·매점).</td></tr>
+    <tr><th scope="row">Address</th><td>경기 시흥시 마유로418번길 10, 3층</td></tr>
+  </tbody>
+</table>
 
 If you enter at 1:40 p.m., the three-hour allowance runs until 4:40 p.m. Time spent waiting for the film counts, so include it when planning your departure.
 

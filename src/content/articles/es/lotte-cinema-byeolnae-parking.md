@@ -26,12 +26,18 @@ Lotte Cinema Byeolnae da 3 horas gratis desde la entrada al registrar la matríc
 
 ## ① ¿Cuánto cuesta el tiempo adicional?
 
-Si entras a las 14:00 y sales a las 17:30, el exceso cuesta 1.000 wones tras registrar el coche.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Hasta tres horas gratis desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Se aparca en las plantas 1 a 3 y se baja a B2 para ir al cine. Navega a 별내중앙로 10, Namyangju. Usa Gate 2 en la planta 1 de iPlace tanto para entrar como para salir.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Pide el registro en el Sweet Shop de B2. Facilita la matrícula al personal de 스위트샵 antes de salir. No hay reembolso del importe pagado sin registrar el coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 남양주시 별내중앙로 10, 아이플레이스 지하 2층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Sesión y registro | Hasta tres horas gratis desde la entrada. |
-| Exceso | 1.000 wones por cada 30 minutos. |
+Si entras a las 14:00 y sales a las 17:30, el exceso cuesta 1.000 wones tras registrar el coche.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/lb-entry.webp" width="1280" height="720" alt="Se aparca en las plantas 1 a 3 y se baja a B2 para ir al cine." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. 
 
 ## ① What does extra time cost?
 
-With the discount applied, a four-and-a-half-hour stay costs ₩1,000. Pay at the parking payment machine.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Four hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park under Gwangmyeong G Tower. On B3 or B4, use the lift opposite pillar D14.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Register on the lobby tablet before going into the auditorium. Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number handy.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 광명시 소하로 190, 광명 G타워 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Movie visit | Four hours free. |
-| Extra time | ₩1,000 per 30 minutes. |
+With the discount applied, a four-and-a-half-hour stay costs ₩1,000. Pay at the parking payment machine.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="Use the door opposite pillar D14." loading="lazy" decoding="async">

@@ -24,12 +24,18 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 
 ## ① 무료 시간 이후에는 얼마인가요?
 
-정산 기준 3시간 20분이면 영화 할인 적용 후 초과요금은 2,000원입니다. 무료 시간의 기산점과 부분 단위 정산은 공식 지점 안내에 따로 나와 있지 않습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>지하 1층 또는 지상 6~8층에 주차합니다. 내비에서 ‘시흥시 정왕대로 210’이나 ‘성담스퀘어’를 검색합니다. 지하가 만차라면 공식 안내에 나온 지상 주차층을 확인합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>10층 무인 주차 정산기에서 영화 티켓을 인증합니다. 상영관과 매점이 10층에 있으므로 영화가 끝난 뒤 주차층으로 내려가기 전에 인증을 마칩니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 티켓 인증 | 3시간 무료입니다. |
-| 초과 | 10분당 1,000원입니다. |
+정산 기준 3시간 20분이면 영화 할인 적용 후 초과요금은 2,000원입니다. 무료 시간의 기산점과 부분 단위 정산은 공식 지점 안내에 따로 나와 있지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="지하 1층 또는 지상 6~8층에 주차합니다." loading="lazy" decoding="async">

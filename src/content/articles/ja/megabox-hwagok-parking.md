@@ -26,12 +26,18 @@ translationKey: "megabox-hwagok-parking"
 
 ## ① 3時間を過ぎるといくらですか？
 
-14時に入庫して17時30分に出庫した場合、超過料金は2,000ウォンです。チケット1枚で車1台が対象です。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに2,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>メガスクエアの地下駐車場を利用します。 ナビに「화곡로 142」または「메가박스 화곡」と入力します。 周辺道路は駐車禁止と案内されているので、建物の駐車場表示に従います。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>車で出るときに1階の精算ブースで提示します。 映画館ロビーは4階ですが、駐車割引の確認は1階です。 車に戻る前にチケットを用意します。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 강서구 화곡로 142, 메가스퀘어</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 出庫時に映画チケットを提示 | 入庫から3時間無料です。 |
-| 超過 | 30分ごとに2,000ウォンです。 |
+14時に入庫して17時30分に出庫した場合、超過料金は2,000ウォンです。チケット1枚で車1台が対象です。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="メガスクエアの地下駐車場を利用します。" loading="lazy" decoding="async">

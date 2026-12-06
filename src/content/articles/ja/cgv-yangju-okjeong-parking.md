@@ -26,12 +26,18 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 
 ## ① 3時間を超えるといくらですか？
 
-精算上3時間40分なら、超過料金は2,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>最初の30分は1,000ウォン、以降10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>地下1階から3階まで利用できます。 ナビは「옥정로 200」または「씨네마엠디프라자」で検索します。 駐車場は117台分で、映画館は7〜8階です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映15分前から手続きできます。 15時の回なら14時45分からです。 7階券売機で当日のチケットのバーコードを読み取るか、モバイルチケット下の「주차인증」を開きます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 양주시 옥정로 200, 씨네마엠디프라자 7~8층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞と認証 | 3時間無料です。 |
-| 超過 | 最初の30分は1,000ウォン、以降10分ごとに1,000ウォンです。 |
+精算上3時間40分なら、超過料金は2,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/okjeong-entry.webp" width="1280" height="720" alt="地下1階から3階まで利用できます。" loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
 
 ## ① 超时怎么付费？
 
-已享受优惠且停车4小时，超时费为3,000韩元。出场时在自助刷卡机缴费，不收现金。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>Ace Plaza 地下1至3层共90个车位。 导航输入「김포한강11로 288-31」，到达后按地下停车标识驶入。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>7层出电梯左转，设备在大厅内。 用当天电影票在停车电脑自助验证。 开车去出口之前确认优惠已经应用。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 김포시 김포한강11로 288-31, 에이스프라자</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 当天电影票验证 | 免费3小时。 |
-| 超时 | 每30分钟1,500韩元。 |
+已享受优惠且停车4小时，超时费为3,000韩元。出场时在自助刷卡机缴费，不收现金。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unyang-entry.webp" width="1280" height="720" alt="Ace Plaza 地下1至3层共90个车位。" loading="lazy" decoding="async">

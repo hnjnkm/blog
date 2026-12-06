@@ -26,12 +26,18 @@ Megabox Suwon Nammun gives three hours free from entry after ticket validation. 
 
 ## ① What will a longer stay cost?
 
-If you enter at 2 p.m. and leave at 5:20 p.m., the 20 extra minutes cost ₩1,000 after validation.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>The branch lists Haengun Parking as a second option. Navigate to 71 Haenggung-ro (행궁로 71). Try the ground-floor cinema lot or search for 행운주차장.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Show your ticket at the level 2 concessions counter. Validate before driving out. The cinema says it does not reimburse charges for cars whose drivers skip validation.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 수원시 팔달구 행궁로 71</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Movie visit | Three hours free. |
-| Extra time | ₩500 per 10 minutes. |
+If you enter at 2 p.m. and leave at 5:20 p.m., the 20 extra minutes cost ₩1,000 after validation.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/nammun-entry.webp" width="1280" height="720" alt="The branch lists Haengun Parking as a second option." loading="lazy" decoding="async">

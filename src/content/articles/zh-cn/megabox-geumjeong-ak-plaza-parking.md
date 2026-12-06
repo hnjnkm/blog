@@ -26,10 +26,16 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 在预缴费机扫描电影票停车条码，入场起免费6小时，超时每10分钟500韩元。 |
-| 导航 | 메가박스 금정AK플라자 · 엘에스로 143 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>观影优惠从入场起免费6小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>从金井站第一公共停车场（금정역 제1공영주차장）和Hillstate之间驶入，约50米后走左侧停车入口。 在地下2或3层找42、46号柱旁的HALL 4。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>离场前在自助机扫描纸质票或手机票的停车条码。 完成验证后，停车6小时20分钟需付1,000韩元。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 군포시 엘에스로 143, AK플라자 금정 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

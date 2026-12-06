@@ -26,12 +26,18 @@ translationKey: "megabox-siheung-jeongwang-parking"
 
 ## ① 3時間を超えるといくらですか？
 
-精算上3時間20分なら超過料金は2,000ウォンです。無料時間の起算と端数の扱いは案内に記載されていません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>地下1階と地上6〜8階を利用できます。 ナビで「성담스퀘어」か「정왕대로 210」を検索します。 地下に空きがなければ地上階を確認します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>10階の無人精算機を使います。 映画館も売店も10階にあります。 鑑賞後、駐車階へ向かう前に認証します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| チケット認証 | 3時間無料です。 |
-| 超過 | 10分ごとに1,000ウォンです。 |
+精算上3時間20分なら超過料金は2,000ウォンです。無料時間の起算と端数の扱いは案内に記載されていません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="地下1階と地上6〜8階を利用できます。" loading="lazy" decoding="async">

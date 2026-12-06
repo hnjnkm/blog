@@ -26,10 +26,16 @@ En CGV Icheon (CGV 이천), escanear la entrada impresa del día permite aparcar
 
 ## ① Tarifas y tiempo gratuito
 
-| Condición | Tarifa |
-| --- | --- |
-| Con entrada de cine | Hasta tres horas gratis desde la entrada. |
-| Tarifa normal | ₩1.000 los primeros 30 minutos y ₩500 cada 10 minutos adicionales. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Hasta tres horas gratis desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>Tarifa normal · ₩1.000 los primeros 30 minutos y ₩500 cada 10 minutos adicionales. La ficha no indica cómo se aplica la tarifa general al superar el tramo del cine.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el garaje subterráneo o el aparcamiento exterior indicado por CGV.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Escanea el código de barras debajo de la entrada impresa. Cada entrada valida un vehículo.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 이천시 중리천로 58, 4층</td></tr>
+  </tbody>
+</table>
 
 Si entras a las 13:20, el periodo gratuito acaba a las 16:20. El cine no detalla cómo se calcula el exceso tras validar. Comprueba el importe que muestra la máquina antes de salir.
 

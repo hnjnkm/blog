@@ -26,12 +26,18 @@ Same-day movie tickets give you 3½ hours free. Scan the parking barcode before 
 
 ## ① Parking rates
 
-A four-hour stay costs ₩1,500 after the cinema discount alone.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day viewers get 3 hours 30 minutes free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park near HALL5 in Lotte Mall Suji and use its lift to reach the cinema on level 5.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>At the self-service machine, scan the parking barcode on your paper or mobile ticket. Check the discount before driving out.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 수지구 성복2로 38, 롯데몰 5층</td></tr>
+  </tbody>
+</table>
 
-| Item | Details |
-| --- | --- |
-| Parking | Same-day movie tickets give you 3½ hours free. Scan the parking barcode before leaving. Extra time is ₩500 per 10 min. |
-| Navigation | 롯데시네마 수지 · 성복2로 38 |
+A four-hour stay costs ₩1,500 after the cinema discount alone.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/suji-entry.webp" width="1280" height="720" alt="Park near HALL5 in Lotte Mall Suji and use its lift to reach the cinema on level 5." loading="lazy" decoding="async">

@@ -28,12 +28,16 @@ Megabox Hongdae (메가박스 홍대) offers **one hour of free parking from ent
 
 ## ① Parking rates
 
-| Item | Details |
-| --- | --- |
-| Cinema discount | One hour free from entry after coupon registration. |
-| Overage | ₩3,000 per 30 minutes after the first hour. |
-| Parking location | Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seoul. |
-| Validation | Use the level 7 parking PC (주차인증 PC); settle the balance on exit. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>One hour free from entry after coupon registration.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩3,000 per 30 minutes after the first hour.</td></tr>
+    <tr><th scope="row">Car park</th><td>Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seoul.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the level 7 parking PC (주차인증 PC); settle the balance on exit.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 마포구 양화로 147, 아일렉스 7층</td></tr>
+  </tbody>
+</table>
 
 If you arrive at 1:30 p.m. and leave at 3:30 p.m., the validated total is ₩6,000. Leave at 4 p.m. and it is ₩9,000. Allow for time before the film and getting back to the car.
 

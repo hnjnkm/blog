@@ -26,10 +26,16 @@ translationKey: "cgv-icheon-parking"
 
 ## ① 停车费和免费时段
 
-| 条件 | 收费 |
-| --- | --- |
-| 观影认证 | 从入场起最多免费3小时。 |
-| 普通收费 | 前30分钟1,000韩元，此后每10分钟500韩元。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>从入场起最多免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>普通收费 · 前30分钟1,000韩元，此后每10分钟500韩元。 官方指引未说明观影优惠结束后普通费率如何计算。</td></tr>
+    <tr><th scope="row">停车场</th><td>可停楼内地下停车场或CGV指引的室外停车场。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>扫描当天纸质票底部的条码。 一张票对应一辆车，两辆或更多车辆请先向4楼售票处（매표소）或小卖部（매점）咨询。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 이천시 중리천로 58, 4층</td></tr>
+  </tbody>
+</table>
 
 例如13:20进场，免费时段到16:20。官方未注明认证后超时如何套用普通费率，建议离场前核对缴费机显示。
 

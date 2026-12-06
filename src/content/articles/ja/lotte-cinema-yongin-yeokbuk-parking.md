@@ -26,10 +26,16 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 当日の鑑賞時に上映室入口で車を登録すると4時間無料です。超過は10分500ウォンです。 |
-| ナビ検索 | 롯데시네마 용인역북 · 중부대로 1294 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の鑑賞時に上映室入口で車を登録すると4時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ザ・ワイスクエア（더와이스퀘어）の地下1〜4階、柱001〜028の周辺に停めます。 HALL 3のエレベーターで5階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映室入口の左にある端末で車両を登録します。 地下駐車場の精算機では映画の割引を追加できません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 용인시 처인구 중부대로 1294, 더와이스퀘어 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

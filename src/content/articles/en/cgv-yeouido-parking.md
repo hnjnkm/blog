@@ -28,12 +28,16 @@ At CGV Yeouido (CGV 여의도) in Seoul’s IFC Mall, ticket validation gives yo
 
 ## ① Parking rates
 
-| Item | Details |
-| --- | --- |
-| Cinema discount | 3 hours for ₩1,500 on weekdays. 3 hours free on weekends and public holidays. |
-| Overage | ₩1,000 per 10 minutes after the allowance. |
-| Parking location | IFC Mall B5–B7, 10 Gukjegeumyung-ro (국제금융로 10), Yeongdeungpo-gu, Seoul. |
-| Validation | Select 주차인증 on the CGV mobile ticket or kiosk. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>3 hours for ₩1,500 on weekdays. 3 hours free on weekends and public holidays.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes after the allowance.</td></tr>
+    <tr><th scope="row">Car park</th><td>IFC Mall B5–B7, 10 Gukjegeumyung-ro (국제금융로 10), Yeongdeungpo-gu, Seoul.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Select 주차인증 on the CGV mobile ticket or kiosk.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 영등포구 국제금융로 10, IFC몰 L3</td></tr>
+  </tbody>
+</table>
 
 For 3 hours and 30 minutes with only the movie discount, expect ₩4,500 on a weekday or ₩3,000 on a weekend or public holiday.
 

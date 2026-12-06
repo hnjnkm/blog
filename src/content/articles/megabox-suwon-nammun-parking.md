@@ -24,12 +24,18 @@ coverCaption: "메가박스 수원남문은 매점에서 영화표를 제시하�
 
 ## ① 3시간이 지나면 얼마인가요?
 
-14시 입차 후 17시 20분에 출차한다면 등록을 전제로 초과 20분에 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>영화관 1층과 행운주차장을 이용할 수 있습니다. 영화관 주소는 ‘수원시 팔달구 행궁로 71’입니다. 영화관 건물 1층 주차장에 자리가 없으면 지점이 안내하는 행운주차장을 확인합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>2층 매점에서 영화표를 제시합니다. 출차 전에 2층 매점에서 등록합니다. 주차 시간은 상영 시작 시각이 아니라 입차 시각부터 계산되며, 지점은 미등록으로 발생한 요금을 보상하지 않는다고 안내합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 수원시 팔달구 행궁로 71</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 관람 | 3시간 무료입니다. |
-| 초과 | 10분당 500원입니다. |
+14시 입차 후 17시 20분에 출차한다면 등록을 전제로 초과 20분에 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/nammun-entry.webp" width="1280" height="720" alt="영화관 1층과 행운주차장을 이용할 수 있습니다." loading="lazy" decoding="async">

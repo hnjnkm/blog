@@ -26,12 +26,18 @@ CGV Gyeonggi Gwangju ofrece 3 horas gratis con validación en la planta 2. Luego
 
 ## ① ¿Cuánto cuesta superar las tres horas?
 
-Si el sistema cuenta 3 horas y 20 minutos, con el descuento se pagan 2.000 wones de exceso. La web no detalla desde cuándo cuenta el tiempo gratuito ni cómo se cobran las fracciones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El edificio tiene 115 plazas entre B1 y B3. Introduce 경기 광주시 중앙로 89-6 en el navegador y sigue las señales del aparcamiento subterráneo del cine.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>La máquina está a la izquierda del dispensador de entradas, en la segunda planta. Escanea el código de barras que aparece abajo en la entrada impresa o el QR de la entrada en la app de CGV. Hazlo antes de bajar al coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 광주시 중앙로 89-6</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada de cine | Tres horas gratis. |
-| Exceso | 1.000 wones por cada 10 minutos. |
+Si el sistema cuenta 3 horas y 20 minutos, con el descuento se pagan 2.000 wones de exceso. La web no detalla desde cuándo cuenta el tiempo gratuito ni cómo se cobran las fracciones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ggwangju-entry.webp" width="1280" height="720" alt="El edificio tiene 115 plazas entre B1 y B3." loading="lazy" decoding="async">

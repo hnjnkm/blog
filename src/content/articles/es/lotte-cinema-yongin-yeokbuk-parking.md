@@ -26,10 +26,16 @@ Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Des
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Después son ₩500 por 10 min. |
-| Navegación | 롯데시네마 용인역북 · 중부대로 1294 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Registra el coche en la entrada de las salas para tener 4 h gratis ese día.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>En The Y Square (더와이스퀘어), aparca cerca de las columnas 001–028 en B1–B4. Usa el ascensor HALL 3 hasta la planta 5.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Registra la matrícula en la tableta a la izquierda del acceso a las salas. El cajero del garaje no puede añadir el descuento.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 처인구 중부대로 1294, 더와이스퀘어 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeokbuk-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

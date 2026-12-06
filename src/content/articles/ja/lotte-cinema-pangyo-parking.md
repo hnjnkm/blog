@@ -26,10 +26,16 @@ translationKey: "lotte-cinema-pangyo-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 当日の映画券で事前精算すると入庫から4時間無料です。最初の15分を含み、超過は30分2,500ウォンです。 |
-| ナビ検索 | 롯데시네마 판교 · 창업로 18 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の映画券で事前精算すると入庫から4時間無料です。 最初の15分を含みます。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに2,500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>映画館はパミアーズモール（파미어스몰）P1地下1階にあります。 地下2〜4階に駐車し、Dears専用の地下5階は避けます。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。 C1とC2では停めた建物側の精算機を使います。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 성남시 수정구 창업로 18, 파미어스몰 P1 지하 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pangyo-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

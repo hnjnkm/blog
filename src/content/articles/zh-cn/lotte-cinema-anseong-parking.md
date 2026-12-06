@@ -26,11 +26,16 @@ translationKey: "lotte-cinema-anseong-parking"
 
 ## ① 收费与离场
 
-| 项目 | 说明 |
-| --- | --- |
-| 停车结算 | 无需结算即可离场。 |
-| 停车层 | 乐天玛特一楼、二楼。 |
-| 晚场 | 21点以后开场建议停一楼。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>官方指引未列出单独的观影优惠时长。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方停车指引未公布超时费率。</td></tr>
+    <tr><th scope="row">停车场</th><td>乐天玛特一楼、二楼。 21点以后开场建议停一楼。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>无需结算即可离场。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 안성시 공도읍 서동대로 4478, 롯데마트 1층</td></tr>
+  </tbody>
+</table>
 
 影院没有另行公布观影优惠时长或长时间停车条件。打算停留较久时，先看现场公告。
 

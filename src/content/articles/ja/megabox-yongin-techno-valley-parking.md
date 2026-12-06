@@ -26,13 +26,18 @@ translationKey: "megabox-yongin-techno-valley-parking"
 
 ## ① 平日18時の条件はどう数えますか？
 
-平日の17時50分に入庫した場合、18時を過ぎてから出ても夕方の無料条件には該当しません。映画を観る場合は窓口で3時間無料の登録をします。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>映画鑑賞と窓口登録 · 3時間無料です。 平日18時以降の入庫・土日祝日 · 公式案内では無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>公式情報に単価の記載はありません。</td></tr>
+    <tr><th scope="row">駐車場</th><td>テクノバレーの地下に駐車し、A棟地下1階の映画館へ向かいます。 ナビには「구성로 357」と入力します。 車両入口の位置は公式案内にないため、現地の地下駐車場の表示を確認します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>A棟地下1階のチケット窓口で手続きします。 3時間無料を使う場合は、出庫前に窓口に寄って車両登録を済ませます。 車両番号を控えておくとスムーズです。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 용인시 기흥구 구성로 357, 용인테크노밸리 A동 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| 利用条件 | 駐車案内 |
-| --- | --- |
-| 映画鑑賞と窓口登録 | 3時間無料です。 |
-| 平日18時以降の入庫・土日祝日 | 公式案内では無料です。 |
-| 鑑賞者の無料時間を超過 | 公式情報に単価の記載はありません。 |
+平日の17時50分に入庫した場合、18時を過ぎてから出ても夕方の無料条件には該当しません。映画を観る場合は窓口で3時間無料の登録をします。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongintech-entry.webp" width="1280" height="720" alt="テクノバレーの地下に駐車し、A棟地下1階の映画館へ向かいます。" loading="lazy" decoding="async">

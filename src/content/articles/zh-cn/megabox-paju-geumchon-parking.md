@@ -26,11 +26,16 @@ translationKey: "megabox-paju-geumchon-parking"
 
 ## ① 停车费和超时计算
 
-| 项目 | 说明 |
-| --- | --- |
-| 观影优惠 | 登记后从入场起最多免费3小时。 |
-| 超时费 | 每10分钟500韩元，离场时缴费。 |
-| 车库 | 影院大楼地下1至2层。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>登记后从入场起最多免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元，离场时缴费。</td></tr>
+    <tr><th scope="row">停车场</th><td>影院大楼地下1至2层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>请在4楼售票处登记车牌。 到4楼售票处（매표소）登记车牌，备好当天订票信息，回车前核对优惠是否登记成功。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 파주시 중앙로 328, 4층</td></tr>
+  </tbody>
+</table>
 
 如果13:30进场，免费停车到16:30。完成登记后16:50离场，超出的20分钟收费1,000韩元。
 

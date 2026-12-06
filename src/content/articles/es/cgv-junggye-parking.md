@@ -26,10 +26,16 @@ Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace falta validar. |
-| Navegación | CGV 중계 · 동일로204가길 12 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Aparca en las plantas 2 a 4 de Homeplus Junggye.</td></tr>
+    <tr><th scope="row">Recargo</th><td>La ficha del cine indica que es gratis y no publica recargos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa las plantas 2–4 de Homeplus Junggye (홈플러스 중계점).</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>No tienes que registrar la matrícula en la app ni escanear la entrada al salir.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 노원구 동일로204가길 12</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

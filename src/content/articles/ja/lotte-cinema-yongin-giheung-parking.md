@@ -26,10 +26,16 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 当日の鑑賞時に入口の端末で登録すると3時間無料で、その後は10分1,000ウォンです。地下1階の駅乗換駐車場は対象外です。 |
-| ナビ検索 | 롯데시네마 용인기흥 · 기흥역로 63 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の鑑賞で登録すると3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>AK&amp;器興（AK&amp;기흥）の地下2階A〜E区画を使います。 C5・C6の柱前のエレベーターで5階の映画館へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映室入口の端末で車両番号の末尾4桁を入力し、割引コードを適用します。 映画割引のみで3時間20分なら2,000ウォンです。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 용인시 기흥구 기흥역로 63, AK&amp;기흥 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ CGV Cheonho cobra ₩3.000 por 3 horas si pagas con el QR de la planta 4 tras la
 
 ## ① ¿Cuánto cuesta pasar de tres horas?
 
-Si el sistema cuenta 3 horas y 20 minutos, con el descuento pagas 5.000 wones en total. Solo se admite pago con tarjeta.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>3.000 wones por tres horas.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>En el edificio de Homeplus se usan los sótanos B3 a B6. El límite es de 2,1 m. Busca 양재대로 1571, en Gangdong-gu, Seúl. El garaje abre también los fines de semana y festivos.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Al salir de la sesión, busca el cartel con QR frente a los ascensores de la cuarta planta. Escanéalo, localiza tu vehículo y paga la tarifa de cine en la web antes de salir. Los cargos pagados sin descuento al salir no se reembolsan.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 강동구 양재대로 1571, 홈플러스 4층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Pago con descuento tras la película | 3.000 wones por tres horas. |
-| Exceso | 1.000 wones cada 10 minutos. |
+Si el sistema cuenta 3 horas y 20 minutos, con el descuento pagas 5.000 wones en total. Solo se admite pago con tarjeta.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="En el edificio de Homeplus se usan los sótanos B3 a B6. El límite es de 2,1 m." loading="lazy" decoding="async">

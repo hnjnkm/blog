@@ -26,13 +26,18 @@ Megabox Yongin Techno Valley offers 3 hours free with registration. Weekends and
 
 ## ① When does the 6 p.m. rule apply?
 
-If you enter at 5:50 p.m. on a weekday, staying beyond 6 p.m. does not meet the evening-entry condition. Register at the ticket counter for the three-hour moviegoer allowance.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Movie visit with registration · Three hours free. Weekday entry from 6 p.m., weekends and public holidays · Free under the branch’s guidance.</td></tr>
+    <tr><th scope="row">Overage</th><td>The branch does not publish a rate.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the complex’s underground garage and head to B1 of Building A. Navigate to 357 Guseong-ro (구성로 357), Giheung-gu, Yongin. Follow the basement parking signs on arrival.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Ask the ticket counter on B1 of Building A. Have your plate number handy and complete registration before you drive out if you are using the moviegoer allowance.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 용인시 기흥구 구성로 357, 용인테크노밸리 A동 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| Situation | Parking terms |
-| --- | --- |
-| Movie visit with registration | Three hours free. |
-| Weekday entry from 6 p.m., weekends and public holidays | Free under the branch’s guidance. |
-| Extra time on the moviegoer allowance | The branch does not publish a rate. |
+If you enter at 5:50 p.m. on a weekday, staying beyond 6 p.m. does not meet the evening-entry condition. Register at the ticket counter for the three-hour moviegoer allowance.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongintech-entry.webp" width="1280" height="720" alt="Use the complex’s underground garage and head to B1 of Building A." loading="lazy" decoding="async">

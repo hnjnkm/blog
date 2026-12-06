@@ -26,12 +26,18 @@ Megabox Paju Unjeong offers 3 hours free from entry after registration at the le
 
 ## ① When do the three hours start?
 
-For a 2 p.m. entry, the allowance lasts until 5 p.m. Leaving at 5:30 p.m. is 30 minutes over. The branch does not publish the extra rate.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>Check the posted rate at the garage.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use the parking building behind the cinema building. Navigate to 989 Gyeongui-ro (경의로 989), Paju. The official guide lists 320 spaces.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>The ticket counter on level 3 applies the discount. Give staff the plate number so they can look it up. The screens are on level 4, so stop at the counter before heading up.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 파주시 경의로 989</td></tr>
+  </tbody>
+</table>
 
-| Item | Terms |
-| --- | --- |
-| Movie visit and registration | Three hours free from entry. |
-| Extra time | Check the posted rate at the garage. |
+For a 2 p.m. entry, the allowance lasts until 5 p.m. Leaving at 5:30 p.m. is 30 minutes over. The branch does not publish the extra rate.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-entry.webp" width="1280" height="720" alt="Use the parking building behind the cinema building." loading="lazy" decoding="async">

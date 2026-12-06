@@ -26,10 +26,16 @@ Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩1.000 por 10 min. El parking de la estación en B1 no cuenta. |
-| Navegación | 롯데시네마 용인기흥 · 기흥역로 63 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con entrada del día y registro tienes 3 h gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Aparca en B2 de AK&amp; Giheung (AK&amp;기흥), zonas A–E. El ascensor junto a las columnas C5–C6 lleva al cine en la planta 5.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a las salas y aplica el código. Con solo el descuento del cine, 3 h 20 min cuestan ₩2.000.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 기흥구 기흥역로 63, AK&amp;기흥 5층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/giheung-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

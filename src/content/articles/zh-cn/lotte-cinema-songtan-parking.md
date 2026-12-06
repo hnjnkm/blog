@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-songtan-parking"
 
 ## ① 超时怎么计费？
 
-若系统计时为3小时40分钟，超时费是500加300，共800韩元。楼内其他商家的免费时长不能叠加。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>首30分钟500韩元，之后每10分钟300韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>入口在一层贡茶（공차）门店靠下的位置。 导航输入「관광특구로 19」。 车辆从同一处进出，可停在地下1至3层，随后乘电梯到8层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>输入车牌的4位数字并选择免费3小时。 平板设在8层小卖部后墙旁和6层影厅入口处。 选择「3시간 무료」后再出场，未登记按正常费率收费。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 평택시 관광특구로 19, 8층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 当天观影并登记 | 免费3小时。 |
-| 超时 | 首30分钟500韩元，之后每10分钟300韩元。 |
+若系统计时为3小时40分钟，超时费是500加300，共800韩元。楼内其他商家的免费时长不能叠加。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/songtan-entry.webp" width="1280" height="720" alt="入口在一层贡茶（공차）门店靠下的位置。" loading="lazy" decoding="async">

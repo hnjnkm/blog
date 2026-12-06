@@ -26,12 +26,18 @@ Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅�
 
 ## ① 超时怎么收费？
 
-如已登记优惠，停4小时30分钟需付1,000韩元。在停车场缴费机支付。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费4小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用光明G Tower地下车库。停地下3或4层时，请乘D14柱对面的电梯。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>进影厅之前在大厅登记。 在地下1层大厅的平板上使用「셀프 주차 등록」。 可以先记下车牌号。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 광명시 소하로 190, 광명 G타워 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影 | 免费4小时。 |
-| 超时 | 每30分钟1,000韩元。 |
+如已登记优惠，停4小时30分钟需付1,000韩元。在停车场缴费机支付。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="电梯在D14柱对面的门后。" loading="lazy" decoding="async">

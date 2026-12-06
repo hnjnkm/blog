@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 
 ## ① 停车怎么收费？
 
-只用影院优惠，若结算时长为3小时30分钟，需付1,000韩元。官方还列出基础免费30分钟，商场消费优惠叠加后最多免费6小时。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每30分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>当前仅可使用地上停车场。 影院官方说明 Homeplus 区域未营业，地下停车场不可用。 导航输入「청암로17번길 17」，停在地上3层、4层更方便进影院。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>纸票和手机票均使用票底的停车条码。 自助机在3层大厅、4层影厅入口通道及各停车楼层入口。 手机票请打开「바로티켓」底部的停车条码。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 파주시 청암로17번길 17</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 当天观影并验证 | 免费3小时。 |
-| 超时 | 每30分钟1,000韩元。 |
+只用影院优惠，若结算时长为3小时30分钟，需付1,000韩元。官方还列出基础免费30分钟，商场消费优惠叠加后最多免费6小时。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unjeong-entry.webp" width="1280" height="720" alt="当前仅可使用地上停车场。" loading="lazy" decoding="async">

@@ -24,12 +24,18 @@ CGV 경기광주는 2층 무인정산기에서 티켓을 인증하면 영화 관
 
 ## ① 3시간을 넘기면 얼마인가요?
 
-할인 적용 후 정산 시간이 3시간 20분이면 초과요금은 2,000원입니다. 무료 시간의 기산점과 부분 단위 정산 방식은 지점 안내에 별도로 명시되어 있지 않습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>건물 지하 1~3층에 115면이 있습니다. 내비에 ‘경기도 광주시 중앙로 89-6’을 입력하고 CGV 건물의 지하 주차장 표지를 확인합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>티켓판매기 왼쪽의 무인정산기에서 인증합니다. 종이 티켓은 아래쪽 바코드, CGV 앱 모바일 티켓은 QR코드를 읽힙니다. 상영관에서 나오면 차로 내려가기 전에 2층에서 인증을 마칩니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 광주시 중앙로 89-6</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 관람 시 | 3시간 무료입니다. |
-| 초과 | 10분당 1,000원입니다. |
+할인 적용 후 정산 시간이 3시간 20분이면 초과요금은 2,000원입니다. 무료 시간의 기산점과 부분 단위 정산 방식은 지점 안내에 별도로 명시되어 있지 않습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/ggwangju-entry.webp" width="1280" height="720" alt="건물 지하 1~3층에 115면이 있습니다." loading="lazy" decoding="async">

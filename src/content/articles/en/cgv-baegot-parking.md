@@ -26,12 +26,18 @@ CGV Baegot gives 3 hours free after ticket validation at the machine or in the a
 
 ## ① How much is extra time?
 
-If the system counts 3 hours and 20 minutes, the extra cost is ₩2,000. The branch does not specify the start of the allowance or partial-interval rounding.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Approach Venice Square via the road into Lotte Mart parking. Search CGV 배곧 or 베니스스퀘어. The approach is on the Lotte Mart side, but the cinema lists B1 and B2 of Venice Square as the parking floors.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use either a paper ticket at the machine or a mobile ticket in the app. For paper tickets, scan the bottom barcode via 주차인증 on the ticket machine. On a mobile ticket in the CGV app, open the parking validation menu.</td></tr>
+    <tr><th scope="row">Address</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7~8층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie ticket | Three hours free. |
-| Extra time | ₩1,000 per 10 minutes. |
+If the system counts 3 hours and 20 minutes, the extra cost is ₩2,000. The branch does not specify the start of the allowance or partial-interval rounding.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/baegot-entry.webp" width="1280" height="720" alt="Approach Venice Square via the road into Lotte Mart parking." loading="lazy" decoding="async">

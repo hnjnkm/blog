@@ -26,12 +26,18 @@ Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 
 
 ## ① Parking rates
 
-Allow time for the parking lift before and after the film.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>With a same-day ticket, up to 3 hours from entry costs ₩4,000.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 15 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Set navigation to 능동로 289. The garage uses a mechanical lift and cannot take tall SUVs or RVs.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Show the same-day ticket when paying at the garage. If you enter at 2 p.m. and leave at 5:30 p.m., you pay ₩6,000.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 광진구 능동로 289</td></tr>
+  </tbody>
+</table>
 
-| Item | Details |
-| --- | --- |
-| Parking | Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park. |
-| Navigation | 메가박스 군자 · 능동로 289 |
+Allow time for the parking lift before and after the film.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="Set navigation to 능동로 289. The garage uses a mechanical lift and cannot take tall SUVs or RVs. Ask the operator about your specific model." loading="lazy" decoding="async">

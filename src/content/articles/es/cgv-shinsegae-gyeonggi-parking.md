@@ -26,10 +26,16 @@ Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000 en fines de semana o festivos. La gratuidad es temporal. |
-| Navegación | CGV 신세계경기 · 포은대로 536 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con validación, 3 h desde la entrada son gratis entre semana y cuestan ₩1.000 en fines de semana o festivos. La oferta entre semana es temporal.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>La planta 8 del edificio de parking conecta con la 6 de los grandes almacenes. Sube hasta la 9.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Después de ver la película, escanea el código en el cajero del parking. Los recibos del bar no suman tiempo.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 수지구 포은대로 536, 신세계백화점 9층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

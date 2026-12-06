@@ -26,12 +26,18 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 
 ## ① 停车超过3小时怎么收费？
 
-若系统计时3小时20分钟，优惠后合计5,000韩元。停车费只接受刷卡。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>3小时3,000韩元。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>Homeplus 大楼地下3至6层可停车，限高2.1米。 导航输入首尔江东区「양재대로 1571」。 周末和公共假日也可进出。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>散场后，到4层大厅电梯前扫横幅上的二维码。 打开网页后查询车辆，按观影优惠价结算再离场。 如果按原价缴费出场，影院不予退款。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 강동구 양재대로 1571, 홈플러스 4층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影后按优惠价缴费 | 3小时3,000韩元。 |
-| 超时 | 每10分钟1,000韩元。 |
+若系统计时3小时20分钟，优惠后合计5,000韩元。停车费只接受刷卡。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="Homeplus 大楼地下3至6层可停车，限高2.1米。" loading="lazy" decoding="async">

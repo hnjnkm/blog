@@ -24,12 +24,18 @@ coverCaption: "당일 영화표를 정산할 때 제시하면 입차 기준 3시
 
 ## ① 주차 요금
 
-기계식 주차장 조작과 차량 인수 시간을 상영 전후 일정에 넣어두면 좋습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 티켓을 제시하면 입차부터 3시간까지 4,000원입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>15분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>내비에서 능동로 289를 확인합니다. 기계식 주차장이라 차체가 높은 SUV·RV는 받지 않습니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>당일 영화 티켓을 주차장 정산 때 보여줍니다. 14시에 입차해 17시 30분에 출차하면 4,000원에 2,000원을 더해 6,000원입니다.</td></tr>
+    <tr><th scope="row">주소</th><td>서울 광진구 능동로 289</td></tr>
+  </tbody>
+</table>
 
-| 항목 | 조건 |
-| --- | --- |
-| 주차 요금 | 당일 영화표를 정산할 때 제시하면 입차 기준 3시간까지 4,000원입니다. 초과는 15분당 1,000원이고 높은 SUV·RV는 이용할 수 없습니다. |
-| 내비 검색 | 메가박스 군자 · 능동로 289 |
+기계식 주차장 조작과 차량 인수 시간을 상영 전후 일정에 넣어두면 좋습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="차량을 기계식으로 입고합니다." loading="lazy" decoding="async">

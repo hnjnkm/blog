@@ -24,12 +24,18 @@ coverCaption: "메가박스 광명소하는 관람 시 4시간 무료입니다. 
 
 ## ① 4시간 이후에는 얼마인가요?
 
-할인 적용 후 4시간 30분을 주차했다면 추가 30분에 1,000원입니다. 초과요금은 주차장 정산기에서 냅니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>4시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>광명 G타워 지하주차장을 이용합니다. 지하 3·4층에서는 D14 기둥 맞은편 엘리베이터를 이용합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>상영관에 들어가기 전 지하 1층 로비에서 등록합니다. 로비 태블릿의 ‘셀프 주차 등록’을 이용합니다. 주차 후 차량번호를 확인해 두면 로비에서 바로 등록할 수 있습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 광명시 소하로 190, 광명 G타워 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 관람 | 4시간 무료입니다. |
-| 초과 | 30분당 1,000원입니다. |
+할인 적용 후 4시간 30분을 주차했다면 추가 30분에 1,000원입니다. 초과요금은 주차장 정산기에서 냅니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/soha-entry.webp" width="1280" height="720" alt="D14 기둥 맞은편에 영화관으로 올라가는 엘리베이터가 있습니다." loading="lazy" decoding="async">

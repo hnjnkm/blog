@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 
 ## ① 駐車料金はいくらですか？
 
-映画の割引だけで3時間30分停めた場合、超過料金は1,000ウォンです。公式案内では最初の30分が無料で、モールの購入分と合わせると最大6時間無料です。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>現時点では地上駐車場のみ利用できます。 公式案内はホームプラスの区画が営業しておらず、地下は利用できないとしています。 ナビには「청암로17번길 17」と入力します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>紙とモバイル、どちらもチケット下部の駐車券バーコードを使います。 無人精算機は3階ロビー、4階の入場通路、各駐車階入口にあります。 モバイルでは「바로티켓」下部の駐車用バーコードを開きます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 파주시 청암로17번길 17</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 当日の鑑賞と認証 | 3時間無料です。 |
-| 超過 | 30分ごとに1,000ウォンです。 |
+映画の割引だけで3時間30分停めた場合、超過料金は1,000ウォンです。公式案内では最初の30分が無料で、モールの購入分と合わせると最大6時間無料です。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unjeong-entry.webp" width="1280" height="720" alt="現時点では地上駐車場のみ利用できます。" loading="lazy" decoding="async">

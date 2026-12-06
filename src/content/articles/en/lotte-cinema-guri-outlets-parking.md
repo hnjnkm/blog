@@ -26,12 +26,18 @@ Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is �
 
 ## ① Parking rates
 
-Twenty minutes beyond the film allowance costs ₩1,000.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Same-day viewers get 3 hours free in B2–B5 with a ticket barcode.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen. Prepay on level 7, by the B2–B3 lifts, or by the B2–B5 escalators.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 구리시 동구릉로136번길 47, 롯데아울렛 7층</td></tr>
+  </tbody>
+</table>
 
-| Item | Details |
-| --- | --- |
-| Parking | Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes. |
-| Navigation | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+Twenty minutes beyond the film allowance costs ₩1,000.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="Turn left between No Brand (노브랜드) and the outlet. On B2–B5, park near zones A–C 7. From B4 or B5, take the escalator to B3 and change to the lift." loading="lazy" decoding="async">

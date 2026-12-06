@@ -26,12 +26,18 @@ translationKey: "megabox-gunja-parking"
 
 ## ① 駐車料金
 
-上映前後は機械式駐車場での入出庫時間も見込んでおきます。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の映画券で入庫から3時間まで4,000ウォンです。</td></tr>
+    <tr><th scope="row">超過料金</th><td>15分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ナビは능동로 289に設定します。 機械式のため背の高い車は入庫できません。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>駐車場の精算時に当日の映画券を提示します。 14時入庫、17時30分出庫なら合計6,000ウォンです。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 광진구 능동로 289</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 駐車料金 | 精算時に当日の映画券を提示すると入庫から3時間4,000ウォン、その後15分1,000ウォンです。車高の高いSUV・RVは利用できません。 |
-| ナビ検索 | 메가박스 군자 · 능동로 289 |
+上映前後は機械式駐車場での入出庫時間も見込んでおきます。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="ナビは능동로 289に設定します。機械式のため背の高い車は入庫できません。車種ごとの可否は運営会社に確認します。" loading="lazy" decoding="async">

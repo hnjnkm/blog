@@ -26,12 +26,18 @@ CGV Baegot da 3 horas gratis con validación en la máquina o en la app. Despué
 
 ## ① ¿Cuánto cuesta exceder las tres horas?
 
-Si el sistema cuenta 3 horas y 20 minutos, el exceso cuesta 2.000 wones. La sucursal no indica desde cuándo cuenta el periodo gratuito ni cómo redondea las fracciones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa la vía que lleva al aparcamiento de Lotte Mart. Busca CGV 배곧 o 베니스스퀘어. El acceso está del lado de Lotte Mart y las plantas indicadas para aparcar son B1 y B2 de Venice Square.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Puedes usar la máquina de entradas o la app de CGV. Para papel, escanea el código de barras inferior en la opción 주차인증 de la máquina. En el móvil, abre la entrada de CGV y busca la validación de aparcamiento.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기도 시흥시 정왕동 상5-1-3 BL, 베니스스퀘어 7~8층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada validada | Tres horas gratis. |
-| Exceso | 1.000 wones por cada 10 minutos. |
+Si el sistema cuenta 3 horas y 20 minutos, el exceso cuesta 2.000 wones. La sucursal no indica desde cuándo cuenta el periodo gratuito ni cómo redondea las fracciones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/baegot-entry.webp" width="1280" height="720" alt="Usa la vía que lleva al aparcamiento de Lotte Mart." loading="lazy" decoding="async">

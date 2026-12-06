@@ -24,12 +24,18 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
 
 ## ① 주차비와 결제 방법은 무엇인가요?
 
-14시 입차 후 17시 30분 출차라면 관람 할인 적용 시 1,500원입니다. 초과요금은 신용카드만 받습니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 1,500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>지하 1~3층에 주차하고 5층 로비로 올라갑니다. 내비에는 ‘의정부시 오목로205번길 55’ 또는 ‘메가박스 의정부민락’을 입력합니다. 건물에 도착하면 메가타워 지하 주차장 안내를 따릅니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>5층 통합 매표·매점에 당일 영화표를 보여줍니다. 상영관 입장층은 상영관 번호에 따라 6층 또는 8층이므로, 상영관으로 바로 올라가기 전에 5층에서 인증을 받으면 다시 내려오는 수고를 줄일 수 있습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 관람 인증 | 입차부터 3시간 무료입니다. |
-| 초과 | 30분당 1,500원입니다. |
+14시 입차 후 17시 30분 출차라면 관람 할인 적용 시 1,500원입니다. 초과요금은 신용카드만 받습니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="지하 1~3층에 주차하고 5층 로비로 올라갑니다." loading="lazy" decoding="async">

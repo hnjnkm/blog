@@ -26,13 +26,18 @@ Megabox Byeolnae gives 3 hours free in the basement garage if you show your same
 
 ## ① What does extra parking cost?
 
-If the system counts 3 hours and 30 minutes, the extra charge after validation is ₩1,500. The branch lists a ₩20,000 cap per 24 hours from entry.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free in the building garage.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 min. ₩20,000 from entry.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park underneath the cinema at 19 Dumul-ro. Search 메가박스 별내 or 두물로 19. The branch does not specify the driveway or individual basement floor, so follow the signs on arrival.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Take your same-day ticket to the level 6 ticket counter or concessions. Screens are on levels 6 and 7, but the parking registration desk is on level 6. The cinema says charges paid without validation cannot be refunded.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 남양주시 두물로 19</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Same-day ticket validation | Three hours free in the building garage. |
-| Extra time | ₩500 per 10 min. |
-| 24-hour cap | ₩20,000 from entry. |
+If the system counts 3 hours and 30 minutes, the extra charge after validation is ₩1,500. The branch lists a ₩20,000 cap per 24 hours from entry.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="Park underneath the cinema at 19 Dumul-ro." loading="lazy" decoding="async">

@@ -26,12 +26,18 @@ Lotte Cinema Paju Unjeong da 3 horas gratis. Usa las plazas sobre rasante y sal 
 
 ## ① ¿Cuánto cuesta aparcar?
 
-Con el descuento del cine, si el sistema cuenta 3 horas y 30 minutos, pagas 1.000 wones. La sucursal también indica 30 minutos iniciales gratis y hasta seis horas si combinas descuentos del centro comercial.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 30 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Actualmente solo se puede aparcar en las plantas sobre rasante. Busca 청암로17번길 17. La sucursal indica que la zona de Homeplus no está operativa y el garaje subterráneo no se puede usar.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Escanea el código de aparcamiento en la parte inferior de la entrada. Las máquinas están en el vestíbulo de la planta 3, el acceso a las salas en la planta 4 y las entradas de cada planta de aparcamiento. En el móvil, abre el código al pie de 바로티켓.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 청암로17번길 17</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada validada | Tres horas gratis. |
-| Tiempo adicional | 1.000 wones por cada 30 minutos. |
+Con el descuento del cine, si el sistema cuenta 3 horas y 30 minutos, pagas 1.000 wones. La sucursal también indica 30 minutos iniciales gratis y hasta seis horas si combinas descuentos del centro comercial.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/unjeong-entry.webp" width="1280" height="720" alt="Actualmente solo se puede aparcar en las plantas sobre rasante." loading="lazy" decoding="async">

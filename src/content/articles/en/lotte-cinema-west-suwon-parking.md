@@ -26,12 +26,18 @@ Lotte Cinema West Suwon gives 3 hours free when you register four plate digits o
 
 ## ① How much is extra time?
 
-If the system counts 3 hours and 40 minutes, the extra charge is ₩1,500.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 for the first 30 min, then ₩500 per 10 min.</td></tr>
+    <tr><th scope="row">Car park</th><td>The garage entrance is behind Leaders Building. Search for 219 Geumgok-ro (금곡로 219). Park on B1, B2 or B3 and take the lift to the cinema on levels 9 and 10.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the level 10 Sweet Shop tablet to enter the car’s four plate digits. Register when you arrive for the film. The branch lists the tablet on level 10, even if you are headed to level 9 first.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Registered movie visit | Three hours free. |
-| Extra time | ₩1,000 for the first 30 min, then ₩500 per 10 min. |
+If the system counts 3 hours and 40 minutes, the extra charge is ₩1,500.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/seosuwon-entry.webp" width="1280" height="720" alt="The garage entrance is behind Leaders Building." loading="lazy" decoding="async">

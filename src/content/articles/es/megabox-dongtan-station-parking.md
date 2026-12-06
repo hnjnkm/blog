@@ -26,10 +26,16 @@ Registra el coche antes de la sesión para obtener 4 h de descuento desde la ent
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada. El exceso cuesta ₩1.000 por 10 min. |
-| Navegación | 메가박스 동탄역 · 동탄오산로 29 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Busca 동탄역 메가박스 en el navegador y entra al garaje comercial (상가 주차장) de B2. Los parkings residenciales no tienen descuento.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Antes de la proyección, regístrate en el portátil del pasillo de acceso (입장로). El cajero de B2 no valida el descuento.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 화성시 동탄오산로 29</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

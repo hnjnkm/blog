@@ -24,12 +24,18 @@ coverCaption: "당일 영화 관람은 아울렛 지하 2~5층에서 3시간 무
 
 ## ① 주차 요금
 
-무료 시간보다 20분 더 주차했다면 영화 할인만으로는 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>노브랜드 건물과 아울렛 사이로 좌회전합니다. 지하 2–5층 A~C 7구역이 영화관과 가깝습니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>앱 바로티켓 하단 또는 종이 티켓 하단의 주차권 바코드를 사용합니다. 사전정산기는 7층, 지하 2–3층 엘리베이터 앞과 지하 2–5층 에스컬레이터 앞에 있습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 구리시 동구릉로136번길 47, 롯데아울렛 7층</td></tr>
+  </tbody>
+</table>
 
-| 항목 | 조건 |
-| --- | --- |
-| 주차 요금 | 당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다. |
-| 내비 검색 | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+무료 시간보다 20분 더 주차했다면 영화 할인만으로는 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/guri-entry.webp" width="1280" height="720" alt="지하 4–5층은 지하 3층에서 환승합니다." loading="lazy" decoding="async">

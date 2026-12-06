@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 
 ## ① 駐車料金
 
-映画の無料枠を20分超えると1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ノーブランド（노브랜드）とアウトレットの間を左折します。 地下2〜5階のA〜Cの7区画が便利です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。 精算機は7階、地下2・3階のエレベーター前、地下2〜5階のエスカレーター前にあります。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 구리시 동구릉로136번길 47, 롯데아울렛 7층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 駐車料金 | 当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。 |
-| ナビ検索 | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+映画の無料枠を20分超えると1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="ノーブランド（노브랜드）とアウトレットの間を左折します。地下2〜5階のA〜Cの7区画が便利です。地下4・5階からは地下3階でエレベーターへ乗り換えます。" loading="lazy" decoding="async">

@@ -26,13 +26,18 @@ Megabox 龙仁科技谷观影并在售票处登记可免费停车3小时。工�
 
 ## ① 工作日18点规则从什么时候算？
 
-工作日17:50进场，即使18点以后才离开，也不符合傍晚免费进场的条件。观影者可在售票处登记3小时优惠。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>观影并在售票处登记 · 免费3小时。 工作日18点起进场、周末及公共假日 · 官方说明可免费停车。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方未公布超时单价。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用园区地下车库，影院在A栋地下1层。 导航输入「구성로 357」。 官方未标明车库入口的具体位置，到达后请跟随地下停车标识。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>请到A栋地下1层的售票处登记。 若要用观影3小时优惠，离场前须完成车辆登记。 可以事先记下车牌。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 기흥구 구성로 357, 용인테크노밸리 A동 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| 情况 | 停车条件 |
-| --- | --- |
-| 观影并在售票处登记 | 免费3小时。 |
-| 工作日18点起进场、周末及公共假日 | 官方说明可免费停车。 |
-| 超过观影优惠时长 | 官方未公布超时单价。 |
+工作日17:50进场，即使18点以后才离开，也不符合傍晚免费进场的条件。观影者可在售票处登记3小时优惠。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongintech-entry.webp" width="1280" height="720" alt="使用园区地下车库，影院在A栋地下1层。" loading="lazy" decoding="async">

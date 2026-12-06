@@ -26,12 +26,18 @@ translationKey: "cgv-starfield-city-wirye-parking"
 
 ## ① 停车费用
 
-影院未列出免费时长上限或超时费。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>停车免费，无须登记车辆。</td></tr>
+    <tr><th scope="row">超时费</th><td>官方指引注明停车免费，未列出超时费。</td></tr>
+    <tr><th scope="row">停车场</th><td>影院在商场5至8层，官方建议使用地面停车场。   22点后前往地下4至6层，请乘3号厅的6号或7号电梯。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>出场时无须扫描电影票。 22点后去地面1层，请乘影院内的4号或5号电梯。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 停车费 | 停车免费，无须登记车辆。22点后前往地下4至6层，请乘3号厅的6号或7号电梯。 |
-| 导航搜索 | CGV 스타필드시티위례 · 위례대로 200 |
+影院未列出免费时长上限或超时费。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="影院在商场5至8层，官方建议使用地面停车场。" loading="lazy" decoding="async">

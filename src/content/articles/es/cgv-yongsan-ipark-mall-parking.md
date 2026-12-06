@@ -26,10 +26,16 @@ Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y 7. Son 3 h gratis y ₩1.500 por 10 min extra. |
-| Navegación | CGV 용산아이파크몰 · 한강대로23길 55 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>La entrada del día da 3 h gratis al validarla.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa los aparcamientos Luna o Sol (달/해주차장), entre las plantas 4 y 5.5. Fuera del horario comercial, entra por Fashion Park (패션파크) en la planta 4 y sube a la 6.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7.</td></tr>
+    <tr><th scope="row">Dirección</th><td>서울 용산구 한강대로23길 55, 아이파크몰 6층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongsan-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

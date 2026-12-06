@@ -26,12 +26,18 @@ Megabox Misa Riverside da 3 horas gratis con registro en la planta 4. Luego cobr
 
 ## ① ¿Cuánto cuesta el tiempo adicional?
 
-Si entras a las 14:00 y sales a las 17:20, los 20 minutos de exceso cuestan 1.000 wones tras aplicar el descuento.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis desde la entrada.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Sigue las señales del garaje de 미사강변중앙로 218. La ficha oficial no indica las plantas.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Se registra en la taquilla de la planta 4. Las salas están en la quinta planta. Pasa antes por la taquilla con la matrícula y confirma el registro para que se aplique el descuento.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 하남시 미사강변중앙로 218</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada y matrícula registrada | Tres horas gratis desde la entrada. |
-| Exceso | 500 wones por cada 10 minutos. |
+Si entras a las 14:00 y sales a las 17:20, los 20 minutos de exceso cuestan 1.000 wones tras aplicar el descuento.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-entry.webp" width="1280" height="720" alt="El cine está en 미사강변중앙로 218, Hanam." loading="lazy" decoding="async">

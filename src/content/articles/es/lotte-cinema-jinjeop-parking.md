@@ -26,12 +26,18 @@ Lotte Cinema Jinjeop da 3 horas gratis al validar el tique de aparcamiento en la
 
 ## ① ¿Cuánto se paga por el exceso?
 
-Si el sistema cuenta 3 horas y 30 minutos, el exceso validado cuesta 2.000 wones. El cine no publica la hora desde la que cuenta el periodo gratuito ni el redondeo.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 15 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el sótano de Raeil Star y sube a la novena planta. Busca 롯데시네마 진접 o 해밀예당1로 36 en el navegador. Lleva contigo el tique del aparcamiento al salir del coche.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Presenta el tique de aparcamiento en el Sweet Shop de la novena planta. En esta sucursal el código de barras de la entrada del cine no valida el aparcamiento. Pasa por 스위트샵 antes de bajar al coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 남양주시 진접읍 해밀예당1로 36, 래일스타 9층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Tras validar | Tres horas gratis. |
-| Exceso | 1.000 wones por cada 15 minutos. |
+Si el sistema cuenta 3 horas y 30 minutos, el exceso validado cuesta 2.000 wones. El cine no publica la hora desde la que cuenta el periodo gratuito ni el redondeo.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-entry.webp" width="1280" height="720" alt="Usa el sótano de Raeil Star y sube a la novena planta." loading="lazy" decoding="async">

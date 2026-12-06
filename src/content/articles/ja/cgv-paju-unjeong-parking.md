@@ -26,13 +26,18 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 
 ## ① 6時間無料の内訳は？
 
-精算上6時間20分なら、認証後の超過料金は1,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>モール基本 · 4時間無料です。 鑑賞後の認証 · 2時間追加で最大6時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>目的地はメイン棟「빌리지 센트럴」のC HALLです。 「와석순환로515번길 70」をナビで検索し、地下1〜2階に停めます。 別棟のC棟ではなく、C HALLの1〜4号エレベーターで4階へ向かいます。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後に地下駐車場の無人精算機を使います。 紙チケットかモバイルチケットを読み取らせ、2時間追加されているか確認します。 認証せずに出庫して支払った料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 파주시 와석순환로515번길 70, 스타필드빌리지 운정 4층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| モール基本 | 4時間無料です。 |
-| 鑑賞後の認証 | 2時間追加で最大6時間無料です。 |
-| 超過 | 10分ごとに500ウォンです。 |
+精算上6時間20分なら、認証後の超過料金は1,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvunjeong-entry.webp" width="1280" height="720" alt="目的地はメイン棟「빌리지 센트럴」のC HALLです。" loading="lazy" decoding="async">

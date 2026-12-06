@@ -26,13 +26,18 @@ translationKey: "megabox-byeolnae-parking"
 
 ## ① 超過料金と24時間の上限は？
 
-精算上3時間30分なら、割引後の超過料金は1,500ウォンです。上限は入庫から24時間で20,000ウォンです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>建物地下で3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォンです。 入庫から24時間で20,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>映画館が入る建物の地下です。 ナビには「메가박스 별내」または「두물로 19」と入力します。 入口や地下の階は現地の案内表示を確認します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>6階の窓口か売店で当日のチケットを提示します。 上映室は6・7階ですが、駐車登録は6階です。 登録せずに支払った料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 남양주시 두물로 19</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 当日の映画鑑賞と登録 | 建物地下で3時間無料です。 |
-| 超過 | 10分ごとに500ウォンです。 |
-| 上限 | 入庫から24時間で20,000ウォンです。 |
+精算上3時間30分なら、割引後の超過料金は1,500ウォンです。上限は入庫から24時間で20,000ウォンです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="映画館が入る建物の地下です。" loading="lazy" decoding="async">

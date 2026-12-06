@@ -26,12 +26,18 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 
 ## ① 料金と支払い方法は？
 
-14時から17時30分まで停めて認証した場合は1,500ウォンです。支払いはクレジットカードのみです。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,500ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>メガタワーの地下1〜3階に停めます。 「오목로205번길 55」をナビに入力します。 「메가타워」の地下駐車場に入り、5階のロビーに上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>5階のチケット・売店カウンターで提示します。 当日の映画チケットを見せて認証します。 上映室への入口は6階または8階なので、先に5階に寄ると戻らずに済みます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞と認証 | 入庫から3時間無料です。 |
-| 超過 | 30分ごとに1,500ウォンです。 |
+14時から17時30分まで停めて認証した場合は1,500ウォンです。支払いはクレジットカードのみです。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="メガタワーの地下1〜3階に停めます。" loading="lazy" decoding="async">

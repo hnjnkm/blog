@@ -26,10 +26,16 @@ translationKey: "megabox-dongtan-station-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 上映前に入口通路で登録すると入庫から4時間の割引が受けられます。超過は10分1,000ウォンです。 |
-| ナビ検索 | 메가박스 동탄역 · 동탄오산로 29 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>上映前に入口通路で登録すると入庫から4時間の割引が受けられます。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ナビで동탄역 메가박스を検索し、地下2階の商業用駐車場（상가 주차장）に入ります。 集合住宅やオフィステルの駐車場は対象外です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>入場後、上映前に通路（입장로）のノートパソコンで登録します。 地下2階の精算機では割引登録できません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 화성시 동탄오산로 29</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

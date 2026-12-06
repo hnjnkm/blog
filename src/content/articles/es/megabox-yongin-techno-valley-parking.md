@@ -26,13 +26,18 @@ Megabox Yongin Techno Valley da 3 horas gratis con registro. También es gratis 
 
 ## ① ¿Cuándo se aplica la regla de las 18:00?
 
-Si entras un día laborable a las 17:50, quedarte hasta después de las 18:00 no cumple la condición de entrada por la tarde. Si vas al cine, registra el coche en taquilla para aplicar las tres horas gratis.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Sesión y registro en taquilla · Tres horas gratis. Entrada desde las 18:00 entre semana, fines de semana y festivos · Aparcamiento gratuito según la sucursal.</td></tr>
+    <tr><th scope="row">Recargo</th><td>La sucursal no indica la tarifa.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa el garaje subterráneo y busca el cine en B1 del edificio A. Introduce 구성로 357, Giheung-gu, Yongin. La sucursal no identifica el acceso de vehículos, así que sigue las señales del garaje.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>En la taquilla del cine, en B1 del edificio A. Si usas las tres horas para espectadores, facilita la matrícula y completa el registro antes de salir.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 용인시 기흥구 구성로 357, 용인테크노밸리 A동 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| Situación | Condición |
-| --- | --- |
-| Sesión y registro en taquilla | Tres horas gratis. |
-| Entrada desde las 18:00 entre semana, fines de semana y festivos | Aparcamiento gratuito según la sucursal. |
-| Tiempo adicional con la oferta de cine | La sucursal no indica la tarifa. |
+Si entras un día laborable a las 17:50, quedarte hasta después de las 18:00 no cumple la condición de entrada por la tarde. Si vas al cine, registra el coche en taquilla para aplicar las tres horas gratis.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/yongintech-entry.webp" width="1280" height="720" alt="Usa el garaje subterráneo y busca el cine en B1 del edificio A." loading="lazy" decoding="async">

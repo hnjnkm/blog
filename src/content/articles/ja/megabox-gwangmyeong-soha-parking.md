@@ -26,12 +26,18 @@ translationKey: "megabox-gwangmyeong-soha-parking"
 
 ## ① 超過料金はいくらですか？
 
-割引後、4時間30分駐車した場合は1,000ウォンです。駐車場の精算機で払います。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>4時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>30分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>光明Gタワー地下に駐車し、地下3・4階からは柱D14の向かいのエレベーターを使います。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映室に入る前に地下1階で登録します。 ロビーのタブレットで「셀프 주차 등록」を選びます。 車両番号を控えておくと便利です。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 광명시 소하로 190, 광명 G타워 지하 1층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画鑑賞 | 4時間無料です。 |
-| 超過 | 30分ごとに1,000ウォンです。 |
+割引後、4時間30分駐車した場合は1,000ウォンです。駐車場の精算機で払います。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/soha-entry.webp" width="1280" height="720" alt="D14の柱の向かいにエレベーターへの扉があります。" loading="lazy" decoding="async">

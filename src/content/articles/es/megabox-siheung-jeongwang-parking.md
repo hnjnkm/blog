@@ -26,12 +26,18 @@ Megabox Siheung Jeongwang da 3 horas gratis al validar en la décima planta. Des
 
 ## ① ¿Cuánto cuesta superar las tres horas?
 
-Si el sistema cuenta 3 horas y 20 minutos, pagas 2.000 wones por el exceso. El cine no indica cuándo empieza el periodo gratuito ni cómo cobra las fracciones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Hay plazas en B1 y en las plantas 6 a 8. Busca 성담스퀘어 o 정왕대로 210. Si el sótano está lleno, comprueba las plantas de aparcamiento superiores.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Usa la máquina de aparcamiento en la planta 10. Las salas y el puesto de comida también están en esa planta. Valida antes de regresar al coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 시흥시 정왕대로 210, 성담스퀘어 10층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada validada | Tres horas gratis. |
-| Tiempo adicional | 1.000 wones por cada 10 minutos. |
+Si el sistema cuenta 3 horas y 20 minutos, pagas 2.000 wones por el exceso. El cine no indica cuándo empieza el periodo gratuito ni cómo cobra las fracciones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/jeongwang-entry.webp" width="1280" height="720" alt="Hay plazas en B1 y en las plantas 6 a 8." loading="lazy" decoding="async">

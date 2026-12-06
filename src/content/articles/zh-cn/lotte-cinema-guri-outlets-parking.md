@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 
 ## ① 停车费用
 
-超过观影免费时长20分钟需付1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影可在地下2至5层免费停车3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>在No Brand（노브랜드）与奥特莱斯之间左转。 地下2至5层靠近A至C的7区较方便。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>使用手机바로티켓或纸质电影票底部的停车条码。 7层、地下2至3层电梯前、地下2至5层扶梯前均设有预结算机。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 구리시 동구릉로136번길 47, 롯데아울렛 7층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 停车费 | 当天观影可在地下2至5层免费停车3小时。用票上的条码结算，超时每10分钟500韩元。 |
-| 导航搜索 | 롯데시네마 구리아울렛 · 동구릉로136번길 47 |
+超过观影免费时长20分钟需付1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/guri-entry.webp" width="1280" height="720" alt="在No Brand（노브랜드）与奥特莱斯之间左转。地下2至5层靠近A至C的7区较方便。从地下4或5层先乘扶梯到地下3层再换电梯。" loading="lazy" decoding="async">

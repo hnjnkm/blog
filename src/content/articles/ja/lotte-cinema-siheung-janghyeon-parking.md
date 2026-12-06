@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-siheung-janghyeon-parking"
 
 ## ① 超過料金はいくらですか？
 
-精算上3時間20分なら2,000ウォンです。無料時間の起算点と端数の扱いは公式案内に記載されていません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>地下駐車場に入ったら右に進みます。 「장현능곡로 155」か「시흥플랑드르 주차장」をナビで検索します。 Aゲート付近に停めてエレベーターで6階へ上がります。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>上映室に入る前に登録を済ませます。 6階に着いたら駐車登録の場所を確認します。 未登録で支払った駐車料金は返金されません。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 시흥시 장현능곡로 155, 플랑드르 6층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 鑑賞前の登録 | 3時間無料です。 |
-| 超過 | 10分ごとに1,000ウォンです。 |
+精算上3時間20分なら2,000ウォンです。無料時間の起算点と端数の扱いは公式案内に記載されていません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="地下駐車場に入ったら右に進みます。" loading="lazy" decoding="async">

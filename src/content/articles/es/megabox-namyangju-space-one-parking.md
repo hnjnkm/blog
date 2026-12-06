@@ -26,10 +26,16 @@ Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.00
 
 ## ① ¿Cuánto cuesta aparcar?
 
-| Concepto | Detalles |
-| --- | --- |
-| Tarifa | Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.000 por 10 min extra. El acceso temprano depende del día. |
-| Navegación | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Valida la entrada del día para tener 3 h gratis desde el acceso.</td></tr>
+    <tr><th scope="row">Recargo</th><td>₩1.000 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El aparcamiento abre 30 min antes de la primera sesión. En fines de semana y festivos, antes de las 10:30, aparca en superficie cerca de SPACE B y camina a la puerta 4 de SPACE A. Fuera del horario comercial entre semana, o después de las 21:00 en festivos y fines de semana, usa la zona subterránea M y el vestíbulo 1.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Tras la película, valida la entrada del día en el cajero antes de salir. Cada entrada cubre un coche.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 남양주시 다산순환로 50, 현대프리미엄아울렛 스페이스원</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="La planta del parking puede ser distinta de la del cine." loading="lazy" decoding="async">

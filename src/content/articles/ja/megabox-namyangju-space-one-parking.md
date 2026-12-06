@@ -26,10 +26,16 @@ translationKey: "megabox-namyangju-space-one-parking"
 
 ## ① 駐車料金はいくらですか？
 
-| 項目 | 案内 |
-| --- | --- |
-| 料金 | 当日の映画券で精算すると入庫から3時間無料で、超過は10分1,000ウォンです。朝の駐車場所は曜日によって異なります。 |
-| ナビ検索 | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>当日の映画券で入庫から3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>最初の上映の30分前に開場します。 土日祝の10時30分前はSPACE B付近の地上に停め、SPACE Aの4番ゲートまで歩きます。 平日の営業時間外と土日祝の21時以降は地下M区画から1番ホールを利用します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>鑑賞後、出庫前に精算機で当日の映画券を認証します。 券1枚につき車1台で、3時間20分の駐車は2,000ウォンです。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 남양주시 다산순환로 50, 현대프리미엄아울렛 스페이스원</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="駐車階と映画館の階を確認します。" loading="lazy" decoding="async">

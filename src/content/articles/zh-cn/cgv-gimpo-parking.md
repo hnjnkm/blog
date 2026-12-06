@@ -26,13 +26,18 @@ CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。�
 
 ## ① 停车超过3小时多少钱？
 
-14:00进场、17:20出场，验证后的超时费为1,000韩元。出口可用信用卡或借记卡缴费。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>地下1至2层是商场专用停车区。 导航输入「풍무로 128」或「김포풍무웰라움퍼펙트시티」。 地下3至5层是公寓住户专用区。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>到5层售票机或CGV手机票页面验证。 App中的项目为「주차인증」。 出口自助机只能结算费用，不能办理免费停车验证。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 김포시 풍무로 128, 5층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并验证 | 进场起免费3小时。 |
-| 超时 | 每10分钟500韩元。 |
-| 短暂停留 | 大楼提供20分钟免费离场。 |
+14:00进场、17:20出场，验证后的超时费为1,000韩元。出口可用信用卡或借记卡缴费。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/pungmu-entry.webp" width="1280" height="720" alt="地下1至2层是商场专用停车区。" loading="lazy" decoding="async">

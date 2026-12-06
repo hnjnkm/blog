@@ -26,13 +26,18 @@ Megabox Byeolnae da 3 horas gratis en el garaje del edificio al presentar la ent
 
 ## ① ¿Cuánto cuesta el exceso y cuál es el máximo?
 
-Si el sistema cuenta 3 horas y 30 minutos, el exceso cuesta 1.500 wones con el descuento. Hay un máximo de 20.000 wones por 24 horas desde la entrada.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis en el garaje del edificio.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos. 20.000 wones en 24 horas desde la entrada.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>En el aparcamiento bajo el edificio del cine. Busca 메가박스 별내 o 두물로 19. La ficha oficial no especifica el acceso ni la planta del garaje.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Muestra la entrada del día en la taquilla o el puesto de comida de la planta 6. Las salas están en las plantas 6 y 7, pero el registro se hace en la 6. No se reembolsan los cargos pagados sin validar.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 남양주시 두물로 19</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Entrada del día validada | Tres horas gratis en el garaje del edificio. |
-| Exceso | 500 wones por cada 10 minutos. |
-| Máximo | 20.000 wones en 24 horas desde la entrada. |
+Si el sistema cuenta 3 horas y 30 minutos, el exceso cuesta 1.500 wones con el descuento. Hay un máximo de 20.000 wones por 24 horas desde la entrada.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="En el aparcamiento bajo el edificio del cine." loading="lazy" decoding="async">

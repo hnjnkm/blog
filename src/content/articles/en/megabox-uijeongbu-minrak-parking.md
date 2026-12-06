@@ -26,12 +26,18 @@ Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket vali
 
 ## ① How much is extra time and how do I pay?
 
-After validation, entering at 2 p.m. and leaving at 5:30 p.m. costs ₩1,500. Payment is by credit card only.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,500 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Park on B1, B2 or B3 and go to level 5. Navigate to 55 Omok-ro 205beon-gil (오목로205번길 55). Follow the Megatower (메가타워) basement parking signs.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use the combined ticket and concessions counter on level 5. Present your same-day ticket. Screens are entered from level 6 or 8, so stop on level 5 first to avoid doubling back.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 의정부시 오목로205번길 55, 메가타워 5층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Validated movie visit | Three hours free from entry. |
-| Extra time | ₩1,500 per 30 minutes. |
+After validation, entering at 2 p.m. and leaving at 5:30 p.m. costs ₩1,500. Payment is by credit card only.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-entry.webp" width="1280" height="720" alt="Park on B1, B2 or B3 and go to level 5." loading="lazy" decoding="async">

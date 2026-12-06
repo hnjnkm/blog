@@ -26,12 +26,18 @@ CGV京畿広州は2階の無人精算機で映画のチケットを認証する�
 
 ## ① 超過料金はいくらですか？
 
-精算上3時間20分なら、割引適用後の超過料金は2,000ウォンです。無料時間の起算と端数の扱いは公式案内に記載されていません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>建物の地下1〜3階に115台分あります。 ナビに「경기 광주시 중앙로 89-6」と入力し、到着後は映画館の建物の地下駐車場の表示を確認します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>2階の券売機の左にある無人精算機を使います。 紙のチケットは下部のバーコード、CGVアプリのモバイルチケットはQRコードを読み取ります。 車に戻る前に2階で済ませます。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 광주시 중앙로 89-6</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 料金 |
-| --- | --- |
-| 映画鑑賞 | 3時間無料です。 |
-| 超過 | 10分ごとに1,000ウォンです。 |
+精算上3時間20分なら、割引適用後の超過料金は2,000ウォンです。無料時間の起算と端数の扱いは公式案内に記載されていません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/ggwangju-entry.webp" width="1280" height="720" alt="建物の地下1〜3階に115台分あります。" loading="lazy" decoding="async">

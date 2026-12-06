@@ -26,10 +26,16 @@ Scan your ticket barcode at the pay station for 6 hours free from entry, then pa
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Scan your ticket barcode at the pay station for 6 hours free from entry, then pay ₩500 per 10 min. |
-| Navigation | 메가박스 금정AK플라자 · 엘에스로 143 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Viewers get 6 hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Take the road between Geumjeong Station Public Lot 1 (금정역 제1공영주차장) and Hillstate, then turn into the officetel garage on the left about 50 m in. Use HALL 4 by pillars 42 and 46 on B2 or B3.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Scan the parking barcode on your paper or mobile ticket at the pay station before exit. With validation, a 6-hour-20-minute stay costs ₩1,000.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 군포시 엘에스로 143, AK플라자 금정 1층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/geumjeong-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

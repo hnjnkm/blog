@@ -26,10 +26,16 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 
 ## ① 停车怎么收费？
 
-| 项目 | 说明 |
-| --- | --- |
-| 费用 | 验证电影票后，从入场起工作日免费3小时，周末和节假日3小时1,000韩元。工作日免费属于限时优惠。 |
-| 导航 | CGV 신세계경기 · 포은대로 536 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>验证电影票后，从入场起工作日免费3小时，周末和节假日3小时1,000韩元。 工作日免费为限时优惠。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>停车楼8层通道接到百货店6层，再上9层进入影院。 商场营业时间外，从主楼地下停车场入场并乘影院专用1至4号电梯。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>观影后在停车场缴费机扫描电影票条码。 小卖部收据不能叠加，未验证便离场的费用不退。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 용인시 수지구 포은대로 536, 신세계백화점 9층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">

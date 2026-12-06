@@ -24,12 +24,18 @@ coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를
 
 ## ① 초과 주차비는 얼마인가요?
 
-14시 입차 후 17시 20분에 출차하면 인증 기준 초과 20분에 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>미사강변중앙로 218 건물의 현장 주차 표지를 따릅니다. 공식 안내에는 세부 주차층이 표시되어 있지 않습니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>상영관은 5층이고, 주차 등록을 받는 매표소는 4층입니다. 5층 상영관으로 올라가기 전 4층 매표소에 들러 차량번호를 전달합니다. 직원에게 등록이 완료됐는지 확인합니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 하남시 미사강변중앙로 218</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 주차요금 |
-| --- | --- |
-| 관람 및 차량 등록 | 입차부터 3시간 무료입니다. |
-| 초과 | 10분당 500원입니다. |
+14시 입차 후 17시 20분에 출차하면 인증 기준 초과 20분에 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/misa-entry.webp" width="1280" height="720" alt="목적지는 미사강변중앙로 218입니다." loading="lazy" decoding="async">

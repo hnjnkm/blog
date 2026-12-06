@@ -24,12 +24,18 @@ CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 �
 
 ## ① 3시간을 넘기면 얼마인가요?
 
-14시에 입차해 17시 30분에 출차하면 할인 적용 후 1,000원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>차는 지하 1·2층에 두고 영화관이 있는 3층으로 올라갑니다. 내비에 ‘CGV 파주문산’이나 ‘파주시 문산읍 방촌로 1719-10’을 입력합니다. 건물에 도착하면 현장 지하 주차장 표지를 따라 진입합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>당일 관람 후 티켓판매기나 CGV 앱에서 인증합니다. 차를 빼기 전에 당일 관람 티켓으로 주차 인증을 마칩니다. 미인증 상태로 출차해 결제한 요금은 지점에서 환불하지 않습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 파주시 문산읍 방촌로 1719-10, 3층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 관람 후 인증 | 입차부터 3시간 무료입니다. |
-| 초과 | 30분당 1,000원입니다. |
+14시에 입차해 17시 30분에 출차하면 할인 적용 후 1,000원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/munsan-entry.webp" width="1280" height="720" alt="차는 지하 1·2층에 두고 영화관이 있는 3층으로 올라갑니다." loading="lazy" decoding="async">

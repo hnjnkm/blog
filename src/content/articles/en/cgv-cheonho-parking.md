@@ -26,12 +26,18 @@ CGV Cheonho charges ₩3,000 for 3 hours with QR payment on level 4 after the fi
 
 ## ① How much will I pay?
 
-If the system counts 3 hours and 20 minutes, the validated rate totals ₩5,000. Pay by card.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>₩3,000 for three hours.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>The Homeplus building garage occupies B3 to B6 and has a 2.1 m height limit. Navigate to 1571 Yangjae-daero (양재대로 1571), Gangdong-gu, Seoul. The garage is accessible on weekends and public holidays.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>After the film, find the QR banner by the lifts in the level 4 lobby. Scan it, look up your vehicle and pay the discounted rate on the web page before leaving. The branch says charges paid at the standard rate on exit cannot be refunded.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 강동구 양재대로 1571, 홈플러스 4층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Moviegoer rate paid after the film | ₩3,000 for three hours. |
-| Extra time | ₩1,000 per 10 minutes. |
+If the system counts 3 hours and 20 minutes, the validated rate totals ₩5,000. Pay by card.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/cheonho-entry.webp" width="1280" height="720" alt="The Homeplus building garage occupies B3 to B6 and has a 2.1 m height limit." loading="lazy" decoding="async">

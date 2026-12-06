@@ -26,12 +26,18 @@ Lotte Cinema Songtan offers 3 hours free after same-day registration. Use the le
 
 ## ① What happens after the three hours?
 
-If the system counts 3 hours and 40 minutes, extra time costs ₩800. Free time from other tenants cannot be combined.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 for the first 30 min, then ₩300 per 10 min.</td></tr>
+    <tr><th scope="row">Car park</th><td>Look below Gong Cha at street level. Navigate to 19 Gwangwangteukgu-ro (관광특구로 19), Pyeongtaek. The same driveway serves entry and exit.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Enter the four digits of your plate and select three hours free. Find a tablet behind the concessions counter on level 8 or by the auditorium entrance on level 6. Normal rates apply without registration.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 평택시 관광특구로 19, 8층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Registered movie visit | Three hours free. |
-| Extra time | ₩500 for the first 30 min, then ₩300 per 10 min. |
+If the system counts 3 hours and 40 minutes, extra time costs ₩800. Free time from other tenants cannot be combined.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/songtan-entry.webp" width="1280" height="720" alt="Look below Gong Cha at street level." loading="lazy" decoding="async">

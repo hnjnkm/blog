@@ -24,12 +24,18 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
 
 ## ① 3시간을 넘으면 얼마인가요?
 
-정산 기준 3시간 40분이면 초과 첫 30분 1,000원에 다음 10분 500원을 더해 1,500원입니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>첫 30분 1,000원, 이후 10분당 500원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>리더스빌딩 뒤편 주차장 입구로 들어갑니다. 내비에서 ‘롯데시네마 서수원’이나 ‘수원시 권선구 금곡로 219’를 검색합니다. 지하 1~3층에 주차하고 엘리베이터로 영화관이 있는 9~10층까지 이동합니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다. 관람하러 입장할 때 매점에 들러 등록합니다. 영화관이 9층에도 있지만 공식 안내가 명시한 등록 기기는 10층입니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 수원시 권선구 금곡로 219, 리더스빌딩 9~10층</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 당일 관람 차량 등록 | 3시간 무료입니다. |
-| 초과 | 첫 30분 1,000원, 이후 10분당 500원입니다. |
+정산 기준 3시간 40분이면 초과 첫 30분 1,000원에 다음 10분 500원을 더해 1,500원입니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/seosuwon-entry.webp" width="1280" height="720" alt="리더스빌딩 뒤편 주차장 입구로 들어갑니다." loading="lazy" decoding="async">

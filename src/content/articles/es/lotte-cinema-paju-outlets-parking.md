@@ -26,12 +26,18 @@ Lotte Cinema Paju Lotte Outlets ofrece tres horas gratis de aparcamiento a quien
 
 ## ① ¿Cuánto tiempo se puede aparcar gratis?
 
-El tiempo gratuito del cine y el horario del centro comercial se consultan por separado.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Con entrada del día tienes 3 h gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>El cine no publica la tarifa.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Se aparca en B1 o B2, debajo del cine. Introduce 파주시 문발로 284 en el navegador. Al llegar, busca la señal de Fashion Ville, edificio B (패션빌 B동), para encontrar el aparcamiento subterráneo.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Ten a mano la entrada o la reserva de ese día. La información oficial indica que debes ver una película ese día. Pregunta en la taquilla de la cuarta planta si hay que registrar la matrícula y desde cuándo cuentan las tres horas.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 파주시 문발로 284, 패션빌 B동 4층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Condición |
-| --- | --- |
-| Tiempo gratuito | Tres horas al ver una película ese día. |
-| Tiempo adicional | El cine no publica la tarifa. |
+El tiempo gratuito del cine y el horario del centro comercial se consultan por separado.
 
 Si el sistema cuenta 3 horas y 40 minutos, superas el tiempo gratis en 40 minutos. Pregunta cuánto cuesta ese exceso si también tienes previsto ir de compras.
 

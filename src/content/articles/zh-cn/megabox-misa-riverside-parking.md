@@ -26,12 +26,18 @@ Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时�
 
 ## ① 超时怎么收费？
 
-14:00进场、17:20出场，完成登记后，超出的20分钟收费1,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>进场起免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>请按미사강변중앙로 218现场的停车标识行驶。官方指引没有标明车库楼层。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>影厅在5层，登记在4层售票处。 上楼观影前可以先向售票处提供车牌号码，并确认登记成功。 未登记车辆不能享受影院停车优惠。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 하남시 미사강변중앙로 218</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 观影并登记车牌 | 进场起免费3小时。 |
-| 超时 | 每10分钟500韩元。 |
+14:00进场、17:20出场，完成登记后，超出的20分钟收费1,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-entry.webp" width="1280" height="720" alt="影院在河南市「미사강변중앙로 218」。" loading="lazy" decoding="async">

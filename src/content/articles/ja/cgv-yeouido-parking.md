@@ -28,12 +28,16 @@ translationKey: "cgv-yeouido-parking"
 
 ## ① 駐車料金と割引時間
 
-| 項目 | 内容 |
-| --- | --- |
-| 映画鑑賞時の割引 | 平日3時間1,500ウォン、土日祝3時間無料です。 |
-| 超過料金 | 10分ごとに1,000ウォンです。 |
-| 駐車場 | ソウル市永登浦区国際金融路10（국제금융로 10）、IFCモール地下5〜7階です。 |
-| 認証場所 | チケットまたは端末の「주차인증」を使います。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>平日3時間1,500ウォン、土日祝3時間無料です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに1,000ウォンです。</td></tr>
+    <tr><th scope="row">駐車場</th><td>ソウル市永登浦区国際金融路10（국제금융로 10）、IFCモール地下5〜7階です。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>チケットまたは端末の「주차인증」を使います。</td></tr>
+    <tr><th scope="row">住所</th><td>서울 영등포구 국제금융로 10, IFC몰 L3</td></tr>
+  </tbody>
+</table>
 
 映画の割引だけで3時間30分停めた場合、平日は4,500ウォン、土日祝は3,000ウォンです。
 

@@ -26,11 +26,16 @@ translationKey: "megabox-paju-geumchon-parking"
 
 ## ① 無料時間と超過料金
 
-| 項目 | 内容 |
-| --- | --- |
-| 映画鑑賞 | 登録後、入庫から最大3時間無料。 |
-| 超過 | 10分ごとに500ウォン。出庫時に精算。 |
-| 場所 | 建物地下1・2階。 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>登録後、入庫から最大3時間無料。</td></tr>
+    <tr><th scope="row">超過料金</th><td>10分ごとに500ウォン。出庫時に精算。</td></tr>
+    <tr><th scope="row">駐車場</th><td>建物地下1・2階。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>売り場で車両番号を登録します。 4階のチケット売り場（매표소）で車両番号を伝えます。 当日の予約情報も用意し、車に戻る前に認証を確認します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 파주시 중앙로 328, 4층</td></tr>
+  </tbody>
+</table>
 
 13時30分に入庫したら無料時間は16時30分までです。認証後、16時50分に出庫すると超過20分で1,000ウォンです。
 

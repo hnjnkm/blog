@@ -24,12 +24,18 @@ coverCaption: "메가박스 화곡은 출차할 때 1층 주차부스에서 영�
 
 ## ① 3시간이 넘으면 얼마인가요?
 
-14시 입차 후 17시 30분에 출차하는 경우 초과 30분에 2,000원입니다. 무료 주차는 영화표 한 장당 차량 한 대에 적용됩니다.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>입차부터 3시간 무료입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>30분당 2,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>메가스퀘어 건물의 지하주차장을 이용합니다. 내비에 ‘서울 강서구 화곡로 142’나 ‘메가박스 화곡’을 입력합니다. 주변 도로는 지점이 주차 금지 구역으로 안내하므로, 도로변 대신 건물 주차장 표지를 따릅니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>차로 나갈 때 1층 주차부스 정산소에서 제시합니다. 영화관 로비는 4층이지만 공식 안내에 나온 할인 확인 위치는 1층 출차 부스입니다. 차로 돌아가기 전에 영화표를 꺼내 둡니다.</td></tr>
+    <tr><th scope="row">주소</th><td>서울 강서구 화곡로 142, 메가스퀘어</td></tr>
+  </tbody>
+</table>
 
-| 구분 | 요금 |
-| --- | --- |
-| 영화 관람 및 출차 시 티켓 제시 | 입차부터 3시간 무료입니다. |
-| 초과 | 30분당 2,000원입니다. |
+14시 입차 후 17시 30분에 출차하는 경우 초과 30분에 2,000원입니다. 무료 주차는 영화표 한 장당 차량 한 대에 적용됩니다.
 
 <figure class="section-illustration">
   <img src="../../images/cinema/hwagok-entry.webp" width="1280" height="720" alt="메가스퀘어 건물의 지하주차장을 이용합니다." loading="lazy" decoding="async">

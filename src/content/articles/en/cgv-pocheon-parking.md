@@ -26,12 +26,18 @@ CGV Pocheon gives you 3.5 hours of free parking any day when you scan your movie
 
 ## ① How much does parking cost?
 
-The same terms apply on weekdays and weekends. Parking charges apply if you skip validation.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Ticket validation provides 3 hours 30 minutes free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩500 per 30 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Cinepark offers basement and outdoor parking. Search for 포천씨네파크 or 689 Hoguk-ro, Soheul-eup, Pocheon (포천시 소흘읍 호국로 689). The branch lists B1 and lots at the front and rear of the building.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>The code sits in different places on paper and mobile tickets. Scan the bottom barcode on a paper ticket or the top QR code on a mobile ticket at the barrier. Open the ticket before joining the exit queue.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 포천시 소흘읍 호국로 689, 포천씨네파크</td></tr>
+  </tbody>
+</table>
 
-| Item | Parking terms |
-| --- | --- |
-| Free allowance | 3.5 hours with ticket validation. |
-| Extra time | ₩500 per 30 minutes. |
+The same terms apply on weekdays and weekends. Parking charges apply if you skip validation.
 
 A four-hour stay leaves exactly 30 minutes to pay for, so it costs ₩500 with validation. The branch does not specify how it rounds partial intervals.
 

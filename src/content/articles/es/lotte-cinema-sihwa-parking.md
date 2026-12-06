@@ -28,12 +28,16 @@ En Lotte Cinema Sihwa (롯데시네마 시화), cerca de la estación de Jeongwa
 
 ## ① Tarifas y tiempo de aparcamiento
 
-| Concepto | Detalles |
-| --- | --- |
-| Descuento de cine | Hasta 3 horas gratis desde la entrada si validas el coche. |
-| Tiempo adicional | El cine no publica el importe del exceso; consúltalo al validar. |
-| Aparcamiento | Garaje subterráneo en 10 Mayu-ro 418beon-gil, Siheung (마유로418번길 10). |
-| Validación | Taquilla o puesto de comida (매표소·매점), tercera planta. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Hasta 3 horas gratis desde la entrada si validas el coche.</td></tr>
+    <tr><th scope="row">Recargo</th><td>El cine no publica el importe del exceso; consúltalo al validar.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Garaje subterráneo en 10 Mayu-ro 418beon-gil, Siheung (마유로418번길 10).</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Taquilla o puesto de comida (매표소·매점), tercera planta.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 시흥시 마유로418번길 10, 3층</td></tr>
+  </tbody>
+</table>
 
 Si entras a las 13:40, la gratuidad acaba a las 16:40. Cuenta el tiempo de espera antes de la sesión.
 

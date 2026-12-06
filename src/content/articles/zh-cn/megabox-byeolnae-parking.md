@@ -26,13 +26,18 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 
 ## ① 超时费和每日上限是多少？
 
-系统计时3小时30分钟，验证后的超时费为1,500韩元。官方列明进场起24小时内上限20,000韩元。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>楼内地下车库免费3小时。</td></tr>
+    <tr><th scope="row">超时费</th><td>每10分钟500韩元。 进场起24小时内20,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用「두물로 19」影院楼的地下车库。 导航搜索「메가박스 별내」。 官方未标明具体入口和地下楼层，到楼下后请按现场标识进入。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在6层售票处或小卖部出示当天电影票。 影厅位于6层和7层，停车登记在6层。 影院说明未登记而支付的停车费不能退款。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 남양주시 두물로 19</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 费用 |
-| --- | --- |
-| 当天观影并验证 | 楼内地下车库免费3小时。 |
-| 超时 | 每10分钟500韩元。 |
-| 上限 | 进场起24小时内20,000韩元。 |
+系统计时3小时30分钟，验证后的超时费为1,500韩元。官方列明进场起24小时内上限20,000韩元。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/mb-entry.webp" width="1280" height="720" alt="使用「두물로 19」影院楼的地下车库。" loading="lazy" decoding="async">

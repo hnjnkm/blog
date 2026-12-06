@@ -26,12 +26,18 @@ Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the 
 
 ## ① How much does extra parking cost?
 
-If the system counts 3 hours and 20 minutes, extra time costs ₩2,000. The branch does not specify when the free clock starts or how partial intervals are billed.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Three hours free.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Turn right inside the underground car park and continue straight. Navigate to 155 Janghyeonneunggok-ro (장현능곡로 155) or 시흥플랑드르 주차장. Park near Gate A and use the lifts to reach level 6.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Complete registration before watching the movie. On arrival at the level 6 cinema, find the parking registration point before entering your screen. The branch says payments for unregistered parking are not refundable.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 시흥시 장현능곡로 155, 플랑드르 6층</td></tr>
+  </tbody>
+</table>
 
-| Item | Rate |
-| --- | --- |
-| Register before the film | Three hours free. |
-| Extra time | ₩1,000 per 10 minutes. |
+If the system counts 3 hours and 20 minutes, extra time costs ₩2,000. The branch does not specify when the free clock starts or how partial intervals are billed.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="Turn right inside the underground car park and continue straight." loading="lazy" decoding="async">

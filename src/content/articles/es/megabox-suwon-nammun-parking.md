@@ -26,12 +26,18 @@ Megabox Suwon Nammun da 3 horas gratis desde la entrada al validar el ticket. El
 
 ## ① ¿Cuánto cuesta pasar de las tres horas?
 
-Si entras a las 14:00 y sales a las 17:20, los 20 minutos adicionales cuestan 1.000 wones tras validar.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>500 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>El cine también indica el aparcamiento Haengun. Introduce 행궁로 71 en el navegador. Si no hay sitio en la planta baja del cine, busca 행운주차장.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Muestra la entrada en el puesto de comida de la segunda planta. Valida antes de salir con el coche. El cine indica que no reembolsa los cargos por no registrar el aparcamiento.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 수원시 팔달구 행궁로 71</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Con entrada de cine | Tres horas gratis. |
-| Tiempo adicional | 500 wones por cada 10 minutos. |
+Si entras a las 14:00 y sales a las 17:20, los 20 minutos adicionales cuestan 1.000 wones tras validar.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/nammun-entry.webp" width="1280" height="720" alt="El cine también indica el aparcamiento Haengun." loading="lazy" decoding="async">

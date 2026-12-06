@@ -26,12 +26,18 @@ Lotte Cinema Siheung Janghyeon da 3 horas gratis al registrar el coche antes de 
 
 ## ① ¿Cuánto cuesta superar las tres horas?
 
-Si el sistema cuenta 3 horas y 20 minutos, pagas 2.000 wones de exceso. La ficha no indica cuándo empieza el periodo gratuito ni cómo cobra las fracciones.
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>Tres horas gratis.</td></tr>
+    <tr><th scope="row">Recargo</th><td>1.000 wones por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Al entrar al garaje subterráneo, gira a la derecha y sigue recto. Navega a 장현능곡로 155 o busca 시흥플랑드르 주차장. Aparca cerca de Gate A y toma el ascensor hasta la sexta planta.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Antes de entrar a la sala. En la sexta planta, localiza el punto de registro al llegar al cine. No se reembolsan los cargos de aparcamiento pagados sin registrar el vehículo.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 시흥시 장현능곡로 155, 플랑드르 6층</td></tr>
+  </tbody>
+</table>
 
-| Concepto | Tarifa |
-| --- | --- |
-| Registro antes de la sesión | Tres horas gratis. |
-| Exceso | 1.000 wones por cada 10 minutos. |
+Si el sistema cuenta 3 horas y 20 minutos, pagas 2.000 wones de exceso. La ficha no indica cuándo empieza el periodo gratuito ni cómo cobra las fracciones.
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/janghyeon-entry.webp" width="1280" height="720" alt="Al entrar al garaje subterráneo, gira a la derecha y sigue recto." loading="lazy" decoding="async">

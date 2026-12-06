@@ -26,12 +26,18 @@ translationKey: "megabox-gunja-parking"
 
 ## ① 停车费用
 
-观影前后请为机械车位的存取车预留时间。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>出示当天电影票，入场起3小时内4,000韩元。</td></tr>
+    <tr><th scope="row">超时费</th><td>每15分钟1,000韩元。</td></tr>
+    <tr><th scope="row">停车场</th><td>导航输入능동로 289。 停车场使用机械车位，高车身车辆无法停放。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>在停车场缴费时出示当天电影票。 若14点入场、17点30分离场，总费用为6,000韩元。</td></tr>
+    <tr><th scope="row">地址</th><td>서울 광진구 능동로 289</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 停车费 | 结算时出示当天电影票，入场起3小时4,000韩元，超时每15分钟1,000韩元。高车身SUV或RV无法停放。 |
-| 导航搜索 | 메가박스 군자 · 능동로 289 |
+观影前后请为机械车位的存取车预留时间。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/gunja-entry.webp" width="1280" height="720" alt="导航输入능동로 289。停车场使用机械车位，高车身车辆无法停放。具体车型限制请向运营方确认。" loading="lazy" decoding="async">

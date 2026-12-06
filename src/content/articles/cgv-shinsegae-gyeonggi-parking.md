@@ -24,10 +24,16 @@ coverCaption: "티켓 인증 시 입차 기준 평일 3시간 무료, 주말·�
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 티켓 인증 시 입차 기준 평일 3시간 무료, 주말·공휴일 3시간 1,000원입니다. 평일 무료는 한시 혜택입니다. |
-| 내비 검색 | CGV 신세계경기 · 포은대로 536 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>티켓 인증 시 입차 기준 평일 3시간 무료, 주말·공휴일 3시간 1,000원입니다. 평일 무료는 한시 혜택입니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>백화점 주차동 8층 연결통로는 백화점 6층으로 이어집니다. 거기서 9층 CGV로 올라갑니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>관람 후 주차장 정산기에서 영화표 바코드를 읽힙니다. 매점 영수증은 합산할 수 없으며, 인증 없이 출차하면 환불되지 않습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 용인시 수지구 포은대로 536, 신세계백화점 9층</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/sinsegye-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">

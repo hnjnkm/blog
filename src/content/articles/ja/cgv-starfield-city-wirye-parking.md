@@ -26,12 +26,18 @@ translationKey: "cgv-starfield-city-wirye-parking"
 
 ## ① 駐車料金
 
-公式案内には無料時間の上限や超過料金の記載がありません。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">鑑賞割引</th><td>駐車料金は無料で、車両登録は不要です。</td></tr>
+    <tr><th scope="row">超過料金</th><td>公式案内では無料で、超過料金の記載はありません。</td></tr>
+    <tr><th scope="row">駐車場</th><td>映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。   22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。</td></tr>
+    <tr><th scope="row">登録・精算</th><td>出庫時に映画券を読み取る必要はありません。 22時以降に地上1階へ出る場合は映画館内の4・5号機を利用します。</td></tr>
+    <tr><th scope="row">住所</th><td>경기 하남시 위례대로 200, 스타필드시티 위례 5~8층</td></tr>
+  </tbody>
+</table>
 
-| 項目 | 条件 |
-| --- | --- |
-| 駐車料金 | 駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。 |
-| ナビ検索 | CGV 스타필드시티위례 · 위례대로 200 |
+公式案内には無料時間の上限や超過料金の記載がありません。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/wirye-entry.webp" width="1280" height="720" alt="映画館は5〜8階にあり、公式案内は地上駐車場を勧めています。" loading="lazy" decoding="async">

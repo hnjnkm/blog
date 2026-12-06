@@ -26,11 +26,16 @@ Lotte Cinema Anseong (롯데시네마 안성) says you can exit without parking 
 
 ## ① Parking fees and exit
 
-| Item | Details |
-| --- | --- |
-| Payment | The official guidance says you can exit without payment. |
-| Parking levels | Lotte Mart levels 1 and 2. |
-| Late shows | Level 1 recommended for screenings after 9 p.m. |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>The cinema lists no separate allowance for viewers.</td></tr>
+    <tr><th scope="row">Overage</th><td>The branch does not publish an overage rate.</td></tr>
+    <tr><th scope="row">Car park</th><td>Lotte Mart levels 1 and 2. Level 1 recommended for screenings after 9 p.m.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>The official guidance says you can exit without payment.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 안성시 공도읍 서동대로 4478, 롯데마트 1층</td></tr>
+  </tbody>
+</table>
 
 The branch gives no separate movie validation window or long-stay terms. If you plan to leave the car for an extended period, check local signs.
 

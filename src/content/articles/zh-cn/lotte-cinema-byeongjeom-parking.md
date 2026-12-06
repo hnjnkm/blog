@@ -26,12 +26,18 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 
 ## ① 观影和购物分别免费多久？
 
-在楼内符合条件的商家消费，可再登记2小时30分钟。两项均成功登记共6小时。影院未公布普通观影停车超时单价。
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">项目</th><th scope="col">影院指引</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">观影优惠</th><td>当天观影并登记 · 免费3小时30分钟。 符合条件的楼内消费 · 可加2小时30分钟。</td></tr>
+    <tr><th scope="row">超时费</th><td>离场后30分钟内再进场，每10分钟700韩元。普通超时费未列出。</td></tr>
+    <tr><th scope="row">停车场</th><td>使用 Cine Charmant A、B栋地下车库。 导航输入华城市「효행로 1052」。 入口在楼后原乐天超市一侧。</td></tr>
+    <tr><th scope="row">登记与结算</th><td>平板在A栋8层大厅。 乘电梯到8层，通过自助平板提前办理。 未结算直接出场会产生停车费，官方说明这类费用难以退还。</td></tr>
+    <tr><th scope="row">地址</th><td>경기 화성시 효행로 1052, 씨네샤르망 A동 8층</td></tr>
+  </tbody>
+</table>
 
-| 项目 | 条件 |
-| --- | --- |
-| 当天观影并登记 | 免费3小时30分钟。 |
-| 符合条件的楼内消费 | 可加2小时30分钟。 |
+在楼内符合条件的商家消费，可再登记2小时30分钟。两项均成功登记共6小时。影院未公布普通观影停车超时单价。
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/byeongjeom-entry.webp" width="1280" height="720" alt="使用 Cine Charmant A、B栋地下车库。" loading="lazy" decoding="async">

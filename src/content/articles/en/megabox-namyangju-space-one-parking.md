@@ -26,10 +26,16 @@ Validate your same-day movie ticket for 3 hours free from entry, then ₩1,000 p
 
 ## ① How much does parking cost?
 
-| Item | Details |
-| --- | --- |
-| Rate | Validate your same-day movie ticket for 3 hours free from entry, then ₩1,000 per 10 min. Early access varies by day. |
-| Navigation | 메가박스 남양주현대아울렛 스페이스원 · 다산순환로 50 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Validate a same-day ticket for 3 hours free from entry.</td></tr>
+    <tr><th scope="row">Overage</th><td>₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Parking opens 30 minutes before the first screening. Before 10:30 a.m. on weekends and holidays, park at ground level by SPACE B and walk to SPACE A Gate 4. On weekdays outside outlet hours, or after 9 p.m. on weekends and holidays, use underground zone M and Hall 1.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>After the film, validate at a parking pay station before leaving. Each ticket covers one car.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 남양주시 다산순환로 50, 현대프리미엄아울렛 스페이스원</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../../images/cinema/spaceone-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">

@@ -24,10 +24,16 @@ coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등�
 
 ## ① 요금은 얼마인가요?
 
-| 항목 | 안내 |
-| --- | --- |
-| 요금 | 상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다. |
-| 내비 검색 | 메가박스 동탄역 · 동탄오산로 29 |
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">확인할 항목</th><th scope="col">지점 안내</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">관람객 할인</th><td>상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다.</td></tr>
+    <tr><th scope="row">초과요금</th><td>10분당 1,000원입니다.</td></tr>
+    <tr><th scope="row">주차장</th><td>내비에는 ‘동탄역 메가박스’를 검색하고 지하 2층 상가 주차장으로 들어갑니다. 아파트나 오피스텔 주차장은 관람 할인 대상에서 제외됩니다.</td></tr>
+    <tr><th scope="row">등록 및 정산</th><td>상영관으로 들어간 뒤 입장로 노트북으로 셀프 등록합니다. 지하 2층 정산기에서는 등록할 수 없습니다.</td></tr>
+    <tr><th scope="row">주소</th><td>경기 화성시 동탄오산로 29</td></tr>
+  </tbody>
+</table>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
