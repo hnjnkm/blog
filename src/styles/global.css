@@ -434,6 +434,10 @@ main { padding: 0 var(--gutter) 56px; }
 
 @media (width > 900px) {
   .card :is(h2, h3) { line-height: 1.12; }
+  .home-popular-carousel .card-article-link {
+    -webkit-line-clamp: 1;
+    min-block-size: 1lh;
+  }
   :is(h1, h2, h3, h4, h5, h6, strong, b, th), .menu-panel > nav a[aria-current] {
     font-weight: 400;
     -webkit-text-stroke: .032em currentColor;
