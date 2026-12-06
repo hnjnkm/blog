@@ -1,0 +1,78 @@
+---
+title: "CGV Junggye parking | Free at Homeplus, levels 2–4"
+description: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
+cardSummary: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-junggye-parking.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Junggye parking | Free at Homeplus, levels 2–4"
+coverCaption: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
+locale: "en"
+translationKey: "cgv-junggye-parking"
+---
+
+Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket. Set navigation to CGV 중계 or 동일로204가길 12 in Nowon.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="Check how much time the cinema discount covers." loading="lazy" decoding="async">
+  <figcaption>Check how much time the cinema discount covers.</figcaption>
+</figure>
+
+## ① How much does parking cost?
+
+| Item | Details |
+| --- | --- |
+| Rate | Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket. |
+| Navigation | CGV 중계 · 동일로204가길 12 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="The parking deck and the cinema can be on different levels." loading="lazy" decoding="async">
+  <figcaption>The parking deck and the cinema can be on different levels.</figcaption>
+</figure>
+
+## ② Which garage and level should I use?
+
+Set navigation to CGV 중계 or 동일로204가길 12 in Nowon. The free garage in the cinema’s guidance is the one at Homeplus Junggye (홈플러스 중계점).
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="Keep the film ticket handy for validation." loading="lazy" decoding="async">
+  <figcaption>Keep the film ticket handy for validation.</figcaption>
+</figure>
+
+## ③ Where do I validate?
+
+You do not have to register your plate in the app or scan your film ticket before exit.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="Some visits require a different route or parking allowance." loading="lazy" decoding="async">
+  <figcaption>Some visits require a different route or parking allowance.</figcaption>
+</figure>
+
+## ④ Discount combinations and exceptions
+
+The official parking notice gives no free-stay limit or late-night access hours. Ask the cinema when the garage opens if you have an early or late screening.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-directions.webp" width="1280" height="720" alt="The map locates the building that houses the cinema." loading="lazy" decoding="async">
+  <figcaption>The map locates the building that houses the cinema.</figcaption>
+</figure>
+
+## ⑤ Directions and official information
+
+On Line 7, walk about five minutes from Hagye (하계역) exit 1, or about eight minutes from Junggye (중계역) exit 3.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

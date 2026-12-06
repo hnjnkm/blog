@@ -1,0 +1,76 @@
+---
+title: "메가박스 동탄역 주차｜4시간 할인, 지하 2층 상가 주차장"
+description: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
+cardSummary: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-dongtan-station-parking.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+coverStyle: "photo"
+coverAlt: "메가박스 동탄역 주차"
+coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
+---
+
+상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다. 내비에는 ‘동탄역 메가박스’를 검색하고 지하 2층 상가 주차장으로 들어갑니다.
+
+<aside class="review-note smoothed"><p><time datetime="2026-12-06">2026년 12월 6일</time>에 공식 주차 안내를 확인했습니다.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongtanstn-rates-ko.webp" width="1280" height="720" alt="영화 할인 시간을 먼저 확인합니다." loading="lazy" decoding="async">
+  <figcaption>영화 할인 시간을 먼저 확인합니다.</figcaption>
+</figure>
+
+## ① 요금은 얼마인가요?
+
+| 항목 | 안내 |
+| --- | --- |
+| 요금 | 상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다. |
+| 내비 검색 | 메가박스 동탄역 · 동탄오산로 29 |
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="주차한 층과 영화관 층을 구분합니다." loading="lazy" decoding="async">
+  <figcaption>주차한 층과 영화관 층을 구분합니다.</figcaption>
+</figure>
+
+## ② 어느 주차장과 층을 이용하나요?
+
+내비에는 ‘동탄역 메가박스’를 검색하고 지하 2층 상가 주차장으로 들어갑니다. 아파트나 오피스텔 주차장은 관람 할인 대상에서 제외됩니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="영화표를 준비하면 정산할 때 찾기 쉽습니다." loading="lazy" decoding="async">
+  <figcaption>영화표를 준비하면 정산할 때 찾기 쉽습니다.</figcaption>
+</figure>
+
+## ③ 출차 전에 어디서 인증하나요?
+
+상영관으로 들어간 뒤 입장로 노트북으로 셀프 등록합니다. 지하 2층 정산기에서는 등록할 수 없습니다. 할인 시간보다 20분 더 머무르면 2,000원입니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="이용 조건에 따라 할인이나 동선이 달라집니다." loading="lazy" decoding="async">
+  <figcaption>이용 조건에 따라 할인이나 동선이 달라집니다.</figcaption>
+</figure>
+
+## ④ 할인 합산과 예외
+
+할인 후 출차해 1시간 이내 재입차하면 할인 적용이 불가합니다. 두 편 관람은 현장에 문의하고, 주말 혼잡 시 GTX-A 동탄역 4번 출구를 이용할 수 있습니다.
+
+<figure class="section-illustration">
+  <img src="../../images/cinema/dongtanstn-directions.webp" width="1280" height="720" alt="지도에서 영화관이 있는 건물을 찾을 수 있습니다." loading="lazy" decoding="async">
+  <figcaption>지도에서 영화관이 있는 건물을 찾을 수 있습니다.</figcaption>
+</figure>
+
+## ⑤ 공식 안내와 길찾기
+
+주차 관련 환불과 운영 문의는 주차장 운영사 1899-7275로 연락합니다.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

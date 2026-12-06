@@ -1,0 +1,78 @@
+---
+title: "Megabox 东滩站停车｜地下2层，4小时停车优惠"
+description: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
+cardSummary: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-dongtan-station-parking.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox 东滩站停车"
+coverCaption: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
+locale: "zh-cn"
+translationKey: "megabox-dongtan-station-parking"
+---
+
+观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。 导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。公寓和办公住宅楼车位不参加优惠。.
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongtanstn-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
+  <figcaption>先确认观影停车优惠时长。</figcaption>
+</figure>
+
+## ① 停车怎么收费？
+
+| 项目 | 说明 |
+| --- | --- |
+| 费用 | 观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。 |
+| 导航 | 메가박스 동탄역 · 동탄오산로 29 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongtanstn-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
+  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+</figure>
+
+## ② 该停在哪座停车场、哪一层？
+
+导航搜索동탄역 메가박스，进入地下2层商铺停车场（상가 주차장）。公寓和办公住宅楼车位不参加优惠。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongtanstn-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
+  <figcaption>保留电影票便于验证。</figcaption>
+</figure>
+
+## ③ 离场前去哪里验证？
+
+入场后、电影开始前在通道（입장로）的电脑上登记。地下2层缴费机无法验证优惠。超出20分钟需付2,000韩元。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongtanstn-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
+  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+</figure>
+
+## ④ 优惠叠加和例外
+
+使用优惠离场后一小时内再次入场不享优惠。连看两场请询问工作人员。车位紧张时可走GTX-A东滩站（동탄역）4号口。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/dongtanstn-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
+  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+</figure>
+
+## ⑤ 路线与官方信息
+
+退款或停车场运营问题可致电1899-7275联系运营方。
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

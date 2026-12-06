@@ -1,0 +1,78 @@
+---
+title: "CGV 中溪停车｜Homeplus 2至4层免费"
+description: "停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。"
+cardSummary: "停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-junggye-parking.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV 中溪停车"
+coverCaption: "停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。"
+locale: "zh-cn"
+translationKey: "cgv-junggye-parking"
+---
+
+停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。 导航输入CGV 중계或芦原区동일로204가길 12。影院指引中的免费停车场是Homeplus中溪店（홈플러스 중계점）。.
+
+<aside class="review-note smoothed"><p>已于<time datetime="2026-12-06">2026年12月6日</time>核对官方停车信息。</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-rates-en.webp" width="1280" height="720" alt="先确认观影停车优惠时长。" loading="lazy" decoding="async">
+  <figcaption>先确认观影停车优惠时长。</figcaption>
+</figure>
+
+## ① 停车怎么收费？
+
+| 项目 | 说明 |
+| --- | --- |
+| 费用 | 停在Homeplus中溪店2至4层可免费离场，无须验证车牌或电影票。 |
+| 导航 | CGV 중계 · 동일로204가길 12 |
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-entry.webp" width="1280" height="720" alt="请分清停车楼层和影院楼层。" loading="lazy" decoding="async">
+  <figcaption>请分清停车楼层和影院楼层。</figcaption>
+</figure>
+
+## ② 该停在哪座停车场、哪一层？
+
+导航输入CGV 중계或芦原区동일로204가길 12。影院指引中的免费停车场是Homeplus中溪店（홈플러스 중계점）。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-validation.webp" width="1280" height="720" alt="保留电影票便于验证。" loading="lazy" decoding="async">
+  <figcaption>保留电影票便于验证。</figcaption>
+</figure>
+
+## ③ 离场前去哪里验证？
+
+离场前无须用应用登记车牌，也不必扫描电影票。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-overflow.webp" width="1280" height="720" alt="停车优惠和动线会随具体条件变化。" loading="lazy" decoding="async">
+  <figcaption>停车优惠和动线会随具体条件变化。</figcaption>
+</figure>
+
+## ④ 优惠叠加和例外
+
+影院停车公告未列出免费停车时长上限和夜间出入时间。早场或深夜场可先向影院确认车库开放时间。
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/junggae-directions.webp" width="1280" height="720" alt="可在地图上确认影院所在建筑。" loading="lazy" decoding="async">
+  <figcaption>可在地图上确认影院所在建筑。</figcaption>
+</figure>
+
+## ⑤ 路线与官方信息
+
+地铁7号线下溪站（하계역）1号口步行约5分钟，中溪站（중계역）3号口约8分钟。
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
