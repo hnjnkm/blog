@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Sungshin Women’s University – 3 horas por ₩3.000"
-description: "Con el código de la entrada del día, tres horas cuestan 3.000 wones. El exceso cuesta 1.000 wones por cada 10 minutos. Salir en los 20 minutos siguientes a la entrada tiene una gratuidad independiente."
-cardSummary: "Con el código de la entrada del día, tres horas cuestan 3.000 wones."
+description: "Con el código de la entrada del día, tres horas cuestan 3.000 wones. Tras la película, escanea la entrada en papel o en el móvil en uno de los terminales."
+cardSummary: "Con el código de la entrada del día, tres horas cuestan 3.000 wones. Usa el garaje subterráneo de Uta Mall (유타몰)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sungshin-womens-university-parking.webp"
-shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking.jpg"
+cover: "/images/covers/cgv-sungshin-womens-university-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Sungshin Women’s University"
 coverCaption: "Con el código de la entrada del día, tres horas cuestan 3.000 wones."
@@ -67,7 +67,7 @@ Escanea la entrada antes de conducir hacia la salida y comprueba que se aplicó 
 Si ya habéis reservado juntos, consultad en el cine cómo validar los dos vehículos antes de volver al garaje. Tened a mano ambas matrículas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" width="1280" height="720" alt="Usa la salida 1 o 2 de 성신여대입구역." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sungshin-womens-university-parking-transit-en.webp" width="1280" height="720" alt="Usa la salida 1 o 2 de 성신여대입구역." loading="lazy" decoding="async">
   <figcaption>Usa la salida 1 o 2 de 성신여대입구역.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Si ya habéis reservado juntos, consultad en el cine cómo validar los dos vehí
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%9E%85%EA%B5%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 파주야당 주차｜3시간 30분 무료, 7층 차량 등록"
-description: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다. 이후 30분당 1,500원입니다."
-cardSummary: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다."
+description: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다. 상영관 7층에 입장할 때 주차 정산 등록기에 차량번호를 입력합니다."
+cardSummary: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다. 상영관 7층에 입장할 때 주차 정산 등록기에 차량번호를 입력합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 파주야당 주차"
 coverCaption: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료입니다."
@@ -86,6 +86,6 @@ coverCaption: "7층 입장 때 차량번호를 등록하면 3시간 30분 무료
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

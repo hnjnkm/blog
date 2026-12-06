@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 구리아울렛 주차｜3시간 무료, 지하 2–5층만 할인"
-description: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
-cardSummary: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
+description: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 앱 바로티켓 하단 또는 종이 티켓 하단의 주차권 바코드를 사용합니다."
+cardSummary: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 앱 바로티켓 하단 또는 종이 티켓 하단의 주차권 바코드를 사용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 구리아울렛 주차"
 coverCaption: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 무료입니다. 티켓 바코드로 정산하며 초과 요금은 10분당 500원입니다."
@@ -84,11 +84,11 @@ coverCaption: "당일 영화 관람은 아울렛 지하 2–5층에서 3시간 �
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-guri-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

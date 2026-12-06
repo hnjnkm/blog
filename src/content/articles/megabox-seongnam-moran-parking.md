@@ -1,13 +1,13 @@
 ---
 title: "메가박스 성남모란 주차｜입차부터 3시간 무료, 9층 매표소 인증"
-description: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다. 공식 안내에 10분당 500원이 표시돼 있지만, 이 문구는 미인증 요금과 함께 적혀 있습니다. 인증 후 초과분 적용은 매표소에서 확인합니다."
-cardSummary: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다."
+description: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다. 9층 매표소에서 당일 티켓을 보여주고 주차 할인을 받습니다."
+cardSummary: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다. 9층 매표소에서 당일 티켓을 보여주고 주차 할인을 받습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 성남모란 주차"
 coverCaption: "당일 관람 티켓을 9층 매표소에 제시하면 입차부터 3시간 무료입니다."
@@ -86,6 +86,6 @@ coverCaption: "당일 관람 티켓을 9층 매표소에 제시하면 입차부�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

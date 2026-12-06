@@ -1,27 +1,27 @@
 ---
-title: "CGV東大門の駐車場｜基本時間込み3時間無料・22時30分以降の出庫"
-description: "基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。 超過は10分800ウォンです。"
-cardSummary: "基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。"
+title: "CGV東大門の駐車場｜無料時間の確認・10階の認証と深夜出庫"
+description: "CGVと現代シティアウトレットで無料時間の案内が異なります。10階で映画券を認証し、適用時間を確認してください。"
+cardSummary: "CGVと現代シティアウトレットで無料時間の案内が異なります。10階で映画券を認証し、適用時間を確認してください。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV東大門の駐車場"
-coverCaption: "基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。"
+coverCaption: "CGVでは最初の30分を含めて3時間無料と案内しています。現代シティアウトレットでは映画館利用の優待を別途2時間と記載しています。"
 locale: "ja"
 translationKey: "cgv-dongdaemun-parking"
 ---
 
-基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。 鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。
+CGVでは最初の30分を含めて3時間無料と案内しています。現代シティアウトレットでは映画館利用の優待を別途2時間と記載しています。 鑑賞後に10階の券売機かエレベーター前の駐車端末で認証し、車両に適用された無料時間を確認してください。
 
 <aside class="review-note smoothed"><p><time datetime="2026-12-06">2026年12月6日</time>に公式の駐車案内を確認しました。</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="基本の30分と映画認証の2時間30分で、計3時間無料です。" loading="lazy" decoding="async">
-  <figcaption>基本の30分と映画認証の2時間30分で、計3時間無料です。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="CGVでは最初の30分を含めて3時間無料と案内しています。現代シティアウトレットでは映画館利用の優待を別途2時間と記載しています。" loading="lazy" decoding="async">
+  <figcaption>CGVでは最初の30分を含めて3時間無料と案内しています。現代シティアウトレットでは映画館利用の優待を別途2時間と記載しています。</figcaption>
 </figure>
 
 ## ① 駐車料金と無料時間
@@ -29,7 +29,7 @@ translationKey: "cgv-dongdaemun-parking"
 <table class="cinema-parking-summary">
   <thead><tr><th scope="col">確認項目</th><th scope="col">映画館の案内</th></tr></thead>
   <tbody>
-    <tr><th scope="row">鑑賞割引</th><td>基本の30分と映画認証の2時間30分で、計3時間無料です。 現代シティアウトレットの利用分と合わせて最長4時間です。</td></tr>
+    <tr><th scope="row">鑑賞割引</th><td>CGVでは最初の30分を含めて3時間無料と案内しています。現代シティアウトレットでは映画館利用の優待を別途2時間と記載しています。</td></tr>
     <tr><th scope="row">超過料金</th><td>超過は10分800ウォンです。</td></tr>
     <tr><th scope="row">駐車場</th><td>現代シティアウトレット地下3〜6階を利用します。22時30分以降に出庫する場合は地下3・4階に停めます。</td></tr>
     <tr><th scope="row">登録・精算</th><td>鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。</td></tr>
@@ -56,16 +56,16 @@ translationKey: "cgv-dongdaemun-parking"
 鑑賞後、券売機または10階のエレベーター前の駐車端末でセルフ認証します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="映画割引のみで3時間20分なら1,600ウォンです。" loading="lazy" decoding="async">
-  <figcaption>映画割引のみで3時間20分なら1,600ウォンです。</figcaption>
+  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="3時間無料が適用され、3時間20分駐車した場合、超過料金は1,600ウォンです。" loading="lazy" decoding="async">
+  <figcaption>3時間無料が適用され、3時間20分駐車した場合、超過料金は1,600ウォンです。</figcaption>
 </figure>
 
 ## ④ 利用前の確認事項
 
-映画割引のみで3時間20分なら1,600ウォンです。映画を2本観ても基本時間込みで3時間までです。
+3時間無料が適用され、3時間20分駐車した場合、超過料金は1,600ウォンです。 CGVの案内では2本観ても映画の割引時間は延びません。飲食や買い物の優待も使う場合は、出庫前に駐車管理室（02-2283-2083）へ併用の上限を確認してください。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" width="1280" height="720" alt="동대문역の8番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit-en.webp" width="1280" height="720" alt="동대문역の8番出口から徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>동대문역の8番出口から徒歩約5分です。</figcaption>
 </figure>
 
@@ -86,7 +86,12 @@ translationKey: "cgv-dongdaemun-parking"
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
+<a class="product-link-preview" href="https://www.e-hyundai.com/newPortal/outlet/DP/WC/WC000000_V.do?NEW=&amp;branchCd=B00173000">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/dongdaemun-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>現代シティアウトレット東大門店の駐車案内 ↗</strong><span class="product-link-domain">e-hyundai.com</span></span>
+</a>
+
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%8C%80%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

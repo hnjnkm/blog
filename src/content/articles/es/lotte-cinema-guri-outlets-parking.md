@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Guri Outlets | 3 h gratis en B2–B5"
-description: "Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras. El exceso cuesta ₩500 por 10 min."
-cardSummary: "Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras. El exceso cuesta ₩500 por 10 min."
+description: "Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras. Escanea el código de parking al pie del billete impreso o en 바로티켓, en la app."
+cardSummary: "Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Guri Outlets | 3 h gratis en B2–B5"
 coverCaption: "Con entrada del día tienes 3 h gratis en B2–B5 al validar el código de barras. El exceso cuesta ₩500 por 10 min."
@@ -71,7 +71,7 @@ Escanea el código de parking al pie del billete impreso o en 바로티켓, en l
 El aparcamiento exterior, la torre y los parkings del mercado y del supermercado quedan fuera del descuento. Las compras en el outlet elevan el máximo a 6 h.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="Desde 동구릉역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit-en.webp" width="1280" height="720" alt="Desde 동구릉역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
   <figcaption>Desde 동구릉역, salida 4, sigue hacia el cine.</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ El aparcamiento exterior, la torre y los parkings del mercado y del supermercado
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

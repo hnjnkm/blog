@@ -1,13 +1,13 @@
 ---
 title: "メガボックス金浦漢江新都市の駐車場｜3時間無料・10階で登録"
-description: "入庫から3時間無料です。アプリ予約でも10階の駐車端末で登録します。 3時間を超えた最初の30分は2,000ウォン、その後は10分1,000ウォンです。"
-cardSummary: "入庫から3時間無料です。アプリ予約でも10階の駐車端末で登録します。"
+description: "入庫から3時間無料です。 10階の上映室に入る前に駐車端末で車両を登録します。"
+cardSummary: "入庫から3時間無料です。 10階の上映室に入る前に駐車端末で車両を登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス金浦漢江新都市の駐車場"
 coverCaption: "入庫から3時間無料です。アプリ予約でも10階の駐車端末で登録します。"
@@ -67,7 +67,7 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 3時間40分停めると、超過30分2,000ウォンと追加10分1,000ウォンで3,000ウォンです。出庫直後の再入庫は無料対象になりません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" width="1280" height="720" alt="구래동주민센터입구·계림M스퀘어停留所で降ります。案内のバスは81 · 21です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit-en.webp" width="1280" height="720" alt="구래동주민센터입구·계림M스퀘어停留所で降ります。案内のバスは81 · 21です。" loading="lazy" decoding="async">
   <figcaption>구래동주민센터입구·계림M스퀘어停留所で降ります。案内のバスは81 · 21です。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

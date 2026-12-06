@@ -1,13 +1,13 @@
 ---
 title: "メガボックス東灘駅の駐車場｜4時間割引・地下2階"
-description: "上映前に入口通路で登録すると入庫から4時間の割引が受けられます。超過は10分1,000ウォンです。"
-cardSummary: "上映前に入口通路で登録すると入庫から4時間の割引が受けられます。超過は10分1,000ウォンです。"
+description: "上映前に入口通路で登録すると入庫から4時間の割引が受けられます。 入場後、上映前に通路（입장로）のノートパソコンで登録します。"
+cardSummary: "上映前に入口通路で登録すると入庫から4時間の割引が受けられます。 入場後、上映前に通路（입장로）のノートパソコンで登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-dongtan-station-parking.webp"
-shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+cover: "/images/covers/megabox-dongtan-station-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス東灘駅の駐車場"
 coverCaption: "上映前に入口通路で登録すると入庫から4時間の割引が受けられます。超過は10分1,000ウォンです。"
@@ -69,7 +69,7 @@ translationKey: "megabox-dongtan-station-parking"
 車では駅名だけで判断せず、地下2階の商業施設用駐車場に入ります。週末に鉄道で訪れる場合、映画館の案内は東灘駅4番出口です。一度出庫して戻る予定なら、1時間以内の再入庫条件を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="GTX-A 동탄역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit-en.webp" width="1280" height="720" alt="GTX-A 동탄역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
   <figcaption>GTX-A 동탄역の4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-dongtan-station-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

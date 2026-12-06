@@ -1,13 +1,13 @@
 ---
 title: "CGV 安山停车｜免费3小时、各层缴费机与A馆后门"
-description: "验证电影票后可免费停车3小时。 超过3小时后每10分钟1,100韩元。"
-cardSummary: "验证电影票后可免费停车3小时。"
+description: "验证电影票后可免费停车3小时。 在停车楼层的缴费机扫描纸质票底部条码。"
+cardSummary: "验证电影票后可免费停车3小时。 在停车楼层的缴费机扫描纸质票底部条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
+cover: "/images/covers/cgv-ansan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 安山停车"
 coverCaption: "验证电影票后可免费停车3小时。"
@@ -67,7 +67,7 @@ translationKey: "cgv-ansan-parking"
 停车3小时20分钟，验证后需付2,200韩元。百货营业时间外，请走A馆后门。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="从중앙역2号出口步行约15分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ansan-parking-transit-en.webp" width="1280" height="720" alt="从중앙역2号出口步行约15分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从중앙역2号出口步行约15分钟可到达。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-ansan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

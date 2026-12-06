@@ -1,13 +1,13 @@
 ---
 title: "Megabox Siheung Baegot parking – 3 hours free at M Plus"
-description: "Give your plate number at the level 7 box office or concessions to get three hours free from entry. After three hours, it is ₩500 per 10 minutes."
+description: "Give your plate number at the level 7 box office or concessions to get three hours free from entry. Use levels B1 and B2 at the M Plus building (M플러스)."
 cardSummary: "Give your plate number at the level 7 box office or concessions to get three hours free from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Siheung Baegot parking"
 coverCaption: "Give your plate number at the level 7 box office or concessions to get three hours free from entry."
@@ -65,7 +65,7 @@ On level 7, give your plate number to staff at the ticket or concessions counter
 With validation, 3 hours 20 minutes costs ₩1,000. Because spaces are limited, the branch recommends public transport.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="Allow about 15 minutes on foot from 오이도역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-en.webp" width="1280" height="720" alt="Allow about 15 minutes on foot from 오이도역, exit 1." loading="lazy" decoding="async">
   <figcaption>Allow about 15 minutes on foot from 오이도역, exit 1.</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ Line 4 and the Suin–Bundang Line stop at 오이도역. For the bus, use the st
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

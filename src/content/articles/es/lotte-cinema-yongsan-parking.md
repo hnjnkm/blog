@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Yongsan – 3 h gratis y entrada a la azotea"
-description: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo. Sin registro se cobra el parking. El cine no publica la tarifa por exceso tras validar; consulta el precio en el garaje."
-cardSummary: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo."
+description: "Registra el coche tras la sesión del día para obtener 3 h gratis. Después de la película, registra la matrícula en el ordenador de parking de la planta 4."
+cardSummary: "Registra el coche tras la sesión del día para obtener 3 h gratis. La azotea de la planta 6 queda más cerca."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Yongsan"
 coverCaption: "Registra el coche tras la sesión del día para obtener 3 h gratis. Ver otra película no amplía el tiempo."
@@ -69,7 +69,7 @@ Esas dos alternativas aceptan entrada solo de 10:00 a 20:00. Si entras a las 14:
 Si llegas después de las 20:00, comprueba el horario de entrada antes de contar con los garajes subterráneos. Aunque hayas aparcado en la azotea, pasa por el ordenador de la planta 4 tras la sesión y antes de volver al ascensor.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="Desde 용산역, salida 3, sigue hacia el cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit-en.webp" width="1280" height="720" alt="Desde 용산역, salida 3, sigue hacia el cine." loading="lazy" decoding="async">
   <figcaption>Desde 용산역, salida 3, sigue hacia el cine.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ Si llegas después de las 20:00, comprueba el horario de entrada antes de contar
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

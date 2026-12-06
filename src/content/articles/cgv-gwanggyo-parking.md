@@ -1,13 +1,13 @@
 ---
 title: "CGV 광교 주차｜3시간 무료, 10층 인증과 심야 입구"
-description: "당일 관람 후 인증하면 3시간 무료입니다. 두 편을 봐도 추가되지 않습니다. 지점은 10분당 1,000원과 일 최대 50,000원을 안내합니다. 30분 이내 회차는 무료입니다."
-cardSummary: "당일 관람 후 인증하면 3시간 무료입니다. 두 편을 봐도 추가되지 않습니다."
+description: "당일 관람 후 인증하면 3시간 무료입니다. 영화가 끝나면 10층 티켓판매기나 CGV 앱에서 당일 영화표로 인증합니다."
+cardSummary: "당일 관람 후 인증하면 3시간 무료입니다. 영화가 끝나면 10층 티켓판매기나 CGV 앱에서 당일 영화표로 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+cover: "/images/covers/cgv-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 광교 주차"
 coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 두 편을 봐도 추가되지 않습니다."
@@ -86,6 +86,6 @@ coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 두 편�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "乐天影院光教停车｜免费3小时30分钟，地下缴费"
-description: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。 超时每10分钟500韩元。"
-cardSummary: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。"
+description: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。 在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。"
+cardSummary: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。 在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光教停车"
 coverCaption: "当天观影从入场起免费3小时30分钟，叠加乐天商场购物优惠最多7小时30分钟。"
@@ -57,6 +57,8 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 
 在地下2至4层影院电梯正对面的缴费机扫描纸质票条码，或打开바로티켓里的주차권。
 
+散场后乘影院电梯回到停车层。出电梯正对着的机器可扫描手机停车条码，开到闸机前即可处理。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="影院内不能结算。" loading="lazy" decoding="async">
   <figcaption>影院内不能结算。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 影院内不能结算。仅用观影优惠停4小时，额外30分钟需付1,500韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="从광교중앙역4号出口步行约300米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit-en.webp" width="1280" height="720" alt="从광교중앙역4号出口步行约300米可到达。" loading="lazy" decoding="async">
   <figcaption>从광교중앙역4号出口步行约300米可到达。</figcaption>
 </figure>
 
@@ -86,6 +88,6 @@ translationKey: "lotte-cinema-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

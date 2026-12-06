@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Paju Yadang parking – 3½ hours free, register on level 7"
-description: "Register your plate when entering level 7 for 3 hours 30 minutes free. Extra time costs ₩1,500 per 30 minutes."
+description: "Register your plate when entering level 7 for 3 hours 30 minutes free. Enter your plate at the parking registration terminal on level 7 as you enter the screening area."
 cardSummary: "Register your plate when entering level 7 for 3 hours 30 minutes free."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Paju Yadang parking"
 coverCaption: "Register your plate when entering level 7 for 3 hours 30 minutes free."
@@ -67,7 +67,7 @@ Once you reach level 6, continue towards the auditoriums and use the registratio
 A stay 30 minutes beyond the free allowance costs ₩1,500. The cinema does not list another discounted garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" width="1280" height="720" alt="From 야당역, exit 1 · 2, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit-en.webp" width="1280" height="720" alt="From 야당역, exit 1 · 2, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 야당역, exit 1 · 2, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ From Yadang Station (야당역) exits 1 or 2, go to level 6 of Samyung Cinema.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

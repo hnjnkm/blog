@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ始華の駐車場｜3時間無料・認証方法"
-description: "韓国・始興市のロッテシネマ始華（正往駅）の駐車場。入庫から最大3時間無料になる条件、3階の車両登録、満車時の案内を紹介します。"
-cardSummary: "ロッテシネマ始華は3階で車両を登録すると入庫から最大3時間無料です。"
+description: "車両登録後、入庫から最大3時間無料です。 3階のチケット売り場・売店（매표소·매점）です。"
+cardSummary: "車両登録後、入庫から最大3時間無料です。 3階のチケット売り場・売店（매표소·매점）です。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/lotte-cinema-sihwa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sihwa-parking.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-sihwa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sihwa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sihwa (Jeongwang Station)"
 coverCaption: "ロッテシネマ始華は3階で車両を登録すると入庫から最大3時間無料です。"
@@ -62,7 +62,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 映画のチケットと車両番号を用意し、チケット売り場か売店で出庫前に登録します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="정왕역の1番出口から徒歩約50mです。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit-en.webp" alt="정왕역の1番出口から徒歩約50mです。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>정왕역の1番出口から徒歩約50mです。</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>アクセスと駐車案内 ↗</strong>
     <span>所在地と駐車情報を確認できます。</span>

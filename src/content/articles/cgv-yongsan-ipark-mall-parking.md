@@ -1,13 +1,13 @@
 ---
 title: "CGV 용산아이파크몰 주차｜3시간 무료, 달·해주차장과 앱 인증"
-description: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
-cardSummary: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
+description: "당일 관람 후 인증하면 3시간 무료입니다. 당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다."
+cardSummary: "당일 관람 후 인증하면 3시간 무료입니다. 당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
-shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 용산아이파크몰 주차"
 coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인증하면 3시간 무료입니다. 이후 10분당 1,500원입니다."
@@ -82,11 +82,11 @@ coverCaption: "당일 관람 후 CGV 앱이나 6·7층 티켓판매기에서 인
 1호선 용산역에서 몰로 연결됩니다. 신용산역 4번 출구에서도 걸어서 약 5분입니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

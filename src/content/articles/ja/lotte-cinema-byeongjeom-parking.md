@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマピョンジョムの駐車場｜3時間30分無料・8階端末・テアンプラザは有料"
-description: "ロッテシネマピョンジョムでは8階で登録すると鑑賞当日3時間30分無料です。テアンプラザとの提携は終了しました。"
-cardSummary: "ロッテシネマピョンジョムでは8階で登録すると鑑賞当日3時間30分無料です。テアンプラザとの提携は終了しました。"
+description: "当日の鑑賞と登録 · 3時間30分無料です。 A棟8階のホールにあります。"
+cardSummary: "当日の鑑賞と登録 · 3時間30分無料です。 A棟8階のホールにあります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマピョンジョムの駐車場"
 coverCaption: "ロッテシネマピョンジョムでは8階で登録すると鑑賞当日3時間30分無料です。テアンプラザとの提携は終了しました。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 この場合は10分ごとに700ウォンです。再入庫後30分なら2,100ウォンになります。これは再入庫の条件に記載された料金です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-single.webp" width="1280" height="720" alt="병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-en.webp" width="1280" height="720" alt="병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。" loading="lazy" decoding="async">
   <figcaption>병점역でバス7 · 8 · 27に乗り換え、롯데시네마で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

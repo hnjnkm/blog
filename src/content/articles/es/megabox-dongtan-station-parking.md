@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Dongtan Station | Descuento de 4 h en B2"
-description: "Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada. El exceso cuesta ₩1.000 por 10 min."
-cardSummary: "Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada. El exceso cuesta ₩1.000 por 10 min."
+description: "Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada. Antes de la proyección, regístrate en el portátil del pasillo de acceso (입장로)."
+cardSummary: "Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-dongtan-station-parking.webp"
-shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+cover: "/images/covers/megabox-dongtan-station-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Dongtan Station | Descuento de 4 h en B2"
 coverCaption: "Registra el coche antes de la sesión para obtener 4 h de descuento desde la entrada. El exceso cuesta ₩1.000 por 10 min."
@@ -69,7 +69,7 @@ Para reembolsos o consultas sobre el garaje, llama al operador al 1899-7275.
 Sigue la señal del garaje comercial del sótano 2. Si el fin de semana vas en tren, el cine indica la salida 4 de la estación de Dongtan. Si piensas sacar el coche y volver, ten en cuenta la regla de reentrada de una hora.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="Desde GTX-A 동탄역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit-en.webp" width="1280" height="720" alt="Desde GTX-A 동탄역, salida 4, sigue hacia el cine." loading="lazy" decoding="async">
   <figcaption>Desde GTX-A 동탄역, salida 4, sigue hacia el cine.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Sigue la señal del garaje comercial del sótano 2. Si el fin de semana vas en t
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

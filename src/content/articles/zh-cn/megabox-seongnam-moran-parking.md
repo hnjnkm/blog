@@ -1,13 +1,13 @@
 ---
 title: "Megabox 城南牡丹停车｜入场起免费3小时，9层验证"
-description: "在9层售票处出示当天电影票，可从入场起免费停车3小时。 官方将每10分钟500韩元与未验证费率写在同一行。验证后的超时计算方式请咨询售票处。"
-cardSummary: "在9层售票处出示当天电影票，可从入场起免费停车3小时。"
+description: "在9层售票处出示当天电影票，可从入场起免费停车3小时。 在9层售票处出示当天电影票办理优惠。"
+cardSummary: "在9层售票处出示当天电影票，可从入场起免费停车3小时。 在9层售票处出示当天电影票办理优惠。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 城南牡丹停车"
 coverCaption: "在9层售票处出示当天电影票，可从入场起免费停车3小时。"
@@ -67,7 +67,7 @@ translationKey: "megabox-seongnam-moran-parking"
 开场前的用餐时间也算在停车时长里。如果预计会超过3小时，带当天电影票到9楼办理优惠时一并确认超时费用。影院注明可刷卡付款。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="从모란역4号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit-en.webp" width="1280" height="720" alt="从모란역4号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从모란역4号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "megabox-seongnam-moran-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

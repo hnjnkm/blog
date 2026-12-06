@@ -1,13 +1,13 @@
 ---
 title: "メガボックス水原仁渓の駐車場｜4時間無料・6階ロビーで認証"
-description: "入場前に6階ロビーでセルフ認証すると、鑑賞客は4時間無料です。 超過は10分ごとに1,000ウォンです。異なる作品を続けて2本観る場合は最大6時間です。"
-cardSummary: "入場前に6階ロビーでセルフ認証すると、鑑賞客は4時間無料です。"
+description: "入場前に6階ロビーでセルフ認証すると、鑑賞客は4時間無料です。 上映室に入る前に6階ロビーでセルフ認証します。"
+cardSummary: "入場前に6階ロビーでセルフ認証すると、鑑賞客は4時間無料です。 上映室に入る前に6階ロビーでセルフ認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-ingye-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-ingye-parking.jpg"
+cover: "/images/covers/megabox-suwon-ingye-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-ingye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス水原仁渓の駐車場"
 coverCaption: "入場前に6階ロビーでセルフ認証すると、鑑賞客は4時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "megabox-suwon-ingye-parking"
 2本目までの待ち時間も駐車時間に入れて計画します。満車時に同じ割引を利用できる提携駐車場は、公式案内に記載されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" width="1280" height="720" alt="水仁・盆唐線수원시청역の1番または2番出口を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-ingye-parking-transit-en.webp" width="1280" height="720" alt="水仁・盆唐線수원시청역の1番または2番出口を利用します。" loading="lazy" decoding="async">
   <figcaption>水仁・盆唐線수원시청역の1番または2番出口を利用します。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ translationKey: "megabox-suwon-ingye-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%9D%B8%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

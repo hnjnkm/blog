@@ -1,13 +1,13 @@
 ---
 title: "メガボックス坡州ウンジョンの駐車場｜入庫から3時間無料・裏手の駐車棟"
-description: "メガボックス坡州ウンジョンは3階チケット窓口で車両番号を登録すると入庫から3時間無料です。"
-cardSummary: "メガボックス坡州ウンジョンは3階チケット窓口で車両番号を登録すると入庫から3時間無料です。"
+description: "入庫から3時間無料です。 3階のチケット窓口で登録します。"
+cardSummary: "入庫から3時間無料です。 3階のチケット窓口で登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス坡州ウンジョンの駐車場"
 coverCaption: "メガボックス坡州ウンジョンは3階チケット窓口で車両番号を登録すると入庫から3時間無料です。"
@@ -48,6 +48,8 @@ translationKey: "megabox-paju-unjeong-parking"
 
 ナビには坡州市「경의로 989」と入力します。公式案内によると駐車場は320台分です。
 
+「パジュウンジョン」だけで検索すると、スターフィールドヴィレッジのCGVや青岩路のロッテシネマも表示されます。住所が경의로 989であることを確認し、映画館の裏手の駐車棟へ向かいます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-validation.webp" width="1280" height="720" alt="3階のチケット窓口で登録します。" loading="lazy" decoding="async">
   <figcaption>3階のチケット窓口で登録します。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "megabox-paju-unjeong-parking"
 遅い回を観るときは現地の出庫案内と追加料金を確認します。公共交通ではヤダン駅（야당역）からのバスが案内されています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-single.webp" width="1280" height="720" alt="야당역でバスに乗り換えます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="야당역でバスに乗り換えます。" loading="lazy" decoding="async">
   <figcaption>야당역でバスに乗り換えます。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "megabox-paju-unjeong-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

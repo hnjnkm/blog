@@ -1,13 +1,13 @@
 ---
 title: "CGV 배곧 주차｜3시간 무료, 롯데마트 진입도로와 베니스스퀘어"
-description: "CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무료입니다. 이후 10분당 1,000원입니다."
-cardSummary: "CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무료입니다. 이후 10분당 1,000원입니다."
+description: "3시간 무료입니다. 종이 티켓과 앱 티켓 모두 인증에 사용할 수 있습니다."
+cardSummary: "3시간 무료입니다. 종이 티켓과 앱 티켓 모두 인증에 사용할 수 있습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking-single.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking-single.jpg"
+cover: "/images/covers/cgv-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 배곧 주차"
 coverCaption: "CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무료입니다. 이후 10분당 1,000원입니다."
@@ -81,11 +81,11 @@ CGV 배곧은 영화표를 티켓판매기나 앱에서 인증하면 3시간 무
 대중교통은 오이도역에서 버스로 갈아타고 한신휴플러스 앞에서 내려 롯데마트 방면으로 걷는 경로가 안내되어 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "メガボックス始興ペゴッの駐車場｜3時間無料・7階で登録"
-description: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。 3時間超は10分500ウォンです。"
-cardSummary: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。"
+description: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。 7階の窓口・売店で登録し、出庫時に無人精算機を利用します。"
+cardSummary: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。 7階の窓口・売店で登録し、出庫時に無人精算機を利用します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス始興ペゴッの駐車場"
 coverCaption: "7階の窓口・売店で車両番号を伝えると入庫から3時間無料です。"
@@ -65,7 +65,7 @@ Mプラスビル（M플러스）の地下1・2階に駐車します。 ペゴッ
 認証後に3時間20分なら1,000ウォンです。駐車スペースが限られているため、映画館は公共交通を勧めています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="오이도역の1番出口から徒歩約15分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-en.webp" width="1280" height="720" alt="오이도역の1番出口から徒歩約15分です。" loading="lazy" decoding="async">
   <figcaption>오이도역の1番出口から徒歩約15分です。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ Mプラスビル（M플러스）の地下1・2階に駐車します。 ペゴッ
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

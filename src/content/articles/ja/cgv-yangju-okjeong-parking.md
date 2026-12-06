@@ -1,13 +1,13 @@
 ---
 title: "CGV楊州オクチョンの駐車場｜3時間無料、上映15分前から認証"
-description: "CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料です。上映15分前からアプリまたは7階券売機で認証できます。"
-cardSummary: "CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料です。上映15分前からアプリまたは7階券売機で認証できます。"
+description: "3時間無料です。 上映15分前から手続きできます。"
+cardSummary: "3時間無料です。 上映15分前から手続きできます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV楊州オクチョンの駐車場"
 coverCaption: "CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料です。上映15分前からアプリまたは7階券売機で認証できます。"
@@ -69,7 +69,7 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 映画を2本以上見ても無料は最大3時間で、他店の割引と合算できません。無人精算機はクレジットカードのみです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="e편한세상11단지·옥정중심상가停留所で降ります。案内のバスは77です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit-en.webp" width="1280" height="720" alt="e편한세상11단지·옥정중심상가停留所で降ります。案内のバスは77です。" loading="lazy" decoding="async">
   <figcaption>e편한세상11단지·옥정중심상가停留所で降ります。案内のバスは77です。</figcaption>
 </figure>
 
@@ -83,12 +83,12 @@ CGV楊州オクチョンは当日の映画鑑賞と駐車認証で3時間無料�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

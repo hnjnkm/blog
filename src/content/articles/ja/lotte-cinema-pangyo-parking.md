@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ板橋の駐車場｜4時間無料・C1/C2精算"
-description: "当日の映画券で事前精算すると入庫から4時間無料です。最初の15分を含み、超過は30分2,500ウォンです。"
-cardSummary: "当日の映画券で事前精算すると入庫から4時間無料です。最初の15分を含み、超過は30分2,500ウォンです。"
+description: "当日の映画券で事前精算すると入庫から4時間無料です。 出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。"
+cardSummary: "当日の映画券で事前精算すると入庫から4時間無料です。 出口ゲートではなく地下の事前精算機で映画券のバーコードを読み取ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-pangyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-pangyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-pangyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-pangyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ板橋の駐車場"
 coverCaption: "当日の映画券で事前精算すると入庫から4時間無料です。最初の15分を含み、超過は30分2,500ウォンです。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-pangyo-parking"
 映画割引のみで4時間30分なら2,500ウォンです。他店と合算して最長6時間、映画の連続鑑賞だけでは4時間です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-en.webp" width="1280" height="720" alt="판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。" loading="lazy" decoding="async">
   <figcaption>판교역 동편でバス55 · 310 · 누리2に乗り換え、I_SQUARE.창업주택で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-pangyo-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%90%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 金浦停车｜进场起免费3小时，丰舞洞商场车位和App验证"
-description: "CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。观影车辆可停地下1至2层商业车位。"
-cardSummary: "CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。观影车辆可停地下1至2层商业车位。"
+description: "进场起免费3小时。 到5层售票机或CGV手机票页面验证。"
+cardSummary: "进场起免费3小时。 到5层售票机或CGV手机票页面验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 金浦停车"
 coverCaption: "CGV 金浦在5层售票机或App验证后，从进场起免费停车3小时。观影车辆可停地下1至2层商业车位。"
@@ -67,7 +67,7 @@ App中的项目为「주차인증」。出口自助机只能结算费用，不�
 官方允许再次进场后重新验证。若叠加楼内符合条件的商家停车优惠，影院3小时加商家2小时，最多免费5小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-parking-transit.webp" width="1280" height="720" alt="从풍무역2号出口步行约20分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-parking-transit-en.webp" width="1280" height="720" alt="从풍무역2号出口步行约20分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从풍무역2号出口步行约20分钟可到达。</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ App中的项目为「주차인증」。出口自助机只能结算费用，不�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

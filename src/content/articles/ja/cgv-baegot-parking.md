@@ -1,13 +1,13 @@
 ---
 title: "CGVペゴッの駐車場｜3時間無料・ロッテマート側からベニススクエアへ"
-description: "CGVペゴッは券売機かアプリで映画チケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
-cardSummary: "CGVペゴッは券売機かアプリで映画チケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
+description: "3時間無料です。 券売機でもアプリでも認証できます。"
+cardSummary: "3時間無料です。 券売機でもアプリでも認証できます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-baegot-parking-single.webp"
-shareImage: "/images/og/covers/cgv-baegot-parking-single.jpg"
+cover: "/images/covers/cgv-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGVペゴッの駐車場"
 coverCaption: "CGVペゴッは券売機かアプリで映画チケットを認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
@@ -67,7 +67,7 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 合間の食事や待ち時間も含めて計算します。別の駐車場を使う場合は現地料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-baegot-parking-transit-single.webp" width="1280" height="720" alt="오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-baegot-parking-transit-en.webp" width="1280" height="720" alt="오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。" loading="lazy" decoding="async">
   <figcaption>오이도역でバス99-2 · 62に乗り換え、한신휴플러스で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGVペゴッは券売機かアプリで映画チケットを認証すると3時�
 公共交通ではオイド駅（오이도역）からバスに乗り、ハンシンヒュープラス前で降りる経路が案内されています。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0226001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-baegot-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

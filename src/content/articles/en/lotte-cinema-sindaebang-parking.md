@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Sindaebang parking – 3 hours free and basement Zone C"
-description: "Register your plate on the day of your film for three hours free from entry. Extra time costs ₩1,000 per 30 minutes."
+description: "Register your plate on the day of your film for three hours free from entry. Register on the parking tablet at the entrance to the auditoriums on B2."
 cardSummary: "Register your plate on the day of your film for three hours free from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sindaebang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking.jpg"
+cover: "/images/covers/lotte-cinema-sindaebang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sindaebang parking"
 coverCaption: "Register your plate on the day of your film for three hours free from entry."
@@ -67,7 +67,7 @@ Have the plate number ready before entering the screening area. The branch does 
 With the level and zone saved, you can go straight back to the car after the screening. The branch does not list a partner garage for overflow. If you come by transit, start from exit 6 of Guro Digital Complex Station.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" width="1280" height="720" alt="Exit 6 at 구로디지털단지역 leads towards Signature Square." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sindaebang-parking-transit-en.webp" width="1280" height="720" alt="Exit 6 at 구로디지털단지역 leads towards Signature Square." loading="lazy" decoding="async">
   <figcaption>Exit 6 at 구로디지털단지역 leads towards Signature Square.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ With the level and zone saved, you can go straight back to the car after the scr
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%A0%EB%8C%80%EB%B0%A9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

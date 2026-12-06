@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ議政府民楽の駐車場｜最大3時間無料・8階で車両登録"
-description: "当日の映画チケットを持参し、8階で車両番号を登録すると最大3時間無料です。 超過の最初の30分まで2,000ウォン、その後は10分ごとに700ウォンです。"
-cardSummary: "当日の映画チケットを持参し、8階で車両番号を登録すると最大3時間無料です。"
+description: "当日の映画チケットを持参し、8階で車両番号を登録すると最大3時間無料です。 8階のBOX OFFICEで登録した後、出庫前に地下2・3階の事前精算機で割引を確認します。"
+cardSummary: "当日の映画チケットを持参し、8階で車両番号を登録すると最大3時間無料です。 8階のBOX OFFICEで登録した後、出庫前に地下2・3階の事前精算機で割引を確認します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ議政府民楽の駐車場"
 coverCaption: "当日の映画チケットを持参し、8階で車両番号を登録すると最大3時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-uijeongbu-minrak-parking"
 館内のほかの店舗割引と合算できません。映画の前後に食事や別の用事がある場合は、駐車時間と移動手段を先に考えておきます。映画館は駐車スペースが少ないため公共交通を勧めています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" width="1280" height="720" alt="バスは산들마을 2단지停留所で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="バスは산들마을 2단지停留所で降ります。" loading="lazy" decoding="async">
   <figcaption>バスは산들마을 2단지停留所で降ります。</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ translationKey: "lotte-cinema-uijeongbu-minrak-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

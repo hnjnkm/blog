@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Uijeongbu Minrak – Hasta 3 horas gratis"
-description: "Registra la matrícula en la planta 8 con la entrada del día para disfrutar de hasta tres horas gratuitas. El primer tramo de 30 minutos extra cuesta 2.000 wones. Después son 700 por cada 10 minutos."
+description: "Registra la matrícula en la planta 8 con la entrada del día para disfrutar de hasta tres horas gratuitas. Aparca en los sótanos 2 a 5 de la torre Haedong (해동타워)."
 cardSummary: "Registra la matrícula en la planta 8 con la entrada del día para disfrutar de hasta tres horas gratuitas."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Uijeongbu Minrak"
 coverCaption: "Registra la matrícula en la planta 8 con la entrada del día para disfrutar de hasta tres horas gratuitas."
@@ -67,7 +67,7 @@ La ficha del cine indica registrar la matrícula en la planta 8 y comprobar en e
 Los descuentos de otros locales no se acumulan. Si vas a comer o piensas salir y regresar, tenlo en cuenta al planificar la visita. El cine recomienda el transporte público porque hay pocas plazas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" width="1280" height="720" alt="Si vas en autobús, baja en 산들마을 2단지." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="Si vas en autobús, baja en 산들마을 2단지." loading="lazy" decoding="async">
   <figcaption>Si vas en autobús, baja en 산들마을 2단지.</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ Los descuentos de otros locales no se acumulan. Si vas a comer o piensas salir y
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ安山中央の駐車場｜入庫から4時間無料・建物裏入口"
-description: "当日の映画券で認証すると入庫から4時間無料です。 超過は30分1,000ウォンです。"
-cardSummary: "当日の映画券で認証すると入庫から4時間無料です。"
+description: "当日の映画券で認証すると入庫から4時間無料です。 地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。"
+cardSummary: "当日の映画券で認証すると入庫から4時間無料です。 地下1・2階のエレベーターホールの精算機で、紙の券の下のバーコードまたは바로티켓上部の주차권を読み取ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ安山中央の駐車場"
 coverCaption: "当日の映画券で認証すると入庫から4時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 認証後に4時間30分停めると1,000ウォンです。駐車用バーコードが印刷されていない場合は売店（스위트샵）で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" width="1280" height="720" alt="중앙역の1番出口から徒歩約370mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="중앙역の1番出口から徒歩約370mです。" loading="lazy" decoding="async">
   <figcaption>중앙역の1番出口から徒歩約370mです。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

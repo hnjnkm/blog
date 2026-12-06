@@ -1,13 +1,13 @@
 ---
 title: "메가박스 송파파크하비오 주차｜4시간 무료, GATE 6·7 진입과 사전정산"
-description: "당일 영화 관람 차량은 입차 시각부터 4시간 무료입니다. 초과 10분당 500원입니다."
-cardSummary: "당일 영화 관람 차량은 입차 시각부터 4시간 무료입니다."
+description: "당일 영화 관람 차량은 입차 시각부터 4시간 무료입니다. 매표소나 상영관 입구에서 영화표로 인증한 뒤, 출차 전 무인정산기에서 ‘무료 정산’을 등록합니다."
+cardSummary: "당일 영화 관람 차량은 입차 시각부터 4시간 무료입니다. 매표소나 상영관 입구에서 영화표로 인증한 뒤, 출차 전 무인정산기에서 ‘무료 정산’을 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-songpa-park-habio-parking.webp"
-shareImage: "/images/og/covers/megabox-songpa-park-habio-parking.jpg"
+cover: "/images/covers/megabox-songpa-park-habio-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-songpa-park-habio-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 송파파크하비오 주차"
 coverCaption: "당일 영화 관람 차량은 입차 시각부터 4시간 무료입니다."
@@ -91,6 +91,6 @@ coverCaption: "당일 영화 관람 차량은 입차 시각부터 4시간 무료
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%86%A1%ED%8C%8C%ED%8C%8C%ED%81%AC%ED%95%98%EB%B9%84%EC%98%A4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-songpa-park-habio-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

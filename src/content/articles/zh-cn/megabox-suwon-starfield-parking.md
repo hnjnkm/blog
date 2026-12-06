@@ -1,13 +1,13 @@
 ---
 title: "Megabox 水原 Starfield 停车｜免费6小时，非营业时段从西侧进B3"
-description: "Starfield水原停车可免费6小时。 超时每10分钟500韩元。"
-cardSummary: "Starfield水原停车可免费6小时。"
+description: "Starfield水原停车可免费6小时。 前6小时免费是商场通用政策。"
+cardSummary: "Starfield水原停车可免费6小时。 前6小时免费是商场通用政策。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 水原 Starfield 停车"
 coverCaption: "Starfield水原停车可免费6小时。"
@@ -46,6 +46,11 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 
 主楼可停地下3至8层。主楼拥挤时，运营方另指引至大有坪公园地下1至2层。 10点至22点以外，驾车从华西站方向的西侧入口进入地下3层，乘E厅电梯到7层。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-suwon-starfield.webp" width="1280" height="960" alt="Megabox所在的水原Starfield商场正面。" loading="lazy" decoding="async">
+  <figcaption>Megabox所在的水原Starfield商场正面。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%88%98%EC%9B%90_%ED%99%94%EC%84%9C%EC%97%AD_%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C_%EC%A0%84%EB%A9%B4.jpg">Bykim2012 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="前6小时免费是商场通用政策。" loading="lazy" decoding="async">
   <figcaption>前6小时免费是商场通用政策。</figcaption>
@@ -67,7 +72,7 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 观影前后还要吃饭或购物时，6小时从车辆入场开始计算。商场营业时间之外走本馆车库，记住地下3层E厅和华西站方向的西侧车辆入口。满位时可查看运营方另行指引的大有坪公园停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="从화서역4号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit-en.webp" width="1280" height="720" alt="从화서역4号出口步行约5分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从화서역4号出口步行约5分钟可到达。</figcaption>
 </figure>
 
@@ -93,6 +98,6 @@ Starfield水原停车可免费6小时。 前6小时免费是商场通用政策�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

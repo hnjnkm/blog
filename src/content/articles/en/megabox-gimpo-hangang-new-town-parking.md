@@ -1,13 +1,13 @@
 ---
 title: "Megabox Gimpo Hangang New Town parking – 3 hours free, register on level 10"
-description: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app. After three hours, the first extra 30 minutes cost ₩2,000, then each 10 minutes costs ₩1,000."
-cardSummary: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
+description: "Viewers get three hours free from arrival. Self-register your vehicle at the parking PC before entering the screens on level 10."
+cardSummary: "Viewers get three hours free from arrival. Use Doowon Tower (두원타워) parking on B1–B3."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Gimpo Hangang New Town parking"
 coverCaption: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
@@ -67,7 +67,7 @@ The cinema’s address lists level 8, but the parking computer is on level 10 ne
 A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10. Immediate re-entry does not renew the allowance.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" width="1280" height="720" alt="Get off at 구래동주민센터입구·계림M스퀘어 on bus 81 · 21." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit-en.webp" width="1280" height="720" alt="Get off at 구래동주민센터입구·계림M스퀘어 on bus 81 · 21." loading="lazy" decoding="async">
   <figcaption>Get off at 구래동주민센터입구·계림M스퀘어 on bus 81 · 21.</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

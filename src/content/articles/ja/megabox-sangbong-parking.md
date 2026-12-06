@@ -1,13 +1,13 @@
 ---
 title: "メガボックス上鳳の駐車場｜3時間無料・機械式の車高制限"
-description: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。 超過は10分500ウォンで、支払いはカードのみです。"
-cardSummary: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。"
+description: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。 入場時に車両番号を登録し、超過分はカードで支払います。"
+cardSummary: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。 入場時に車両番号を登録し、超過分はカードで支払います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
+cover: "/images/covers/megabox-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス上鳳の駐車場"
 coverCaption: "上映室に入る際に車両番号を登録すると入庫から3時間無料です。"
@@ -67,7 +67,7 @@ SUVやRVの場合は映画館の機械式駐車場を前提にせず、中浪駅
 認証後3時間20分なら1,000ウォンです。車高・車幅・重量の具体的な上限は公開されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" width="1280" height="720" alt="중랑역の3 · 4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-sangbong-parking-transit-en.webp" width="1280" height="720" alt="중랑역の3 · 4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
   <figcaption>중랑역の3 · 4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ SUVやRVの場合は映画館の機械式駐車場を前提にせず、中浪駅
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

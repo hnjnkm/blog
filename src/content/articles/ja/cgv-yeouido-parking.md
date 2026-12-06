@@ -1,13 +1,13 @@
 ---
 title: "CGV汝矣島の駐車場｜IFCモールの平日・土日祝料金"
-description: "ソウル・IFCモールのCGV汝矣島は映画チケット認証で平日3時間1,500ウォン、土日祝は3時間無料です。入口と認証方法を紹介します。"
-cardSummary: "CGV汝矣島の駐車場は平日3時間1,500ウォン、土日祝3時間無料です。"
+description: "平日3時間1,500ウォン、土日祝3時間無料です。 チケットまたは端末の「주차인증」を使います。"
+cardSummary: "平日3時間1,500ウォン、土日祝3時間無料です。 チケットまたは端末の「주차인증」を使います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yeouido-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "IFCモールのCGV汝矣島の駐車案内イラスト"
 coverCaption: "CGV汝矣島の駐車場は平日3時間1,500ウォン、土日祝3時間無料です。"
@@ -50,6 +50,11 @@ translationKey: "cgv-yeouido-parking"
 
 第1駐車場はパークワン（파크원）側、第2駐車場はワンセンティネル（원센티널）側です。電車の場合は汝矣島駅（여의도역）3番出口方面から地下連絡通路を使えます。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yeouido.webp" width="1280" height="720" alt="CGV汝矣島が入るIFCモールL3階の館内です。" loading="lazy" decoding="async">
+  <figcaption>CGV汝矣島が入るIFCモールL3階の館内です。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:20250803_IFC%EB%AA%B0_%EC%84%9C%EC%9A%B8_%EB%82%B4%EB%B6%80_L3%EC%B8%B5.jpg">Striker9498 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeouido-ticket-single.webp" alt="画面の「주차인증」が駐車認証です。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>画面の「주차인증」が駐車認証です。</figcaption>
@@ -62,7 +67,7 @@ translationKey: "cgv-yeouido-parking"
 CGVでは対象店舗の割引と合わせて1日最大5時間と案内しています。IFCモールの購入額による割引は2万・4万・6万・10万・15万ウォンでそれぞれ1〜5時間です。対象店舗で登録し、精算機で最終料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="여의도역の3番出口から徒歩約10分です。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit-en.webp" alt="여의도역の3番出口から徒歩約10分です。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>여의도역の3番出口から徒歩約10分です。</figcaption>
 </figure>
 
@@ -101,4 +106,9 @@ CGVでは対象店舗の割引と合わせて1日最大5時間と案内してい
     <span>所在地と駐車情報を確認できます。</span>
     <span class="product-link-domain">ifcmallseoul.com</span>
   </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%97%AC%EC%9D%98%EB%8F%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>NAVERマップでCGV汝矣島の場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

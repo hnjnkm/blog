@@ -1,13 +1,13 @@
 ---
 title: "乐天影院龙山停车｜免费3小时与电子商城屋顶入口"
-description: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。 未登记会产生费用。影院未公布验证后的超时费率，请查看现场标价。"
-cardSummary: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。"
+description: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。 散场后在4层停车登记电脑上登记车牌。"
+cardSummary: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。 散场后在4层停车登记电脑上登记车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院龙山停车"
 coverCaption: "当天观影后登记车辆即可免费3小时，连续观影也不会延长。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-yongsan-parking"
 预计20:00后到达时，先核对本馆和新馆地下车库的进场时间。即使停在屋顶，散场后也要先到4楼电脑登记车牌，再乘电梯回去。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="从용산역3号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit-en.webp" width="1280" height="720" alt="从용산역3号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从용산역3号出口前往影院。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "lotte-cinema-yongsan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

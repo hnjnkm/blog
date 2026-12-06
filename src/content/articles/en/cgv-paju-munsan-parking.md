@@ -1,13 +1,13 @@
 ---
 title: "CGV Paju Munsan parking｜3 hours free with app or ticket-machine validation"
-description: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
-cardSummary: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
+description: "Three hours free from entry. After the film, use the CGV app or a ticket machine."
+cardSummary: "Three hours free from entry. After the film, use the CGV app or a ticket machine."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Paju Munsan parking"
 coverCaption: "CGV Paju Munsan offers 3 hours free from entry with app or machine validation. Then ₩1,000 per 30 min."
@@ -69,7 +69,7 @@ Include any meal or break between screenings in your estimate. Spaces are limite
 If you park at 2 p.m. and stay for a second show at 5 p.m., the three-hour allowance has already ended as that screening begins. If you will be here most of the afternoon, consider walking from Munsan Station instead.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="It is 1–3 min on foot from 문산역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit-en.webp" width="1280" height="720" alt="It is 1–3 min on foot from 문산역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 1–3 min on foot from 문산역, exit 1.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ If you park at 2 p.m. and stay for a second show at 5 p.m., the three-hour allow
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

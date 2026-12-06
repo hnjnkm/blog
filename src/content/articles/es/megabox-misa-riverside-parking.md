@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Megabox Misa Riverside｜3 horas gratis y matrícula en la planta 4"
-description: "Megabox Misa Riverside da 3 horas gratis con registro en la planta 4. Luego cobra ₩500 cada 10 min."
-cardSummary: "Megabox Misa Riverside da 3 horas gratis con registro en la planta 4. Luego cobra ₩500 cada 10 min."
+description: "Tres horas gratis desde la entrada. Se registra en la taquilla de la planta 4."
+cardSummary: "Tres horas gratis desde la entrada. Se registra en la taquilla de la planta 4."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Misa Riverside"
 coverCaption: "Megabox Misa Riverside da 3 horas gratis con registro en la planta 4. Luego cobra ₩500 cada 10 min."
@@ -57,6 +57,8 @@ Busca también 메가박스 미사강변. La sucursal no indica el acceso concre
 
 Las salas están en la quinta planta. Pasa antes por la taquilla con la matrícula y confirma el registro para que se aplique el descuento.
 
+Si ya has subido a las salas de la planta 5, pasa por la taquilla de la 4 antes de volver al garaje. Lleva apuntada la matrícula para poder registrarla de paso.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-overflow.webp" width="1280" height="720" alt="La estación Misa, línea 5, queda a unos 300 metros a pie." loading="lazy" decoding="async">
   <figcaption>La estación Misa, línea 5, queda a unos 300 metros a pie.</figcaption>
@@ -67,7 +69,7 @@ Las salas están en la quinta planta. Pasa antes por la taquilla con la matrícu
 El cine recomienda el transporte público porque hay pocas plazas. Si utilizas otro aparcamiento, consulta allí sus tarifas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="Desde 미사역, a unos 3 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit-en.webp" width="1280" height="720" alt="Desde 미사역, a unos 3 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 미사역, a unos 3 min a pie.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ El cine recomienda el transporte público porque hay pocas plazas. Si utilizas o
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

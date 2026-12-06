@@ -1,13 +1,13 @@
 ---
 title: "乐天影院河南美沙停车｜免费4小时与C栋地下1层"
-description: "影院指引显示，使用楼内地下停车场可免费4小时。 超时每30分钟1,500韩元。"
-cardSummary: "影院指引显示，使用楼内地下停车场可免费4小时。"
+description: "影院指引显示，使用楼内地下停车场可免费4小时。 官方指引未注明登记车牌或缴费设备的位置。"
+cardSummary: "影院指引显示，使用楼内地下停车场可免费4小时。 官方指引未注明登记车牌或缴费设备的位置。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hanam-misa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking.jpg"
+cover: "/images/covers/lotte-cinema-hanam-misa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院河南美沙停车"
 coverCaption: "影院指引显示，使用楼内地下停车场可免费4小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 超过免费时长30分钟需付1,500韩元。影院未列出其他合作停车场，停别处时请查现场标价。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="从하남풍산역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit-en.webp" width="1280" height="720" alt="从하남풍산역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从하남풍산역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

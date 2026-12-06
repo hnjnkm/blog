@@ -1,13 +1,13 @@
 ---
 title: "CGV Yeouido Parking at IFC Mall: Weekday and Weekend Rates"
-description: "Validate a CGV Yeouido ticket for 3 hours at ₩1,500 on weekdays or free on weekends and public holidays. See IFC Mall garage entrances and validation."
-cardSummary: "At CGV Yeouido, three hours cost ₩1,500 on weekdays and are free on weekends and public holidays."
+description: "3 hours for ₩1,500 on weekdays. 3 hours free on weekends and public holidays. Select 주차인증 on the CGV mobile ticket or kiosk."
+cardSummary: "3 hours for ₩1,500 on weekdays. 3 hours free on weekends and public holidays."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yeouido-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Illustration for parking at CGV Yeouido in IFC Mall"
 coverCaption: "At CGV Yeouido, three hours cost ₩1,500 on weekdays and are free on weekends and public holidays."
@@ -50,6 +50,11 @@ For 3 hours and 30 minutes with only the movie discount, expect ₩4,500 on a we
 
 Use garage 1 on the Parc.1 side (파크원) or garage 2 on the One Sentinel side (원센티널). The cinema is on **L3**. From Yeouido Station, follow Exit 3 (여의도역 3번 출구) signs to the underground mall connection.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yeouido.webp" width="1280" height="720" alt="Inside level L3 of IFC Mall, where CGV Yeouido is located." loading="lazy" decoding="async">
+  <figcaption>Inside level L3 of IFC Mall, where CGV Yeouido is located. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:20250803_IFC%EB%AA%B0_%EC%84%9C%EC%9A%B8_%EB%82%B4%EB%B6%80_L3%EC%B8%B5.jpg">Striker9498 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeouido-ticket-single.webp" alt="Look for 주차인증 on the mobile ticket or cinema kiosk." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Look for 주차인증 on the mobile ticket or cinema kiosk.</figcaption>
@@ -62,7 +67,7 @@ Open your same-day mobile ticket and tap **주차인증** (parking validation) a
 CGV lists a daily cap of five hours when combined with eligible store discounts. IFC Mall lists one to five hours for spending thresholds of ₩20,000, ₩40,000, ₩60,000, ₩100,000 and ₩150,000. Ask the store to register its discount and check the final charge at the parking machine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="It is 10 min on foot from 여의도역, exit 3." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit-en.webp" alt="It is 10 min on foot from 여의도역, exit 3." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>It is 10 min on foot from 여의도역, exit 3.</figcaption>
 </figure>
 
@@ -101,4 +106,9 @@ From lines 5 and 9 at 여의도역, follow signs towards exit 3 and take the und
     <span>Check the location and parking details.</span>
     <span class="product-link-domain">ifcmallseoul.com</span>
   </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%97%AC%EC%9D%98%EB%8F%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find CGV Yeouido on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Megabox 松坡 Park Habio 停车｜免费4小时，走6号或7号车库门"
-description: "当天观影车辆从入场起每辆可免费停4小时。 超时每10分钟500韩元。"
-cardSummary: "当天观影车辆从入场起每辆可免费停4小时。"
+description: "当天观影车辆从入场起每辆可免费停4小时。 在售票处或影厅入口出示电影票，离场前到自助机选择“무료 정산”。"
+cardSummary: "当天观影车辆从入场起每辆可免费停4小时。 在售票处或影厅入口出示电影票，离场前到自助机选择“무료 정산”。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-songpa-park-habio-parking.webp"
-shareImage: "/images/og/covers/megabox-songpa-park-habio-parking.jpg"
+cover: "/images/covers/megabox-songpa-park-habio-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-songpa-park-habio-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 松坡 Park Habio 停车"
 coverCaption: "当天观影车辆从入场起每辆可免费停4小时。"
@@ -67,7 +67,7 @@ Megabox 松坡 Park Habio 观影车辆从入场起免费4小时。在售票处�
 周末及公休日园区车库可能拥挤。如果要先用餐或等同伴，从车辆进场开始的这段时间也在内。可考虑从长旨站4号口步行前往。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" width="1280" height="720" alt="从장지역4号口前往Park Habio 204栋地下1层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-songpa-park-habio-parking-transit-en.webp" width="1280" height="720" alt="从장지역4号口前往Park Habio 204栋地下1层。" loading="lazy" decoding="async">
   <figcaption>从장지역4号口前往Park Habio 204栋地下1层。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Megabox 松坡 Park Habio 观影车辆从入场起免费4小时。在售票处�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%86%A1%ED%8C%8C%ED%8C%8C%ED%81%AC%ED%95%98%EB%B9%84%EC%98%A4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

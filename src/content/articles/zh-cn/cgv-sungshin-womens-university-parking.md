@@ -1,13 +1,13 @@
 ---
 title: "CGV 诚信女子大学入口停车｜3小时3,000韩元，地下3、4层缴费"
-description: "验证当天电影票条码，停车3小时收费3,000韩元。 超时每10分钟1,000韩元。入场20分钟内驶出的免费规则单独计算。"
-cardSummary: "验证当天电影票条码，停车3小时收费3,000韩元。"
+description: "验证当天电影票条码，停车3小时收费3,000韩元。 观影后在地下3或4层自助扫描纸票或电子票，支持信用卡和Samsung Pay。"
+cardSummary: "验证当天电影票条码，停车3小时收费3,000韩元。 观影后在地下3或4层自助扫描纸票或电子票，支持信用卡和Samsung Pay。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sungshin-womens-university-parking.webp"
-shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking.jpg"
+cover: "/images/covers/cgv-sungshin-womens-university-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 诚信女子大学入口停车"
 coverCaption: "验证当天电影票条码，停车3小时收费3,000韩元。"
@@ -67,7 +67,7 @@ CGV 诚信女子大学入口停车验证电影票后，3小时3,000韩元。散�
 若已合在同一订单，请在回车库前到影院咨询如何验证两辆车。准备好两个车牌号，现场核对会更方便。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" width="1280" height="720" alt="从성신여대입구역的1号或2号出口出站。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sungshin-womens-university-parking-transit-en.webp" width="1280" height="720" alt="从성신여대입구역的1号或2号出口出站。" loading="lazy" decoding="async">
   <figcaption>从성신여대입구역的1号或2号出口出站。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGV 诚信女子大学入口停车验证电影票后，3小时3,000韩元。散�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%9E%85%EA%B5%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

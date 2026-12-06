@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 가양 주차｜입차부터 3시간 무료, 4층 등록·1층 결제"
-description: "4층 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 건물 내 타 매장 혜택과 합산하면 최대 5시간입니다. 초과 10분당 1,000원입니다."
-cardSummary: "4층 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 건물 내 타 매장 혜택과 합산하면 최대 5시간입니다."
+description: "4층 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 4층 매점에서 번호를 등록하고 추가 요금은 1층 출차 시 신용카드로 결제합니다."
+cardSummary: "4층 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 4층 매점에서 번호를 등록하고 추가 요금은 1층 출차 시 신용카드로 결제합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 가양 주차"
 coverCaption: "4층 매점에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 건물 내 타 매장 혜택과 합산하면 최대 5시간입니다."
@@ -86,6 +86,6 @@ coverCaption: "4층 매점에서 차량번호를 등록하면 입차부터 3시�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

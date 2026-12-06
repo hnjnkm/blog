@@ -1,13 +1,13 @@
 ---
 title: "Megabox Pyeongtaek Vision parking – 4 hours free and early-show parking"
-description: "Register at the box office tablet for four free hours from arrival, in either the NewCore or Ashley building garage. After four hours it is ₩1,000 per 10 minutes. Combined discounts can provide up to five hours a day."
+description: "Register at the box office tablet for four free hours from arrival, in either the NewCore or Ashley building garage. Validate on the tablet at the level 10 box office."
 cardSummary: "Register at the box office tablet for four free hours from arrival, in either the NewCore or Ashley building garage."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Pyeongtaek Vision parking"
 coverCaption: "Register at the box office tablet for four free hours from arrival, in either the NewCore or Ashley building garage."
@@ -67,7 +67,7 @@ Validate on the tablet at the level 10 box office. The movie-ticket barcode does
 With the cinema discount alone, 4 hours 20 minutes costs ₩2,000. The parking pay station accepts cards only.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="Get off at 뉴코아 백화점 on bus 91 · 98 · 1311." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit-en.webp" width="1280" height="720" alt="Get off at 뉴코아 백화점 on bus 91 · 98 · 1311." loading="lazy" decoding="async">
   <figcaption>Get off at 뉴코아 백화점 on bus 91 · 98 · 1311.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ With the cinema discount alone, 4 hours 20 minutes costs ₩2,000. The parking p
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

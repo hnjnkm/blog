@@ -1,13 +1,13 @@
 ---
 title: "CGV Yatap parking – 3 hours free in the above-ground garage"
-description: "Validate after the film for three free hours in the designated above-ground garage. Extra time costs ₩1,000 per 30 minutes."
+description: "Validate after the film for three free hours in the designated above-ground garage. Use the above-ground car park at Themapolis."
 cardSummary: "Validate after the film for three free hours in the designated above-ground garage."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
+cover: "/images/covers/cgv-yatap-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yatap parking"
 coverCaption: "Validate after the film for three free hours in the designated above-ground garage."
@@ -46,6 +46,13 @@ Validate after the film for three free hours in the designated above-ground gara
 
 Use the above-ground car park at Themapolis. The cinema is on B2, but the underground garage does not qualify. Check the garage signs when you arrive. The level of the cinema does not determine which garage qualifies.
 
+Check the garage sign separately from the sign to the cinema. B2 is where you go to watch the film. The cinema parking discount applies in the above-ground car park.
+
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yatap.webp" width="1280" height="720" alt="The Themapolis building that houses CGV Yatap, photographed in 2016." loading="lazy" decoding="async">
+  <figcaption>The Themapolis building that houses CGV Yatap, photographed in 2016. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Seongnam_Bus_Terminal_20160318.jpg">커뷰 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="After watching, choose 주차인증 at the parking kiosk and scan the ticket’s bottom barcode." loading="lazy" decoding="async">
   <figcaption>After watching, choose 주차인증 at the parking kiosk and scan the ticket’s bottom barcode.</figcaption>
@@ -67,7 +74,7 @@ A validated stay of 3 hours 30 minutes costs ₩1,000. Advance payment before wa
 Enter the above-ground car park at 1 p.m. and leave at 4 p.m. after validation to stay within the three-hour allowance. Leaving at 4:30 p.m. adds one 30-minute charge. If you drop someone off first, drive into the above-ground car park to qualify for the cinema discount.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="Use 야탑역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yatap-parking-transit-en.webp" width="1280" height="720" alt="Use 야탑역, exit 4 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use 야탑역, exit 4 for the cinema.</figcaption>
 </figure>
 
@@ -88,6 +95,6 @@ Use exit 4 of Yatap Station (야탑역) on the Suin–Bundang Line.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Gwangmyeong Outlets parking – 3 hours free and pay stations"
-description: "Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall can extend the total to five hours. Extra time costs ₩500 per 10 minutes."
-cardSummary: "Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall can extend the total to five hours."
+description: "Viewers get three hours from entry. At a pay station beside a lift on B1–2, scan the paper ticket barcode or find ‘주차권’ at the top left of 바로티켓 in the app."
+cardSummary: "Viewers get three hours from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwangmyeong Outlets parking"
 coverCaption: "Viewers get three hours from entry. Purchases of ₩10,000 or more in Lotte Mall can extend the total to five hours."
@@ -65,7 +65,7 @@ At a pay station beside a lift on B1–2, scan the paper ticket barcode or find 
 A 3-hour-20-minute stay costs ₩1,000 on the film discount alone. Outside 10:30 a.m.–9 p.m., use the dedicated cinema lift.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="From 광명역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit-en.webp" width="1280" height="720" alt="From 광명역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 광명역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ From Gwangmyeong Station (광명역) exit 1, head to Lotte Mall opposite Costco.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

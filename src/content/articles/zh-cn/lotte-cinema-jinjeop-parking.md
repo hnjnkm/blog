@@ -1,13 +1,13 @@
 ---
 title: "乐天影院榛接停车｜免费3小时，携停车券到9层小卖部"
-description: "乐天影院榛接观影后携停车券到9层小卖部验证，可免费停车3小时。超时每15分钟1,000韩元。"
-cardSummary: "乐天影院榛接观影后携停车券到9层小卖部验证，可免费停车3小时。超时每15分钟1,000韩元。"
+description: "免费3小时。 请带停车券到9层小卖部。"
+cardSummary: "免费3小时。 请带停车券到9层小卖部。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院榛接停车"
 coverCaption: "乐天影院榛接观影后携停车券到9层小卖部验证，可免费停车3小时。超时每15分钟1,000韩元。"
@@ -57,6 +57,8 @@ translationKey: "lotte-cinema-jinjeop-parking"
 
 官方说明电影票条码无法验证停车。回车库前先到9层的「스위트샵」办理。
 
+把进场时领取的停车券和电影票分别收好。即使用手机出示电子电影票，也要把停车券带到Sweet Shop办理优惠。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-overflow.webp" width="1280" height="720" alt="可以从地铁4号线梧南站步行。" loading="lazy" decoding="async">
   <figcaption>可以从地铁4号线梧南站步行。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "lotte-cinema-jinjeop-parking"
 官网给出「오남역」1号出口步行约15分钟的路线。使用其他车场时，请先核对现场收费。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="从오남역1号出口步行约15分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit-en.webp" width="1280" height="720" alt="从오남역1号出口步行约15分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从오남역1号出口步行约15分钟可到达。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "lotte-cinema-jinjeop-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

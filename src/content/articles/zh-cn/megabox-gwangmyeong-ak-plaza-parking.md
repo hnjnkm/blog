@@ -1,13 +1,13 @@
 ---
 title: "Megabox 光明 AK Plaza 停车｜免费4小时与电梯柱号"
-description: "在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。 超过4小时收费。商场普通费率为每20分钟2,000韩元，官方未注明观影优惠后如何套用。"
-cardSummary: "在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。"
+description: "在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。 在地下1层影厅入口出示电影票并登记车牌。"
+cardSummary: "在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。 在地下1层影厅入口出示电影票并登记车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 光明 AK Plaza 停车"
 coverCaption: "在地下1层影厅入口出示电影票、登记车辆，可从入场起免费4小时。"
@@ -46,6 +46,8 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 
 使用AK Plaza地下车库。地下4层电梯在UB21、25附近，5层在UB19、22，6层在UB17、20，7层在UB21、25，8层在UB18、21。 记住停车楼层与UB柱号，再乘电梯去地下1层影院。
 
+UB21和UB25在地下4层和7层都有。只记柱号容易走错楼层，拍照时可把楼层标识也拍进去。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="在地下1层影厅入口出示电影票并登记车牌。" loading="lazy" decoding="async">
   <figcaption>在地下1层影厅入口出示电影票并登记车牌。</figcaption>
@@ -65,7 +67,7 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 按商场普通费率计算，额外40分钟为4,000韩元。停车管理室电话02-3397-8469。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="从광명역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit-en.webp" width="1280" height="720" alt="从광명역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从광명역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -89,6 +91,6 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

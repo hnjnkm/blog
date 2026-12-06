@@ -1,13 +1,13 @@
 ---
 title: "CGV 水逾停车｜3小时2,000韩元与1层缴费机"
-description: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。 之后每10分钟500韩元。普通停车入场后20分钟内免费，之后每10分钟500韩元。"
-cardSummary: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。"
+description: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。 在1层大厅自助机扫描条码，用信用卡或Samsung Pay结算。"
+cardSummary: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。 在1层大厅自助机扫描条码，用信用卡或Samsung Pay结算。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-single.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
+cover: "/images/covers/cgv-suyu-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 水逾停车"
 coverCaption: "扫描电影票或收据条码后，停车3小时内收费2,000韩元。"
@@ -67,7 +67,7 @@ translationKey: "cgv-suyu-parking"
 使用观影优惠停3小时20分钟，总价3,000韩元，含基础2,000韩元与超时1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="从수유역8号出口步行约10分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-suyu-parking-transit-en.webp" width="1280" height="720" alt="从수유역8号出口步行约10分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从수유역8号出口步行约10分钟可到达。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "cgv-suyu-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

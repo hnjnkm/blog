@@ -1,13 +1,13 @@
 ---
 title: "Megabox 别内停车｜免费3小时，6层验票及楼后公共停车场"
-description: "Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停车3小时。"
-cardSummary: "Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停车3小时。"
+description: "楼内地下车库免费3小时。 在6层售票处或小卖部出示当天电影票。"
+cardSummary: "楼内地下车库免费3小时。 在6层售票处或小卖部出示当天电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-single.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 别内停车"
 coverCaption: "Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停车3小时。"
@@ -66,8 +66,10 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 
 影院推荐该处作为备用，但免费3小时适用于影院楼内车库。请查看公共停车场现场公示的收费条件。
 
+楼内车库满位改停后方公共停车场时，按该停车场公示价算。停在楼内地下的话，即使影厅在7楼，也可先到6楼柜台登记。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="可乘82A路，在화성프라자站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit-en.webp" width="1280" height="720" alt="可乘82A路，在화성프라자站下车。" loading="lazy" decoding="async">
   <figcaption>可乘82A路，在화성프라자站下车。</figcaption>
 </figure>
 
@@ -81,16 +83,16 @@ Megabox 别内在6层出示当天电影票后，影院楼下车库可免费停�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="../lotte-cinema-byeolnae-parking/">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>另一家别内影院的停车指南 ↗</strong><span class="product-link-domain">juderoom.com</span></span>
 </a>

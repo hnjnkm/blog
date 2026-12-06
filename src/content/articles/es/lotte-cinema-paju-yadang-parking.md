@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Paju Yadang – 3 h 30 min gratis, registro en planta 7"
-description: "Registra la matrícula al acceder a la planta 7 para obtener 3 h 30 min gratis. El recargo es de ₩1.500 por cada 30 min."
+description: "Registra la matrícula al acceder a la planta 7 para obtener 3 h 30 min gratis. Al entrar en la planta 7, introduce la matrícula en el terminal de validación."
 cardSummary: "Registra la matrícula al acceder a la planta 7 para obtener 3 h 30 min gratis."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Paju Yadang"
 coverCaption: "Registra la matrícula al acceder a la planta 7 para obtener 3 h 30 min gratis."
@@ -67,7 +67,7 @@ Una vez en la planta 6, sigue hacia las salas y usa el terminal de registro de l
 Treinta minutos extra cuestan ₩1.500. La ficha no anuncia un segundo garaje con descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" width="1280" height="720" alt="Desde 야당역, salida 1 · 2, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit-en.webp" width="1280" height="720" alt="Desde 야당역, salida 1 · 2, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 야당역, salida 1 · 2, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Desde las salidas 1 o 2 de Yadang (야당역), ve a la planta 6 de Samyung Cinem
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

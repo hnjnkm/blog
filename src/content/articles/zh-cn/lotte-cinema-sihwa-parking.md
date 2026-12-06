@@ -1,13 +1,13 @@
 ---
 title: "乐天影院始华停车攻略｜免费3小时与车辆登记"
-description: "韩国始兴市乐天影院始华（正往站）观影登记后从入场起最多免费停车3小时。查看地下车库入口和满位时的室外停车场。"
-cardSummary: "乐天影院始华在三楼登记车辆后，从入场起最多免费停车3小时。"
+description: "登记后从入场起最多免费3小时。 三楼售票处或小卖部（매표소·매점）。"
+cardSummary: "登记后从入场起最多免费3小时。 三楼售票处或小卖部（매표소·매점）。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/lotte-cinema-sihwa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sihwa-parking.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-sihwa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sihwa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sihwa (Jeongwang Station)"
 coverCaption: "乐天影院始华在三楼登记车辆后，从入场起最多免费停车3小时。"
@@ -62,7 +62,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 准备当天电影票和车牌号，在三楼售票处或小卖部登记，并确认免费截止时间。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="从정왕역1号出口步行约50米可到达。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit-en.webp" alt="从정왕역1号出口步行约50米可到达。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>从정왕역1号出口步行约50米可到达。</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ translationKey: "lotte-cinema-sihwa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>路线与停车信息 ↗</strong>
     <span>可查看位置和停车详情。</span>

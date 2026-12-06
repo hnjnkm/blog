@@ -1,13 +1,13 @@
 ---
 title: "CGV龍山アイパークモールの駐車場｜3時間無料・アプリ認証"
-description: "鑑賞後にアプリか6・7階の券売機で認証すると3時間無料です。超過は10分1,500ウォンです。"
-cardSummary: "鑑賞後にアプリか6・7階の券売機で認証すると3時間無料です。超過は10分1,500ウォンです。"
+description: "当日鑑賞後の認証で3時間無料です。 鑑賞後にCGVアプリまたは6・7階の券売機で認証します。"
+cardSummary: "当日鑑賞後の認証で3時間無料です。 鑑賞後にCGVアプリまたは6・7階の券売機で認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
-shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV龍山アイパークモールの駐車場"
 coverCaption: "鑑賞後にアプリか6・7階の券売機で認証すると3時間無料です。超過は10分1,500ウォンです。"
@@ -67,7 +67,7 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 2本観ても映画割引は3時間です。他店の割引は最長2時間追加できます。深夜回の鑑賞日での認証は翌朝6時前までで、以降は係員に相談します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="용산역から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit-en.webp" width="1280" height="720" alt="용산역から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>용산역から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 1号線の龍山駅（용산역）から直結しています。新龍山駅（신용산역）4番出口からも徒歩約5分です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

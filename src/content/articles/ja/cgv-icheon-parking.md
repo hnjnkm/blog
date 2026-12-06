@@ -1,13 +1,13 @@
 ---
 title: "CGV利川の駐車場｜紙のチケットで最大3時間無料"
-description: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
-cardSummary: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
+description: "入庫から最大3時間無料です。 当日の紙のチケット下部のバーコードを読み取らせます。"
+cardSummary: "入庫から最大3時間無料です。 当日の紙のチケット下部のバーコードを読み取らせます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira-single.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira-single.jpg"
+cover: "/images/covers/cgv-icheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV利川の駐車場"
 coverCaption: "CGV利川では当日の紙の映画チケットを認証すると、入庫から最大3時間無料です。"
@@ -60,7 +60,7 @@ translationKey: "cgv-icheon-parking"
 上映時間はCGVの公式ページ、駐車料金は精算機の表示で確認できます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-icheon-parking-transit.webp" alt="명동타운停留所で降ります。案内のバスは23 · 23-1です。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-icheon-parking-transit-en.webp" alt="명동타운停留所で降ります。案内のバスは23 · 23-1です。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>명동타운停留所で降ります。案内のバスは23 · 23-1です。</figcaption>
 </figure>
 
@@ -74,11 +74,11 @@ translationKey: "cgv-icheon-parking"
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV利川の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図でCGV利川を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

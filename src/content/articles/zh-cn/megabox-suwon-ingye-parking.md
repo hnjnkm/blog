@@ -1,13 +1,13 @@
 ---
 title: "Megabox 水原仁溪停车｜免费4小时，6楼自助验证"
-description: "观影前在6楼大厅自助验证，观众可免费停车4小时。 超时每10分钟1,000韩元。连续观看两部不同电影，最多可免费6小时。"
-cardSummary: "观影前在6楼大厅自助验证，观众可免费停车4小时。"
+description: "观影前在6楼大厅自助验证，观众可免费停车4小时。 进影厅前在6楼大厅自助验证。"
+cardSummary: "观影前在6楼大厅自助验证，观众可免费停车4小时。 进影厅前在6楼大厅自助验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-ingye-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-ingye-parking.jpg"
+cover: "/images/covers/megabox-suwon-ingye-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-ingye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 水原仁溪停车"
 coverCaption: "观影前在6楼大厅自助验证，观众可免费停车4小时。"
@@ -67,7 +67,7 @@ Megabox 水原仁溪观影前在6楼大厅自助验证，停车免费4小时。�
 计算预计停车时长时，把两场之间的等候也算进去。影院未公布满位时还能享受同样优惠的其他合作车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" width="1280" height="720" alt="水仁盆唐线수원시청역从1号口或2号口出站。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-ingye-parking-transit-en.webp" width="1280" height="720" alt="水仁盆唐线수원시청역从1号口或2号口出站。" loading="lazy" decoding="async">
   <figcaption>水仁盆唐线수원시청역从1号口或2号口出站。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ Megabox 水原仁溪观影前在6楼大厅自助验证，停车免费4小时。�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%9D%B8%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Megabox Suwon Nammun｜3 horas gratis y aparcamiento Haengun"
-description: "Megabox Suwon Nammun da 3 horas gratis desde la entrada al validar el ticket. El exceso cuesta ₩500 por cada 10 minutos."
-cardSummary: "Megabox Suwon Nammun da 3 horas gratis desde la entrada al validar el ticket. El exceso cuesta ₩500 por cada 10 minutos."
+description: "Tres horas gratis. Muestra la entrada en el puesto de comida de la segunda planta."
+cardSummary: "Tres horas gratis. Muestra la entrada en el puesto de comida de la segunda planta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking-single.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking-single.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Suwon Nammun"
 coverCaption: "Megabox Suwon Nammun da 3 horas gratis desde la entrada al validar el ticket. El exceso cuesta ₩500 por cada 10 minutos."
@@ -67,7 +67,7 @@ Valida antes de salir con el coche. El cine indica que no reembolsa los cargos p
 El cine ofrece media hora a quienes compran entradas para ese día o una fecha posterior. Si te quedas a ver la película, valida en el puesto de comida para usar el descuento de espectador.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit-single.webp" width="1280" height="720" alt="Desde 매교역, toma el autobús 20 · 25 · 64 hasta 팔달문." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-nammun-parking-transit-en.webp" width="1280" height="720" alt="Desde 매교역, toma el autobús 20 · 25 · 64 hasta 팔달문." loading="lazy" decoding="async">
   <figcaption>Desde 매교역, toma el autobús 20 · 25 · 64 hasta 팔달문.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ El cine ofrece media hora a quienes compran entradas para ese día o una fecha p
 Consulta los horarios en la web del cine. En transporte público, la sucursal indica un trayecto desde la estación Maegyo con transbordo a un autobús hasta Paldalmun (팔달문).
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

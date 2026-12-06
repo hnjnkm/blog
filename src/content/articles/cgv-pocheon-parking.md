@@ -1,13 +1,13 @@
 ---
 title: "CGV 포천 주차｜3시간 30분 무료, 차단기 인증과 초과요금"
-description: "CGV 포천은 영화 티켓을 차단기에서 인증하면 3시간 30분 무료이며 이후 30분당 500원입니다."
-cardSummary: "CGV 포천은 영화 티켓을 차단기에서 인증하면 3시간 30분 무료이며 이후 30분당 500원입니다."
+description: "티켓 인증 시 3시간 30분 무료입니다. 종이 티켓과 모바일 티켓에서 스캔 위치가 다릅니다."
+cardSummary: "티켓 인증 시 3시간 30분 무료입니다. 종이 티켓과 모바일 티켓에서 스캔 위치가 다릅니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pocheon-parking.webp"
-shareImage: "/images/og/covers/cgv-pocheon-parking.jpg"
+cover: "/images/covers/cgv-pocheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pocheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 포천 주차"
 coverCaption: "CGV 포천은 영화 티켓을 차단기에서 인증하면 3시간 30분 무료이며 이후 30분당 500원입니다."
@@ -81,11 +81,11 @@ CGV는 두 편 이상을 봐도 주차 혜택을 중복 적용할 수 없다고 
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-pocheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%ED%8F%AC%EC%B2%9C%EC%94%A8%EB%84%A4%ED%8C%8C%ED%81%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

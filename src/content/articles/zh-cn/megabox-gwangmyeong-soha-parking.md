@@ -1,13 +1,13 @@
 ---
 title: "Megabox 光明所下停车｜免费4小时、D14电梯和自助登记"
-description: "Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅平板登记。超时每30分钟收费1,000韩元。"
-cardSummary: "Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅平板登记。超时每30分钟收费1,000韩元。"
+description: "免费4小时。 进影厅之前在大厅登记。"
+cardSummary: "免费4小时。 进影厅之前在大厅登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 光明所下停车"
 coverCaption: "Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅平板登记。超时每30分钟收费1,000韩元。"
@@ -66,8 +66,10 @@ Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅�
 
 影厅入口在地下1层，散场走到地下2层。取车前核对停车楼层。影院没有公布满位时可享受同样优惠的备用停车场。
 
+散场走到地下2层时，别把这里当成停车层。如果停在D14附近，还要下到地下3层或4层。入场大厅则在地下1层。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="从석수역중앙换乘101路公交，到광명테크노파크下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-en.webp" width="1280" height="720" alt="从석수역중앙换乘101路公交，到광명테크노파크下车。" loading="lazy" decoding="async">
   <figcaption>从석수역중앙换乘101路公交，到광명테크노파크下车。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Megabox 光明所下观影可免费停车4小时，入场前在地下1层大厅�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

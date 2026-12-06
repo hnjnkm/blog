@@ -1,13 +1,13 @@
 ---
 title: "乐天影院坡州野塘停车｜免费3小时30分钟，7层登记"
-description: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。 超时每30分钟1,500韩元。"
-cardSummary: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。"
+description: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。 进入7层影厅区时，在停车登记机输入车牌号。"
+cardSummary: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。 进入7层影厅区时，在停车登记机输入车牌号。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院坡州野塘停车"
 coverCaption: "进入7层影厅区时登记车牌，可免费停车3小时30分钟。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 超出免费时长30分钟需付1,500韩元。官方未列出其他优惠车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" width="1280" height="720" alt="从야당역1 · 2号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit-en.webp" width="1280" height="720" alt="从야당역1 · 2号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从야당역1 · 2号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Gwangmyeong Junction parking – 3 hours free at Croangse"
-description: "Show the same-day film ticket together with the parking ticket for three free hours. Extra time costs ₩2,000 per 30 minutes."
-cardSummary: "Show the same-day film ticket together with the parking ticket for three free hours."
+description: "Show the same-day film ticket together with the parking ticket for three free hours. Bring both tickets."
+cardSummary: "Show the same-day film ticket together with the parking ticket for three free hours. Bring both tickets."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwangmyeong Junction parking"
 coverCaption: "Show the same-day film ticket together with the parking ticket for three free hours."
@@ -65,7 +65,7 @@ Bring both tickets. The cinema does not specify a counter or machine, so confirm
 A validated stay of 3 hours 30 minutes costs ₩2,000. If the small garage is full, consider taking the subway; the cinema lists no alternative discount lot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="From 광명사거리역, exit 10, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit-en.webp" width="1280" height="720" alt="From 광명사거리역, exit 10, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 광명사거리역, exit 10, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ On Line 7, use Gwangmyeongsageori Station exit 10. After building hours, turn ri
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

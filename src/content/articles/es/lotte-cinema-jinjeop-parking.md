@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Lotte Cinema Jinjeop｜3 horas gratis y validación en la planta 9"
-description: "Lotte Cinema Jinjeop da 3 horas gratis al validar el tique de aparcamiento en la planta 9. Luego, ₩1.000 cada 15 min."
-cardSummary: "Lotte Cinema Jinjeop da 3 horas gratis al validar el tique de aparcamiento en la planta 9. Luego, ₩1.000 cada 15 min."
+description: "Tres horas gratis. Presenta el tique de aparcamiento en el Sweet Shop de la novena planta."
+cardSummary: "Tres horas gratis. Presenta el tique de aparcamiento en el Sweet Shop de la novena planta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Jinjeop"
 coverCaption: "Lotte Cinema Jinjeop da 3 horas gratis al validar el tique de aparcamiento en la planta 9. Luego, ₩1.000 cada 15 min."
@@ -57,6 +57,8 @@ Busca 롯데시네마 진접 o 해밀예당1로 36 en el navegador. Lleva contig
 
 En esta sucursal el código de barras de la entrada del cine no valida el aparcamiento. Pasa por 스위트샵 antes de bajar al coche.
 
+Guarda el resguardo de aparcamiento por separado. Aunque lleves la entrada de cine en el móvil, en esta sede debes llevar el resguardo al Sweet Shop para validar.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-overflow.webp" width="1280" height="720" alt="Desde la estación Onam se puede llegar a pie." loading="lazy" decoding="async">
   <figcaption>Desde la estación Onam se puede llegar a pie.</figcaption>
@@ -67,7 +69,7 @@ En esta sucursal el código de barras de la entrada del cine no valida el aparca
 La sucursal indica unos 15 minutos a pie desde la salida 1 de 오남역, en la línea 4. Si aparcas en otro lugar, consulta su tarifa.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="Desde 오남역, salida 1, a unos 15 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit-en.webp" width="1280" height="720" alt="Desde 오남역, salida 1, a unos 15 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 오남역, salida 1, a unos 15 min a pie.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ La sucursal indica unos 15 minutos a pie desde la salida 1 de 오남역, en la l
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

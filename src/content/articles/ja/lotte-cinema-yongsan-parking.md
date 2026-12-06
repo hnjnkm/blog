@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ龍山の駐車場｜3時間無料・電子ランド屋上の入口"
-description: "当日の鑑賞後に登録すると3時間無料です。2本以上観ても同じです。 未登録の場合は有料です。割引後の超過料金は映画館の案内にないため、現地で確認します。"
-cardSummary: "当日の鑑賞後に登録すると3時間無料です。2本以上観ても同じです。"
+description: "当日の鑑賞後に登録すると3時間無料です。 鑑賞後、4階の駐車登録パソコンで車両を登録します。"
+cardSummary: "当日の鑑賞後に登録すると3時間無料です。 鑑賞後、4階の駐車登録パソコンで車両を登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ龍山の駐車場"
 coverCaption: "当日の鑑賞後に登録すると3時間無料です。2本以上観ても同じです。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-yongsan-parking"
 20時以降に着くなら、本館・新館の地下を代わりに使う前に入庫可能時間を確認します。屋上に駐車した場合も、鑑賞後はエレベーターに戻る前に4階の端末で車両を登録します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="용산역の3番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit-en.webp" width="1280" height="720" alt="용산역の3番出口から映画館へ向かいます。" loading="lazy" decoding="async">
   <figcaption>용산역の3番出口から映画館へ向かいます。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "lotte-cinema-yongsan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

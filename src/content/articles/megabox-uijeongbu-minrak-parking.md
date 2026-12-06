@@ -1,13 +1,13 @@
 ---
 title: "메가박스 의정부민락 주차｜입차부터 3시간 무료, 메가타워 5층 인증"
-description: "메가박스 의정부민락은 5층 매표·매점에서 당일 영화표를 제시하면 입차부터 3시간 무료이며, 이후 30분당 1,500원입니다."
-cardSummary: "메가박스 의정부민락은 5층 매표·매점에서 당일 영화표를 제시하면 입차부터 3시간 무료이며, 이후 30분당 1,500원입니다."
+description: "입차부터 3시간 무료입니다. 5층 통합 매표·매점에 당일 영화표를 보여줍니다."
+cardSummary: "입차부터 3시간 무료입니다. 5층 통합 매표·매점에 당일 영화표를 보여줍니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 의정부민락 주차"
 coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 영화표를 제시하면 입차부터 3시간 무료이며, 이후 30분당 1,500원입니다."
@@ -46,6 +46,8 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
 
 내비에는 ‘의정부시 오목로205번길 55’ 또는 ‘메가박스 의정부민락’을 입력합니다. 건물에 도착하면 메가타워 지하 주차장 안내를 따릅니다.
 
+같은 민락동의 롯데시네마는 천보로 44 해동타워에 있습니다. 메가박스의 5층 등록과 롯데시네마의 8층 등록을 혼동하기 쉬우므로, 예매 내역의 브랜드와 내비 주소를 같이 확인합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/minrak-validation.webp" width="1280" height="720" alt="5층 통합 매표·매점에 당일 영화표를 보여줍니다." loading="lazy" decoding="async">
   <figcaption>5층 통합 매표·매점에 당일 영화표를 보여줍니다.</figcaption>
@@ -80,11 +82,11 @@ coverCaption: "메가박스 의정부민락은 5층 매표·매점에서 당일 
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

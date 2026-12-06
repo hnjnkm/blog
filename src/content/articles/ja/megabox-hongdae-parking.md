@@ -1,13 +1,13 @@
 ---
 title: "メガボックス弘大の駐車場｜1時間無料と超過料金"
-description: "ソウルのメガボックス弘大は7階で駐車認証すると最初の1時間が無料で、その後30分ごとに3,000ウォンです。"
-cardSummary: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
+description: "登録後、入庫から1時間無料です。 7階の駐車認証PC（주차인증 PC）で登録し、出庫時に精算します。"
+cardSummary: "登録後、入庫から1時間無料です。 7階の駐車認証PC（주차인증 PC）で登録し、出庫時に精算します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-hongdae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス弘大の駐車案内イラスト"
 coverCaption: "メガボックス弘大では7階で登録すると1時間無料、その後30分ごとに3,000ウォンです。"
@@ -60,7 +60,7 @@ translationKey: "megabox-hongdae-parking"
 車両番号と当日の予約情報を用意し、「주차인증 PC」でクーポンを登録します。出庫する前に登録が済んでいることを確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="홍대입구역の1番出口から映画館のある階へ向かいます。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit-en.webp" alt="홍대입구역の1番出口から映画館のある階へ向かいます。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>홍대입구역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ translationKey: "megabox-hongdae-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>アクセスと駐車案内 ↗</strong>
     <span>所在地と駐車情報を確認できます。</span>

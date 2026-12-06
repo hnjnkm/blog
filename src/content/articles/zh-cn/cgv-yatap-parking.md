@@ -1,13 +1,13 @@
 ---
 title: "CGV 野塔停车｜地上停车免费3小时，观影后验证"
-description: "观影后验证电影票，指定地上停车场免费3小时。 超出3小时后每30分钟1,000韩元。"
-cardSummary: "观影后验证电影票，指定地上停车场免费3小时。"
+description: "观影后验证电影票，指定地上停车场免费3小时。 观影后在停车自助机选择주차인증，扫描票底条码。"
+cardSummary: "观影后验证电影票，指定地上停车场免费3小时。 观影后在停车自助机选择주차인증，扫描票底条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
+cover: "/images/covers/cgv-yatap-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 野塔停车"
 coverCaption: "观影后验证电影票，指定地上停车场免费3小时。"
@@ -46,6 +46,13 @@ translationKey: "cgv-yatap-parking"
 
 使用Themapolis（테마폴리스）地上停车场。影院在地下2层，但地下车库不享优惠。 入场时看清地上停车场标识。影院所在楼层并不等于可享停车优惠的楼层。
 
+先分别认清影院和停车场的标识。地下2层是影厅所在楼层，影院的停车优惠适用于地上停车场。
+
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yatap.webp" width="1280" height="720" alt="CGV野塔所在的Themapolis大楼外观，摄于2016年。" loading="lazy" decoding="async">
+  <figcaption>CGV野塔所在的Themapolis大楼外观，摄于2016年。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Seongnam_Bus_Terminal_20160318.jpg">커뷰 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="观影后在停车自助机选择주차인증，扫描票底条码。" loading="lazy" decoding="async">
   <figcaption>观影后在停车自助机选择주차인증，扫描票底条码。</figcaption>
@@ -67,7 +74,7 @@ translationKey: "cgv-yatap-parking"
 例如13:00驶入地上车库，观影后验证并于16:00离场，仍在免费时限内。16:30离场则超出30分钟。如果先让同伴下车，要享受影院优惠的车辆仍须停在地上车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yatap-parking-transit.webp" width="1280" height="720" alt="从야탑역4号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yatap-parking-transit-en.webp" width="1280" height="720" alt="从야탑역4号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从야탑역4号出口前往影院。</figcaption>
 </figure>
 
@@ -88,6 +95,6 @@ translationKey: "cgv-yatap-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

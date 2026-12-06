@@ -1,13 +1,13 @@
 ---
 title: "Megabox 安城 Starfield 停车｜免费，非营业时段停地上1层"
-description: "Starfield安城停车免费，与是否观影无关。 运营方注明免费，未列出超时费用。"
-cardSummary: "Starfield安城停车免费，与是否观影无关。"
+description: "Starfield安城停车免费，与是否观影无关。 车库免费，影院指引未要求验证电影票或购买停车券。"
+cardSummary: "Starfield安城停车免费，与是否观影无关。 车库免费，影院指引未要求验证电影票或购买停车券。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 安城 Starfield 停车"
 coverCaption: "Starfield安城停车免费，与是否观影无关。"
@@ -69,7 +69,7 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 周末首场早于10点时，走地面1楼的1号厅入口。影片在22点后散场时，可记住Casamia旁的电梯和车辆所在的F或G区，商场关门后更容易找到车。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" width="1280" height="720" alt="可乘17 · 50 · 70路，在스타필드站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit-en.webp" width="1280" height="720" alt="可乘17 · 50 · 70路，在스타필드站下车。" loading="lazy" decoding="async">
   <figcaption>可乘17 · 50 · 70路，在스타필드站下车。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Starfield安城停车免费，与是否观影无关。 车库免费，影院指�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

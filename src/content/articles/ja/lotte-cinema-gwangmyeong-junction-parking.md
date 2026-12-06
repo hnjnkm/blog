@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ光明交差点の駐車場｜3時間無料・駐車券を持参"
-description: "当日の映画券と駐車券を一緒に提示すると3時間無料です。 超過は30分2,000ウォンです。"
-cardSummary: "当日の映画券と駐車券を一緒に提示すると3時間無料です。"
+description: "当日の映画券と駐車券を一緒に提示すると3時間無料です。 駐車券と当日の映画券を用意します。"
+cardSummary: "当日の映画券と駐車券を一緒に提示すると3時間無料です。 駐車券と当日の映画券を用意します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ光明交差点の駐車場"
 coverCaption: "当日の映画券と駐車券を一緒に提示すると3時間無料です。"
@@ -65,7 +65,7 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 認証後3時間30分なら2,000ウォンです。満車の場合は指定の別駐車場が案内されていないため、地下鉄も検討します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="광명사거리역の10番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit-en.webp" width="1280" height="720" alt="광명사거리역の10番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>광명사거리역の10番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

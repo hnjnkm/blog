@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Magok – 3 h gratis y validación en planta 4"
-description: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso. El exceso se paga al salir y cuesta ₩500 por cada 10 minutos."
-cardSummary: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso."
+description: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso. Solicita la validación en taquilla en la planta 4 y liquida el saldo en el cajero al salir."
+cardSummary: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso. Usa el garaje de Queens Park Nine."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
+cover: "/images/covers/megabox-magok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Magok"
 coverCaption: "Valida en la taquilla de la planta 4 para tener 3 h gratis desde el acceso."
@@ -67,7 +67,7 @@ Solicita la validación en taquilla en la planta 4 y liquida el saldo en el caje
 Con validación, 3 h 20 min desde el acceso cuestan ₩1.000. El cine no indica otro garaje con descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-magok-parking-transit.webp" width="1280" height="720" alt="Desde 발산역, salida 9, a unos 300 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-magok-parking-transit-en.webp" width="1280" height="720" alt="Desde 발산역, salida 9, a unos 300 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 발산역, salida 9, a unos 300 m a pie.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ Para llegar en transporte público, consulta los autobuses junto a la salida 9 d
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

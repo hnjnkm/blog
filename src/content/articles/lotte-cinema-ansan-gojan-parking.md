@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 안산고잔 주차｜4시간 무료, MK주차타워 등록과 요금"
-description: "당일 영화 관람 시 입차부터 4시간 무료입니다. 초과 첫 30분은 2,000원이고 이후 10분당 500원입니다."
-cardSummary: "당일 영화 관람 시 입차부터 4시간 무료입니다."
+description: "당일 영화 관람 시 입차부터 4시간 무료입니다. MK주차타워 이용 차량은 7층 BOX OFFICE 무인정산대에서 차량을 등록합니다."
+cardSummary: "당일 영화 관람 시 입차부터 4시간 무료입니다. MK주차타워 이용 차량은 7층 BOX OFFICE 무인정산대에서 차량을 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-gojan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-gojan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 안산고잔 주차"
 coverCaption: "당일 영화 관람 시 입차부터 4시간 무료입니다."
@@ -93,6 +93,6 @@ coverCaption: "당일 영화 관람 시 입차부터 4시간 무료입니다."
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EA%B3%A0%EC%9E%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

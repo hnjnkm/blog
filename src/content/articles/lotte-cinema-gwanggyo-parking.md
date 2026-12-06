@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 광교 주차｜3시간 30분 무료, 지하 C4–C6와 정산기"
-description: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다. 초과 10분당 500원입니다."
-cardSummary: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다."
+description: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다."
+cardSummary: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광교 주차"
 coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니다. 롯데몰 구매 혜택과 합산하면 최대 7시간 30분입니다."
@@ -55,6 +55,8 @@ coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니�
 
 지하 2–4층 영화관 엘리베이터에서 내려 정면 무인정산기를 이용합니다. 모바일 바로티켓의 ‘주차권’ 또는 지류 티켓 하단 바코드를 읽힙니다.
 
+엘리베이터로 곧장 4층 영화관까지 올라왔다면 관람 뒤 같은 엘리베이터를 타고 차를 댄 층으로 내려갑니다. 내리자마자 보이는 정면 기기가 정산 지점이므로, 차단기에서 모바일 티켓을 뒤늦게 찾을 필요가 없습니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="영화관 내부에서는 정산할 수 없습니다." loading="lazy" decoding="async">
   <figcaption>영화관 내부에서는 정산할 수 없습니다.</figcaption>
@@ -84,6 +86,6 @@ coverCaption: "당일 영화 관람 시 입차부터 3시간 30분 무료입니�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

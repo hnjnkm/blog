@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en CGV Gyeonggi Gwangju｜3 horas gratis y validación en la segunda planta"
-description: "CGV Gyeonggi Gwangju ofrece 3 horas gratis con validación en la planta 2. Luego cobra ₩1.000 por cada 10 minutos."
-cardSummary: "CGV Gyeonggi Gwangju ofrece 3 horas gratis con validación en la planta 2. Luego cobra ₩1.000 por cada 10 minutos."
+description: "Tres horas gratis. La máquina está a la izquierda del dispensador de entradas, en la segunda planta."
+cardSummary: "Tres horas gratis. La máquina está a la izquierda del dispensador de entradas, en la segunda planta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gyeonggi-gwangju-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-single.jpg"
+cover: "/images/covers/cgv-gyeonggi-gwangju-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gyeonggi-gwangju-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Gyeonggi Gwangju"
 coverCaption: "CGV Gyeonggi Gwangju ofrece 3 horas gratis con validación en la planta 2. Luego cobra ₩1.000 por cada 10 minutos."
@@ -66,8 +66,10 @@ Escanea el código de barras que aparece abajo en la entrada impresa o el QR de 
 
 Busca 경안시장 공영주차장. Es un aparcamiento de gestión independiente y se aplican sus propias tarifas.
 
+Si vas a dejar primero a un acompañante, decide dónde aparcarás. Un coche en el sótano del CGV se valida en la planta 2. El aparcamiento público del mercado de Gyeongan aplica sus propias tarifas.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit-single.webp" width="1280" height="720" alt="Desde 경기광주역, toma el autobús 20 hasta 광주시축협." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gyeonggi-gwangju-parking-transit-en.webp" width="1280" height="720" alt="Desde 경기광주역, toma el autobús 20 hasta 광주시축협." loading="lazy" decoding="async">
   <figcaption>Desde 경기광주역, toma el autobús 20 hasta 광주시축협.</figcaption>
 </figure>
 
@@ -81,16 +83,16 @@ Busca 경안시장 공영주차장. Es un aparcamiento de gestión independiente
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0260001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.gjcity.go.kr/depart/contents.do?mId=1010010000">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gyeonggi-gwangju-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Lista municipal de aparcamientos públicos ↗</strong><span class="product-link-domain">gjcity.go.kr</span></span>
 </a>

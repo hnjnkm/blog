@@ -1,13 +1,13 @@
 ---
 title: "CGV梧里の駐車場｜4時間無料・5号エレベーター"
-description: "認証すると基本1時間と映画割引3時間を合わせて4時間無料です。 4時間を超えると10分500ウォンです。"
-cardSummary: "認証すると基本1時間と映画割引3時間を合わせて4時間無料です。"
+description: "認証すると基本1時間と映画割引3時間を合わせて4時間無料です。 出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。"
+cardSummary: "認証すると基本1時間と映画割引3時間を合わせて4時間無料です。 出庫前に4階の映画館ロビーの無人精算機で映画券を認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ori-parking.webp"
-shareImage: "/images/og/covers/cgv-ori-parking.jpg"
+cover: "/images/covers/cgv-ori-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ori-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV梧里の駐車場"
 coverCaption: "認証すると基本1時間と映画割引3時間を合わせて4時間無料です。"
@@ -67,7 +67,7 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 認証後に4時間20分停めると1,000ウォンです。認証なしで出庫すると映画割引が適用されません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" width="1280" height="720" alt="오리역の6番出口から約80m直進して横断歩道を渡ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ori-parking-transit-en.webp" width="1280" height="720" alt="오리역の6番出口から約80m直進して横断歩道を渡ります。" loading="lazy" decoding="async">
   <figcaption>오리역の6番出口から約80m直進して横断歩道を渡ります。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ CGVスクエア地下2〜4階です。5号機は地下2階の柱60、3階の柱1
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

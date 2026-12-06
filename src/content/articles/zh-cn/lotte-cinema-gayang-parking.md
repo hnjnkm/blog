@@ -1,13 +1,13 @@
 ---
 title: "乐天影院加阳停车｜入场起免费3小时，4层登记"
-description: "在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。 超时每10分钟1,000韩元。"
-cardSummary: "在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。"
+description: "在4层小卖部登记车牌后，从入场起免费3小时。 在4层登记车牌，离场时在1层出口用信用卡付超时费。"
+cardSummary: "在4层小卖部登记车牌后，从入场起免费3小时。 在4层登记车牌，离场时在1层出口用信用卡付超时费。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院加阳停车"
 coverCaption: "在4层小卖部登记车牌后，从入场起免费3小时。叠加楼内其他店铺优惠最多5小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-gayang-parking"
 仅用影院优惠停3小时20分钟需付2,000韩元。未登记便付费离场无法退款。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" width="1280" height="720" alt="从가양역9号出口步行约50米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit-en.webp" width="1280" height="720" alt="从가양역9号出口步行约50米可到达。" loading="lazy" decoding="async">
   <figcaption>从가양역9号出口步行约50米可到达。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-gayang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

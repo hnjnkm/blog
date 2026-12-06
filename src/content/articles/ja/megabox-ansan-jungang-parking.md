@@ -1,13 +1,13 @@
 ---
 title: "メガボックス安山中央の駐車場｜3時間無料・9階売店またはカフェで認証"
-description: "当日の映画券を売店またはカフェで提示すると、入庫から1日最大3時間無料です。 超過は10分ごとに1,000ウォンです。車両1台につき1日1回の割引です。"
-cardSummary: "当日の映画券を売店またはカフェで提示すると、入庫から1日最大3時間無料です。"
+description: "当日の映画券を売店またはカフェで提示すると、入庫から1日最大3時間無料です。 9階の売店またはカフェで当日のチケットを提示し、超過料金は出庫時に精算します。"
+cardSummary: "当日の映画券を売店またはカフェで提示すると、入庫から1日最大3時間無料です。 9階の売店またはカフェで当日のチケットを提示し、超過料金は出庫時に精算します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/megabox-ansan-jungang-parking.jpg"
+cover: "/images/covers/megabox-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス安山中央の駐車場"
 coverCaption: "当日の映画券を売店またはカフェで提示すると、入庫から1日最大3時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "megabox-ansan-jungang-parking"
 一度出庫してまた来る場合、もう一度3時間が無料になるとは限りません。駐車場は狭く、満車時の提携先は公表されていません。中央駅から歩く方法もあります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" width="1280" height="720" alt="중앙역1番出口から約500m、徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="중앙역1番出口から約500m、徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>중앙역1番出口から約500m、徒歩約5分です。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ translationKey: "megabox-ansan-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

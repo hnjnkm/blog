@@ -1,13 +1,13 @@
 ---
 title: "CGVミアの駐車場｜3時間3,000ウォン・トレジオでの精算"
-description: "当日の映画チケットを無人精算機で認証すると、3時間3,000ウォンです。 超過は10分ごとに1,500ウォンです。チケット購入時の30分無料には9階窓口での認証が必要です。"
-cardSummary: "当日の映画チケットを無人精算機で認証すると、3時間3,000ウォンです。"
+description: "当日の映画チケットを無人精算機で認証すると、3時間3,000ウォンです。 9階ロビーの上りエスカレーター横、または地下2階の出庫前にある無人精算機で当日券を認証し、クレジットカードで支払います。"
+cardSummary: "当日の映画チケットを無人精算機で認証すると、3時間3,000ウォンです。 9階ロビーの上りエスカレーター横、または地下2階の出庫前にある無人精算機で当日券を認証し、クレジットカードで支払います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-mia-parking.webp"
-shareImage: "/images/og/covers/cgv-mia-parking.jpg"
+cover: "/images/covers/cgv-mia-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-mia-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGVミアの駐車場"
 coverCaption: "当日の映画チケットを無人精算機で認証すると、3時間3,000ウォンです。"
@@ -67,7 +67,7 @@ CGVミアでは当日券を認証すると3時間3,000ウォン、超過は10分
 一度の入庫で2本分を足すことはできず、館内のほかの店舗割引も併用できません。チケット購入だけなら、短時間の無料枠を9階の窓口で認証してから出庫します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-mia-transit.webp" width="1280" height="720" alt="地下鉄4号線の미아사거리역、3番出口からトレジオまで徒歩1分以内です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-mia-parking-transit-en.webp" width="1280" height="720" alt="地下鉄4号線の미아사거리역、3番出口からトレジオまで徒歩1分以内です。" loading="lazy" decoding="async">
   <figcaption>地下鉄4号線の미아사거리역、3番出口からトレジオまで徒歩1分以内です。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGVミアでは当日券を認証すると3時間3,000ウォン、超過は10分
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%AF%B8%EC%95%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-mia-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "메가박스 수원스타필드 주차｜6시간 무료, 영업시간 외 서측 B3 E홀"
-description: "스타필드 수원 주차장은 6시간까지 무료입니다. 초과 10분당 500원입니다."
-cardSummary: "스타필드 수원 주차장은 6시간까지 무료입니다."
+description: "스타필드 수원 주차장은 6시간까지 무료입니다. 기본 6시간은 쇼핑몰 주차 정책입니다."
+cardSummary: "스타필드 수원 주차장은 6시간까지 무료입니다. 기본 6시간은 쇼핑몰 주차 정책입니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 수원스타필드 주차"
 coverCaption: "스타필드 수원 주차장은 6시간까지 무료입니다."
@@ -43,6 +43,11 @@ coverCaption: "스타필드 수원 주차장은 6시간까지 무료입니다."
 ## ② 주차장과 영화관 동선
 
 본관 지하 3–8층을 이용합니다. 본관이 혼잡하면 운영사는 대유평공원 지하 1–2층을 안내합니다. 10–22시 밖에 차량으로 오면 화서역 방향 서측 진입로에서 지하 3층으로 들어가 E홀 엘리베이터로 7층에 갑니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/megabox-suwon-starfield.webp" width="1280" height="960" alt="메가박스가 입점한 수원 스타필드의 전면입니다." loading="lazy" decoding="async">
+  <figcaption>메가박스가 입점한 수원 스타필드의 전면입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%88%98%EC%9B%90_%ED%99%94%EC%84%9C%EC%97%AD_%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C_%EC%A0%84%EB%A9%B4.jpg">Bykim2012 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="기본 6시간은 쇼핑몰 주차 정책입니다." loading="lazy" decoding="async">
@@ -91,6 +96,6 @@ coverCaption: "스타필드 수원 주차장은 6시간까지 무료입니다."
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-suwon-starfield-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

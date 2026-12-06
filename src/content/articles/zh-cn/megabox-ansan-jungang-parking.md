@@ -1,13 +1,13 @@
 ---
 title: "Megabox 安山中央停车｜免费3小时，9楼柜台或咖啡店验证"
-description: "出示当天电影票，从入场起每天最多免费3小时。 超时每10分钟1,000韩元。一辆车每天仅可使用一次影院停车优惠。"
-cardSummary: "出示当天电影票，从入场起每天最多免费3小时。"
+description: "出示当天电影票，从入场起每天最多免费3小时。 在9楼小卖部或咖啡店出示当天电影票，超时费用驶出时缴纳。"
+cardSummary: "出示当天电影票，从入场起每天最多免费3小时。 在9楼小卖部或咖啡店出示当天电影票，超时费用驶出时缴纳。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/megabox-ansan-jungang-parking.jpg"
+cover: "/images/covers/megabox-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 安山中央停车"
 coverCaption: "出示当天电影票，从入场起每天最多免费3小时。"
@@ -67,7 +67,7 @@ Megabox 安山中央在9楼小卖部或咖啡店验证当天电影票，从入�
 如果中途开出后再次驶入，请不要把第二次停留按免费3小时安排。影院表示车位较少，没有公布满位时的合作车库。可从中央站步行前来。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" width="1280" height="720" alt="从중앙역 1号口步行约500米、约5分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="从중앙역 1号口步行约500米、约5分钟。" loading="lazy" decoding="async">
   <figcaption>从중앙역 1号口步行约500米、约5分钟。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Megabox 安山中央在9楼小卖部或咖啡店验证当天电影票，从入�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV Yangju Okjeong parking｜3 hours free, validation opens 15 minutes before the film"
-description: "CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile ticket or level 7 machine."
-cardSummary: "CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile ticket or level 7 machine."
+description: "Three hours free. Validation opens 15 minutes before showtime."
+cardSummary: "Three hours free. Validation opens 15 minutes before showtime."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Yangju Okjeong parking"
 coverCaption: "CGV Yangju Okjeong offers 3 hours free with same-day validation. Use the mobile ticket or level 7 machine."
@@ -69,7 +69,7 @@ CGV recommends transit if parking is tight. For parking operations, the official
 Multiple screenings still give up to three hours, and discounts from other shops cannot be combined. The self-service machine takes credit cards only.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="Get off at e편한세상11단지·옥정중심상가 on bus 77." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit-en.webp" width="1280" height="720" alt="Get off at e편한세상11단지·옥정중심상가 on bus 77." loading="lazy" decoding="async">
   <figcaption>Get off at e편한세상11단지·옥정중심상가 on bus 77.</figcaption>
 </figure>
 
@@ -83,12 +83,12 @@ Multiple screenings still give up to three hours, and discounts from other shops
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Gwangmyeong Junction – 3 h gratis en Croangse"
-description: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis. El exceso cuesta ₩2.000 por cada 30 min."
-cardSummary: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis."
+description: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis. Lleva ambos tickets."
+cardSummary: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis. Lleva ambos tickets."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwangmyeong Junction"
 coverCaption: "Presenta la entrada del día junto con el ticket del parking para tener 3 h gratis."
@@ -65,7 +65,7 @@ Lleva ambos tickets. La ficha no especifica mostrador ni cajero, así que confir
 Con validación, 3 h 30 min cuestan ₩2.000. Si no hay plaza, plantéate el metro; el cine no indica otro garaje con descuento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="Desde 광명사거리역, salida 10, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit-en.webp" width="1280" height="720" alt="Desde 광명사거리역, salida 10, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 광명사거리역, salida 10, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ En la línea 7, usa la salida 10 de Gwangmyeongsageori (광명사거리역). Fue
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

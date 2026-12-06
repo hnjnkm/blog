@@ -1,13 +1,13 @@
 ---
 title: "메가박스 시흥배곧 주차｜3시간 무료, M플러스와 7층 차량 등록"
-description: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다. 3시간 초과 시 10분당 500원입니다."
-cardSummary: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다."
+description: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다. 7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다."
+cardSummary: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다. 7층 매표·매점에서 차량번호를 등록하고 출차 때 무인정산기를 이용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 시흥배곧 주차"
 coverCaption: "7층 매표·매점에 차량번호를 제시하면 입차 기준 3시간 무료입니다."
@@ -85,6 +85,6 @@ M플러스빌딩 지하 1·2층을 이용합니다. 배곧의 CGV는 베니스�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 千户停车｜3小时3,000韩元，4层扫码缴费及2.1米限高"
-description: "CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。超时每10分钟1,000韩元。"
-cardSummary: "CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。超时每10分钟1,000韩元。"
+description: "3小时3,000韩元。 散场后，到4层大厅电梯前扫横幅上的二维码。"
+cardSummary: "3小时3,000韩元。 散场后，到4层大厅电梯前扫横幅上的二维码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking-single.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking-single.jpg"
+cover: "/images/covers/cgv-cheonho-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 千户停车"
 coverCaption: "CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。超时每10分钟1,000韩元。"
@@ -67,7 +67,7 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 多看一场也不能再加一次。影院优惠不能与 Homeplus 或楼内其他商家优惠叠加。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-cheonho-parking-transit.webp" width="1280" height="720" alt="从굽은다리역1号出口步行约1分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-cheonho-parking-transit-en.webp" width="1280" height="720" alt="从굽은다리역1号出口步行约1分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从굽은다리역1号出口步行约1分钟可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV 千户观影后在4层扫二维码并支付优惠价，3小时3,000韩元。
 车位紧张时可乘地铁5号线，从굽은다리역 1号出口步行约1分钟。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

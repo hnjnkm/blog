@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Yongin Yeokbuk | 4 h gratis con registro"
-description: "Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Después son ₩500 por 10 min."
-cardSummary: "Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Después son ₩500 por 10 min."
+description: "Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Registra la matrícula en la tableta a la izquierda del acceso a las salas."
+cardSummary: "Registra el coche en la entrada de las salas para tener 4 h gratis ese día."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Yongin Yeokbuk | 4 h gratis con registro"
 coverCaption: "Registra el coche en la entrada de las salas para tener 4 h gratis ese día. Después son ₩500 por 10 min."
@@ -67,7 +67,7 @@ Ten a mano la matrícula al llegar a la sala. Confirma el registro en la tableta
 Sin registro, se cobra la tarifa normal y no hay devolución. El límite es de 4 h gratis; 20 minutos extra cuestan ₩1.000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="Desde 명지대역, salida 1, a unos 150 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit-en.webp" width="1280" height="720" alt="Desde 명지대역, salida 1, a unos 150 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 명지대역, salida 1, a unos 150 m a pie.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Sin registro, se cobra la tarifa normal y no hay devolución. El límite es de 4
 Desde la salida 1 de Myongji University (명지대역), camina 150 m hacia la universidad. Entra por la planta 1 junto al cruce.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3040">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EC%97%AD%EB%B6%81">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

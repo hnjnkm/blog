@@ -1,13 +1,13 @@
 ---
 title: "CGV 书岘停车｜免费3小时，每天验证一次"
-description: "当天观影后验证可免费3小时，每天限一次。 超出3小时后，每15分钟2,000韩元。"
-cardSummary: "当天观影后验证可免费3小时，每天限一次。"
+description: "当天观影后验证可免费3小时，每天限一次。 使用CGV应用中的手机电影票，或在售票机自助验证。"
+cardSummary: "当天观影后验证可免费3小时，每天限一次。 使用CGV应用中的手机电影票，或在售票机自助验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-seohyeon-parking.webp"
-shareImage: "/images/og/covers/cgv-seohyeon-parking.jpg"
+cover: "/images/covers/cgv-seohyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-seohyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 书岘停车"
 coverCaption: "当天观影后验证可免费3小时，每天限一次。"
@@ -67,7 +67,7 @@ translationKey: "cgv-seohyeon-parking"
 验证后停3小时30分钟需付4,000韩元。楼内停车优惠最长也是3小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" width="1280" height="720" alt="从서현역5号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-seohyeon-parking-transit-en.webp" width="1280" height="720" alt="从서현역5号出口步行约5分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从서현역5号出口步行约5分钟可到达。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-seohyeon-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

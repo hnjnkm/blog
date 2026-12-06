@@ -1,13 +1,13 @@
 ---
 title: "メガボックス始興正往の駐車場｜3時間無料・10階で認証・買い物割引"
-description: "メガボックス始興正往は10階の無人精算機で認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
-cardSummary: "メガボックス始興正往は10階の無人精算機で認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
+description: "3時間無料です。 10階の無人精算機を使います。"
+cardSummary: "3時間無料です。 10階の無人精算機を使います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス始興正往の駐車場"
 coverCaption: "メガボックス始興正往は10階の無人精算機で認証すると3時間無料です。超過は10分ごとに1,000ウォンです。"
@@ -66,8 +66,10 @@ translationKey: "megabox-siheung-jeongwang-parking"
 
 映画だけでは3時間無料です。買い物の割引条件と登録状況は利用店舗で確認します。
 
+映画館だけで検索すると、正往駅近くのロッテシネマ始華も表示されます。メガボックスなら정왕대로 210の10階を確認します。買い物もする場合は店舗で割引を併用できるか聞きます。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-jeongwang-parking-transit.webp" width="1280" height="720" alt="정왕역の1番出口から徒歩約700mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-siheung-jeongwang-parking-transit-en.webp" width="1280" height="720" alt="정왕역の1番出口から徒歩約700mです。" loading="lazy" decoding="async">
   <figcaption>정왕역の1番出口から徒歩約700mです。</figcaption>
 </figure>
 
@@ -83,11 +85,11 @@ translationKey: "megabox-siheung-jeongwang-parking"
 上映や駐車の詳細は公式ページで確認できます。正往駅（정왕역）1番出口からは徒歩約700mです。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

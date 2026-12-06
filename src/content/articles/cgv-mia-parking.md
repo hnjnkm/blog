@@ -1,13 +1,13 @@
 ---
 title: "CGV 미아 주차｜3시간 3,000원, 트레지오 9층·지하 2층 정산"
-description: "당일 영화표를 무인정산기에 인증하면 3시간에 3,000원입니다. 초과 10분당 1,500원이며, 예매 차량의 30분 무료 회차는 9층 매표소 인증이 필요합니다."
-cardSummary: "당일 영화표를 무인정산기에 인증하면 3시간에 3,000원입니다."
+description: "당일 영화표를 무인정산기에 인증하면 3시간에 3,000원입니다. 9층 로비의 상행 에스컬레이터 옆 또는 지하 2층 출차 전 무인정산기에서 당일 티켓을 인증합니다."
+cardSummary: "당일 영화표를 무인정산기에 인증하면 3시간에 3,000원입니다. 9층 로비의 상행 에스컬레이터 옆 또는 지하 2층 출차 전 무인정산기에서 당일 티켓을 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-mia-parking.webp"
-shareImage: "/images/og/covers/cgv-mia-parking.jpg"
+cover: "/images/covers/cgv-mia-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-mia-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 미아 주차"
 coverCaption: "당일 영화표를 무인정산기에 인증하면 3시간에 3,000원입니다."
@@ -91,6 +91,6 @@ CGV 미아 주차는 당일 티켓을 인증하면 3시간 3,000원이고 이후
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%AF%B8%EC%95%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-mia-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

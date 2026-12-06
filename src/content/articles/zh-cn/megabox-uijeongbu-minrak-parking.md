@@ -1,13 +1,13 @@
 ---
 title: "Megabox 议政府民乐停车｜进场起免费3小时，5层验票"
-description: "Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小时。超时每30分钟1,500韩元。"
-cardSummary: "Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小时。超时每30分钟1,500韩元。"
+description: "进场起免费3小时。 在5层售票与小卖部的联合柜台办理。"
+cardSummary: "进场起免费3小时。 在5层售票与小卖部的联合柜台办理。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 议政府民乐停车"
 coverCaption: "Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小时。超时每30分钟1,500韩元。"
@@ -48,6 +48,8 @@ Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小�
 
 导航输入「오목로205번길 55」，沿「메가타워」地下停车标志驶入，再上5层大厅。
 
+同一片区的乐天影院在천보로 44海东塔。Megabox在5楼办理，乐天影院在8楼办理，出发前把购票品牌和导航地址对一下。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-validation.webp" width="1280" height="720" alt="在5层售票与小卖部的联合柜台办理。" loading="lazy" decoding="async">
   <figcaption>在5层售票与小卖部的联合柜台办理。</figcaption>
@@ -67,7 +69,7 @@ Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小�
 其他停车场请查现场价格。也可以乘议政府轻轨到鱼龙站（어룡역），从2号出口步行约1.4公里。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="从어룡역2号出口步行约1400米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="从어룡역2号出口步行约1400米可到达。" loading="lazy" decoding="async">
   <figcaption>从어룡역2号出口步行约1400米可到达。</figcaption>
 </figure>
 
@@ -82,11 +84,11 @@ Megabox 议政府民乐在5层出示当天电影票后，从进场起免费3小�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

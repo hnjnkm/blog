@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Guri Outlets parking | 3 hours free in B2–B5"
-description: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
-cardSummary: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
+description: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Scan the parking barcode at the bottom of the paper ticket or the app’s 바로티켓 screen."
+cardSummary: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Guri Outlets parking | 3 hours free in B2–B5"
 coverCaption: "Same-day viewers get 3 hours free in B2–B5 with a ticket barcode. Overage is ₩500 per 10 minutes."
@@ -71,7 +71,7 @@ Scan the parking barcode at the bottom of the paper ticket or the app’s 바로
 The outdoor lot, parking tower, market and supermarket lots are outside the offer. Outlet purchase credits can bring the total to six hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="Use 동구릉역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit-en.webp" width="1280" height="720" alt="Use 동구릉역, exit 4 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use 동구릉역, exit 4 for the cinema.</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ The outdoor lot, parking tower, market and supermarket lots are outside the offe
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

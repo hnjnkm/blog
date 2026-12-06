@@ -1,13 +1,13 @@
 ---
 title: "CGV Junggye parking | Free at Homeplus, levels 2–4"
-description: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
-cardSummary: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
+description: "Use levels 2–4 of Homeplus Junggye. You do not have to register your plate in the app or scan your film ticket before exit."
+cardSummary: "Use levels 2–4 of Homeplus Junggye. Use levels 2–4 at Homeplus Junggye (홈플러스 중계점)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-junggye-parking.webp"
-shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+cover: "/images/covers/cgv-junggye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Junggye parking | Free at Homeplus, levels 2–4"
 coverCaption: "Use levels 2–4 of Homeplus Junggye. You can leave the garage free of charge without validating your plate or ticket."
@@ -67,7 +67,7 @@ You do not have to register your plate in the app or scan your film ticket befor
 The official parking notice gives no free-stay limit or late-night access hours. Ask the cinema when the garage opens if you have an early or late screening.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 하계역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-junggye-parking-transit-en.webp" width="1280" height="720" alt="It is 5 min on foot from 하계역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 5 min on foot from 하계역, exit 1.</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ The official parking notice gives no free-stay limit or late-night access hours.
 On Line 7, walk about five minutes from Hagye (하계역) exit 1, or about eight minutes from Junggye (중계역) exit 3.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

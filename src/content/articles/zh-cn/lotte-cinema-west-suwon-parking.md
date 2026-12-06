@@ -1,13 +1,13 @@
 ---
 title: "乐天影院西水原停车｜免费3小时，10层自助登记和备用停车塔"
-description: "乐天影院西水原当天观影时，在10层小卖部平板输入车牌4位数字，可免费停车3小时。"
-cardSummary: "乐天影院西水原当天观影时，在10层小卖部平板输入车牌4位数字，可免费停车3小时。"
+description: "免费3小时。 在10层小卖部的平板输入车牌4位数字。"
+cardSummary: "免费3小时。 在10层小卖部的平板输入车牌4位数字。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院西水原停车"
 coverCaption: "乐天影院西水原当天观影时，在10层小卖部平板输入车牌4位数字，可免费停车3小时。"
@@ -66,8 +66,10 @@ translationKey: "lotte-cinema-west-suwon-parking"
 
 导航可搜索「딜라이트2 주차타워」，即有农协和 Lotteria 的大楼。官方未注明该处的停车费及优惠，请查看现场公示。
 
+停在备用停车场时，到10楼登记时说明车辆停在哪栋楼。回车库前确认能否按影院所在大楼的优惠计费，避免到出口才发现。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="在홈플러스 서수원점站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit-en.webp" width="1280" height="720" alt="在홈플러스 서수원점站下车。" loading="lazy" decoding="async">
   <figcaption>在홈플러스 서수원점站下车。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "lotte-cinema-west-suwon-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

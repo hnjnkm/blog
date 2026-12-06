@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento de Megabox Hongdae: 1 hora gratis y tarifa adicional"
-description: "Megabox Hongdae ofrece una hora gratis desde la entrada si validas en la séptima planta. Después cobra ₩3.000 cada 30 minutos. Consulta el garaje Ilex."
-cardSummary: "Megabox Hongdae ofrece una hora gratis con validación en la séptima planta y luego cobra ₩3.000 cada 30 minutos."
+description: "Una hora gratis desde la entrada tras registrar el cupón. Registra el cupón en el ordenador (주차인증 PC) de la séptima planta y paga al salir."
+cardSummary: "Una hora gratis desde la entrada tras registrar el cupón. Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seúl."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-hongdae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Ilustración de aparcamiento de Megabox Hongdae"
 coverCaption: "Megabox Hongdae ofrece una hora gratis con validación en la séptima planta y luego cobra ₩3.000 cada 30 minutos."
@@ -60,7 +60,7 @@ Busca «아일렉스 주차장» o «양화로 147» en el navegador. Tras aparc
 Ten a mano la matrícula y la reserva del día. Usa el ordenador marcado «주차인증 PC» y verifica el registro antes de volver al coche. Paga el exceso al salir.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="Desde 홍대입구역, salida 1, sigue la señalización del cine." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit-en.webp" alt="Desde 홍대입구역, salida 1, sigue la señalización del cine." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Desde 홍대입구역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ El cine no indica un garaje alternativo concertado. Si utilizas otro, comprueba 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Cómo llegar y dónde aparcar ↗</strong>
     <span>Consulta la ubicación y las opciones de aparcamiento.</span>

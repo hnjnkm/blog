@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Gwanggyo parking – 3½ hours free and B2–B4 payment"
-description: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits. Extra time is ₩500 per 10 minutes."
+description: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits. Use the parking pay station facing the cinema lift on B2–B4."
 cardSummary: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwanggyo-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gwanggyo parking"
 coverCaption: "Same-day viewers get 3½ hours free from arrival, or up to 7½ hours with Lotte Mall shopping credits."
@@ -57,6 +57,8 @@ For a morning show, note your basement level and the pillar number in zone C. On
 
 Use the parking pay station facing the cinema lift on B2–B4. Scan the paper ticket’s parking barcode or open 주차권 in 바로티켓.
 
+After the film, take the cinema lift back to your basement level. The machine is straight ahead as you step out, so you can scan the mobile parking barcode before reaching the exit barrier.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/lottegwanggyo-overflow-single.webp" width="1280" height="720" alt="The pay stations are in the garage." loading="lazy" decoding="async">
   <figcaption>The pay stations are in the garage.</figcaption>
@@ -67,7 +69,7 @@ Use the parking pay station facing the cinema lift on B2–B4. Scan the paper ti
 The pay stations are in the garage. A four-hour stay on the film allowance alone costs ₩1,500 for the extra 30 minutes.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" width="1280" height="720" alt="It is 300 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit-en.webp" width="1280" height="720" alt="It is 300 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
   <figcaption>It is 300 m on foot from 광교중앙역, exit 4.</figcaption>
 </figure>
 
@@ -86,6 +88,6 @@ The pay stations are in the garage. A four-hour stay on the film allowance alone
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

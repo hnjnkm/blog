@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 수지 주차｜3시간 30분 무료, HALL5와 바코드 정산"
-description: "당일 영화 관람객은 3시간 30분 무료입니다. 주차권 바코드로 사전 정산하며 초과 시 10분당 500원입니다."
-cardSummary: "당일 영화 관람객은 3시간 30분 무료입니다. 주차권 바코드로 사전 정산하며 초과 시 10분당 500원입니다."
+description: "당일 관람 시 3시간 30분 무료입니다. 종이 티켓이나 모바일 티켓의 주차권 바코드를 무인정산기에서 읽힙니다."
+cardSummary: "당일 관람 시 3시간 30분 무료입니다. 종이 티켓이나 모바일 티켓의 주차권 바코드를 무인정산기에서 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-suji-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+cover: "/images/covers/lotte-cinema-suji-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 수지 주차"
 coverCaption: "당일 영화 관람객은 3시간 30분 무료입니다. 주차권 바코드로 사전 정산하며 초과 시 10분당 500원입니다."
@@ -83,11 +83,11 @@ coverCaption: "당일 영화 관람객은 3시간 30분 무료입니다. 주차�
 주말과 공휴일에 차를 두고 갈 수 있다면 신분당선 성복역 1번 출구 연결통로가 대안입니다. 쇼핑몰 영업 중에 이용합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-suji-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

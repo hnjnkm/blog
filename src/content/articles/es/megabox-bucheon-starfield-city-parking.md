@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Starfield City Bucheon – Gratis, planta 5 fuera de horario"
-description: "El aparcamiento del centro comercial Starfield City Bucheon es gratuito. La ficha del cine no indica un límite de tiempo ni un recargo."
+description: "El aparcamiento del centro comercial Starfield City Bucheon es gratuito. La información oficial no indica que se deba validar una entrada o registrar la matrícula."
 cardSummary: "El aparcamiento del centro comercial Starfield City Bucheon es gratuito."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-bucheon-starfield-city-parking.webp"
-shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking.jpg"
+cover: "/images/covers/megabox-bucheon-starfield-city-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Starfield City Bucheon"
 coverCaption: "El aparcamiento del centro comercial Starfield City Bucheon es gratuito."
@@ -48,6 +48,11 @@ En este cine importa la hora de llegada, porque determina qué zona del garaje e
 
 Busca «스타필드 시티 부천» o «옥길로 1». Una vez aparcado, localiza los ascensores del vestíbulo 1 (1번 홀). La taquilla y el vestíbulo están en la planta 4 y las salas en la 5.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-bucheon-starfield-city.webp" width="940" height="705" alt="Interior de Starfield City Bucheon, el centro comercial donde está Megabox." loading="lazy" decoding="async">
+  <figcaption>Interior de Starfield City Bucheon, el centro comercial donde está Megabox. <span class="cinema-photo-credit"><a href="https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2dcbfb5f-f559-4669-a7e2-063a1870f8fd">Korea Tourism Organization</a> · <a href="https://www.kogl.or.kr/info/license.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-bucheon-starfield-city-validation.webp" width="1280" height="720" alt="Localiza los ascensores del vestíbulo 1 para volver al coche después de la sesión." loading="lazy" decoding="async">
   <figcaption>Localiza los ascensores del vestíbulo 1 para volver al coche después de la sesión.</figcaption>
@@ -67,7 +72,7 @@ La ficha describe el aparcamiento como gratuito y no indica un trámite para val
 Si llegas a las 9:30, sigue el acceso sobre rasante hacia la planta 5 aunque ya haya sesiones. El mapa del operador distingue los carriles subterráneos y sobre rasante. Si se llena, el cine no identifica otro garaje asociado.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" width="1280" height="720" alt="Los autobuses 10, 60, 66 y 56-1 paran en 스타필드시티 부천." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-bucheon-starfield-city-parking-transit-en.webp" width="1280" height="720" alt="Los autobuses 10, 60, 66 y 56-1 paran en 스타필드시티 부천." loading="lazy" decoding="async">
   <figcaption>Los autobuses 10, 60, 66 y 56-1 paran en 스타필드시티 부천.</figcaption>
 </figure>
 
@@ -99,6 +104,6 @@ Si llegas a las 9:30, sigue el acceso sobre rasante hacia la planta 5 aunque ya 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B6%80%EC%B2%9C%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

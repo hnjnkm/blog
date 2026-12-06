@@ -1,13 +1,13 @@
 ---
 title: "CGV新世界京畿の駐車場｜平日と週末の料金"
-description: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
-cardSummary: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
+description: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。 鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。"
+cardSummary: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。 鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-shinsegae-gyeonggi-parking.webp"
-shareImage: "/images/og/covers/cgv-shinsegae-gyeonggi-parking.jpg"
+cover: "/images/covers/cgv-shinsegae-gyeonggi-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-shinsegae-gyeonggi-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV新世界京畿の駐車場"
 coverCaption: "映画券の認証で入庫から平日3時間無料、土日祝は3時間1,000ウォンです。平日の無料駐車は期間限定です。"
@@ -46,6 +46,11 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 
 駐車棟8階の連絡通路は百貨店6階につながります。そこから映画館の9階へ上がります。営業時間外は本館地下と専用エレベーター1〜4号機を利用します。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-shinsegae-gyeonggi.webp" width="725" height="480" alt="CGV新世界京畿が入る竹田の新世界百貨店の外観です。2009年撮影。" loading="lazy" decoding="async">
+  <figcaption>CGV新世界京畿が入る竹田の新世界百貨店の外観です。2009年撮影。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Jukjeon_Shinsegye_Department_Store.jpg">HanKooKin / Wikimedia Commons</a> · Public domain</span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/sinsegye-validation.webp" width="1280" height="720" alt="鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。" loading="lazy" decoding="async">
   <figcaption>鑑賞後に駐車場の精算機で映画券のバーコードを読み取ります。</figcaption>
@@ -67,7 +72,7 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 3時間ちょうどでも曜日で料金が変わります。13時に入庫して16時に出庫する場合、認証後は平日の期間限定特典が適用中なら無料、土曜や祝日なら1,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit.webp" width="1280" height="720" alt="죽전역の2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-shinsegae-gyeonggi-parking-transit-en.webp" width="1280" height="720" alt="죽전역の2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>죽전역の2番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -83,11 +88,11 @@ translationKey: "cgv-shinsegae-gyeonggi-parking"
 水仁・盆唐線の竹田駅（죽전역）2番出口を利用します。特典の更新は映画館の案内で確認できます。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0055001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8B%A0%EC%84%B8%EA%B3%84%EA%B2%BD%EA%B8%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-shinsegae-gyeonggi-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

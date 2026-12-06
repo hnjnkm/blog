@@ -1,13 +1,13 @@
 ---
 title: "CGV Mia parking – ₩3,000 for 3 hours at Trezio"
-description: "Validate your same-day movie ticket at a payment kiosk for three hours at ₩3,000. Extra time costs ₩1,500 per 10 minutes. A 30-minute ticket-purchase visit requires validation at the level 9 counter."
+description: "Validate your same-day movie ticket at a payment kiosk for three hours at ₩3,000. Validate at the kiosk by the up escalator on level 9 or at the B2 exit."
 cardSummary: "Validate your same-day movie ticket at a payment kiosk for three hours at ₩3,000."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-mia-parking.webp"
-shareImage: "/images/og/covers/cgv-mia-parking.jpg"
+cover: "/images/covers/cgv-mia-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-mia-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Mia parking"
 coverCaption: "Validate your same-day movie ticket at a payment kiosk for three hours at ₩3,000."
@@ -67,7 +67,7 @@ Validate while you are still in the lobby, or use the machine on B2 before drivi
 You cannot stack discounts from two screenings in one stay or combine the cinema rate with offers from other tenants. If you are only buying a ticket, have the level 9 counter validate the short visit before you leave.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-mia-transit.webp" width="1280" height="720" alt="Trezio is within a one-minute walk of 미아사거리역 exit 3." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-mia-parking-transit-en.webp" width="1280" height="720" alt="Trezio is within a one-minute walk of 미아사거리역 exit 3." loading="lazy" decoding="async">
   <figcaption>Trezio is within a one-minute walk of 미아사거리역 exit 3.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ You cannot stack discounts from two screenings in one stay or combine the cinema
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%AF%B8%EC%95%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-mia-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

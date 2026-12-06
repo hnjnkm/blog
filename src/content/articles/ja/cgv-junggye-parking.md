@@ -1,13 +1,13 @@
 ---
 title: "CGV中渓の駐車場｜ホームプラス2〜4階・無料"
-description: "ホームプラス中渓店の2〜4階に無料で駐車できます。出庫の認証は不要です。"
-cardSummary: "ホームプラス中渓店の2〜4階に無料で駐車できます。出庫の認証は不要です。"
+description: "ホームプラス中渓店の2〜4階に無料で駐車できます。 映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。"
+cardSummary: "ホームプラス中渓店の2〜4階に無料で駐車できます。 映画券を読み取ったり、アプリで車両番号を登録したりする必要はありません。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-junggye-parking.webp"
-shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+cover: "/images/covers/cgv-junggye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV中渓の駐車場"
 coverCaption: "ホームプラス中渓店の2〜4階に無料で駐車できます。出庫の認証は不要です。"
@@ -67,7 +67,7 @@ translationKey: "cgv-junggye-parking"
 公式案内には駐車時間の上限や深夜の出入口の時間が記載されていません。早朝や深夜の回は開場時間を問い合わせます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="하계역の1番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-junggye-parking-transit-en.webp" width="1280" height="720" alt="하계역の1番出口から徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>하계역の1番出口から徒歩約5分です。</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ translationKey: "cgv-junggye-parking"
 地下鉄7号線の下渓駅（하계역）1番出口から約5分、中渓駅（중계역）3番出口から約8分です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

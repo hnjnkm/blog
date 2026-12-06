@@ -1,13 +1,13 @@
 ---
 title: "CGV Gimpo Unyang parking｜3 hours free, level 7 validation and re-entry rule"
-description: "CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking costs ₩1,500 per 30 minutes."
-cardSummary: "CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking costs ₩1,500 per 30 minutes."
+description: "Three hours free. Turn left out of the lift in the level 7 lobby."
+cardSummary: "Three hours free. Turn left out of the lift in the level 7 lobby."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gimpo Unyang parking"
 coverCaption: "CGV Gimpo Unyang offers 3 hours free with validation on level 7. Extra parking costs ₩1,500 per 30 minutes."
@@ -69,7 +69,7 @@ CGV recommends public transport because spaces are limited. Its branch page list
 If you drive out and return, you cannot validate a second time. The cinema allowance cannot be combined with other shops’ parking offers.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 운양역, exit 1 · 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit-en.webp" width="1280" height="720" alt="It is 3 min on foot from 운양역, exit 1 · 2." loading="lazy" decoding="async">
   <figcaption>It is 3 min on foot from 운양역, exit 1 · 2.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ If you drive out and return, you cannot validate a second time. The cinema allow
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 杨州玉井停车｜免费3小时，开场前15分钟可验证"
-description: "CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15分钟起可在7层售票机或手机票页面验证。"
-cardSummary: "CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15分钟起可在7层售票机或手机票页面验证。"
+description: "免费3小时。 开场前15分钟起可验证。"
+cardSummary: "免费3小时。 开场前15分钟起可验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 杨州玉井停车"
 coverCaption: "CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15分钟起可在7层售票机或手机票页面验证。"
@@ -69,7 +69,7 @@ CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15�
 看两部及以上也最多免费3小时，楼内其他商家的优惠无法叠加。自助缴费设备仅接受信用卡。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit.webp" width="1280" height="720" alt="可乘77路，在e편한세상11단지·옥정중심상가站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yangju-okjeong-parking-transit-en.webp" width="1280" height="720" alt="可乘77路，在e편한세상11단지·옥정중심상가站下车。" loading="lazy" decoding="async">
   <figcaption>可乘77路，在e편한세상11단지·옥정중심상가站下车。</figcaption>
 </figure>
 
@@ -83,12 +83,12 @@ CGV 杨州玉井当天观影并完成停车验证可免费3小时。开场前15�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

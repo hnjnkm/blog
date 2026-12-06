@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ松炭の駐車場｜3時間無料・6階と8階で車両登録"
-description: "ロッテシネマ松炭は当日鑑賞し、6階か8階で車両登録すると3時間無料です。駐車場入口は1階Gong Cha側です。"
-cardSummary: "ロッテシネマ松炭は当日鑑賞し、6階か8階で車両登録すると3時間無料です。駐車場入口は1階Gong Cha側です。"
+description: "3時間無料です。 車両番号の4桁を入力して3時間無料を選びます。"
+cardSummary: "3時間無料です。 車両番号の4桁を入力して3時間無料を選びます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ松炭の駐車場"
 coverCaption: "ロッテシネマ松炭は当日鑑賞し、6階か8階で車両登録すると3時間無料です。駐車場入口は1階Gong Cha側です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-songtan-parking"
 建物前の公共駐車場や松炭出張所（송탄출장소）の駐車場が案内されています。料金や条件は各駐車場で確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-single.webp" width="1280" height="720" alt="송탄역でバス1311に乗り換え、롯데시네마 앞で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-en.webp" width="1280" height="720" alt="송탄역でバス1311に乗り換え、롯데시네마 앞で降ります。" loading="lazy" decoding="async">
   <figcaption>송탄역でバス1311に乗り換え、롯데시네마 앞で降ります。</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ translationKey: "lotte-cinema-songtan-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

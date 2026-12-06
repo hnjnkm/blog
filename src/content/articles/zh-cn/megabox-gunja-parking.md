@@ -1,13 +1,13 @@
 ---
 title: "Megabox 君子停车｜3小时4,000韩元与机械车位限高"
-description: "结算时出示当天电影票，入场起3小时4,000韩元，超时每15分钟1,000韩元。高车身SUV或RV无法停放。"
-cardSummary: "结算时出示当天电影票，入场起3小时4,000韩元，超时每15分钟1,000韩元。高车身SUV或RV无法停放。"
+description: "出示当天电影票，入场起3小时内4,000韩元。 在停车场缴费时出示当天电影票。"
+cardSummary: "出示当天电影票，入场起3小时内4,000韩元。 在停车场缴费时出示当天电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gunja-parking.webp"
-shareImage: "/images/og/covers/megabox-gunja-parking.jpg"
+cover: "/images/covers/megabox-gunja-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gunja-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 君子停车"
 coverCaption: "结算时出示当天电影票，入场起3小时4,000韩元，超时每15分钟1,000韩元。高车身SUV或RV无法停放。"
@@ -69,7 +69,7 @@ translationKey: "megabox-gunja-parking"
 车身较高时，出发前先向停车场运营方确认能否入库，以免到场后误了开场。也可坐5号线或7号线到군자역，从7号口走去影院。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="从군자역7号出口步行约3分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gunja-parking-transit-en.webp" width="1280" height="720" alt="从군자역7号出口步行约3分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从군자역7号出口步行约3分钟可到达。</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ translationKey: "megabox-gunja-parking"
 乘地铁5号线或7号线，从君子站（군자역）7号口朝世宗大学方向步行约3分钟。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1431">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B5%B0%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

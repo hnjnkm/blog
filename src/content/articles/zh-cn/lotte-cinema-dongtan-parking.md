@@ -1,13 +1,13 @@
 ---
 title: "乐天影院东滩停车｜免费3小时，缴费机在地下4至6层"
-description: "验证当天电影票可免费3小时，叠加百货购物优惠最多7小时。 超时每10分钟1,000韩元。"
-cardSummary: "验证当天电影票可免费3小时，叠加百货购物优惠最多7小时。"
+description: "验证当天电影票可免费3小时，叠加百货购物优惠最多7小时。 在乐天应用停车票菜单中选择무료주차권/사전할인，或在地下4至6层电梯和扶梯厅扫码验证。"
+cardSummary: "验证当天电影票可免费3小时，叠加百货购物优惠最多7小时。 在乐天应用停车票菜单中选择무료주차권/사전할인，或在地下4至6层电梯和扶梯厅扫码验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院东滩停车"
 coverCaption: "验证当天电影票可免费3小时，叠加百货购物优惠最多7小时。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-dongtan-parking"
 7层影院没有缴费机。仅用观影优惠时，停车3小时20分钟需付2,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" width="1280" height="720" alt="从SRT 동탄역1 · 2号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit-en.webp" width="1280" height="720" alt="从SRT 동탄역1 · 2号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从SRT 동탄역1 · 2号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-dongtan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

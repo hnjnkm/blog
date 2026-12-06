@@ -1,13 +1,13 @@
 ---
 title: "Megabox 平泽 Vision 停车｜免费4小时，上午10点半前停对面"
-description: "在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。 超时每10分钟1,000韩元。叠加优惠后每日最多免费5小时。"
-cardSummary: "在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。"
+description: "在售票处平板登记后，从入场起免费4小时。 在10层售票处平板登记。"
+cardSummary: "在售票处平板登记后，从入场起免费4小时。 在10层售票处平板登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 平泽 Vision 停车"
 coverCaption: "在售票处平板登记后，从入场起免费4小时。NewCore与Ashley两座楼的车库均可使用。"
@@ -67,7 +67,7 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
 仅用观影优惠停4小时20分钟需付2,000韩元，车库缴费机只收银行卡。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="可乘91 · 98 · 1311路，在뉴코아 백화점站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit-en.webp" width="1280" height="720" alt="可乘91 · 98 · 1311路，在뉴코아 백화점站下车。" loading="lazy" decoding="async">
   <figcaption>可乘91 · 98 · 1311路，在뉴코아 백화점站下车。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ NewCore上午10点30分开门，之前停对面Ashley楼，开门后可用NewCor
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 야탑 주차｜지상만 3시간 무료, 영화 후 바코드 인증"
-description: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다. 3시간 이후 30분당 1,000원입니다."
-cardSummary: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다."
+description: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다. 관람 후 주차 키오스크의 ‘주차인증’에서 티켓 하단 바코드를 읽힙니다."
+cardSummary: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다. 관람 후 주차 키오스크의 ‘주차인증’에서 티켓 하단 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yatap-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yatap-parking-single.jpg"
+cover: "/images/covers/cgv-yatap-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yatap-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 야탑 주차"
 coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장에서 3시간 무료입니다."
@@ -43,6 +43,13 @@ coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장�
 ## ② 주차장과 영화관 동선
 
 테마폴리스 건물 지상주차장입니다. 영화관은 지하 2층이지만 지하주차장은 할인이 적용되지 않습니다.
+
+테마폴리스에 도착하면 영화관 층과 주차장 표지를 따로 봅니다. 지하 2층은 관람하러 내려가는 층이고, 차로 온 관람객 할인은 지상 주차장에만 적용됩니다. 주차 동선이 맞는지 확인할 때 이 구분이 가장 중요합니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-yatap.webp" width="1280" height="720" alt="CGV 야탑이 있는 테마폴리스 건물 외관입니다. 2016년 촬영 사진입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 야탑이 있는 테마폴리스 건물 외관입니다. 2016년 촬영 사진입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Seongnam_Bus_Terminal_20160318.jpg">커뷰 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yatap-validation.webp" width="1280" height="720" alt="관람 후 주차 키오스크의 ‘주차인증’에서 티켓 하단 바코드를 읽힙니다." loading="lazy" decoding="async">
@@ -86,6 +93,6 @@ coverCaption: "영화 관람 후 티켓을 인증하면 지정 지상 주차장�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%BC%ED%83%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-yatap-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Pyeongtaek Vision – 4 h gratis y acceso temprano"
-description: "Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley. El exceso cuesta ₩1.000 por 10 min. El máximo con descuentos combinados es de 5 h al día."
+description: "Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley. Valida en la tableta de la planta 10."
 cardSummary: "Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Pyeongtaek Vision"
 coverCaption: "Registra el coche en la tableta de taquilla para tener 4 h gratis desde el acceso, en el garaje de NewCore o de Ashley."
@@ -67,7 +67,7 @@ Valida en la tableta de la planta 10. El código de la entrada no sirve para el 
 Con solo el descuento del cine, 4 h 20 min cuestan ₩2.000. El cajero del parking solo acepta tarjeta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="Baja en 뉴코아 백화점 si tomas el autobús 91 · 98 · 1311." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit-en.webp" width="1280" height="720" alt="Baja en 뉴코아 백화점 si tomas el autobús 91 · 98 · 1311." loading="lazy" decoding="async">
   <figcaption>Baja en 뉴코아 백화점 si tomas el autobús 91 · 98 · 1311.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ Con solo el descuento del cine, 4 h 20 min cuestan ₩2.000. El cajero del parki
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

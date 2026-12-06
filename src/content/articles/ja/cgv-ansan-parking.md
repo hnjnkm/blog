@@ -1,13 +1,13 @@
 ---
 title: "CGV安山の駐車場｜3時間無料・営業時間外の入口"
-description: "映画券を認証すると3時間無料です。 超過は10分1,100ウォンです。"
-cardSummary: "映画券を認証すると3時間無料です。"
+description: "映画券を認証すると3時間無料です。 駐車階の精算機で紙の券の下のバーコードを読み取ります。"
+cardSummary: "映画券を認証すると3時間無料です。 駐車階の精算機で紙の券の下のバーコードを読み取ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
+cover: "/images/covers/cgv-ansan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV安山の駐車場"
 coverCaption: "映画券を認証すると3時間無料です。"
@@ -67,7 +67,7 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 3時間20分なら認証後2,200ウォンです。百貨店の営業時間外はA館裏口を使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="중앙역の2番出口から徒歩約15分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ansan-parking-transit-en.webp" width="1280" height="720" alt="중앙역の2番出口から徒歩約15分です。" loading="lazy" decoding="async">
   <figcaption>중앙역の2番出口から徒歩約15分です。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ NC百貨店地下2〜5階を利用します。映画館はA館6階です。 ナ�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

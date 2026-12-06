@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Yongsan parking – 3 hours free and the Electronics Land rooftop"
-description: "Register after your same-day film for three hours free. A second film does not extend the allowance. Unregistered vehicles are charged. The cinema does not list the overage rate after validation; check the garage’s posted price."
-cardSummary: "Register after your same-day film for three hours free. A second film does not extend the allowance."
+description: "Register after your same-day film for three hours free. After watching, register your vehicle at the parking PC on level 4."
+cardSummary: "Register after your same-day film for three hours free. Level 6 rooftop parking is closest."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Yongsan parking"
 coverCaption: "Register after your same-day film for three hours free. A second film does not extend the allowance."
@@ -69,7 +69,7 @@ The main and underground alternatives accept entry only during Electronics Land 
 If you expect to arrive after 8 p.m., check entry hours before relying on either of the basement garages. Even if you parked on the roof, stop at the level 4 registration computer after the film before heading back to the lift.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" width="1280" height="720" alt="Use 용산역, exit 3 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit-en.webp" width="1280" height="720" alt="Use 용산역, exit 3 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use 용산역, exit 3 for the cinema.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ If you expect to arrive after 8 p.m., check entry hours before relying on either
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

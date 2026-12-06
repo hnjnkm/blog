@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento de Megabox Paju Geumchon｜3 horas gratis y tarifa adicional"
-description: "En Megabox Paju Geumchon (메가박스 파주금촌), registra la matrícula en la cuarta planta para aparcar hasta tres horas gratis. Garaje en B1 y B2."
-cardSummary: "Hasta tres horas gratis con registro de matrícula en la cuarta planta."
+description: "Hasta 3 horas desde la entrada, tras validar. Registra la matrícula en taquilla."
+cardSummary: "Hasta 3 horas desde la entrada, tras validar. Registra la matrícula en taquilla."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-geumchon-parking-ira.webp"
-shareImage: "/images/og/covers/megabox-paju-geumchon-parking-ira.jpg"
+cover: "/images/covers/megabox-paju-geumchon-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-geumchon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento de Megabox Paju Geumchon"
 coverCaption: "Hasta tres horas gratis con registro de matrícula en la cuarta planta."
@@ -67,7 +67,7 @@ Facilita la matrícula en la taquilla (매표소). Ten a mano la reserva del dí
 Si el garaje se llena, el cine remite a aparcamientos públicos de pago en la zona. No indica uno específico; consulta la tarifa y el horario en la entrada.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="Desde 금촌역, salida 1, a unos 5 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit-en.webp" width="1280" height="720" alt="Desde 금촌역, salida 1, a unos 5 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 금촌역, salida 1, a unos 5 min a pie.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Si el garaje se llena, el cine remite a aparcamientos públicos de pago en la zo
 Desde la estación Geumchon (금촌역), toma la salida 1 de la línea Gyeongui–Jungang. Consulta las sesiones y las condiciones actualizadas en la ficha oficial.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4132">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EA%B8%88%EC%B4%8C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

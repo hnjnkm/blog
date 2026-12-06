@@ -1,13 +1,13 @@
 ---
 title: "Megabox Suwon Starfield parking – 6 hours free and the west B3 entrance"
-description: "Starfield Suwon parking is free for up to six hours. Extra time costs ₩500 per 10 minutes."
-cardSummary: "Starfield Suwon parking is free for up to six hours."
+description: "Starfield Suwon parking is free for up to six hours. The six free hours are the mall’s standard policy."
+cardSummary: "Starfield Suwon parking is free for up to six hours. The six free hours are the mall’s standard policy."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-suwon-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-suwon-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Suwon Starfield parking"
 coverCaption: "Starfield Suwon parking is free for up to six hours."
@@ -46,6 +46,11 @@ Starfield Suwon parking is free for up to six hours. The six free hours are the 
 
 The main building has parking on B3–B8. If busy, the operator lists Daeyupyeong Park B1–B2 as an alternative. Outside 10 a.m.–10 p.m., enter from the west, on the Hwaseo Station side, and park on B3. Take the E Hall lift to level 7.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-suwon-starfield.webp" width="1280" height="960" alt="The front of Starfield Suwon, the shopping mall that houses Megabox." loading="lazy" decoding="async">
+  <figcaption>The front of Starfield Suwon, the shopping mall that houses Megabox. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EC%88%98%EC%9B%90_%ED%99%94%EC%84%9C%EC%97%AD_%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C_%EC%A0%84%EB%A9%B4.jpg">Bykim2012 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megasuwon-validation-single.webp" width="1280" height="720" alt="The six free hours are the mall’s standard policy." loading="lazy" decoding="async">
   <figcaption>The six free hours are the mall’s standard policy.</figcaption>
@@ -67,7 +72,7 @@ A 6-hour-20-minute stay costs ₩1,000. For a late film, allow time to get back 
 If you add a meal or shopping, count the six hours from the time you drove in. For the main garage after mall hours, remember Hall E on B3 and the west vehicle entrance by Hwaseo Station. The operator separately lists Daeyupyeong Park as an overflow option.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 화서역, exit 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-starfield-parking-transit-en.webp" width="1280" height="720" alt="It is 5 min on foot from 화서역, exit 4." loading="lazy" decoding="async">
   <figcaption>It is 5 min on foot from 화서역, exit 4.</figcaption>
 </figure>
 
@@ -93,6 +98,6 @@ On foot, use east Gate 3 by the rabbit sculpture, then E Hall. Hwaseo Station (�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-starfield-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "乐天影院松炭停车｜免费3小时，6层和8层登记、贡茶旁入口"
-description: "乐天影院松炭当天观影，在6层或8层平板登记后可免费停车3小时。车库入口在一层贡茶店一侧。"
-cardSummary: "乐天影院松炭当天观影，在6层或8层平板登记后可免费停车3小时。车库入口在一层贡茶店一侧。"
+description: "免费3小时。 入口在一层贡茶（공차）门店靠下的位置。"
+cardSummary: "免费3小时。 入口在一层贡茶（공차）门店靠下的位置。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院松炭停车"
 coverCaption: "乐天影院松炭当天观影，在6层或8层平板登记后可免费停车3小时。车库入口在一层贡茶店一侧。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-songtan-parking"
 官方列出楼前公共停车场及松炭办事处（송탄출장소）停车场。请以各停车场公示的收费条件为准。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-single.webp" width="1280" height="720" alt="从송탄역换乘1311路公交，到롯데시네마 앞下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-en.webp" width="1280" height="720" alt="从송탄역换乘1311路公交，到롯데시네마 앞下车。" loading="lazy" decoding="async">
   <figcaption>从송탄역换乘1311路公交，到롯데시네마 앞下车。</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ translationKey: "lotte-cinema-songtan-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

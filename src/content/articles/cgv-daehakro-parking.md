@@ -1,13 +1,13 @@
 ---
 title: "CGV 대학로 주차｜3시간 5,000원, 판타지움 주차타워와 SUV"
-description: "당일 영화표와 주차증을 1층 주차요원에게 제시하면 3시간 5,000원입니다. 3시간을 넘기면 30분당 2,000원입니다."
-cardSummary: "당일 영화표와 주차증을 1층 주차요원에게 제시하면 3시간 5,000원입니다."
+description: "당일 영화표와 주차증을 1층 주차요원에게 제시하면 3시간 5,000원입니다. 1층에서 주차안내요원이 주차증과 당일 티켓을 확인한 뒤 현장에서 정산합니다."
+cardSummary: "당일 영화표와 주차증을 1층 주차요원에게 제시하면 3시간 5,000원입니다. 1층에서 주차안내요원이 주차증과 당일 티켓을 확인한 뒤 현장에서 정산합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-daehakro-parking.webp"
-shareImage: "/images/og/covers/cgv-daehakro-parking.jpg"
+cover: "/images/covers/cgv-daehakro-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-daehakro-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 대학로 주차"
 coverCaption: "당일 영화표와 주차증을 1층 주차요원에게 제시하면 3시간 5,000원입니다."
@@ -91,6 +91,6 @@ CGV 대학로는 1층 주차요원에게 주차증과 영화표를 제시하면 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8C%80%ED%95%99%EB%A1%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-daehakro-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

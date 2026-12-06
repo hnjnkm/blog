@@ -1,13 +1,13 @@
 ---
 title: "CGV水踰の駐車場｜3時間2,000ウォンと1階精算機"
-description: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。 以降は10分500ウォンです。一般車は入庫後20分まで無料、その後10分500ウォンです。"
-cardSummary: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。"
+description: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。 1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。"
+cardSummary: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。 1階ロビーの精算機で、クレジットカードまたはSamsung Payで支払います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-single.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
+cover: "/images/covers/cgv-suyu-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV水踰の駐車場"
 coverCaption: "映画券または領収書のバーコードを認証すると3時間まで2,000ウォンです。"
@@ -67,7 +67,7 @@ translationKey: "cgv-suyu-parking"
 映画割引で3時間20分なら、基本2,000ウォンと超過1,000ウォンで合計3,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="수유역の8番出口から徒歩約10分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-suyu-parking-transit-en.webp" width="1280" height="720" alt="수유역の8番出口から徒歩約10分です。" loading="lazy" decoding="async">
   <figcaption>수유역の8番出口から徒歩約10分です。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "cgv-suyu-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "乐天影院别内停车｜进场起免费3小时，一层2号车门与地上车库"
-description: "乐天影院别内在小卖部登记车牌后，从进场起免费3小时。车辆从一层 GATE 2 进出。"
-cardSummary: "乐天影院别内在小卖部登记车牌后，从进场起免费3小时。车辆从一层 GATE 2 进出。"
+description: "进场起最多免费3小时。 请地下2层小卖部工作人员登记。"
+cardSummary: "进场起最多免费3小时。 请地下2层小卖部工作人员登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院别内停车"
 coverCaption: "乐天影院别内在小卖部登记车牌后，从进场起免费3小时。车辆从一层 GATE 2 进出。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-byeolnae-parking"
 确认导航指向别内中央路10号，从I Place地面1楼GATE 2驶入。经过地下2层小卖部时先登记车牌，再开往出口车道。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="从별내역2号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit-en.webp" width="1280" height="720" alt="从별내역2号出口步行约5分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从별내역2号出口步行约5分钟可到达。</figcaption>
 </figure>
 
@@ -83,16 +83,16 @@ translationKey: "lotte-cinema-byeolnae-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="../megabox-byeolnae-parking/">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>另一家别内影院的停车指南 ↗</strong><span class="product-link-domain">juderoom.com</span></span>
 </a>

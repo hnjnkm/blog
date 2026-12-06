@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en CGV Pocheon｜3 h 30 min gratis y validación en la barrera"
-description: "Valida la entrada de CGV Pocheon en la barrera para aparcar 3 h 30 min gratis. Después, 500 wones por cada 30 min."
-cardSummary: "Valida la entrada de CGV Pocheon en la barrera para aparcar 3 h 30 min gratis. Después, 500 wones por cada 30 min."
+description: "Con la entrada validada tienes 3 h 30 min gratis. Las entradas impresas y móviles colocan el código en sitios distintos."
+cardSummary: "Con la entrada validada tienes 3 h 30 min gratis. Hay plazas en el sótano y al aire libre."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pocheon-parking.webp"
-shareImage: "/images/og/covers/cgv-pocheon-parking.jpg"
+cover: "/images/covers/cgv-pocheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pocheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en CGV Pocheon"
 coverCaption: "Valida la entrada de CGV Pocheon en la barrera para aparcar 3 h 30 min gratis. Después, 500 wones por cada 30 min."
@@ -69,7 +69,7 @@ En la barrera, escanea el código de barras de la parte inferior de la entrada e
 Calcula la estancia completa desde que aparcas hasta que sales, incluidas las pausas entre sesiones y el tiempo que pases comiendo.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="Baja en 송우리터미널." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit-en.webp" width="1280" height="720" alt="Baja en 송우리터미널." loading="lazy" decoding="async">
   <figcaption>Baja en 송우리터미널.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Calcula la estancia completa desde que aparcas hasta que sales, incluidas las pa
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%ED%8F%AC%EC%B2%9C%EC%94%A8%EB%84%A4%ED%8C%8C%ED%81%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

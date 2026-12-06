@@ -1,13 +1,13 @@
 ---
 title: "메가박스 홍대 주차｜1시간 무료·초과 30분당 3,000원"
-description: "메가박스 홍대(아니메)는 7층 주차인증 PC에서 등록하면 입차부터 1시간 무료, 이후 30분당 3,000원입니다. 아일렉스 지하주차장 위치와 주차비 계산 예시를 확인합니다."
-cardSummary: "메가박스 홍대 주차는 입차부터 1시간 무료입니다. 아일렉스 지하 2–4층과 7층 주차 등록 위치를 확인합니다."
+description: "무료 쿠폰을 등록하면 입차부터 1시간이 무료입니다. 영화관 7층 주차인증 PC에서 쿠폰을 등록하고 출차할 때 정산합니다."
+cardSummary: "무료 쿠폰을 등록하면 입차부터 1시간이 무료입니다. 영화관 7층 주차인증 PC에서 쿠폰을 등록하고 출차할 때 정산합니다."
 category: living
 topic: cinema-parking
 type: guide
-publishedAt: 2026-12-05
-cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
+publishedAt: 2026-12-06
+cover: "/images/covers/megabox-hongdae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 홍대 주차 안내 삽화"
 coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다."
@@ -92,7 +92,7 @@ coverCaption: "메가박스 홍대는 아일렉스 주차장을 이용합니다.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>네이버지도에서 메가박스 홍대 위치 보기 ↗</strong>
     <span>아일렉스 건물 주소와 홍대입구역 1번 출구를 확인합니다.</span>

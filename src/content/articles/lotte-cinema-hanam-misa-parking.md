@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 하남미사 주차｜4시간 무료, C동 지하 1층"
-description: "지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다. 초과 30분당 1,500원입니다."
-cardSummary: "지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다."
+description: "지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다. 공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다."
+cardSummary: "지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다. 공식 안내에는 별도 정산 기기나 차량번호 등록 위치가 표시되어 있지 않습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hanam-misa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking.jpg"
+cover: "/images/covers/lotte-cinema-hanam-misa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 하남미사 주차"
 coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면 4시간 무료입니다."
@@ -86,6 +86,6 @@ coverCaption: "지점 안내에 따르면 건물 지하주차장을 이용하면
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

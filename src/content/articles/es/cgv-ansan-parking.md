@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Ansan – 3 h gratis y acceso fuera de horario"
-description: "Valida la entrada para tener 3 h gratis. El exceso cuesta ₩1.100 por cada 10 min."
-cardSummary: "Valida la entrada para tener 3 h gratis."
+description: "Valida la entrada para tener 3 h gratis. Antes de salir, escanea el código al pie de la entrada en el cajero de tu planta."
+cardSummary: "Valida la entrada para tener 3 h gratis. Usa B2–B5 de los grandes almacenes NC."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
+cover: "/images/covers/cgv-ansan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Ansan"
 coverCaption: "Valida la entrada para tener 3 h gratis."
@@ -67,7 +67,7 @@ Antes de salir, escanea el código al pie de la entrada en el cajero de tu plant
 Con validación, 3 h 20 min cuestan ₩2.200. Fuera del horario comercial, usa la puerta trasera del edificio A.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="Desde 중앙역, salida 2, a unos 15 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ansan-parking-transit-en.webp" width="1280" height="720" alt="Desde 중앙역, salida 2, a unos 15 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 중앙역, salida 2, a unos 15 min a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Desde la salida 2 de Jungang (중앙역) son unos 15 min a pie. Puede haber más
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

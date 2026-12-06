@@ -1,13 +1,13 @@
 ---
 title: "Megabox 始兴 Baegot停车｜M Plus免费3小时，7层登记"
-description: "在7层售票处或小卖部提供车牌，入场起免费3小时。 超出3小时后每10分钟500韩元。"
-cardSummary: "在7层售票处或小卖部提供车牌，入场起免费3小时。"
+description: "在7层售票处或小卖部提供车牌，入场起免费3小时。 在7层柜台登记车牌，离场时使用自助缴费机。"
+cardSummary: "在7层售票处或小卖部提供车牌，入场起免费3小时。 在7层柜台登记车牌，离场时使用自助缴费机。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-baegot-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-baegot-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-baegot-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-baegot-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 始兴 Baegot停车"
 coverCaption: "在7层售票处或小卖部提供车牌，入场起免费3小时。"
@@ -65,7 +65,7 @@ translationKey: "megabox-siheung-baegot-parking"
 登记后停3小时20分钟需付1,000韩元。车位有限，影院建议乘公共交通。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" width="1280" height="720" alt="从오이도역1号口步行约15分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-en.webp" width="1280" height="720" alt="从오이도역1号口步行约15分钟。" loading="lazy" decoding="async">
   <figcaption>从오이도역1号口步行约15分钟。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ translationKey: "megabox-siheung-baegot-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EB%B0%B0%EA%B3%A7">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-siheung-baegot-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

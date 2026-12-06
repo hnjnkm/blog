@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 의정부민락 주차｜최대 3시간 무료, 해동타워 등록과 초과요금"
-description: "당일 영화표를 가지고 8층에서 차량번호를 등록하면 최대 3시간 무료입니다. 초과 첫 30분까지 2,000원, 이후 10분당 700원입니다."
-cardSummary: "당일 영화표를 가지고 8층에서 차량번호를 등록하면 최대 3시간 무료입니다."
+description: "당일 영화표를 가지고 8층에서 차량번호를 등록하면 최대 3시간 무료입니다. 8층 BOX OFFICE에서 차량번호를 등록하고 출차 전 지하 2·3층 사전정산기에서 할인 적용을 확인합니다."
+cardSummary: "당일 영화표를 가지고 8층에서 차량번호를 등록하면 최대 3시간 무료입니다. 8층 BOX OFFICE에서 차량번호를 등록하고 출차 전 지하 2·3층 사전정산기에서 할인 적용을 확인합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 의정부민락 주차"
 coverCaption: "당일 영화표를 가지고 8층에서 차량번호를 등록하면 최대 3시간 무료입니다."
@@ -92,6 +92,6 @@ coverCaption: "당일 영화표를 가지고 8층에서 차량번호를 등록�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Lotte Cinema Songtan｜3 horas gratis y tabletas en plantas 6 y 8"
-description: "Lotte Cinema Songtan da 3 horas gratis al registrar el coche en la planta 6 u 8. La entrada está junto a Gong Cha."
-cardSummary: "Lotte Cinema Songtan da 3 horas gratis al registrar el coche en la planta 6 u 8. La entrada está junto a Gong Cha."
+description: "Tres horas gratis. Introduce los cuatro dígitos y elige tres horas gratis."
+cardSummary: "Tres horas gratis. Introduce los cuatro dígitos y elige tres horas gratis."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Songtan"
 coverCaption: "Lotte Cinema Songtan da 3 horas gratis al registrar el coche en la planta 6 u 8. La entrada está junto a Gong Cha."
@@ -67,7 +67,7 @@ Hay tabletas detrás del puesto de comida de la planta 8 y en el acceso a las sa
 Comprueba el aparcamiento público frente al edificio o el de la oficina de distrito de Songtan (송탄출장소). Consulta las condiciones y tarifas de cada uno.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-single.webp" width="1280" height="720" alt="Desde 송탄역, toma el autobús 1311 hasta 롯데시네마 앞." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-songtan-parking-transit-en.webp" width="1280" height="720" alt="Desde 송탄역, toma el autobús 1311 hasta 롯데시네마 앞." loading="lazy" decoding="async">
   <figcaption>Desde 송탄역, toma el autobús 1311 hasta 롯데시네마 앞.</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ Comprueba el aparcamiento público frente al edificio o el de la oficina de dist
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Megabox 坡州云井停车｜进场起免费3小时，影院后方车库"
-description: "Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小时。入口在影院建筑后方。"
-cardSummary: "Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小时。入口在影院建筑后方。"
+description: "进场起免费3小时。 在3层售票处办理停车优惠。"
+cardSummary: "进场起免费3小时。 在3层售票处办理停车优惠。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 坡州云井停车"
 coverCaption: "Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小时。入口在影院建筑后方。"
@@ -48,6 +48,8 @@ Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小�
 
 导航输入坡州市「경의로 989」。官方列出320个车位。
 
+只搜索“坡州云井”也会找到Starfield Village的CGV和青岩路的乐天影院。导航结果应是경의로 989，再找影院后侧的停车楼。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-validation.webp" width="1280" height="720" alt="在3层售票处办理停车优惠。" loading="lazy" decoding="async">
   <figcaption>在3层售票处办理停车优惠。</figcaption>
@@ -67,7 +69,7 @@ Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小�
 如果要看晚场或停车超过3小时，请事先留意出口说明和价格。乘公共交通可以从野塘站（야당역）换乘公交。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-single.webp" width="1280" height="720" alt="在야당역换乘公交。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="在야당역换乘公交。" loading="lazy" decoding="async">
   <figcaption>在야당역换乘公交。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Megabox 坡州云井在3层售票处登记车牌，从进场起免费停车3小�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

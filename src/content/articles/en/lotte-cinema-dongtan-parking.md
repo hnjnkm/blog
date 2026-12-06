@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Dongtan parking – 3 hours free, pay stations on B4–B6"
-description: "Validate a same-day movie ticket for three hours free. Shopping discounts can bring the total to seven hours. Overage costs ₩1,000 per 10 minutes."
-cardSummary: "Validate a same-day movie ticket for three hours free. Shopping discounts can bring the total to seven hours."
+description: "Validate a same-day movie ticket for three hours free. In the Lotte app, open 무료주차권/사전할인 in the parking ticket."
+cardSummary: "Validate a same-day movie ticket for three hours free. In the Lotte app, open 무료주차권/사전할인 in the parking ticket."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Dongtan parking"
 coverCaption: "Validate a same-day movie ticket for three hours free. Shopping discounts can bring the total to seven hours."
@@ -69,7 +69,7 @@ For app validation, open the parking voucher on your same-day movie ticket. For 
 There is no pay station in the cinema on level 7. With the film allowance alone, 3 hours 20 minutes costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" width="1280" height="720" alt="From SRT 동탄역, exit 1 · 2, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit-en.webp" width="1280" height="720" alt="From SRT 동탄역, exit 1 · 2, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From SRT 동탄역, exit 1 · 2, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ There is no pay station in the cinema on level 7. With the film allowance alone,
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

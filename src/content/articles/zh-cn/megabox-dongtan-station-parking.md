@@ -1,13 +1,13 @@
 ---
 title: "Megabox 东滩站停车｜地下2层，4小时停车优惠"
-description: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
-cardSummary: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
+description: "观影前在影厅入口通道登记，可从入场起享4小时优惠。 入场后、电影开始前在通道（입장로）的电脑上登记。"
+cardSummary: "观影前在影厅入口通道登记，可从入场起享4小时优惠。 入场后、电影开始前在通道（입장로）的电脑上登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-dongtan-station-parking.webp"
-shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+cover: "/images/covers/megabox-dongtan-station-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 东滩站停车"
 coverCaption: "观影前在影厅入口通道登记，可从入场起享4小时优惠。超时每10分钟1,000韩元。"
@@ -69,7 +69,7 @@ translationKey: "megabox-dongtan-station-parking"
 驾车时看清是地下2层商用停车场，仅认东滩站名称容易走错。周末坐火车前来，可按影院指引走东滩站4号口。临时驶出再返回时，留意1小时内再次进场的规则。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="从GTX-A 동탄역4号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit-en.webp" width="1280" height="720" alt="从GTX-A 동탄역4号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从GTX-A 동탄역4号出口前往影院。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-dongtan-station-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

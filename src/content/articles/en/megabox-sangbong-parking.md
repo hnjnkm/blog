@@ -1,13 +1,13 @@
 ---
 title: "Megabox Sangbong parking – 3 hours free and a mechanical-lift height restriction"
-description: "Register your plate when entering the screening area for three free hours from arrival. Extra time costs ₩500 per 10 minutes. Payment is card-only."
+description: "Register your plate when entering the screening area for three free hours from arrival. Register the plate as you enter the screening area."
 cardSummary: "Register your plate when entering the screening area for three free hours from arrival."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
+cover: "/images/covers/megabox-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Sangbong parking"
 coverCaption: "Register your plate when entering the screening area for three free hours from arrival."
@@ -67,7 +67,7 @@ Register the plate as you enter the screening area. Follow the parking attendant
 With validation, 3 hours 20 minutes costs ₩1,000. The branch does not publish the tower’s exact height, width or weight limits.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" width="1280" height="720" alt="Use 중랑역, exit 3 · 4 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-sangbong-parking-transit-en.webp" width="1280" height="720" alt="Use 중랑역, exit 3 · 4 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use 중랑역, exit 3 · 4 for the cinema.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ The branch lists Jungnang Station (중랑역) exits 3 and 4. From Sangbong exits
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV Sungshin Women’s University parking – ₩3,000 for 3 hours"
-description: "Validate the barcode on your same-day movie ticket for three hours at ₩3,000. Extra time costs ₩1,000 per 10 minutes. A separate grace period applies if you leave within 20 minutes of entry."
+description: "Validate the barcode on your same-day movie ticket for three hours at ₩3,000. After the film, scan either a paper or mobile ticket on B3 or B4."
 cardSummary: "Validate the barcode on your same-day movie ticket for three hours at ₩3,000."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sungshin-womens-university-parking.webp"
-shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking.jpg"
+cover: "/images/covers/cgv-sungshin-womens-university-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Sungshin Women’s University parking"
 coverCaption: "Validate the barcode on your same-day movie ticket for three hours at ₩3,000."
@@ -67,7 +67,7 @@ Scan your ticket before driving out and check the discounted amount on screen. I
 If you have already booked as one group, speak to cinema staff while you are still upstairs to check how to validate both vehicles. Keep both plate numbers handy.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" width="1280" height="720" alt="Use exit 1 or 2 at 성신여대입구역." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sungshin-womens-university-parking-transit-en.webp" width="1280" height="720" alt="Use exit 1 or 2 at 성신여대입구역." loading="lazy" decoding="async">
   <figcaption>Use exit 1 or 2 at 성신여대입구역.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ If you have already booked as one group, speak to cinema staff while you are sti
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%9E%85%EA%B5%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

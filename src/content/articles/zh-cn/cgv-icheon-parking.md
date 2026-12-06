@@ -1,13 +1,13 @@
 ---
 title: "CGV利川停车｜纸质电影票认证最多免费3小时"
-description: "CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。"
-cardSummary: "CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。"
+description: "从入场起最多免费3小时。 扫描当天纸质票底部的条码。"
+cardSummary: "从入场起最多免费3小时。 扫描当天纸质票底部的条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira-single.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira-single.jpg"
+cover: "/images/covers/cgv-icheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV利川停车"
 coverCaption: "CGV利川用当天纸质电影票认证后，从入场起最多可免费停车3小时。"
@@ -60,7 +60,7 @@ translationKey: "cgv-icheon-parking"
 通过影院页面查看放映时间，离场前通过停车缴费机核对实际金额。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-icheon-parking-transit.webp" alt="可乘23 · 23-1路，在명동타운站下车。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-icheon-parking-transit-en.webp" alt="可乘23 · 23-1路，在명동타운站下车。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>可乘23 · 23-1路，在명동타운站下车。</figcaption>
 </figure>
 
@@ -74,11 +74,11 @@ translationKey: "cgv-icheon-parking"
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV利川官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图查看CGV利川 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 스타필드시티위례 주차｜무료, 밤 10시 이후 엘리베이터"
-description: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
-cardSummary: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
+description: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 영화표로 주차 인증을 할 필요가 없습니다."
+cardSummary: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 영화표로 주차 인증을 할 필요가 없습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
-shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+cover: "/images/covers/cgv-starfield-city-wirye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 스타필드시티위례 주차"
 coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있습니다. 밤 10시 이후 지하 4–6층으로 갈 때는 3번 홀 6·7호기를 이용합니다."
@@ -84,11 +84,11 @@ coverCaption: "주차비는 무료이며 차량 등록 없이 출차할 수 있�
 도보로 갈 때는 버스정류장 28532에서 약 1분, 28604에서 약 2분입니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-starfield-city-wirye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

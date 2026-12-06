@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ坡州ウンジョンの駐車場｜地上のみ・3時間無料・精算後30分"
-description: "ロッテシネマ坡州ウンジョンは地上駐車場のみ利用でき、当日の鑑賞で3時間無料です。精算後は30分以内に出庫します。"
-cardSummary: "ロッテシネマ坡州ウンジョンは地上駐車場のみ利用でき、当日の鑑賞で3時間無料です。精算後は30分以内に出庫します。"
+description: "3時間無料です。 紙とモバイル、どちらもチケット下部の駐車券バーコードを使います。"
+cardSummary: "3時間無料です。 紙とモバイル、どちらもチケット下部の駐車券バーコードを使います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ坡州ウンジョンの駐車場"
 coverCaption: "ロッテシネマ坡州ウンジョンは地上駐車場のみ利用でき、当日の鑑賞で3時間無料です。精算後は30分以内に出庫します。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 買い物など用事が残っている場合は、車に戻る直前に精算します。他店の割引を使うときは、適用状況も精算前に確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="산내마을 6·8단지停留所で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="산내마을 6·8단지停留所で降ります。" loading="lazy" decoding="async">
   <figcaption>산내마을 6·8단지停留所で降ります。</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ translationKey: "lotte-cinema-paju-unjeong-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

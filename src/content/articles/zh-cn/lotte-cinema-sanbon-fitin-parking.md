@@ -1,13 +1,13 @@
 ---
 title: "乐天影院山本 FITIN 停车｜免费3小时，9层及地下缴费"
-description: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。 影院未公布超时费率。离场前可在缴费机查看应付金额。"
-cardSummary: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。"
+description: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。 在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。"
+cardSummary: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。 在9层Angel-in-us（엔제리너스）旁或地下1至4层电梯旁的自助机预结算。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院山本 FITIN 停车"
 coverCaption: "观影从入场起免费3小时，符合条件的FITIN商户消费优惠可叠加。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 如果14点进场，仅用观影优惠可免费停到17点。如还要吃饭，请先向商户确认优惠叠加条件。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="从산본역2号出口步行约70米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit-en.webp" width="1280" height="720" alt="从산본역2号出口步行约70米可到达。" loading="lazy" decoding="async">
   <figcaption>从산본역2号出口步行约70米可到达。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-sanbon-fitin-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

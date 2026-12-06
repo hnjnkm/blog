@@ -1,13 +1,13 @@
 ---
 title: "메가박스 수원남문 주차｜3시간 무료, 행운주차장과 매점 인증"
-description: "메가박스 수원남문은 매점에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 10분당 500원이며 행운주차장도 이용할 수 있습니다."
-cardSummary: "메가박스 수원남문은 매점에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 10분당 500원이며 행운주차장도 이용할 수 있습니다."
+description: "3시간 무료입니다. 2층 매점에서 영화표를 제시합니다."
+cardSummary: "3시간 무료입니다. 2층 매점에서 영화표를 제시합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-nammun-parking-single.webp"
-shareImage: "/images/og/covers/megabox-suwon-nammun-parking-single.jpg"
+cover: "/images/covers/megabox-suwon-nammun-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-nammun-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 수원남문 주차"
 coverCaption: "메가박스 수원남문은 매점에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 10분당 500원이며 행운주차장도 이용할 수 있습니다."
@@ -81,11 +81,11 @@ coverCaption: "메가박스 수원남문은 매점에서 영화표를 제시하�
 공식 극장정보에서 주차 조건을 확인합니다. 차 없이 가려면 매교역에서 버스로 갈아타고 팔달문 정류장에 내리는 경로를 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0042">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EB%82%A8%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-suwon-nammun-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

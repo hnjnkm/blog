@@ -1,13 +1,13 @@
 ---
 title: "CGV Sangbong parking – ₩2,000 for 3 hours at Duotris"
-description: "Validate your same-day cinema ticket for three hours at ₩2,000. Extra time costs ₩700 per 10 minutes. Discounts from other stores cannot be combined."
-cardSummary: "Validate your same-day cinema ticket for three hours at ₩2,000."
+description: "Validate your same-day cinema ticket for three hours at ₩2,000. Validate in the B2 CGV lobby or at the B3 exit by the down escalator."
+cardSummary: "Validate your same-day cinema ticket for three hours at ₩2,000. Park on B3 or B4 of Sangbong Duotris (상봉 듀오트리스)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sangbong-parking.webp"
-shareImage: "/images/og/covers/cgv-sangbong-parking.jpg"
+cover: "/images/covers/cgv-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Sangbong parking"
 coverCaption: "Validate your same-day cinema ticket for three hours at ₩2,000."
@@ -67,7 +67,7 @@ You can scan your same-day ticket before leaving the lobby or use the machine on
 Cinema parking cannot be combined with other stores’ discounts. Mangu Station is a roughly three-minute walk from exit 1 if you want to avoid the weekend queue. The branch does not list an overflow partner garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sangbong-transit.webp" width="1280" height="720" alt="The cinema is about a three-minute walk from 망우역 exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sangbong-parking-transit-en.webp" width="1280" height="720" alt="The cinema is about a three-minute walk from 망우역 exit 1." loading="lazy" decoding="async">
   <figcaption>The cinema is about a three-minute walk from 망우역 exit 1.</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ Cinema parking cannot be combined with other stores’ discounts. Mangu Station 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sangbong-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

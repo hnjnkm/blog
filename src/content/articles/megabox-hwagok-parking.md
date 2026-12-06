@@ -1,13 +1,13 @@
 ---
 title: "메가박스 화곡 주차｜3시간 무료, 1층 출차 부스와 연속 관람 조건"
-description: "메가박스 화곡은 출차할 때 1층 주차부스에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 30분당 2,000원입니다."
-cardSummary: "메가박스 화곡은 출차할 때 1층 주차부스에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 30분당 2,000원입니다."
+description: "입차부터 3시간 무료입니다. 차로 나갈 때 1층 주차부스 정산소에서 제시합니다."
+cardSummary: "입차부터 3시간 무료입니다. 차로 나갈 때 1층 주차부스 정산소에서 제시합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking-single.jpg"
+cover: "/images/covers/megabox-hwagok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 화곡 주차"
 coverCaption: "메가박스 화곡은 출차할 때 1층 주차부스에서 영화표를 제시하면 입차부터 3시간 무료입니다. 이후 30분당 2,000원입니다."
@@ -81,11 +81,11 @@ coverCaption: "메가박스 화곡은 출차할 때 1층 주차부스에서 영�
 주차장이 매우 협소해 지점은 대중교통을 권합니다. 5호선 화곡역 6번 출구에서 도보 약 3분이며, 공식 지점 페이지에서 상영시간과 주차 조건을 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

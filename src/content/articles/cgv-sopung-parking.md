@@ -1,13 +1,13 @@
 ---
 title: "CGV 소풍 주차｜당일 영화표 3시간 무료, 매점 이용 시 1시간 추가"
-description: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다. 3시간 무료 기준 초과 30분당 1,000원입니다."
-cardSummary: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다."
+description: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. 당일 티켓을 준비합니다."
+cardSummary: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. 당일 티켓을 준비합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sopung-parking-single.webp"
-shareImage: "/images/og/covers/cgv-sopung-parking-single.jpg"
+cover: "/images/covers/cgv-sopung-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sopung-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 소풍 주차"
 coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3시간 무료입니다. CGV 매점에서 1만원 이상 결제하고 영수증을 지참하면 1시간 추가됩니다. 타 매장과 합산해도 무료 시간은 최대 4시간입니다."
@@ -43,6 +43,11 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 ## ② 주차장과 영화관 동선
 
 부천터미널소풍 지하주차장을 이용합니다. 지점은 지하 2층 일부 통제와 지하 1·3층 정상 운영을 공지했습니다. 내비에 송내대로 239를 찾습니다. 지하 2층 통제 공지가 적용되는 날에는 지하 1층 또는 3층 안내를 따릅니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-sopung.webp" width="1280" height="960" alt="CGV 소풍이 입점한 부천 소풍터미널의 정문입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 소풍이 입점한 부천 소풍터미널의 정문입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EA%B8%B0%EB%8F%84_%EB%B6%80%EC%B2%9C%EC%8B%9C_%EC%9B%90%EB%AF%B8%EA%B5%AC_%EC%86%8C%ED%92%8D%ED%84%B0%EB%AF%B8%EB%84%90_%EC%A0%95%EB%AC%B8.jpg">Narubaru7 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/sopung-validation.webp" width="1280" height="720" alt="당일 티켓을 준비합니다." loading="lazy" decoding="async">
@@ -84,6 +89,6 @@ coverCaption: "당일 티켓을 소지하면 평일·주말·공휴일 모두 3�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%86%8C%ED%92%8D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-sopung-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

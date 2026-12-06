@@ -1,13 +1,13 @@
 ---
 title: "Megabox Songpa Park Habio parking – 4 hours free and gates 6–7"
-description: "Same-day moviegoers get four hours free per vehicle from entry. Extra time costs ₩500 per 10 minutes."
+description: "Same-day moviegoers get four hours free per vehicle from entry. Park on B1 or B2 of Park Habio Prugio (파크하비오푸르지오)."
 cardSummary: "Same-day moviegoers get four hours free per vehicle from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-songpa-park-habio-parking.webp"
-shareImage: "/images/og/covers/megabox-songpa-park-habio-parking.jpg"
+cover: "/images/covers/megabox-songpa-park-habio-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-songpa-park-habio-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Songpa Park Habio parking"
 coverCaption: "Same-day moviegoers get four hours free per vehicle from entry."
@@ -67,7 +67,7 @@ You still need to complete the kiosk step once staff have checked the ticket. Co
 The garage can be busy on weekends and public holidays. Count any meal or meeting time before your screening. Walking from Jangji Station exit 4 is another option.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" width="1280" height="720" alt="Use 장지역 exit 4 for building 204 at Park Habio." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-songpa-park-habio-parking-transit-en.webp" width="1280" height="720" alt="Use 장지역 exit 4 for building 204 at Park Habio." loading="lazy" decoding="async">
   <figcaption>Use 장지역 exit 4 for building 204 at Park Habio.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ The garage can be busy on weekends and public holidays. Count any meal or meetin
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%86%A1%ED%8C%8C%ED%8C%8C%ED%81%AC%ED%95%98%EB%B9%84%EC%98%A4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

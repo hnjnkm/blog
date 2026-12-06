@@ -1,13 +1,13 @@
 ---
 title: "CGV 수유 주차｜3시간 2,000원, 1층 정산기와 결제수단"
-description: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다. 이후 10분당 500원입니다. 일반 차량은 입차 후 20분까지 무료이며 이후 10분당 500원입니다."
-cardSummary: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다."
+description: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다. 1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다."
+cardSummary: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다. 1층 로비 무인정산기에서 바코드를 읽히고 신용카드나 삼성페이로 결제합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-single.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
+cover: "/images/covers/cgv-suyu-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 수유 주차"
 coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000원입니다."
@@ -87,6 +87,6 @@ coverCaption: "티켓이나 영수증 바코드를 읽히면 3시간까지 2,000
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

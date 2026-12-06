@@ -1,13 +1,13 @@
 ---
 title: "CGV 천호 주차｜3시간 3,000원, 4층 QR 결제와 높이 제한 2.1m"
-description: "CGV 천호는 영화 관람 후 4층 로비 QR로 할인 결제하면 3시간에 3,000원입니다. 이후 10분당 1,000원입니다."
-cardSummary: "CGV 천호는 영화 관람 후 4층 로비 QR로 할인 결제하면 3시간에 3,000원입니다. 이후 10분당 1,000원입니다."
+description: "3시간에 3,000원입니다. 관람 후 4층 로비 엘리베이터 앞 배너에서 QR코드를 찾습니다."
+cardSummary: "3시간에 3,000원입니다. 관람 후 4층 로비 엘리베이터 앞 배너에서 QR코드를 찾습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-cheonho-parking-single.webp"
-shareImage: "/images/og/covers/cgv-cheonho-parking-single.jpg"
+cover: "/images/covers/cgv-cheonho-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-cheonho-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 천호 주차"
 coverCaption: "CGV 천호는 영화 관람 후 4층 로비 QR로 할인 결제하면 3시간에 3,000원입니다. 이후 10분당 1,000원입니다."
@@ -81,11 +81,11 @@ QR을 열어 차량을 조회하고 웹에서 영화 관람 할인으로 결제�
 주차장이 협소해 지점은 대중교통을 권합니다. 지하철 5호선 굽은다리역 1번 출구에서 도보 약 1분이며, 주차 조건과 회차는 공식 안내에서 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0199001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%B2%9C%ED%98%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-cheonho-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

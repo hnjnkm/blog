@@ -1,13 +1,13 @@
 ---
 title: "CGV 김포운양 주차｜3시간 무료, 7층 셀프 인증과 재입차 제한"
-description: "CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3시간 무료입니다. 이후 30분당 1,500원입니다."
-cardSummary: "CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3시간 무료입니다. 이후 30분당 1,500원입니다."
+description: "3시간 무료입니다. 7층에서 내려 왼쪽 로비 주차 PC로 갑니다."
+cardSummary: "3시간 무료입니다. 7층에서 내려 왼쪽 로비 주차 PC로 갑니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 김포운양 주차"
 coverCaption: "CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3시간 무료입니다. 이후 30분당 1,500원입니다."
@@ -81,11 +81,11 @@ CGV 김포운양은 7층 로비 주차 PC에서 당일 티켓을 인증하면 3�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

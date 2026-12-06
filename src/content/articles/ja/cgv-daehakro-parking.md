@@ -1,13 +1,13 @@
 ---
 title: "CGV大学路の駐車場｜3時間5,000ウォン・タワー式と車両制限"
-description: "当日の映画チケットと駐車券を1階の係員に提示すると、3時間5,000ウォンです。 超過は30分ごとに2,000ウォンです。"
-cardSummary: "当日の映画チケットと駐車券を1階の係員に提示すると、3時間5,000ウォンです。"
+description: "当日の映画チケットと駐車券を1階の係員に提示すると、3時間5,000ウォンです。 1階の係員が両方の券を確認し、その場で精算します。"
+cardSummary: "当日の映画チケットと駐車券を1階の係員に提示すると、3時間5,000ウォンです。 1階の係員が両方の券を確認し、その場で精算します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-daehakro-parking.webp"
-shareImage: "/images/og/covers/cgv-daehakro-parking.jpg"
+cover: "/images/covers/cgv-daehakro-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-daehakro-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV大学路の駐車場"
 coverCaption: "当日の映画チケットと駐車券を1階の係員に提示すると、3時間5,000ウォンです。"
@@ -67,7 +67,7 @@ CGV大学路では、駐車券と当日の映画チケットを1階で提示す�
 大型車、SUV、改造車、一部の電気自動車などが対象です。屋外区画も少なく、公式案内には別住所や台数の記載がありません。利用できるか分からなければ、恵化駅から歩く方法もあります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-daehakro-transit.webp" width="1280" height="720" alt="혜화역4番出口から映画館まで徒歩約1分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-daehakro-parking-transit-en.webp" width="1280" height="720" alt="혜화역4番出口から映画館まで徒歩約1分です。" loading="lazy" decoding="async">
   <figcaption>혜화역4番出口から映画館まで徒歩約1分です。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGV大学路では、駐車券と当日の映画チケットを1階で提示す�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8C%80%ED%95%99%EB%A1%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-daehakro-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

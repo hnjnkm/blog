@@ -1,13 +1,13 @@
 ---
 title: "乐天影院光明十字路口停车｜免费3小时，需带停车票"
-description: "同时出示当天电影票与停车票，可免费停车3小时。 超出3小时后每30分钟2,000韩元。"
-cardSummary: "同时出示当天电影票与停车票，可免费停车3小时。"
+description: "同时出示当天电影票与停车票，可免费停车3小时。 带上停车票和当天电影票。"
+cardSummary: "同时出示当天电影票与停车票，可免费停车3小时。 带上停车票和当天电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光明十字路口停车"
 coverCaption: "同时出示当天电影票与停车票，可免费停车3小时。"
@@ -65,7 +65,7 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 完成验证后停3小时30分钟需付2,000韩元。车位满时可考虑地铁，官方未列出其他优惠车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" width="1280" height="720" alt="从광명사거리역10号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit-en.webp" width="1280" height="720" alt="从광명사거리역10号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从광명사거리역10号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ translationKey: "lotte-cinema-gwangmyeong-junction-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

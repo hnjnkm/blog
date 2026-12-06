@@ -1,13 +1,13 @@
 ---
 title: "乐天影院香南停车｜登记免费3小时，30分钟内再次进场规则"
-description: "乐天影院香南当天观影，在7层小卖部登记车辆后可免费停车3小时。出场后30分钟内再次进场不能登记免费停车。"
-cardSummary: "乐天影院香南当天观影，在7层小卖部登记车辆后可免费停车3小时。出场后30分钟内再次进场不能登记免费停车。"
+description: "观影并登记 · 免费3小时。 向7层小卖部出示当天的电影票。"
+cardSummary: "观影并登记 · 免费3小时。 向7层小卖部出示当天的电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院香南停车"
 coverCaption: "乐天影院香南当天观影，在7层小卖部登记车辆后可免费停车3小时。出场后30分钟内再次进场不能登记免费停车。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-hyangnam-parking"
 如果出场办事后又回来，重新进场产生的停车费也不能退。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-hyangnam-parking-transit.webp" width="1280" height="720" alt="可乘32-3 · 78 · 80 · 81路，在롯데시네마 향남부영7站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-hyangnam-parking-transit-en.webp" width="1280" height="720" alt="可乘32-3 · 78 · 80 · 81路，在롯데시네마 향남부영7站下车。" loading="lazy" decoding="async">
   <figcaption>可乘32-3 · 78 · 80 · 81路，在롯데시네마 향남부영7站下车。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-hyangnam-parking"
 车位紧张时影院建议乘公共交通。如果想叠加楼内商家的优惠，请向商家核对规则。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "메가박스 상봉 주차｜3시간 무료, 기계식 타워와 SUV 제한"
-description: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원이며 카드 결제만 가능합니다."
-cardSummary: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다."
+description: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다. 상영관 입장 시 차량번호를 등록하고 추가 요금은 카드로 결제합니다."
+cardSummary: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다. 상영관 입장 시 차량번호를 등록하고 추가 요금은 카드로 결제합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
+cover: "/images/covers/megabox-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 상봉 주차"
 coverCaption: "상영관에 들어갈 때 차량번호를 등록하면 입차부터 3시간 무료입니다."
@@ -87,6 +87,6 @@ coverCaption: "상영관에 들어갈 때 차량번호를 등록하면 입차부
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

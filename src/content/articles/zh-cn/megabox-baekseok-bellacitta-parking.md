@@ -1,13 +1,13 @@
 ---
 title: "Megabox 白石 Bellacitta 停车｜免费4小时，B503电梯与2层登记"
-description: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
-cardSummary: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
+description: "入场前登记 · 进场起免费4小时。 进影厅前，在2层大厅的平板自助登记。"
+cardSummary: "入场前登记 · 进场起免费4小时。 进影厅前，在2层大厅的平板自助登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking-single.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-single.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 白石 Bellacitta 停车"
 coverCaption: "Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小时。超时每10分钟500韩元。"
@@ -67,7 +67,7 @@ Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小�
 如果还要吃饭或购物，可向商家确认是否能叠加优惠，累计最多免费10小时。只看电影为4小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-baekseok-bellacitta-parking-transit.webp" width="1280" height="720" alt="从백석역8号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-baekseok-bellacitta-parking-transit-en.webp" width="1280" height="720" alt="从백석역8号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从백석역8号出口前往影院。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Megabox 白石 Bellacitta 在2层大厅登记车牌后，从进场起免费4小�
 核对地图地址「강송로 33」。搭乘地铁可从3号线白石站（백석역）8号出口步行。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

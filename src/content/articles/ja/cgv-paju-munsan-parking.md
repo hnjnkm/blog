@@ -1,13 +1,13 @@
 ---
 title: "CGV坡州文山の駐車場｜入庫から3時間無料・アプリと券売機"
-description: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
-cardSummary: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
+description: "入庫から3時間無料です。 鑑賞後にアプリか券売機で手続きします。"
+cardSummary: "入庫から3時間無料です。 鑑賞後にアプリか券売機で手続きします。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV坡州文山の駐車場"
 coverCaption: "CGV坡州文山はアプリか券売機で認証すると入庫から3時間無料です。超過は30分ごとに1,000ウォンです。"
@@ -69,7 +69,7 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 14時に入庫して17時の2本目を見るなら、2本目が始まる時点で3時間の無料枠は終わっています。長時間滞在する場合は、下記の文山駅からの徒歩ルートも検討できます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="문산역の1番出口から徒歩約1–3分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit-en.webp" width="1280" height="720" alt="문산역の1番出口から徒歩約1–3分です。" loading="lazy" decoding="async">
   <figcaption>문산역の1番出口から徒歩約1–3分です。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV坡州文山はアプリか券売機で認証すると入庫から3時間無�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

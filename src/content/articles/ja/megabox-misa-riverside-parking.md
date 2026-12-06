@@ -1,13 +1,13 @@
 ---
 title: "メガボックスミサ江辺の駐車場｜入庫から3時間無料・4階で車両登録"
-description: "メガボックスミサ江辺は4階の窓口で車両番号を登録すると入庫から3時間無料です。超過は10分ごとに500ウォンです。"
-cardSummary: "メガボックスミサ江辺は4階の窓口で車両番号を登録すると入庫から3時間無料です。超過は10分ごとに500ウォンです。"
+description: "入庫から3時間無料です。 5階の上映室へ行く前に4階のチケット窓口に寄ります。"
+cardSummary: "入庫から3時間無料です。 5階の上映室へ行く前に4階のチケット窓口に寄ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックスミサ江辺の駐車場"
 coverCaption: "メガボックスミサ江辺は4階の窓口で車両番号を登録すると入庫から3時間無料です。超過は10分ごとに500ウォンです。"
@@ -57,6 +57,8 @@ translationKey: "megabox-misa-riverside-parking"
 
 車両番号を伝え、登録できたか確認します。車両番号を登録しない場合は無料サービスが適用されません。
 
+5階の上映室まで来てしまった場合も、車に戻る前に4階の窓口へ寄って登録を確認します。車両番号を控えておけば、途中で取りに戻らずに済みます。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-overflow.webp" width="1280" height="720" alt="地下鉄5号線ミサ駅から約300mです。" loading="lazy" decoding="async">
   <figcaption>地下鉄5号線ミサ駅から約300mです。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "megabox-misa-riverside-parking"
 駐車台数が限られるため、映画館は公共交通を勧めています。ほかの駐車場を利用するときは現地の料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="미사역から徒歩約3分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit-en.webp" width="1280" height="720" alt="미사역から徒歩約3分です。" loading="lazy" decoding="async">
   <figcaption>미사역から徒歩約3分です。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "megabox-misa-riverside-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

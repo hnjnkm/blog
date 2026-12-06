@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 시화 주차｜무료 3시간·주차 등록·만차 시 주차장"
-description: "롯데시네마 시화(정왕역)는 영화 관람 후 차량을 등록하면 입차부터 최대 3시간 무료입니다. 지하주차장 입구, 3층 주차 등록, 외부주차장과 초과요금 확인 방법을 정리했습니다."
-cardSummary: "롯데시네마 시화점 지하주차장 입구와 최대 3시간 무료 조건, 3층 차량 등록 방법을 확인합니다."
+description: "영화 관람 후 차량을 등록하면 입차부터 최대 3시간이 무료입니다. 영화관 3층 매표소·매점에서 차량을 등록합니다."
+cardSummary: "영화 관람 후 차량을 등록하면 입차부터 최대 3시간이 무료입니다. 영화관 3층 매표소·매점에서 차량을 등록합니다."
 category: living
 topic: cinema-parking
 type: guide
-publishedAt: 2026-12-05
-cover: "/images/covers/lotte-cinema-sihwa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sihwa-parking.jpg"
+publishedAt: 2026-12-06
+cover: "/images/covers/lotte-cinema-sihwa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sihwa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 시화점 주차를 안내하는 자동차와 주차 표지 일러스트"
 coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 최대 3시간 무료로 주차할 수 있습니다."
@@ -97,7 +97,7 @@ coverCaption: "시화점은 영화 관람 차량을 등록하면 입차부터 �
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>네이버지도에서 롯데시네마 시화 위치 보기 ↗</strong>
     <span>정왕역과 영화관 주소를 확인합니다.</span>

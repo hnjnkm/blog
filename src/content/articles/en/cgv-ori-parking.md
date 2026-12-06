@@ -1,13 +1,13 @@
 ---
 title: "CGV Ori parking – 4 hours free and lift 5"
-description: "Validate for four free hours: one standard hour plus three for the film. Extra time is ₩500 per 10 minutes."
-cardSummary: "Validate for four free hours: one standard hour plus three for the film."
+description: "Validate for four free hours: one standard hour plus three for the film. Use CGV Square B2–B4."
+cardSummary: "Validate for four free hours: one standard hour plus three for the film. Use CGV Square B2–B4."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ori-parking.webp"
-shareImage: "/images/og/covers/cgv-ori-parking.jpg"
+cover: "/images/covers/cgv-ori-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ori-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Ori parking"
 coverCaption: "Validate for four free hours: one standard hour plus three for the film."
@@ -67,7 +67,7 @@ Validate the film ticket at the self-service parking machine in the level 4 cine
 A validated stay of 4 hours 20 minutes costs ₩1,000. Leaving without validation forfeits the three-hour film credit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" width="1280" height="720" alt="From 오리역 exit 6, walk about 80 m to the crossing." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ori-parking-transit-en.webp" width="1280" height="720" alt="From 오리역 exit 6, walk about 80 m to the crossing." loading="lazy" decoding="async">
   <figcaption>From 오리역 exit 6, walk about 80 m to the crossing.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Leave Ori Station through exit 6 and walk straight for about 80 metres to the cr
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

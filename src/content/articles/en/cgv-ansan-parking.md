@@ -1,13 +1,13 @@
 ---
 title: "CGV Ansan parking – 3 hours free and the after-hours entrance"
-description: "Validate the cinema ticket for three hours free. Extra time costs ₩1,100 per 10 minutes."
-cardSummary: "Validate the cinema ticket for three hours free."
+description: "Validate the cinema ticket for three hours free. Before exit, scan the paper ticket barcode at the machine on your parking level."
+cardSummary: "Validate the cinema ticket for three hours free. Use B2–B5 of NC Department Store."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
+cover: "/images/covers/cgv-ansan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Ansan parking"
 coverCaption: "Validate the cinema ticket for three hours free."
@@ -67,7 +67,7 @@ Before exit, scan the paper ticket barcode at the machine on your parking level.
 A validated stay of 3 hours 20 minutes costs ₩2,200. After store hours, use the rear door of Building A.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ansan-parking-transit.webp" width="1280" height="720" alt="It is 15 min on foot from 중앙역, exit 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ansan-parking-transit-en.webp" width="1280" height="720" alt="It is 15 min on foot from 중앙역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 15 min on foot from 중앙역, exit 2.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Jungang Station (중앙역) exit 2 is about 15 minutes away on foot. The garage 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

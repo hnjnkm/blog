@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Yongsan I’Park Mall | 3 h gratis y validación"
-description: "Valida después de la sesión en la app CGV o en los quioscos de las plantas 6 y 7. Son 3 h gratis y ₩1.500 por 10 min extra."
-cardSummary: "Parking de CGV Yongsan I’Park Mall | 3 h gratis y validación"
+description: "La entrada del día da 3 h gratis al validarla. Tras la sesión, valida en la app CGV o en los quioscos de las plantas 6 y 7."
+cardSummary: "La entrada del día da 3 h gratis al validarla."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
-shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Yongsan I’Park Mall | 3 h gratis y validación"
 coverCaption: "Parking de CGV Yongsan I’Park Mall | 3 h gratis y validación"
@@ -67,7 +67,7 @@ Valida la entrada del día en la app o en un quiosco. Con solo el descuento del 
 Ver dos películas sigue dando 3 h gratis. Los comercios pueden añadir hasta 2 h. Para sesiones nocturnas, valida con la fecha de la película antes de las 6:00 del día siguiente; después, consulta al personal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="Desde 용산역, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit-en.webp" width="1280" height="720" alt="Desde 용산역, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 용산역, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ Ver dos películas sigue dando 3 h gratis. Los comercios pueden añadir hasta 2 
 La estación Yongsan (용산역), línea 1, conecta directamente. Desde la salida 4 de Sinyongsan (신용산역) son unos cinco minutos a pie.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

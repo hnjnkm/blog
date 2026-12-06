@@ -1,13 +1,13 @@
 ---
 title: "메가박스 미사강변 주차｜입차부터 3시간 무료, 4층 매표소 차량 등록"
-description: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
-cardSummary: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
+description: "입차부터 3시간 무료입니다. 상영관은 5층이고, 주차 등록을 받는 매표소는 4층입니다. 5층 상영관으로 올라가기 전 4층 매표소에 들러 차량번호를 전달합니다."
+cardSummary: "입차부터 3시간 무료입니다. 상영관은 5층이고, 주차 등록을 받는 매표소는 4층입니다. 5층 상영관으로 올라가기 전 4층 매표소에 들러 차량번호를 전달합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 미사강변 주차"
 coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를 등록하면 입차부터 3시간 무료입니다. 이후 10분당 500원입니다."
@@ -55,6 +55,8 @@ coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를
 
 5층 상영관으로 올라가기 전 4층 매표소에 들러 차량번호를 전달합니다. 직원에게 등록이 완료됐는지 확인합니다. 미등록 차량에는 영화 관람 무료 시간이 적용되지 않습니다.
 
+이미 5층 상영관까지 올라왔다면 매점이나 차단기에서 같은 방식으로 처리된다고 생각하고 지나치기보다 4층 매표소에서 등록 여부를 확인합니다. 짐을 차에 두고 나왔다면 4층에 갈 때 차량번호만 따로 메모해 가면 됩니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/misa-overflow.webp" width="1280" height="720" alt="5호선 미사역에서 영화관까지 도보 약 300m입니다." loading="lazy" decoding="async">
   <figcaption>5호선 미사역에서 영화관까지 도보 약 300m입니다.</figcaption>
@@ -79,11 +81,11 @@ coverCaption: "메가박스 미사강변은 4층 매표소에서 차량번호를
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento de Lotte Cinema Sihwa: hasta 3 horas gratis"
-description: "En Lotte Cinema Sihwa, Siheung, valida la matrícula en la tercera planta para aparcar hasta tres horas gratis. Consulta la entrada y el aparcamiento exterior."
-cardSummary: "Lotte Cinema Sihwa ofrece hasta tres horas gratis si validas la matrícula en la tercera planta."
+description: "Hasta 3 horas gratis desde la entrada si validas el coche. Taquilla o puesto de comida (매표소·매점), tercera planta."
+cardSummary: "Hasta 3 horas gratis desde la entrada si validas el coche. Taquilla o puesto de comida (매표소·매점), tercera planta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/lotte-cinema-sihwa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sihwa-parking.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-sihwa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sihwa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sihwa (Jeongwang Station)"
 coverCaption: "Lotte Cinema Sihwa ofrece hasta tres horas gratis si validas la matrícula en la tercera planta."
@@ -62,7 +62,7 @@ Está en el lado opuesto a la estación, hacia Paris Baguette (파리바게뜨).
 Ten a mano la entrada y la matrícula. Pide que registren el coche en la taquilla o en el puesto de comida y confirma cuándo acaba la gratuidad.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="Desde 정왕역, salida 1, a unos 50 m a pie." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit-en.webp" alt="Desde 정왕역, salida 1, a unos 50 m a pie." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Desde 정왕역, salida 1, a unos 50 m a pie.</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ Cruza frente a la salida 1 de 정왕역 y camina unos 50 metros a la derecha. En
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Cómo llegar y dónde aparcar ↗</strong>
     <span>Consulta la ubicación y las opciones de aparcamiento.</span>

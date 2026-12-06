@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Uijeongbu Minrak parking – Up to 3 hours free"
-description: "Register your vehicle with a same-day ticket on level 8 for up to three hours free. The first 30 minutes of overstay cost ₩2,000. Each subsequent 10 minutes costs ₩700."
+description: "Register your vehicle with a same-day ticket on level 8 for up to three hours free. Park on levels B2–B5 of Haedong Tower (해동타워)."
 cardSummary: "Register your vehicle with a same-day ticket on level 8 for up to three hours free."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Uijeongbu Minrak parking"
 coverCaption: "Register your vehicle with a same-day ticket on level 8 for up to three hours free."
@@ -67,7 +67,7 @@ The driving directions point to level 8 for ticket and plate registration. The p
 Parking time from other tenants does not combine with the cinema allowance. If you plan to eat or leave and return between errands, budget for the extra time. The branch recommends public transport because space is limited.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" width="1280" height="720" alt="Get off at 산들마을 2단지 if you come by bus." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="Get off at 산들마을 2단지 if you come by bus." loading="lazy" decoding="async">
   <figcaption>Get off at 산들마을 2단지 if you come by bus.</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ Parking time from other tenants does not combine with the cinema allowance. If y
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Gayang parking – 3 hours free, validate on level 4"
-description: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five. Extra time is ₩1,000 per 10 minutes."
-cardSummary: "Lotte Cinema Gayang parking – 3 hours free, validate on level 4"
+description: "Register your plate at the level 4 concessions counter for three hours free from entry. Register on level 4."
+cardSummary: "Register your plate at the level 4 concessions counter for three hours free from entry. Register on level 4."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Gayang parking"
 coverCaption: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five."
@@ -67,7 +67,7 @@ Before you head down to the level 1 exit, confirm registration at the concession
 A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone. The cinema does not refund parking paid without validation.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" width="1280" height="720" alt="It is 50 m on foot from 가양역, exit 9." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit-en.webp" width="1280" height="720" alt="It is 50 m on foot from 가양역, exit 9." loading="lazy" decoding="async">
   <figcaption>It is 50 m on foot from 가양역, exit 9.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ From Gayang Station (가양역) exit 9 on Line 9, walk about 50 m and enter the 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

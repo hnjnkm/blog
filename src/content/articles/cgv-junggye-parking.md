@@ -1,13 +1,13 @@
 ---
 title: "CGV 중계 주차｜홈플러스 2–4층, 인증 없이 무료"
-description: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다."
-cardSummary: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다."
+description: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다. 영화표나 앱으로 차량을 등록할 필요가 없습니다."
+cardSummary: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다. 영화표나 앱으로 차량을 등록할 필요가 없습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-junggye-parking.webp"
-shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+cover: "/images/covers/cgv-junggye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 중계 주차"
 coverCaption: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인증 없이 무료로 출차할 수 있습니다."
@@ -82,11 +82,11 @@ coverCaption: "홈플러스 중계점 2–4층에 주차하면 별도 차량 인
 7호선 하계역 1번 출구에서 약 5분, 중계역 3번 출구에서 약 8분입니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-junggye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

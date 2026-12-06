@@ -1,13 +1,13 @@
 ---
 title: "CGV Gwanggyo parking – 3 hours free and after-hours access"
-description: "Validate after a same-day screening for three hours free. A second film does not extend it. The cinema lists ₩1,000 per 10 minutes and a ₩50,000 daily cap. Exiting within 30 minutes is free."
-cardSummary: "Validate after a same-day screening for three hours free. A second film does not extend it."
+description: "Validate after a same-day screening for three hours free. After the film, use the CGV app or a level 10 ticket machine."
+cardSummary: "Validate after a same-day screening for three hours free. Use the Galleria Gwanggyo garage."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+cover: "/images/covers/cgv-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gwanggyo parking"
 coverCaption: "Validate after a same-day screening for three hours free. A second film does not extend it."
@@ -67,7 +67,7 @@ At the posted rate, 20 extra minutes cost ₩2,000. Eligible store parking credi
 Two screenings still give you three hours of cinema parking. If you plan to stay for five hours including a meal, ask the department-store venue whether its own discount applies and can be combined. Cinema concessions receipts do not count.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="It is 740 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit-en.webp" width="1280" height="720" alt="It is 740 m on foot from 광교중앙역, exit 4." loading="lazy" decoding="async">
   <figcaption>It is 740 m on foot from 광교중앙역, exit 4.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ On busy weekends, it is about 740 m from Gwanggyo Jungang Station (광교중앙�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

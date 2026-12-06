@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Pangyo | 4 h gratis y pago en C1 o C2"
-description: "Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min. El exceso cuesta ₩2.500 por 30 min."
-cardSummary: "Parking de Lotte Cinema Pangyo | 4 h gratis y pago en C1 o C2"
+description: "Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min. El cine está en B1 de P1 en Famious Mall (파미어스몰)."
+cardSummary: "Valida la entrada del día para tener 4 h desde el acceso, incluidos los primeros 15 min."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-pangyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-pangyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-pangyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-pangyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Pangyo | 4 h gratis y pago en C1 o C2"
 coverCaption: "Parking de Lotte Cinema Pangyo | 4 h gratis y pago en C1 o C2"
@@ -69,7 +69,7 @@ Si falta sitio, usa B2 del edificio 2 de Famious Mall (파미어스몰 2동, C2)
 Una estancia de 4 h 30 min cuesta ₩2.500 con solo el descuento del cine. Las compras pueden ampliar el total a 6 h; ver dos películas no amplía las 4 h.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-en.webp" width="1280" height="720" alt="Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택." loading="lazy" decoding="async">
   <figcaption>Desde 판교역 동편, toma el autobús 55 · 310 · 누리2 hasta I_SQUARE.창업주택.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Una estancia de 4 h 30 min cuesta ₩2.500 con solo el descuento del cine. Las c
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%90%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "메가박스 부천스타필드시티 주차｜무료, 영업시간 외 5층·1번 홀"
-description: "스타필드 시티 부천 건물 주차장을 무료로 이용합니다. 공식 지점 안내에는 무료 시간 상한이나 초과 단가가 명시되어 있지 않습니다."
-cardSummary: "스타필드 시티 부천 건물 주차장을 무료로 이용합니다."
+description: "스타필드 시티 부천 건물 주차장을 무료로 이용합니다. 현재 지점 안내는 별도의 영화표 인증이나 차량번호 등록을 요구하지 않습니다."
+cardSummary: "스타필드 시티 부천 건물 주차장을 무료로 이용합니다. 현재 지점 안내는 별도의 영화표 인증이나 차량번호 등록을 요구하지 않습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-bucheon-starfield-city-parking.webp"
-shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking.jpg"
+cover: "/images/covers/megabox-bucheon-starfield-city-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 부천스타필드시티 주차"
 coverCaption: "스타필드 시티 부천 건물 주차장을 무료로 이용합니다."
@@ -45,6 +45,11 @@ coverCaption: "스타필드 시티 부천 건물 주차장을 무료로 이용�
 ## ② 북측 지상·남측 지하 차로 구분
 
 내비에 ‘스타필드 시티 부천’ 또는 ‘옥길로 1’을 입력합니다. 주차한 뒤 1번 홀 엘리베이터를 찾아 4층 로비로 이동합니다. 매표·매점은 4층이고 상영관은 5층입니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/megabox-bucheon-starfield-city.webp" width="940" height="705" alt="메가박스가 입점한 스타필드시티 부천의 쇼핑몰 내부입니다." loading="lazy" decoding="async">
+  <figcaption>메가박스가 입점한 스타필드시티 부천의 쇼핑몰 내부입니다. <span class="cinema-photo-credit"><a href="https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2dcbfb5f-f559-4669-a7e2-063a1870f8fd">한국관광공사</a> · <a href="https://www.kogl.or.kr/info/license.do">공공누리 제1유형</a></span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-bucheon-starfield-city-validation.webp" width="1280" height="720" alt="주차 인증 대신 1번 홀 엘리베이터 위치를 기억해 두면 돌아가기 쉽습니다." loading="lazy" decoding="async">
@@ -97,6 +102,6 @@ coverCaption: "스타필드 시티 부천 건물 주차장을 무료로 이용�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B6%80%EC%B2%9C%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-bucheon-starfield-city-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

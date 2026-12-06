@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 용인기흥 주차｜3시간 무료, B2 주차와 차량 등록"
-description: "당일 관람객은 입장로 태블릿에 등록하면 3시간 무료입니다. 이후 10분당 1,000원이며 지하 1층 환승주차장은 할인 대상에서 제외됩니다."
-cardSummary: "당일 관람객은 입장로 태블릿에 등록하면 3시간 무료입니다. 이후 10분당 1,000원이며 지하 1층 환승주차장은 할인 대상에서 제외됩니다."
+description: "당일 관람 후 등록하면 3시간 무료입니다. 상영관 입장로의 태블릿에 차량번호 뒤 네 자리를 입력하고 할인 코드를 적용합니다."
+cardSummary: "당일 관람 후 등록하면 3시간 무료입니다. 상영관 입장로의 태블릿에 차량번호 뒤 네 자리를 입력하고 할인 코드를 적용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-giheung-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 용인기흥 주차"
 coverCaption: "당일 관람객은 입장로 태블릿에 등록하면 3시간 무료입니다. 이후 10분당 1,000원이며 지하 1층 환승주차장은 할인 대상에서 제외됩니다."
@@ -81,11 +81,11 @@ AK&기흥 구매 할인과 합산하면 하루 최대 5시간 30분입니다. �
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EA%B8%B0%ED%9D%A5">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

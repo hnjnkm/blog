@@ -1,13 +1,13 @@
 ---
 title: "Megabox Ansan Jungang parking – 3 hours free at Sinyang Plaza"
-description: "Get up to three hours free from entry. Show your ticket at the level 9 counter or café. Extra time costs ₩1,000 per 10 minutes."
+description: "Show your same-day ticket at the concessions counter or café for up to three hours free from entry. Use levels B1–B4 of Sinyang Plaza (신양프라자), at 고잔2길 41."
 cardSummary: "Show your same-day ticket at the concessions counter or café for up to three hours free from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/megabox-ansan-jungang-parking.jpg"
+cover: "/images/covers/megabox-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Ansan Jungang parking"
 coverCaption: "Show your same-day ticket at the concessions counter or café for up to three hours free from entry."
@@ -67,7 +67,7 @@ Stop by while you are still upstairs. The cinema applies the discount there, and
 If you drive out and come back later, do not plan for another free three-hour stay. The branch says space is limited and does not list an overflow partner. Walking from Jungang Station is an option.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" width="1280" height="720" alt="From 중앙역 exit 1, it is about 500 m or five minutes on foot." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="From 중앙역 exit 1, it is about 500 m or five minutes on foot." loading="lazy" decoding="async">
   <figcaption>From 중앙역 exit 1, it is about 500 m or five minutes on foot.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ If you drive out and come back later, do not plan for another free three-hour st
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

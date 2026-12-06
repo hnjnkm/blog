@@ -1,13 +1,13 @@
 ---
 title: "Megabox Seongnam Moran parking – 3 hours free, validate on level 9"
-description: "Show your same-day ticket at the level 9 box office for three hours free from arrival. The notice lists ₩500 per 10 minutes in the same line as unvalidated parking. Ask the box office how overage is billed after validation."
+description: "Show your same-day ticket at the level 9 box office for three hours free from arrival. Show your same-day cinema ticket at the box office on level 9."
 cardSummary: "Show your same-day ticket at the level 9 box office for three hours free from arrival."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Seongnam Moran parking"
 coverCaption: "Show your same-day ticket at the level 9 box office for three hours free from arrival."
@@ -67,7 +67,7 @@ If you arrive at 2 p.m., the film allowance lasts until 5 p.m. Check the excess 
 Time spent eating before the show counts towards the allowance. If your visit will pass three hours, take the same-day ticket to level 9 and ask about the overage when staff apply your discount. The branch lists card payment.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="From 모란역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit-en.webp" width="1280" height="720" alt="From 모란역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 모란역, exit 4, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Use Moran Station (모란역) exit 4 on line 8 or the Suin–Bundang Line. Weeke
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

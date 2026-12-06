@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Sangbong – 3 horas por ₩2.000 en Duotris"
-description: "Con la entrada del día validada, tres horas cuestan 2.000 wones. Los 10 minutos adicionales cuestan 700 wones. El descuento no se acumula con el de otros comercios."
+description: "Con la entrada del día validada, tres horas cuestan 2.000 wones. Valida en el vestíbulo del sótano 2 o junto a la salida del sótano 3, cerca de la escalera descendente."
 cardSummary: "Con la entrada del día validada, tres horas cuestan 2.000 wones."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sangbong-parking.webp"
-shareImage: "/images/og/covers/cgv-sangbong-parking.jpg"
+cover: "/images/covers/cgv-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Sangbong"
 coverCaption: "Con la entrada del día validada, tres horas cuestan 2.000 wones."
@@ -67,7 +67,7 @@ Escanea la entrada del día antes de salir del vestíbulo o en el terminal del s
 No puedes sumar al descuento del cine el de otro comercio. Desde la salida 1 de la estación de Mangu se tarda unos tres minutos a pie. El cine no anuncia un segundo garaje asociado.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sangbong-transit.webp" width="1280" height="720" alt="Desde la salida 1 de 망우역 se tarda unos tres minutos a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sangbong-parking-transit-en.webp" width="1280" height="720" alt="Desde la salida 1 de 망우역 se tarda unos tres minutos a pie." loading="lazy" decoding="async">
   <figcaption>Desde la salida 1 de 망우역 se tarda unos tres minutos a pie.</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ No puedes sumar al descuento del cine el de otro comercio. Desde la salida 1 de 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sangbong-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

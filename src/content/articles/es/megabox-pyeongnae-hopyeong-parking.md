@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Pyeongnae–Hopyeong – 3 h gratis con entrada impresa"
-description: "Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Después de las 3 h, son ₩500 por cada 10 minutos."
+description: "Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso. Imprime la entrada en el quiosco o en taquilla."
 cardSummary: "Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongnae-hopyeong-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking.jpg"
+cover: "/images/covers/megabox-pyeongnae-hopyeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Pyeongnae–Hopyeong"
 coverCaption: "Escanea la entrada impresa al salir para tener 3 h gratis desde el acceso."
@@ -67,7 +67,7 @@ Con validación, 3 h 20 min cuestan ₩1.000. No puedes sumar descuentos de otro
 Si reservaste con el móvil, recoge la entrada impresa antes de bajar al garaje. Si también comes en el edificio, compara cuánto cubre cada oferta: no se pueden acumular la del cine y la del otro local.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="Desde 평내호평역, salida 1, sigue hacia el cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit-en.webp" width="1280" height="720" alt="Desde 평내호평역, salida 1, sigue hacia el cine." loading="lazy" decoding="async">
   <figcaption>Desde 평내호평역, salida 1, sigue hacia el cine.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ La salida 1 de Pyeongnae–Hopyeong (평내호평역), línea Gyeongchun, es la 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

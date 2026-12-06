@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Bulgwang – ₩1.000 por 3 h, pase en la planta 11"
-description: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Después son ₩1.000 por cada 30 min. Sin validar, el precio es el mismo por tramo y puedes salir gratis dentro de los primeros 30 min."
+description: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000. Presenta la entrada del cine en la planta 11, compra el pase y valídalo al salir."
 cardSummary: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Bulgwang"
 coverCaption: "Muestra la entrada en la planta 11 para comprar un pase de 3 h por ₩1.000."
@@ -67,7 +67,7 @@ Los 1.000 wones son el precio del bono de tres horas que se compra en la planta 
 Con el pase, 3 h 30 min cuestan ₩2.000 en total. El límite de descuento es 3 h al día, incluso sumando tiendas.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" width="1280" height="720" alt="Desde 불광역, salida 6, a unos 50 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-bulgwang-parking-transit-en.webp" width="1280" height="720" alt="Desde 불광역, salida 6, a unos 50 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 불광역, salida 6, a unos 50 m a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Hay unos 50 m desde la salida 6 de Bulgwang (불광역), líneas 3 y 6.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

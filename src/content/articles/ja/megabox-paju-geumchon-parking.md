@@ -1,13 +1,13 @@
 ---
 title: "メガボックス坡州金村の駐車場｜3時間無料・超過10分500ウォン"
-description: "韓国のメガボックス坡州金村（메가박스 파주금촌）は、4階で車両番号を登録すると入庫から最大3時間無料です。駐車場は地下1・2階です。"
-cardSummary: "入庫から最大3時間無料。車両登録は4階です。"
+description: "登録後、入庫から最大3時間無料。 売り場で車両番号を登録します。"
+cardSummary: "登録後、入庫から最大3時間無料。 売り場で車両番号を登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-geumchon-parking-ira.webp"
-shareImage: "/images/og/covers/megabox-paju-geumchon-parking-ira.jpg"
+cover: "/images/covers/megabox-paju-geumchon-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-geumchon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス坡州金村の駐車場"
 coverCaption: "入庫から最大3時間無料。車両登録は4階です。"
@@ -67,7 +67,7 @@ translationKey: "megabox-paju-geumchon-parking"
 満車時は近隣の公共有料駐車場が案内されています。施設名と料金は指定されていないため、入口の表示で料金と営業時間を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="금촌역の1番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit-en.webp" width="1280" height="720" alt="금촌역の1番出口から徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>금촌역の1番出口から徒歩約5分です。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-paju-geumchon-parking"
 京義・中央線の金村駅（금촌역）1番出口から徒歩約5分です。上映回と最新案内は公式ページで確認できます。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4132">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EA%B8%88%EC%B4%8C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

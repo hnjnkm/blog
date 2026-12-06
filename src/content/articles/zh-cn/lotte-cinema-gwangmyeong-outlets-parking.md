@@ -1,13 +1,13 @@
 ---
 title: "乐天影院光明奥特莱斯停车｜免费3小时与缴费机位置"
-description: "观影可从入场起免费停车3小时。乐天商场消费满10,000韩元，最多可延长至5小时。 超时每10分钟500韩元。"
-cardSummary: "观影可从入场起免费停车3小时。乐天商场消费满10,000韩元，最多可延长至5小时。"
+description: "观影可从入场起免费停车3小时。 在地下1层至地面2层电梯旁预缴费机，扫描纸质票底部条码，或在应用바로티켓左上角打开주차권。"
+cardSummary: "观影可从入场起免费停车3小时。 在地下1层至地面2层电梯旁预缴费机，扫描纸质票底部条码，或在应用바로티켓左上角打开주차권。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院光明奥特莱斯停车"
 coverCaption: "观影可从入场起免费停车3小时。乐天商场消费满10,000韩元，最多可延长至5小时。"
@@ -65,7 +65,7 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 仅用观影优惠停3小时20分钟需付1,000韩元。10点30分至21点以外使用影院专用电梯。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="从광명역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit-en.webp" width="1280" height="720" alt="从광명역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从광명역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

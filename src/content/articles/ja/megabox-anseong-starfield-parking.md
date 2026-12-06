@@ -1,13 +1,13 @@
 ---
 title: "メガボックス安城スターフィールドの駐車場｜無料・時間外は本館地上1階"
-description: "スターフィールド安城の駐車場は映画鑑賞の有無に関係なく無料です。 運営者は無料と案内しており、超過料金の設定は記載していません。"
-cardSummary: "スターフィールド安城の駐車場は映画鑑賞の有無に関係なく無料です。"
+description: "スターフィールド安城の駐車場は映画鑑賞の有無に関係なく無料です。 無料で利用でき、映画券の認証や駐車券の購入手続きは案内されていません。"
+cardSummary: "スターフィールド安城の駐車場は映画鑑賞の有無に関係なく無料です。 無料で利用でき、映画券の認証や駐車券の購入手続きは案内されていません。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス安城スターフィールドの駐車場"
 coverCaption: "スターフィールド安城の駐車場は映画鑑賞の有無に関係なく無料です。"
@@ -69,7 +69,7 @@ translationKey: "megabox-anseong-starfield-parking"
 週末の初回が10時前なら、地上1階の1番ホール側から入ります。22時以降に終わる回では、カサミア横のエレベーターと車を止めたF・G区画を覚えておくと、閉館後に戻りやすくなります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" width="1280" height="720" alt="스타필드停留所で降ります。案内のバスは17 · 50 · 70です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit-en.webp" width="1280" height="720" alt="스타필드停留所で降ります。案内のバスは17 · 50 · 70です。" loading="lazy" decoding="async">
   <figcaption>스타필드停留所で降ります。案内のバスは17 · 50 · 70です。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ translationKey: "megabox-anseong-starfield-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "メガボックス君子の駐車場｜3時間4,000ウォン・車高制限"
-description: "精算時に当日の映画券を提示すると入庫から3時間4,000ウォン、その後15分1,000ウォンです。車高の高いSUV・RVは利用できません。"
-cardSummary: "精算時に当日の映画券を提示すると入庫から3時間4,000ウォン、その後15分1,000ウォンです。車高の高いSUV・RVは利用できません。"
+description: "当日の映画券で入庫から3時間まで4,000ウォンです。 駐車場の精算時に当日の映画券を提示します。"
+cardSummary: "当日の映画券で入庫から3時間まで4,000ウォンです。 駐車場の精算時に当日の映画券を提示します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gunja-parking.webp"
-shareImage: "/images/og/covers/megabox-gunja-parking.jpg"
+cover: "/images/covers/megabox-gunja-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gunja-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス君子の駐車場"
 coverCaption: "精算時に当日の映画券を提示すると入庫から3時間4,000ウォン、その後15分1,000ウォンです。車高の高いSUV・RVは利用できません。"
@@ -69,7 +69,7 @@ translationKey: "megabox-gunja-parking"
 車高がある車は出発前に駐車場の運営者へ受け入れ可否を確認します。地下鉄5・7号線を使う場合は、군자역の7番出口から映画館まで歩けます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="군자역の7番出口から徒歩約3分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gunja-parking-transit-en.webp" width="1280" height="720" alt="군자역の7番出口から徒歩約3分です。" loading="lazy" decoding="async">
   <figcaption>군자역の7番出口から徒歩約3分です。</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ translationKey: "megabox-gunja-parking"
 地下鉄5・7号線の君子駅（군자역）7番出口から世宗大学方面に徒歩約3分です。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1431">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B5%B0%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

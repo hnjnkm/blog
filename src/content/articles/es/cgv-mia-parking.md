@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Mia – 3 horas por ₩3.000 en Trezio"
-description: "Valida la entrada de cine del día en un terminal para pagar 3.000 wones por tres horas. El exceso cuesta 1.500 wones por cada 10 minutos. Para una visita de hasta 30 minutos solo para comprar entradas, valida en la taquilla de la planta 9."
+description: "Valida la entrada de cine del día en un terminal para pagar 3.000 wones por tres horas. Usa el garaje subterráneo de Trezio (트레지오 쇼핑몰)."
 cardSummary: "Valida la entrada de cine del día en un terminal para pagar 3.000 wones por tres horas."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-mia-parking.webp"
-shareImage: "/images/og/covers/cgv-mia-parking.jpg"
+cover: "/images/covers/cgv-mia-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-mia-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Mia"
 coverCaption: "Valida la entrada de cine del día en un terminal para pagar 3.000 wones por tres horas."
@@ -67,7 +67,7 @@ Puedes validar en el vestíbulo. Si ya has bajado al garaje, usa el terminal del
 Los descuentos de dos sesiones no se acumulan en una sola estancia, ni se suman a los de otros comercios. Si solo vas a comprar una entrada, pide primero que te validen la visita corta en la taquilla.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-mia-transit.webp" width="1280" height="720" alt="Trezio está a un minuto a pie como máximo de la salida 3 de 미아사거리역." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-mia-parking-transit-en.webp" width="1280" height="720" alt="Trezio está a un minuto a pie como máximo de la salida 3 de 미아사거리역." loading="lazy" decoding="async">
   <figcaption>Trezio está a un minuto a pie como máximo de la salida 3 de 미아사거리역.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Los descuentos de dos sesiones no se acumulan en una sola estancia, ni se suman 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%AF%B8%EC%95%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-mia-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

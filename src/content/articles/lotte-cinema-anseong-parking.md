@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 안성 주차｜정산 없이 출차·심야에는 1층 주차"
-description: "롯데시네마 안성은 롯데마트 안성점 주차장에서 별도 정산 없이 출차합니다. 21시 이후 상영은 23시 마트 폐점에 대비해 1층 주차장을 권장합니다."
-cardSummary: "롯데마트 안성점 주차장은 정산 없이 출차하며 심야 관람에는 1층을 권장합니다."
+description: "관람객 전용 할인 시간은 공식 안내에 따로 표시되어 있지 않습니다. 별도 정산 없이 출차할 수 있습니다."
+cardSummary: "관람객 전용 할인 시간은 공식 안내에 따로 표시되어 있지 않습니다. 별도 정산 없이 출차할 수 있습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-single.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 안성 주차"
 coverCaption: "롯데마트 안성점 주차장은 정산 없이 출차하며 심야 관람에는 1층을 권장합니다."
@@ -79,11 +79,11 @@ CGV나 다른 지점처럼 별도 주차 인증을 찾기 전에 안성점 안�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

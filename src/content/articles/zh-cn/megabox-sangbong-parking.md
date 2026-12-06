@@ -1,13 +1,13 @@
 ---
 title: "Megabox 上凤停车｜免费3小时，机械车位限制高车身"
-description: "进入影厅区时登记车牌，可从入场起免费3小时。 超时每10分钟500韩元，仅可刷卡支付。"
-cardSummary: "进入影厅区时登记车牌，可从入场起免费3小时。"
+description: "进入影厅区时登记车牌，可从入场起免费3小时。 进入影厅区时登记车牌，超时费用刷卡支付。"
+cardSummary: "进入影厅区时登记车牌，可从入场起免费3小时。 进入影厅区时登记车牌，超时费用刷卡支付。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-sangbong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-sangbong-parking-single.jpg"
+cover: "/images/covers/megabox-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 上凤停车"
 coverCaption: "进入影厅区时登记车牌，可从入场起免费3小时。"
@@ -67,7 +67,7 @@ translationKey: "megabox-sangbong-parking"
 完成验证后停车3小时20分钟需付1,000韩元。官方未列出具体限高、限宽或限重。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" width="1280" height="720" alt="从중랑역3 · 4号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-sangbong-parking-transit-en.webp" width="1280" height="720" alt="从중랑역3 · 4号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从중랑역3 · 4号出口前往影院。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "megabox-sangbong-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-sangbong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

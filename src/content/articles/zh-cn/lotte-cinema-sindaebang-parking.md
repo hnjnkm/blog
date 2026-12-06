@@ -1,13 +1,13 @@
 ---
 title: "乐天影院新大方停车｜免费3小时，地下3、4层C区靠近影院"
-description: "观影当天登记车牌后，从入场起免费3小时。 超时每30分钟1,000韩元。"
-cardSummary: "观影当天登记车牌后，从入场起免费3小时。"
+description: "观影当天登记车牌后，从入场起免费3小时。 在地下2层影厅入口的停车平板上验证车牌。"
+cardSummary: "观影当天登记车牌后，从入场起免费3小时。 在地下2层影厅入口的停车平板上验证车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sindaebang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking.jpg"
+cover: "/images/covers/lotte-cinema-sindaebang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院新大方停车"
 coverCaption: "观影当天登记车牌后，从入场起免费3小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-sindaebang-parking"
 同时记下停车层和区号，散场后便可直达车位。官方没有列出满位时适用相同优惠的停车场。乘地铁可从九老数码园区站6号口出发。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" width="1280" height="720" alt="从구로디지털단지역6号口前往Signature Square。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sindaebang-parking-transit-en.webp" width="1280" height="720" alt="从구로디지털단지역6号口前往Signature Square。" loading="lazy" decoding="async">
   <figcaption>从구로디지털단지역6号口前往Signature Square。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ translationKey: "lotte-cinema-sindaebang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%A0%EB%8C%80%EB%B0%A9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

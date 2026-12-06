@@ -1,13 +1,13 @@
 ---
 title: "CGV坡州ウンジョンの駐車場｜最大6時間無料、C HALLと時間外の入口"
-description: "CGV坡州ウンジョンは地下の精算機でチケットを認証すると最大6時間無料です。映画館へはメイン棟のC HALLを使います。"
-cardSummary: "CGV坡州ウンジョンは地下の精算機でチケットを認証すると最大6時間無料です。映画館へはメイン棟のC HALLを使います。"
+description: "モール基本 · 4時間無料です。 鑑賞後に地下駐車場の無人精算機を使います。"
+cardSummary: "モール基本 · 4時間無料です。 鑑賞後に地下駐車場の無人精算機を使います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV坡州ウンジョンの駐車場"
 coverCaption: "CGV坡州ウンジョンは地下の精算機でチケットを認証すると最大6時間無料です。映画館へはメイン棟のC HALLを使います。"
@@ -67,7 +67,7 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 車は最初の上映の1時間前からC HALL方面の駐車場へ入れます。出庫時間の制限はありません。徒歩では1階GATE 2と3の間の専用入口へ向かいます。最初の上映の1時間前に開き、最終上映終了の30分後に閉まります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="운정역の1番出口から徒歩約7分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="운정역の1番出口から徒歩約7分です。" loading="lazy" decoding="async">
   <figcaption>운정역の1番出口から徒歩約7分です。</figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ CGV坡州ウンジョンは地下の精算機でチケットを認証すると�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

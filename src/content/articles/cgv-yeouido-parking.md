@@ -1,13 +1,13 @@
 ---
 title: "CGV 여의도 주차｜IFC몰 평일 1,500원·주말 3시간 무료"
-description: "CGV 여의도는 영화 티켓 주차 인증 시 평일 3시간 1,500원, 주말·공휴일 3시간 무료입니다. IFC몰 1·2주차장 입구, 모바일 티켓 인증, 초과요금과 쇼핑 할인 합산을 확인합니다."
-cardSummary: "IFC몰 CGV 여의도의 평일·주말 주차비, 지하 5–7층 주차장 동선과 모바일 티켓 인증 방법을 정리했습니다."
+description: "평일 · 3시간까지 1,500원입니다. CGV 앱에서 당일 관람 모바일 티켓을 열고 화면 하단의 ‘주차인증’을 선택합니다."
+cardSummary: "평일 · 3시간까지 1,500원입니다. CGV 앱에서 당일 관람 모바일 티켓을 열고 화면 하단의 ‘주차인증’을 선택합니다."
 category: living
 topic: cinema-parking
 type: guide
-publishedAt: 2026-12-05
-cover: "/images/covers/cgv-yeouido-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking-single.jpg"
+publishedAt: 2026-12-06
+cover: "/images/covers/cgv-yeouido-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 여의도 IFC몰 주차 안내 삽화"
 coverCaption: "IFC몰 CGV 여의도는 영화 티켓을 인증하면 요일에 따라 주차 요금이 달라집니다."
@@ -49,6 +49,11 @@ CGV 여의도에서 영화 티켓을 주차 인증하면 **평일 3시간 1,500�
 내비 목적지는 **IFC몰 주차장** 또는 **서울 영등포구 국제금융로 10**으로 잡습니다. 접근하는 방향에 따라 **파크원 쪽은 1주차장**, **원센티널 쪽은 2주차장**입니다. CGV는 두 주차장 모두 지하 5–7층 이용을 안내합니다. 차를 세운 뒤에는 층과 기둥 번호를 찍어두면 돌아올 때 편합니다.
 
 영화관은 IFC몰 **L3층**에 있습니다. 주차장에서 올라갈 때는 엘리베이터의 L3 표기를, 지하철로 갈 때는 여의도역 **3번 출구 방면**의 IFC몰 지하 연결통로를 따라갑니다. CGV는 혼잡 시 대중교통 이용을 권장합니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-yeouido.webp" width="1280" height="720" alt="CGV 여의도가 있는 IFC몰 L3층 내부입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 여의도가 있는 IFC몰 L3층 내부입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:20250803_IFC%EB%AA%B0_%EC%84%9C%EC%9A%B8_%EB%82%B4%EB%B6%80_L3%EC%B8%B5.jpg">Striker9498 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/yeouido-ticket-single.webp" alt="CGV 모바일 티켓에서 주차인증 메뉴를 찾을 수 있습니다." width="1280" height="720" loading="lazy" decoding="async">
@@ -105,4 +110,9 @@ CGV는 IFC몰의 다른 매장 혜택과 합산할 때 **하루 최대 5시간**
     <span>기본요금과 매장 이용 시 받을 수 있는 할인을 확인합니다.</span>
     <span class="product-link-domain">ifcmallseoul.com</span>
   </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%97%AC%EC%9D%98%EB%8F%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버지도에서 CGV 여의도 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Megabox Byeolnae parking｜3 hours free, level 6 validation and rear public lot"
-description: "Megabox Byeolnae gives 3 hours free in the basement garage if you show your same-day ticket on level 6."
-cardSummary: "Megabox Byeolnae gives 3 hours free in the basement garage if you show your same-day ticket on level 6."
+description: "Three hours free in the building garage. Take your same-day ticket to the level 6 ticket counter or concessions."
+cardSummary: "Three hours free in the building garage. Take your same-day ticket to the level 6 ticket counter or concessions."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-byeolnae-parking-single.webp"
-shareImage: "/images/og/covers/megabox-byeolnae-parking-single.jpg"
+cover: "/images/covers/megabox-byeolnae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-byeolnae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Byeolnae parking"
 coverCaption: "Megabox Byeolnae gives 3 hours free in the basement garage if you show your same-day ticket on level 6."
@@ -66,8 +66,10 @@ Screens are on levels 6 and 7, but the parking registration desk is on level 6. 
 
 The branch lists it as a fallback. Check its own posted rates, since the cinema’s three free hours are for the building’s basement garage.
 
+If the underground garage is full and you use the public lot behind the building, budget for that lot’s own posted rate. If you do park underground, stop at the level 6 counter before heading to a screening on level 7.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-byeolnae-parking-transit.webp" width="1280" height="720" alt="Get off at 화성프라자 on bus 82A." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-byeolnae-parking-transit-en.webp" width="1280" height="720" alt="Get off at 화성프라자 on bus 82A." loading="lazy" decoding="async">
   <figcaption>Get off at 화성프라자 on bus 82A.</figcaption>
 </figure>
 
@@ -81,16 +83,16 @@ The branch lists it as a fallback. Check its own posted rates, since the cinema�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4722">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="../lotte-cinema-byeolnae-parking/">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Parking at the other Byeolnae cinema ↗</strong><span class="product-link-domain">juderoom.com</span></span>
 </a>

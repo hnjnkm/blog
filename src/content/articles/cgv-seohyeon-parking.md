@@ -1,13 +1,13 @@
 ---
 title: "CGV 서현 주차｜당일 3시간 무료, 하루 한 번 인증"
-description: "당일 관람 후 인증하면 3시간 무료입니다. 하루 한 번만 적용됩니다. 3시간 이후 15분당 2,000원입니다."
-cardSummary: "당일 관람 후 인증하면 3시간 무료입니다. 하루 한 번만 적용됩니다."
+description: "당일 관람 후 인증하면 3시간 무료입니다. CGV 앱의 모바일 티켓이나 현장 티켓판매기에서 셀프 주차인증을 합니다."
+cardSummary: "당일 관람 후 인증하면 3시간 무료입니다. CGV 앱의 모바일 티켓이나 현장 티켓판매기에서 셀프 주차인증을 합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-seohyeon-parking.webp"
-shareImage: "/images/og/covers/cgv-seohyeon-parking.jpg"
+cover: "/images/covers/cgv-seohyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-seohyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 서현 주차"
 coverCaption: "당일 관람 후 인증하면 3시간 무료입니다. 하루 한 번만 적용됩니다."
@@ -86,6 +86,6 @@ CGV 앱의 모바일 티켓이나 현장 티켓판매기에서 셀프 주차인�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-seohyeon-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

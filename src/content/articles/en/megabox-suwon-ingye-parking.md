@@ -1,13 +1,13 @@
 ---
 title: "Megabox Suwon Ingye parking – 4 hours free, validate on level 6"
-description: "Moviegoers get four hours free after self-validation in the level 6 lobby before entering the auditorium. Extra time costs ₩1,000 per 10 minutes. Two different films in succession qualify for up to six hours."
+description: "Moviegoers get four hours free after self-validation in the level 6 lobby before entering the auditorium. Self-validate in the lobby on level 6 before the screening."
 cardSummary: "Moviegoers get four hours free after self-validation in the level 6 lobby before entering the auditorium."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-ingye-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-ingye-parking.jpg"
+cover: "/images/covers/megabox-suwon-ingye-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-ingye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Suwon Ingye parking"
 coverCaption: "Moviegoers get four hours free after self-validation in the level 6 lobby before entering the auditorium."
@@ -67,7 +67,7 @@ Collecting tickets or buying snacks on level 4 does not complete validation. Giv
 Include time between screenings when working out how long you will park. The cinema’s branch page does not list another garage that takes the same discount if the main one is full.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" width="1280" height="720" alt="Use exit 1 or 2 at 수원시청역 on the Suin–Bundang Line." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-ingye-parking-transit-en.webp" width="1280" height="720" alt="Use exit 1 or 2 at 수원시청역 on the Suin–Bundang Line." loading="lazy" decoding="async">
   <figcaption>Use exit 1 or 2 at 수원시청역 on the Suin–Bundang Line.</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ Include time between screenings when working out how long you will park. The cin
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%9D%B8%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

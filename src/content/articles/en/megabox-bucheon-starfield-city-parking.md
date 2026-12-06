@@ -1,13 +1,13 @@
 ---
 title: "Megabox Starfield City Bucheon parking – Free, level 5 after mall hours"
-description: "Parking is free at Starfield City Bucheon. The cinema lists no time limit or overstay charge in its public guide."
+description: "Parking is free at Starfield City Bucheon. The cinema’s parking guide does not list a ticket scan or plate registration."
 cardSummary: "Parking is free at Starfield City Bucheon."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-bucheon-starfield-city-parking.webp"
-shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking.jpg"
+cover: "/images/covers/megabox-bucheon-starfield-city-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Starfield City Bucheon parking"
 coverCaption: "Parking is free at Starfield City Bucheon."
@@ -48,6 +48,11 @@ The important time for drivers here is when the mall is open, because that deter
 
 Use 스타필드 시티 부천 or 옥길로 1 in your navigation app. After parking, find the lifts at Hall 1 (1번 홀). The lobby, tickets and concessions are on level 4, with auditoriums on level 5.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-bucheon-starfield-city.webp" width="940" height="705" alt="Inside Starfield City Bucheon, the shopping mall that houses Megabox." loading="lazy" decoding="async">
+  <figcaption>Inside Starfield City Bucheon, the shopping mall that houses Megabox. <span class="cinema-photo-credit"><a href="https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2dcbfb5f-f559-4669-a7e2-063a1870f8fd">Korea Tourism Organization</a> · <a href="https://www.kogl.or.kr/info/license.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-bucheon-starfield-city-validation.webp" width="1280" height="720" alt="Remember the location of the Hall 1 lifts for the return trip." loading="lazy" decoding="async">
   <figcaption>Remember the location of the Hall 1 lifts for the return trip.</figcaption>
@@ -67,7 +72,7 @@ The cinema lists its building parking as free, with no separate step for registe
 For a 9:30 a.m. arrival, look for the above-ground route to level 5 even if your film begins before the mall opens. The operator’s map shows separate lanes for the above-ground and basement garages. The cinema does not list a partner garage for overflow.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" width="1280" height="720" alt="Buses 10, 60, 66 and 56-1 serve 스타필드시티 부천." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-bucheon-starfield-city-parking-transit-en.webp" width="1280" height="720" alt="Buses 10, 60, 66 and 56-1 serve 스타필드시티 부천." loading="lazy" decoding="async">
   <figcaption>Buses 10, 60, 66 and 56-1 serve 스타필드시티 부천.</figcaption>
 </figure>
 
@@ -99,6 +104,6 @@ For a 9:30 a.m. arrival, look for the above-ground route to level 5 even if your
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B6%80%EC%B2%9C%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

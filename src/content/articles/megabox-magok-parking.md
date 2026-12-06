@@ -1,13 +1,13 @@
 ---
 title: "메가박스 마곡 주차｜3시간 무료, 4층 매표소 인증과 출차 정산"
-description: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다. 초과 요금은 10분당 500원이며 출차할 때 정산합니다."
-cardSummary: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다."
+description: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다. 4층 매표소에서 주차 인증을 먼저 받습니다."
+cardSummary: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다. 4층 매표소에서 주차 인증을 먼저 받습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
+cover: "/images/covers/megabox-magok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 마곡 주차"
 coverCaption: "4층 매표소에서 인증하면 입차부터 3시간 무료입니다."
@@ -87,6 +87,6 @@ coverCaption: "4층 매표소에서 인증하면 입차부터 3시간 무료입�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

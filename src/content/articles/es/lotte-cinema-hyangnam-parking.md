@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Lotte Cinema Hyangnam｜3 horas gratis y regla de reingreso"
-description: "Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si vuelves en 30 min, no se aplica."
-cardSummary: "Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si vuelves en 30 min, no se aplica."
+description: "Con registro · Tres horas gratis. Presenta la entrada del día en el Sweet Shop de la planta 7."
+cardSummary: "Con registro · Tres horas gratis. Presenta la entrada del día en el Sweet Shop de la planta 7."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Lotte Cinema Hyangnam"
 coverCaption: "Lotte Cinema Hyangnam da 3 horas gratis al registrar el coche en la planta 7. Si vuelves en 30 min, no se aplica."
@@ -67,7 +67,7 @@ Pide el registro en 스위트샵 y comprueba que se haya aplicado antes de salir
 La sucursal tampoco reembolsa los cargos que se generen en ese segundo acceso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-hyangnam-parking-transit.webp" width="1280" height="720" alt="Baja en 롯데시네마 향남부영7 si tomas el autobús 32-3 · 78 · 80 · 81." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-hyangnam-parking-transit-en.webp" width="1280" height="720" alt="Baja en 롯데시네마 향남부영7 si tomas el autobús 32-3 · 78 · 80 · 81." loading="lazy" decoding="async">
   <figcaption>Baja en 롯데시네마 향남부영7 si tomas el autobús 32-3 · 78 · 80 · 81.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ La sucursal tampoco reembolsa los cargos que se generen en ese segundo acceso.
 El cine recomienda transporte público cuando hay mucha demanda. Para sumar descuentos, consulta las condiciones en la tienda correspondiente.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

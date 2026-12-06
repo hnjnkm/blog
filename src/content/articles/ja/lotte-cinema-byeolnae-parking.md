@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマピョルネの駐車場｜3時間無料、1階GATE 2と地上駐車場"
-description: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
-cardSummary: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
+description: "入庫から最大3時間無料です。 地下2階の売店「스위트샵」でスタッフに伝えます。"
+cardSummary: "入庫から最大3時間無料です。 地下2階の売店「스위트샵」でスタッフに伝えます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマピョルネの駐車場"
 coverCaption: "ロッテシネマピョルネは売店で車両番号を登録すると入庫から3時間無料です。車は1階のGATE 2を使います。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-byeolnae-parking"
 ナビで別内中央路10を確認し、アイプレイス1階のGATE 2から入庫します。地下2階の売店を通るときに車両登録を済ませてから出庫レーンへ向かいます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="별내역の2番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit-en.webp" width="1280" height="720" alt="별내역の2番出口から徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>별내역の2番出口から徒歩約5分です。</figcaption>
 </figure>
 
@@ -83,16 +83,16 @@ translationKey: "lotte-cinema-byeolnae-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="../megabox-byeolnae-parking/">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>別のピョルネ映画館の駐車案内 ↗</strong><span class="product-link-domain">juderoom.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ榛接の駐車場｜3時間無料、9階売店で駐車券を認証"
-description: "ロッテシネマ榛接は9階の売店で駐車券を認証すると映画鑑賞で3時間無料です。超過は15分ごとに1,000ウォンです。"
-cardSummary: "ロッテシネマ榛接は9階の売店で駐車券を認証すると映画鑑賞で3時間無料です。超過は15分ごとに1,000ウォンです。"
+description: "3時間無料です。 駐車券を9階の売店に持参します。"
+cardSummary: "3時間無料です。 駐車券を9階の売店に持参します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ榛接の駐車場"
 coverCaption: "ロッテシネマ榛接は9階の売店で駐車券を認証すると映画鑑賞で3時間無料です。超過は15分ごとに1,000ウォンです。"
@@ -57,6 +57,8 @@ translationKey: "lotte-cinema-jinjeop-parking"
 
 映画チケットのバーコードでは駐車認証できないと案内されています。車に戻る前に9階の「스위트샵」で手続きします。
 
+入庫時の駐車券は映画チケットと区別して保管します。スマートフォンで映画券を表示する場合でも、割引には駐車券を売店に持参します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-overflow.webp" width="1280" height="720" alt="地下鉄4号線のオナム駅から徒歩でも行けます。" loading="lazy" decoding="async">
   <figcaption>地下鉄4号線のオナム駅から徒歩でも行けます。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "lotte-cinema-jinjeop-parking"
 公式案内では「오남역」1番出口から徒歩約15分です。ほかの駐車場を使う場合は、それぞれの料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="오남역の1番出口から徒歩約15分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit-en.webp" width="1280" height="720" alt="오남역の1番出口から徒歩約15分です。" loading="lazy" decoding="async">
   <figcaption>오남역の1番出口から徒歩約15分です。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "lotte-cinema-jinjeop-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

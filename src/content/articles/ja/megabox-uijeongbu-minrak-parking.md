@@ -1,13 +1,13 @@
 ---
 title: "メガボックス議政府ミンラクの駐車場｜3時間無料・5階で認証"
-description: "メガボックス議政府ミンラクは5階の売店で当日の映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに1,500ウォンです。"
-cardSummary: "メガボックス議政府ミンラクは5階の売店で当日の映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに1,500ウォンです。"
+description: "入庫から3時間無料です。 5階のチケット・売店カウンターで提示します。"
+cardSummary: "入庫から3時間無料です。 5階のチケット・売店カウンターで提示します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス議政府ミンラクの駐車場"
 coverCaption: "メガボックス議政府ミンラクは5階の売店で当日の映画チケットを提示すると入庫から3時間無料です。超過は30分ごとに1,500ウォンです。"
@@ -48,6 +48,8 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 
 「오목로205번길 55」をナビに入力します。「메가타워」の地下駐車場に入り、5階のロビーに上がります。
 
+同じ民楽には천보로 44のヘドンタワーにロッテシネマもあります。メガボックスは5階、ロッテシネマは8階で登録するので、チケットのブランドとナビの住所を照合します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-validation.webp" width="1280" height="720" alt="5階のチケット・売店カウンターで提示します。" loading="lazy" decoding="async">
   <figcaption>5階のチケット・売店カウンターで提示します。</figcaption>
@@ -67,7 +69,7 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 別の駐車場は現地の料金を確認します。公共交通なら議政府軽電鉄のオリョン駅（어룡역）2番出口から徒歩約1.4kmです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="어룡역の2番出口から徒歩約1400mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="어룡역の2番出口から徒歩約1400mです。" loading="lazy" decoding="async">
   <figcaption>어룡역の2番出口から徒歩約1400mです。</figcaption>
 </figure>
 
@@ -82,11 +84,11 @@ translationKey: "megabox-uijeongbu-minrak-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

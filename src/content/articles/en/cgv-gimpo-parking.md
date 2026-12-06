@@ -1,13 +1,13 @@
 ---
 title: "CGV Gimpo parking｜3 hours free from entry, retail floors and app validation"
-description: "CGV Gimpo gives 3 hours free from entry with validation on level 5 or in the app. Park in retail spaces on B1 or B2."
-cardSummary: "CGV Gimpo gives 3 hours free from entry with validation on level 5 or in the app. Park in retail spaces on B1 or B2."
+description: "Three hours free from entry. Use the level 5 ticket machine or your CGV mobile ticket."
+cardSummary: "Three hours free from entry. Use the level 5 ticket machine or your CGV mobile ticket."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Gimpo parking"
 coverCaption: "CGV Gimpo gives 3 hours free from entry with validation on level 5 or in the app. Park in retail spaces on B1 or B2."
@@ -67,7 +67,7 @@ In the app, select 주차인증 on the mobile ticket. The exit machine accepts p
 The official guide allows validation again on re-entry. Eligible store parking offers can add two hours to the cinema allowance, for a total of up to five hours.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-parking-transit.webp" width="1280" height="720" alt="It is 20 min on foot from 풍무역, exit 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-parking-transit-en.webp" width="1280" height="720" alt="It is 20 min on foot from 풍무역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 20 min on foot from 풍무역, exit 2.</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ The official guide allows validation again on re-entry. Eligible store parking o
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

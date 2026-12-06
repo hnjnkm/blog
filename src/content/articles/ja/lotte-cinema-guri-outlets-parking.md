@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ九里アウトレットの駐車場｜地下2〜5階で3時間無料"
-description: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
-cardSummary: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
+description: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。 アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。"
+cardSummary: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。 アプリの바로티켓または紙の券の下部にある駐車用バーコードを使います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ九里アウトレットの駐車場"
 coverCaption: "当日の映画鑑賞で地下2〜5階の駐車が3時間無料です。券のバーコードで精算し、超過は10分500ウォンです。"
@@ -71,7 +71,7 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 屋外や立体駐車場、市場・スーパーの駐車場は対象外です。アウトレットの買い物分を合算すると最長6時間です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="동구릉역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit-en.webp" width="1280" height="720" alt="동구릉역の4番出口から映画館へ向かいます。" loading="lazy" decoding="async">
   <figcaption>동구릉역の4番出口から映画館へ向かいます。</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

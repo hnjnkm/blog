@@ -1,13 +1,13 @@
 ---
 title: "메가박스 파주운정 주차｜경의로 989 뒤편 주차장, 입차부터 3시간 무료"
-description: "메가박스 파주운정은 3층 매표소에서 차량번호를 조회해 등록하면 입차부터 3시간 무료입니다. 주차장은 영화관 건물 뒤편에 있습니다."
-cardSummary: "메가박스 파주운정은 3층 매표소에서 차량번호를 조회해 등록하면 입차부터 3시간 무료입니다. 주차장은 영화관 건물 뒤편에 있습니다."
+description: "입차부터 3시간 무료입니다. 3층 매표소에서 차량번호를 조회해 할인을 적용합니다."
+cardSummary: "입차부터 3시간 무료입니다. 3층 매표소에서 차량번호를 조회해 할인을 적용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 파주운정 주차"
 coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를 조회해 등록하면 입차부터 3시간 무료입니다. 주차장은 영화관 건물 뒤편에 있습니다."
@@ -46,6 +46,8 @@ coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를
 
 내비에서 ‘경기도 파주시 경의로 989’ 또는 ‘메가박스 파주운정’을 검색합니다. 공식 안내의 주차 규모는 320대입니다.
 
+‘파주운정’만 검색하면 스타필드빌리지의 CGV와 청암로의 롯데시네마가 함께 나옵니다. 차로 갈 때는 목적지 결과가 경의로 989인지 보고, 큰길에서 보이는 영화관 건물 뒤편의 주차 건물로 향합니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/mbunjeong-validation.webp" width="1280" height="720" alt="3층 매표소에서 차량번호를 조회해 할인을 적용합니다." loading="lazy" decoding="async">
   <figcaption>3층 매표소에서 차량번호를 조회해 할인을 적용합니다.</figcaption>
@@ -79,11 +81,11 @@ coverCaption: "메가박스 파주운정은 3층 매표소에서 차량번호를
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

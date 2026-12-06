@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Jinjeop parking｜3 hours free with a parking slip at the level 9 Sweet Shop"
-description: "Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the level 9 Sweet Shop. Then ₩1,000 per 15 min."
-cardSummary: "Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the level 9 Sweet Shop. Then ₩1,000 per 15 min."
+description: "Three hours free. Bring the parking slip to the Sweet Shop on level 9."
+cardSummary: "Three hours free. Bring the parking slip to the Sweet Shop on level 9."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-jinjeop-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-jinjeop-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-jinjeop-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Jinjeop parking"
 coverCaption: "Lotte Cinema Jinjeop offers 3 hours free. Validate your parking slip at the level 9 Sweet Shop. Then ₩1,000 per 15 min."
@@ -57,6 +57,8 @@ Search 롯데시네마 진접 or 36 Haemilyedang 1-ro (해밀예당1로 36), Nam
 
 The cinema says the movie-ticket barcode cannot validate parking here. Stop at 스위트샵 before going back down to the car.
 
+Keep the parking ticket you received at entry separate from the movie ticket. Even if your movie ticket is on your phone, take the parking ticket itself to the Sweet Shop for validation.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/jinjeop-overflow.webp" width="1280" height="720" alt="Onam Station is a public transport option." loading="lazy" decoding="async">
   <figcaption>Onam Station is a public transport option.</figcaption>
@@ -67,7 +69,7 @@ The cinema says the movie-ticket barcode cannot validate parking here. Stop at �
 The cinema lists a walk of about 15 minutes from exit 1 of Onam Station (오남역) on Line 4. It does not list an alternate discounted car park, so check signs before using another garage.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit.webp" width="1280" height="720" alt="It is 15 min on foot from 오남역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-jinjeop-parking-transit-en.webp" width="1280" height="720" alt="It is 15 min on foot from 오남역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 15 min on foot from 오남역, exit 1.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ The cinema lists a walk of about 15 minutes from exit 1 of Onam Station (오남�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3010">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%A7%84%EC%A0%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-jinjeop-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "메가박스 시흥정왕 주차｜10층 인증, 3시간 무료와 매장 할인 합산"
-description: "메가박스 시흥정왕은 10층 무인정산기에서 티켓을 인증하면 3시간 무료이며, 이후 10분당 1,000원입니다."
-cardSummary: "메가박스 시흥정왕은 10층 무인정산기에서 티켓을 인증하면 3시간 무료이며, 이후 10분당 1,000원입니다."
+description: "3시간 무료입니다. 10층 무인 주차 정산기에서 영화 티켓을 인증합니다."
+cardSummary: "3시간 무료입니다. 10층 무인 주차 정산기에서 영화 티켓을 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-siheung-jeongwang-parking-single.webp"
-shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-single.jpg"
+cover: "/images/covers/megabox-siheung-jeongwang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-siheung-jeongwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 시흥정왕 주차"
 coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓을 인증하면 3시간 무료이며, 이후 10분당 1,000원입니다."
@@ -64,6 +64,8 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 
 영화 관람만으로 적용되는 무료 시간은 3시간입니다. 합산 할인은 매장별 조건이 있으므로 결제한 매장에서 등록 여부를 확인합니다.
 
+정왕동에서 ‘영화관’만 검색하면 정왕역 가까운 롯데시네마 시화도 나옵니다. 성담스퀘어에 있는 메가박스라면 정왕대로 210과 10층을 확인하고, 쇼핑몰 할인도 받을 예정이라면 결제할 매장에 합산 가능 여부를 먼저 묻습니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/megabox-siheung-jeongwang-parking-transit.webp" width="1280" height="720" alt="정왕역 1번 출구에서 도보 약 700m 거리입니다." loading="lazy" decoding="async">
   <figcaption>정왕역 1번 출구에서 도보 약 700m 거리입니다.</figcaption>
@@ -81,11 +83,11 @@ coverCaption: "메가박스 시흥정왕은 10층 무인정산기에서 티켓�
 공식 극장정보에서 주차 조건을 확인합니다. 차 없이 방문한다면 정왕역 1번 출구에서 도보 약 700m입니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0088">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%8B%9C%ED%9D%A5%EC%A0%95%EC%99%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-siheung-jeongwang-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

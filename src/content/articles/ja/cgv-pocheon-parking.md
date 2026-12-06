@@ -1,13 +1,13 @@
 ---
 title: "CGVポチョン（抱川）の駐車場｜3時間30分無料・出口での認証方法"
-description: "CGVポチョンは出口で映画のチケットを認証すると3時間30分無料です。超過は30分ごとに500ウォンです。"
-cardSummary: "CGVポチョンは出口で映画のチケットを認証すると3時間30分無料です。超過は30分ごとに500ウォンです。"
+description: "映画券の認証で3時間30分無料です。 紙とモバイルではコードの位置が違います。"
+cardSummary: "映画券の認証で3時間30分無料です。 紙とモバイルではコードの位置が違います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pocheon-parking.webp"
-shareImage: "/images/og/covers/cgv-pocheon-parking.jpg"
+cover: "/images/covers/cgv-pocheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pocheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGVポチョン（抱川）の駐車場"
 coverCaption: "CGVポチョンは出口で映画のチケットを認証すると3時間30分無料です。超過は30分ごとに500ウォンです。"
@@ -69,7 +69,7 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
 連続で映画を見る場合は、上映時間だけでなく、間の待ち時間や食事の時間も含めて駐車時間を見積もります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="송우리터미널停留所で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit-en.webp" width="1280" height="720" alt="송우리터미널停留所で降ります。" loading="lazy" decoding="async">
   <figcaption>송우리터미널停留所で降ります。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGVポチョン（CGV 포천）では、出口の遮断機で映画のチケッ�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%ED%8F%AC%EC%B2%9C%EC%94%A8%EB%84%A4%ED%8C%8C%ED%81%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

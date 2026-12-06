@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ山本FITINの駐車場｜3時間無料・9階と地下の精算機"
-description: "映画鑑賞で入庫から3時間無料です。FITINでの買い物分を条件に応じて合算できます。 超過料金は公式の映画館案内に記載されていません。出庫前に精算機で金額を確認します。"
-cardSummary: "映画鑑賞で入庫から3時間無料です。FITINでの買い物分を条件に応じて合算できます。"
+description: "映画鑑賞で入庫から3時間無料です。 9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。"
+cardSummary: "映画鑑賞で入庫から3時間無料です。 9階の엔제리너스横、または地下1〜4階のエレベーター横で事前精算します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ山本FITINの駐車場"
 coverCaption: "映画鑑賞で入庫から3時間無料です。FITINでの買い物分を条件に応じて合算できます。"
@@ -67,7 +67,7 @@ FITIN山本店の駐車場です。地下1〜4階に精算機があります。 
 14時に入庫した場合、映画割引のみでは17時まで無料です。食事などで長く停める場合は店舗の合算条件を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="산본역の2番出口から徒歩約70mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit-en.webp" width="1280" height="720" alt="산본역の2番出口から徒歩約70mです。" loading="lazy" decoding="async">
   <figcaption>산본역の2番出口から徒歩約70mです。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ FITIN山本店の駐車場です。地下1〜4階に精算機があります。 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

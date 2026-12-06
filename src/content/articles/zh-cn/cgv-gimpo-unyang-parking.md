@@ -1,13 +1,13 @@
 ---
 title: "CGV 金浦云阳停车｜免费3小时，7层自助验证和再次进场规则"
-description: "CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时。超时每30分钟1,500韩元。"
-cardSummary: "CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时。超时每30分钟1,500韩元。"
+description: "免费3小时。 7层出电梯左转，设备在大厅内。"
+cardSummary: "免费3小时。 7层出电梯左转，设备在大厅内。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 金浦云阳停车"
 coverCaption: "CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时。超时每30分钟1,500韩元。"
@@ -69,7 +69,7 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
 当天先出场再开回来的车辆不能领取第二次免费优惠。影院优惠也不能与楼内其他商家叠加。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit.webp" width="1280" height="720" alt="从운양역1 · 2号出口步行约3分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit-en.webp" width="1280" height="720" alt="从운양역1 · 2号出口步行约3分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从운양역1 · 2号出口步行约3分钟可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV 金浦云阳在7层大厅验证当天的电影票后可免费停车3小时�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

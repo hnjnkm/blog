@@ -1,13 +1,13 @@
 ---
 title: "CGV Starfield City Wirye parking | Free parking and late lifts"
-description: "Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6."
-cardSummary: "Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6."
+description: "Parking is free without validation. You can drive out without scanning a movie ticket."
+cardSummary: "Parking is free without validation. You can drive out without scanning a movie ticket."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
-shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+cover: "/images/covers/cgv-starfield-city-wirye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Starfield City Wirye parking | Free parking and late lifts"
 coverCaption: "Parking is free without validation. After 10 p.m., use Hall 3 lifts 6 and 7 for levels B4–B6."
@@ -69,7 +69,7 @@ You can drive out without scanning a movie ticket. After 10 p.m., use cinema lif
 The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes before an earlier screening.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="Get off at 28532 on bus 31 · 38 · 3217." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit-en.webp" width="1280" height="720" alt="Get off at 28532 on bus 31 · 38 · 3217." loading="lazy" decoding="async">
   <figcaption>Get off at 28532 on bus 31 · 38 · 3217.</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ The main entrance and automatic garage doors open at 8:30 a.m., or 30 minutes be
 The cinema lists stops 28532 and 28604 as about one and two minutes away on foot.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

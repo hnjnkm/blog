@@ -1,13 +1,13 @@
 ---
 title: "CGV仏光の駐車場｜3時間1,000ウォン・11階で駐車券を購入"
-description: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。 3時間以降は30分1,000ウォンです。未認証でも30分1,000ウォンですが、30分以内の出庫は無料です。"
-cardSummary: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。"
+description: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。 11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。"
+cardSummary: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。 11階のCGVで映画券を提示して駐車券を買い、出庫時に駐車券を認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV仏光の駐車場"
 coverCaption: "11階の映画館で映画券を認証すると、3時間の駐車券を1,000ウォンで買えます。"
@@ -67,7 +67,7 @@ translationKey: "cgv-bulgwang-parking"
 駐車券を購入して3時間30分停めると合計2,000ウォンです。他店の割引を含めても1日3時間までです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" width="1280" height="720" alt="불광역の6番出口から徒歩約50mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-bulgwang-parking-transit-en.webp" width="1280" height="720" alt="불광역の6番出口から徒歩約50mです。" loading="lazy" decoding="async">
   <figcaption>불광역の6番出口から徒歩約50mです。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-bulgwang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

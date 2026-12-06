@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 서수원 주차｜3시간 무료, 10층 태블릿과 딜라이트2 대안"
-description: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차량번호 4자리를 입력하면 관람 당일 3시간 무료입니다."
-cardSummary: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차량번호 4자리를 입력하면 관람 당일 3시간 무료입니다."
+description: "3시간 무료입니다. 10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다."
+cardSummary: "3시간 무료입니다. 10층 스위트샵 태블릿에 차량번호 4자리를 입력합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 서수원 주차"
 coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차량번호 4자리를 입력하면 관람 당일 3시간 무료입니다."
@@ -64,6 +64,8 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
 
 농협과 롯데리아가 입점한 건물인지 확인합니다. 공식 안내는 만차 때 이용할 수 있다고 명시하지만 해당 주차장의 할인 적용이나 과금 조건은 별도로 안내하지 않아 현장 게시 요금을 확인합니다.
 
+대체 주차장으로 안내받았다면 10층에서 차량을 등록할 때 어느 건물에 댔는지 함께 말합니다. 리더스빌딩의 할인 시간이 대체 주차장에도 적용되는지 확인한 다음 차로 돌아가면 출구에서 다시 올라올 수고를 줄일 수 있습니다.
+
 <figure class="section-illustration">
   <img src="../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="홈플러스 서수원점 정류장에서 내립니다." loading="lazy" decoding="async">
   <figcaption>홈플러스 서수원점 정류장에서 내립니다.</figcaption>
@@ -79,11 +81,11 @@ coverCaption: "롯데시네마 서수원은 10층 스위트샵 태블릿에 차�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

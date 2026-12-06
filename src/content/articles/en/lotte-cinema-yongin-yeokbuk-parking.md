@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Yongin Yeokbuk parking | 4 hours free with validation"
-description: "Register at the entrance to the screens for 4 hours free with a same-day film. Extra parking costs ₩500 per 10 min."
-cardSummary: "Register at the entrance to the screens for 4 hours free with a same-day film. Extra parking costs ₩500 per 10 min."
+description: "Register at the entrance to the screens for 4 hours free with a same-day film. Register your plate on the tablet to the left of the screen entrance."
+cardSummary: "Register at the entrance to the screens for 4 hours free with a same-day film."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Yongin Yeokbuk parking | 4 hours free with validation"
 coverCaption: "Register at the entrance to the screens for 4 hours free with a same-day film. Extra parking costs ₩500 per 10 min."
@@ -67,7 +67,7 @@ Have your plate number ready at the auditorium entrance. Check the confirmation 
 If you skip registration, the standard rate applies and there is no refund. The building caps free parking at four hours; 20 minutes extra costs ₩1,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="It is 150 m on foot from 명지대역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit-en.webp" width="1280" height="720" alt="It is 150 m on foot from 명지대역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 150 m on foot from 명지대역, exit 1.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ If you skip registration, the standard rate applies and there is no refund. The 
 From Myongji University Station (명지대역) exit 1, walk 150 m toward the university. The pedestrian entrance is on level 1 by the university junction.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3040">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EC%97%AD%EB%B6%81">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

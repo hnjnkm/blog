@@ -1,13 +1,13 @@
 ---
 title: "CGV 龙山 I’Park Mall 停车｜免费3小时与手机验证"
-description: "观影后在CGV应用或6、7层售票机验证，可免费停车3小时，超时每10分钟1,500韩元。"
-cardSummary: "观影后在CGV应用或6、7层售票机验证，可免费停车3小时，超时每10分钟1,500韩元。"
+description: "当天观影并完成验证可免费停车3小时。 观影后在CGV应用或6、7层售票机验证。"
+cardSummary: "当天观影并完成验证可免费停车3小时。 观影后在CGV应用或6、7层售票机验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yongsan-ipark-mall-parking.webp"
-shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking.jpg"
+cover: "/images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yongsan-ipark-mall-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 龙山 I’Park Mall 停车"
 coverCaption: "观影后在CGV应用或6、7层售票机验证，可免费停车3小时，超时每10分钟1,500韩元。"
@@ -67,7 +67,7 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 看两部电影仍只享3小时优惠。其他商户优惠最多再加2小时。深夜场可在翌日早上6点前按观影日验证，再晚请咨询工作人员。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit.webp" width="1280" height="720" alt="从용산역前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yongsan-ipark-mall-parking-transit-en.webp" width="1280" height="720" alt="从용산역前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从용산역前往影院所在楼层。</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ translationKey: "cgv-yongsan-ipark-mall-parking"
 地铁1号线龙山站（용산역）直通商场。新龙山站（신용산역）4号口步行约5分钟。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0013001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-yongsan-ipark-mall-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

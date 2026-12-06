@@ -1,13 +1,13 @@
 ---
 title: "乐天影院安山中央停车｜入场起免费4小时，从楼后进车库"
-description: "验证当天电影票的停车券，可从入场起免费4小时。 超时每30分钟1,000韩元。"
-cardSummary: "验证当天电影票的停车券，可从入场起免费4小时。"
+description: "验证当天电影票的停车券，可从入场起免费4小时。 在地下1或2层电梯厅自助机扫描纸质票底部条码，或打开바로티켓页面顶部的주차권。"
+cardSummary: "验证当天电影票的停车券，可从入场起免费4小时。 在地下1或2层电梯厅自助机扫描纸质票底部条码，或打开바로티켓页面顶部的주차권。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院安山中央停车"
 coverCaption: "验证当天电影票的停车券，可从入场起免费4小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 验证后停车4小时30分钟需付1,000韩元。如纸质票未打印停车条码，请咨询小卖部（스위트샵）。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" width="1280" height="720" alt="从중앙역1号出口步行约370米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="从중앙역1号出口步行约370米可到达。" loading="lazy" decoding="async">
   <figcaption>从중앙역1号出口步行约370米可到达。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ translationKey: "lotte-cinema-ansan-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

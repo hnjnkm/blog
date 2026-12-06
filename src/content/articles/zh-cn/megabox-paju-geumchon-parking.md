@@ -1,13 +1,13 @@
 ---
 title: "Megabox坡州金村停车｜免费3小时，超时每10分钟500韩元"
-description: "韩国Megabox坡州金村（메가박스 파주금촌）在4楼售票处登记车牌后，从进场起最多免费3小时。停车场在地下1至2层。"
-cardSummary: "4楼登记后从入场起最多免费3小时。"
+description: "登记后从入场起最多免费3小时。 请在4楼售票处登记车牌。"
+cardSummary: "登记后从入场起最多免费3小时。 请在4楼售票处登记车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-geumchon-parking-ira.webp"
-shareImage: "/images/og/covers/megabox-paju-geumchon-parking-ira.jpg"
+cover: "/images/covers/megabox-paju-geumchon-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-geumchon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox坡州金村停车"
 coverCaption: "4楼登记后从入场起最多免费3小时。"
@@ -67,7 +67,7 @@ translationKey: "megabox-paju-geumchon-parking"
 地下满位时，影院建议使用附近收费公共停车场。没有指定具体停车场或收费标准，进场前请核对入口标牌。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit.webp" width="1280" height="720" alt="从금촌역1号出口步行约5分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-geumchon-parking-transit-en.webp" width="1280" height="720" alt="从금촌역1号出口步行约5分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从금촌역1号出口步行约5分钟可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-paju-geumchon-parking"
 乘京义中央线可在金村站（금촌역）下车，从1号出口步行约5分钟。场次和最新停车信息见官方页面。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4132">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EA%B8%88%EC%B4%8C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

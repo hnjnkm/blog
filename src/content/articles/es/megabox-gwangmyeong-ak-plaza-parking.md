@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Gwangmyeong AK Plaza – 4 h gratis"
-description: "Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche en B1. A partir de 4 h hay recargo. La tarifa normal del centro es ₩2.000 por 20 min, pero no especifica el cálculo tras el descuento del cine."
-cardSummary: "Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche en B1."
+description: "Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche en B1. Muestra la entrada y registra la matrícula en el acceso a las salas, en B1."
+cardSummary: "Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche en B1. Usa el garaje de AK Plaza."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Gwangmyeong AK Plaza"
 coverCaption: "Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche en B1."
@@ -46,6 +46,8 @@ Tienes 4 h gratis desde que entras si muestras la entrada y registras el coche e
 
 Usa el garaje de AK Plaza. Los ascensores quedan cerca de UB21/25 en B4, UB19/22 en B5, UB17/20 en B6, UB21/25 en B7 y UB18/21 en B8. Anota la planta y la columna UB cuando aparques. Usa el ascensor para ir al cine en B1.
 
+UB21 y UB25 aparecen tanto en el sótano 4 como en el 7. Si haces una foto para encontrar el coche, incluye el indicador de planta además del número del pilar.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="Muestra la entrada y registra la matrícula en el acceso a las salas, en B1." loading="lazy" decoding="async">
   <figcaption>Muestra la entrada y registra la matrícula en el acceso a las salas, en B1.</figcaption>
@@ -65,7 +67,7 @@ Muestra la entrada y registra la matrícula en el acceso a las salas, en B1. Si 
 A tarifa ordinaria, 40 min extra serían ₩4.000. La oficina del garaje atiende en el 02-3397-8469.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="Desde 광명역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit-en.webp" width="1280" height="720" alt="Desde 광명역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 광명역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -89,6 +91,6 @@ A tarifa ordinaria, 40 min extra serían ₩4.000. La oficina del garaje atiende
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "メガボックス平沢ビジョンの駐車場｜4時間無料・開店前は向かい側"
-description: "窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。 超過は10分1,000ウォンです。他の割引を含めて1日最長5時間です。"
-cardSummary: "窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。"
+description: "窓口の端末で登録すると入庫から4時間無料です。 10階の窓口端末で登録します。"
+cardSummary: "窓口の端末で登録すると入庫から4時間無料です。 10階の窓口端末で登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス平沢ビジョンの駐車場"
 coverCaption: "窓口の端末で登録すると入庫から4時間無料です。ニューコアとアシュリーの建物の駐車場に適用されます。"
@@ -67,7 +67,7 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 映画割引のみで4時間20分停めると2,000ウォンです。駐車精算機はカード専用です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" width="1280" height="720" alt="뉴코아 백화점停留所で降ります。案内のバスは91 · 98 · 1311です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit-en.webp" width="1280" height="720" alt="뉴코아 백화점停留所で降ります。案内のバスは91 · 98 · 1311です。" loading="lazy" decoding="async">
   <figcaption>뉴코아 백화점停留所で降ります。案内のバスは91 · 98 · 1311です。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ translationKey: "megabox-pyeongtaek-vision-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

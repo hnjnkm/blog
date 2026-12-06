@@ -28,10 +28,10 @@ const feedArticles = isHome
       ...articles.filter(({ data }) => data.topic === 'cinema-parking'),
     ]
   : articles;
-const popularKeys = ['bambu-lab-a1-mini-review', 'chatgpt-pricing', 'desk-lamp'];
-const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 5) : [];
-const popularLabels = { ko: '인기 있는 글', en: 'Popular', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículos populares' };
-const popularPageLabel = { ko: '인기글', en: 'Popular article', 'zh-cn': '热门文章', ja: '人気記事', es: 'Artículo popular' };
+const popularKeys = ['bambu-lab-a1-mini-review', 'winter-window-condensation', 'energy-voucher-eligibility', 'chatgpt-pricing'];
+const popular = isHome ? popularKeys.flatMap((key) => articles.filter((article) => articleKey(article) === key)).slice(0, 3) : [];
+const popularLabels = { ko: '주드룸 추천 글', en: 'Editor’s picks', 'zh-cn': '编辑推荐', ja: '編集部のおすすめ', es: 'Selección editorial' };
+const popularPageLabel = { ko: '추천 글', en: 'Editor’s pick', 'zh-cn': '推荐文章', ja: 'おすすめ記事', es: 'Artículo destacado' };
 const t = listing && copy[listing.locale];
 const sectionIntro = {
   ko: ['juderoom에 새로 올라온 글을 모았습니다.', 'AI 서비스와 디지털 도구의 기능, 요금, 사용법을 살펴봅니다.', '일상과 작업 공간에서 쓰는 제품을 소개합니다.', '생활가전의 기능과 구매 전 확인할 점을 살펴봅니다.', '제품과 서비스를 고르는 데 필요한 기준과 사용법을 정리합니다.', '제품과 서비스의 할인 소식을 모았습니다.'],

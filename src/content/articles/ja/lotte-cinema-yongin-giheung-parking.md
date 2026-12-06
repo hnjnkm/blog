@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ龍仁器興の駐車場｜地下2階で3時間無料"
-description: "当日の鑑賞時に入口の端末で登録すると3時間無料で、その後は10分1,000ウォンです。地下1階の駅乗換駐車場は対象外です。"
-cardSummary: "当日の鑑賞時に入口の端末で登録すると3時間無料で、その後は10分1,000ウォンです。地下1階の駅乗換駐車場は対象外です。"
+description: "当日の鑑賞で登録すると3時間無料です。 上映室入口の端末で車両番号の末尾4桁を入力し、割引コードを適用します。"
+cardSummary: "当日の鑑賞で登録すると3時間無料です。 上映室入口の端末で車両番号の末尾4桁を入力し、割引コードを適用します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-giheung-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ龍仁器興の駐車場"
 coverCaption: "当日の鑑賞時に入口の端末で登録すると3時間無料で、その後は10分1,000ウォンです。地下1階の駅乗換駐車場は対象外です。"
@@ -69,7 +69,7 @@ AK&器興（AK&기흥）の地下2階A〜E区画を使います。C5・C6の柱�
 13時にAK&器興へ入庫した場合、映画の割引だけなら16時までです。それ以降も滞在するなら購入先の店舗で割引を確認します。器興駅の乗り換え駐車場は別の施設です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="기흥역の3 · 4番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit-en.webp" width="1280" height="720" alt="기흥역の3 · 4番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>기흥역の3 · 4番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ AK&器興（AK&기흥）の地下2階A〜E区画を使います。C5・C6の柱�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EA%B8%B0%ED%9D%A5">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 大学路停车｜3小时5,000韩元，机械停车塔车型限制"
-description: "向1楼管理员出示停车凭证和当天电影票，停车3小时收费5,000韩元。 超出3小时后，每30分钟2,000韩元。"
-cardSummary: "向1楼管理员出示停车凭证和当天电影票，停车3小时收费5,000韩元。"
+description: "向1楼管理员出示停车凭证和当天电影票，停车3小时收费5,000韩元。 1楼管理员核对两种凭证后现场结算。"
+cardSummary: "向1楼管理员出示停车凭证和当天电影票，停车3小时收费5,000韩元。 1楼管理员核对两种凭证后现场结算。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-daehakro-parking.webp"
-shareImage: "/images/og/covers/cgv-daehakro-parking.jpg"
+cover: "/images/covers/cgv-daehakro-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-daehakro-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 大学路停车"
 coverCaption: "向1楼管理员出示停车凭证和当天电影票，停车3小时收费5,000韩元。"
@@ -67,7 +67,7 @@ CGV 大学路向1楼管理员出示停车凭证和当天电影票后，停车3�
 影院列举的例子有大型车辆、SUV、改装车及部分电动车。室外车位也少，官方未列单独地址和车位数。若不确定车辆是否能停，可从惠化站步行前往。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-daehakro-transit.webp" width="1280" height="720" alt="从혜화역4号口到影院步行约1分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-daehakro-parking-transit-en.webp" width="1280" height="720" alt="从혜화역4号口到影院步行约1分钟。" loading="lazy" decoding="async">
   <figcaption>从혜화역4号口到影院步行约1分钟。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGV 大学路向1楼管理员出示停车凭证和当天电影票后，停车3�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8C%80%ED%95%99%EB%A1%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-daehakro-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

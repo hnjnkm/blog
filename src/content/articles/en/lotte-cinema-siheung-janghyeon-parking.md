@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Siheung Janghyeon parking｜3 hours free, Flandre Gate A and advance registration"
-description: "Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the film. Park near Flandre Gate A."
-cardSummary: "Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the film. Park near Flandre Gate A."
+description: "Three hours free. Complete registration before watching the movie."
+cardSummary: "Three hours free. Complete registration before watching the movie."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Siheung Janghyeon parking"
 coverCaption: "Lotte Cinema Siheung Janghyeon offers 3 hours free with registration before the film. Park near Flandre Gate A."
@@ -67,7 +67,7 @@ On arrival at the level 6 cinema, find the parking registration point before ent
 The official guide takes you through Gate 2 by exit 4 of 시흥능곡역 on the Seohae Line, then via the Flandre lifts to level 6. The branch lists no discounted overflow lot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-siheung-janghyeon-parking-transit.webp" width="1280" height="720" alt="From 시흥능곡역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-siheung-janghyeon-parking-transit-en.webp" width="1280" height="720" alt="From 시흥능곡역, exit 4, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 시흥능곡역, exit 4, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ The official guide takes you through Gate 2 by exit 4 of 시흥능곡역 on the 
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

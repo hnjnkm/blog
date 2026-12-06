@@ -1,13 +1,13 @@
 ---
 title: "CGV 불광 주차｜3시간 1,000원, 11층에서 주차권 구매"
-description: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다. 3시간 이후 30분당 1,000원입니다. 미인증 시 30분당 1,000원이며 30분 안에 출차하면 무료입니다."
-cardSummary: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다."
+description: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다. 11층 CGV에서 영화표를 인증하고 주차권을 구매합니다."
+cardSummary: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다. 11층 CGV에서 영화표를 인증하고 주차권을 구매합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 불광 주차"
 coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,000원에 살 수 있습니다."
@@ -86,6 +86,6 @@ coverCaption: "영화표를 인증하면 11층 CGV에서 3시간 주차권을 1,
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV汝矣岛停车｜IFC Mall工作日与周末收费"
-description: "首尔CGV汝矣岛验票后，平日3小时1,500韩元，周末和节假日3小时免费。查看IFC Mall车库入口和停车认证。"
-cardSummary: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
+description: "平日3小时1,500韩元，周末和节假日3小时免费。 在CGV手机电影票或自助机选择“주차인증”。"
+cardSummary: "平日3小时1,500韩元，周末和节假日3小时免费。 在CGV手机电影票或自助机选择“주차인증”。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/cgv-yeouido-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yeouido-parking-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-yeouido-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yeouido-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "IFC Mall内CGV汝矣岛影院停车指南插图"
 coverCaption: "CGV汝矣岛验票后，平日3小时1,500韩元，周末及节假日3小时免费。"
@@ -50,6 +50,11 @@ translationKey: "cgv-yeouido-parking"
 
 1号停车场靠Parc.1（파크원），2号停车场靠One Sentinel（원센티널）。坐地铁可从汝矣岛站（여의도역）3号出口方向走地下通道。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-yeouido.webp" width="1280" height="720" alt="CGV汝矣岛所在的IFC Mall L3层内部。" loading="lazy" decoding="async">
+  <figcaption>CGV汝矣岛所在的IFC Mall L3层内部。 <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:20250803_IFC%EB%AA%B0_%EC%84%9C%EC%9A%B8_%EB%82%B4%EB%B6%80_L3%EC%B8%B5.jpg">Striker9498 / Wikimedia Commons</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/yeouido-ticket-single.webp" alt="在手机票或影院自助机上办理认证。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>在手机票或影院自助机上办理认证。</figcaption>
@@ -62,7 +67,7 @@ translationKey: "cgv-yeouido-parking"
 CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万、10万、15万韩元分别减免1至5小时。结账时请参与商户登记，并在缴费机核对最终费用。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-yeouido-parking-transit.webp" alt="从여의도역3号出口步行约10分钟可到达。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-yeouido-parking-transit-en.webp" alt="从여의도역3号出口步行约10分钟可到达。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>从여의도역3号出口步行约10分钟可到达。</figcaption>
 </figure>
 
@@ -101,4 +106,9 @@ CGV列出的合并上限为每天5小时。IFC Mall按消费2万、4万、6万�
     <span>可查看位置和停车详情。</span>
     <span class="product-link-domain">ifcmallseoul.com</span>
   </span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%97%AC%EC%9D%98%EB%8F%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>在 NAVER 地图查看 CGV 汝矣岛 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

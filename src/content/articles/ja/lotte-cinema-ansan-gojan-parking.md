@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ安山古桟の駐車場｜4時間無料・満車時はMK駐車タワー"
-description: "当日映画を観る場合、入庫から4時間無料です。 超過の最初の30分は2,000ウォン、その後は10分ごとに500ウォンです。"
-cardSummary: "当日映画を観る場合、入庫から4時間無料です。"
+description: "当日映画を観る場合、入庫から4時間無料です。 MK駐車タワーを利用した車は、映画館7階のBOX OFFICEにある端末で登録します。"
+cardSummary: "当日映画を観る場合、入庫から4時間無料です。 MK駐車タワーを利用した車は、映画館7階のBOX OFFICEにある端末で登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-gojan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-gojan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ安山古桟の駐車場"
 coverCaption: "当日映画を観る場合、入庫から4時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-ansan-gojan-parking"
 ビル地下が満車ならナビの行き先を「MK주차타워」に切り替えます。周辺の別の有料駐車場にはそれぞれ利用条件があります。大同ジョイワールドのロッテシネマ安山中央とは別の店舗です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" width="1280" height="720" alt="안산문화의숲광장停留所からサブウェイ方向へ約200m歩きます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-parking-transit-en.webp" width="1280" height="720" alt="안산문화의숲광장停留所からサブウェイ方向へ約200m歩きます。" loading="lazy" decoding="async">
   <figcaption>안산문화의숲광장停留所からサブウェイ方向へ約200m歩きます。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ translationKey: "lotte-cinema-ansan-gojan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EA%B3%A0%EC%9E%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

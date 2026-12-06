@@ -1,13 +1,13 @@
 ---
 title: "메가박스 군자 주차｜3시간 4,000원, 기계식 주차와 SUV 제한"
-description: "당일 영화표를 정산할 때 제시하면 입차 기준 3시간까지 4,000원입니다. 초과는 15분당 1,000원이고 높은 SUV·RV는 이용할 수 없습니다."
-cardSummary: "당일 영화표를 정산할 때 제시하면 입차 기준 3시간까지 4,000원입니다. 초과는 15분당 1,000원이고 높은 SUV·RV는 이용할 수 없습니다."
+description: "당일 티켓을 제시하면 입차부터 3시간까지 4,000원입니다. 당일 영화 티켓을 주차장 정산 때 보여줍니다. 14시에 입차해 17시 30분에 출차하면 4,000원에 2,000원을 더해 6,000원입니다."
+cardSummary: "당일 티켓을 제시하면 입차부터 3시간까지 4,000원입니다. 당일 영화 티켓을 주차장 정산 때 보여줍니다. 14시에 입차해 17시 30분에 출차하면 4,000원에 2,000원을 더해 6,000원입니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gunja-parking.webp"
-shareImage: "/images/og/covers/megabox-gunja-parking.jpg"
+cover: "/images/covers/megabox-gunja-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gunja-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 군자 주차"
 coverCaption: "당일 영화표를 정산할 때 제시하면 입차 기준 3시간까지 4,000원입니다. 초과는 15분당 1,000원이고 높은 SUV·RV는 이용할 수 없습니다."
@@ -83,11 +83,11 @@ coverCaption: "당일 영화표를 정산할 때 제시하면 입차 기준 3시
 5·7호선 군자역 7번 출구에서 세종대 방면으로 걸으면 약 3분입니다. 높이가 큰 차를 가져갈 때는 지하철이 대안입니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1431">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-gunja-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B5%B0%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

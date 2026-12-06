@@ -1,13 +1,13 @@
 ---
 title: "CGV 오리 주차｜4시간 무료와 지하층별 5호기 위치"
-description: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다. 4시간 이후 10분당 500원입니다."
-cardSummary: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다."
+description: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다. 출차 전에 4층 영화관 로비 무인정산기에서 영화 티켓을 인증합니다."
+cardSummary: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다. 출차 전에 4층 영화관 로비 무인정산기에서 영화 티켓을 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ori-parking.webp"
-shareImage: "/images/og/covers/cgv-ori-parking.jpg"
+cover: "/images/covers/cgv-ori-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ori-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 오리 주차"
 coverCaption: "인증하면 기본 1시간에 영화 할인 3시간을 더해 4시간 무료입니다."
@@ -86,6 +86,6 @@ CGV스퀘어 지하 2–4층입니다. 지하 2층 60번, 3층 135번, 4층 93�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

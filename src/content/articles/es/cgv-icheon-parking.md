@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento de CGV Icheon｜Hasta 3 horas gratis con entrada impresa"
-description: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
-cardSummary: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
+description: "Hasta tres horas gratis desde la entrada. Escanea el código de barras debajo de la entrada impresa."
+cardSummary: "Hasta tres horas gratis desde la entrada. Escanea el código de barras debajo de la entrada impresa."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira-single.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira-single.jpg"
+cover: "/images/covers/cgv-icheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento de CGV Icheon"
 coverCaption: "Escanea la entrada impresa del día en CGV Icheon para aparcar hasta tres horas gratis desde que entras."
@@ -60,7 +60,7 @@ Escanea el código de barras debajo de la entrada impresa. Cada entrada valida u
 Consulta las sesiones en la página de CGV y el importe final en la máquina del aparcamiento.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-icheon-parking-transit.webp" alt="Baja en 명동타운 si tomas el autobús 23 · 23-1." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-icheon-parking-transit-en.webp" alt="Baja en 명동타운 si tomas el autobús 23 · 23-1." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>Baja en 명동타운 si tomas el autobús 23 · 23-1.</figcaption>
 </figure>
 
@@ -74,11 +74,11 @@ Consulta las sesiones en la página de CGV y el importe final en la máquina del
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial de CGV Icheon ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver CGV Icheon en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

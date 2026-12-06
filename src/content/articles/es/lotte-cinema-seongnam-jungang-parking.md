@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Seongnam Jungang – 3 horas gratis y salida en 10 min"
-description: "Tres horas gratis desde la entrada con validación en la planta 8. Sal en 10 minutos tras liquidar. El exceso cuesta 700 wones por 10 minutos."
+description: "Valida la entrada del día para tener tres horas gratis desde la entrada del vehículo. Usa los sótanos 2 a 6 de Cinema Tower (시네마타워)."
 cardSummary: "Valida la entrada del día para tener tres horas gratis desde la entrada del vehículo."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-seongnam-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-seongnam-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Seongnam Jungang"
 coverCaption: "Valida la entrada del día para tener tres horas gratis desde la entrada del vehículo."
@@ -67,7 +67,7 @@ Escanéalo en la planta 8 al terminar la sesión. Si no aparece en la entrada im
 Si también comes o compras en el edificio, pregunta allí por su descuento y regístralo primero. Después valida en el cine. Los fines de semana y festivos el garaje puede llenarse y el cine recomienda el transporte público.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" width="1280" height="720" alt="Desde la salida 3 de 신흥역, sigue unos 60 m hasta Cinema Tower, a la derecha." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-parking-transit-en.webp" width="1280" height="720" alt="Desde la salida 3 de 신흥역, sigue unos 60 m hasta Cinema Tower, a la derecha." loading="lazy" decoding="async">
   <figcaption>Desde la salida 3 de 신흥역, sigue unos 60 m hasta Cinema Tower, a la derecha.</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ Si también comes o compras en el edificio, pregunta allí por su descuento y re
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%B1%EB%82%A8%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "메가박스 파주금촌 주차｜3시간 무료·초과 10분당 500원"
-description: "메가박스 파주금촌에서 4층 매표소에 차량번호를 등록하면 입차부터 3시간 무료입니다. 지하 1–2층 주차와 만차 시 대안을 확인합니다."
-cardSummary: "4층 매표소 차량 등록 후 입차부터 3시간 무료입니다."
+description: "매표소에서 차량번호를 등록하면 입차부터 최대 3시간 무료입니다. 4층 매표소에서 차량번호를 등록합니다."
+cardSummary: "매표소에서 차량번호를 등록하면 입차부터 최대 3시간 무료입니다. 4층 매표소에서 차량번호를 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-geumchon-parking-ira.webp"
-shareImage: "/images/og/covers/megabox-paju-geumchon-parking-ira.jpg"
+cover: "/images/covers/megabox-paju-geumchon-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-geumchon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 파주금촌 주차"
 coverCaption: "4층 매표소 차량 등록 후 입차부터 3시간 무료입니다."
@@ -81,11 +81,11 @@ coverCaption: "4층 매표소 차량 등록 후 입차부터 3시간 무료입�
 차 없이 방문하면 금촌역 1번 출구에서 도보 약 5분입니다. 관람할 날짜의 회차와 최신 주차 조건은 아래 공식 지점 페이지에서 확인할 수 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4132">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-geumchon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EA%B8%88%EC%B4%8C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-paju-geumchon-parking-ira.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

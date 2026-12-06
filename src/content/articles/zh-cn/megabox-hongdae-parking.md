@@ -1,13 +1,13 @@
 ---
 title: "Megabox弘大停车｜免费1小时与超时收费"
-description: "首尔Megabox弘大在7楼登记可从入场起免费停车1小时，超时每30分钟3,000韩元。提供地下车库和弘大入口站路线。"
-cardSummary: "Megabox弘大在7楼登记后免费1小时，超时每30分钟3,000韩元。"
+description: "注册优惠券后，从入场起免费1小时。 在7楼停车认证电脑（주차인증 PC）登记，离场时缴费。"
+cardSummary: "注册优惠券后，从入场起免费1小时。 在7楼停车认证电脑（주차인증 PC）登记，离场时缴费。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-hongdae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox弘大影院停车指南插图"
 coverCaption: "Megabox弘大在7楼登记后免费1小时，超时每30分钟3,000韩元。"
@@ -60,7 +60,7 @@ translationKey: "megabox-hongdae-parking"
 准备车牌号和当天的订票信息，在“주차인증 PC”登记并确认成功。超出免费时段的费用在离场时支付。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="从홍대입구역1号出口前往影院所在楼层。" width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit-en.webp" alt="从홍대입구역1号出口前往影院所在楼层。" width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>从홍대입구역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ translationKey: "megabox-hongdae-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>路线与停车信息 ↗</strong>
     <span>可查看位置和停车详情。</span>

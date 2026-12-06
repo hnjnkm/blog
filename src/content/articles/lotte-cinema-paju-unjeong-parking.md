@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 파주운정 주차｜지상만 이용, 3시간 무료와 정산 후 30분"
-description: "롯데시네마 파주운정은 지상 주차장만 운영합니다. 당일 영화표로 주차 인증하면 3시간 무료이며, 정산 후 30분 안에 출차해야 합니다."
-cardSummary: "롯데시네마 파주운정은 지상 주차장만 운영합니다. 당일 영화표로 주차 인증하면 3시간 무료이며, 정산 후 30분 안에 출차해야 합니다."
+description: "3시간 무료입니다. 종이·모바일 티켓 하단의 주차권 바코드를 사용합니다. 3층 영화관 홀, 4층 상영관 입장로, 각 주차층 입구의 무인정산기에서 할인 인증을 합니다."
+cardSummary: "3시간 무료입니다. 종이·모바일 티켓 하단의 주차권 바코드를 사용합니다. 3층 영화관 홀, 4층 상영관 입장로, 각 주차층 입구의 무인정산기에서 할인 인증을 합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 파주운정 주차"
 coverCaption: "롯데시네마 파주운정은 지상 주차장만 운영합니다. 당일 영화표로 주차 인증하면 3시간 무료이며, 정산 후 30분 안에 출차해야 합니다."
@@ -79,11 +79,11 @@ coverCaption: "롯데시네마 파주운정은 지상 주차장만 운영합니�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3034">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

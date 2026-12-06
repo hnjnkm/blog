@@ -1,13 +1,13 @@
 ---
 title: "CGV抱川停车指南｜免费3小时30分钟，出口验票与超时收费"
-description: "CGV抱川出口道闸验证电影票后可免费停车3小时30分钟，超时每30分钟500韩元。"
-cardSummary: "CGV抱川出口道闸验证电影票后可免费停车3小时30分钟，超时每30分钟500韩元。"
+description: "验证电影票后免费3小时30分钟。 纸票和电子票的扫码位置不同。"
+cardSummary: "验证电影票后免费3小时30分钟。 纸票和电子票的扫码位置不同。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pocheon-parking.webp"
-shareImage: "/images/og/covers/cgv-pocheon-parking.jpg"
+cover: "/images/covers/cgv-pocheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pocheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV抱川停车指南"
 coverCaption: "CGV抱川出口道闸验证电影票后可免费停车3小时30分钟，超时每30分钟500韩元。"
@@ -69,7 +69,7 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
 如果中间要吃饭或等下一场，把这段时间也计入停车总时长，提前估算可能产生的费用。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-pocheon-parking-transit.webp" width="1280" height="720" alt="在송우리터미널站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-pocheon-parking-transit-en.webp" width="1280" height="720" alt="在송우리터미널站下车。" loading="lazy" decoding="async">
   <figcaption>在송우리터미널站下车。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV抱川（CGV 포천）每天都可凭电影票在出口道闸验证，享受3
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0309001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%ED%8F%AC%EC%B2%9C%EC%94%A8%EB%84%A4%ED%8C%8C%ED%81%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-pocheon-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

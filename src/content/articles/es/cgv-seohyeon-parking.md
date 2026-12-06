@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Seohyeon – 3 h gratis, una validación al día"
-description: "Valida la entrada del día para tener 3 h gratis. El descuento se aplica una vez al día. El exceso cuesta ₩2.000 por 15 min."
-cardSummary: "Valida la entrada del día para tener 3 h gratis. El descuento se aplica una vez al día."
+description: "Valida la entrada del día para tener 3 h gratis. Valida en la entrada móvil de CGV o en un quiosco de venta."
+cardSummary: "Valida la entrada del día para tener 3 h gratis. Valida en la entrada móvil de CGV o en un quiosco de venta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-seohyeon-parking.webp"
-shareImage: "/images/og/covers/cgv-seohyeon-parking.jpg"
+cover: "/images/covers/cgv-seohyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-seohyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Seohyeon"
 coverCaption: "Valida la entrada del día para tener 3 h gratis. El descuento se aplica una vez al día."
@@ -67,7 +67,7 @@ El descuento se aplica una vez al día. Si sales y vuelves ese mismo día, no cu
 Con validación, 3 h 30 min cuestan ₩4.000. El edificio también limita el descuento a 3 h.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" width="1280" height="720" alt="Desde 서현역, salida 5, a unos 5 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-seohyeon-parking-transit-en.webp" width="1280" height="720" alt="Desde 서현역, salida 5, a unos 5 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 서현역, salida 5, a unos 5 min a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Desde la salida 5 de Seohyeon (서현역) hay unos cinco minutos a pie. Los fine
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

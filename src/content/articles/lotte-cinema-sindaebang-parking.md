@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 신대방 주차｜3시간 무료, 지하 3·4층 C구역과 태블릿 인증"
-description: "관람 당일 차량번호를 인증하면 입차부터 3시간 무료입니다. 3시간 초과 시 30분당 1,000원입니다."
-cardSummary: "관람 당일 차량번호를 인증하면 입차부터 3시간 무료입니다."
+description: "관람 당일 차량번호를 인증하면 입차부터 3시간 무료입니다. 영화관 지하 2층 상영관 입구의 주차 정산용 태블릿에서 차량번호를 인증합니다."
+cardSummary: "관람 당일 차량번호를 인증하면 입차부터 3시간 무료입니다. 영화관 지하 2층 상영관 입구의 주차 정산용 태블릿에서 차량번호를 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sindaebang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking.jpg"
+cover: "/images/covers/lotte-cinema-sindaebang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 신대방 주차"
 coverCaption: "관람 당일 차량번호를 인증하면 입차부터 3시간 무료입니다."
@@ -91,6 +91,6 @@ coverCaption: "관람 당일 차량번호를 인증하면 입차부터 3시간 �
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%A0%EB%8C%80%EB%B0%A9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-sindaebang-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

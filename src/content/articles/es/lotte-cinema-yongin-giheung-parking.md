@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Yongin Giheung | 3 h gratis en B2"
-description: "Registra el coche en la entrada del cine para tener 3 h gratis. Después son ₩1.000 por 10 min. El parking de la estación en B1 no cuenta."
-cardSummary: "Parking de Lotte Cinema Yongin Giheung | 3 h gratis en B2"
+description: "Con entrada del día y registro tienes 3 h gratis. Teclea los últimos cuatro dígitos de la matrícula en la tableta del acceso a las salas y aplica el código."
+cardSummary: "Con entrada del día y registro tienes 3 h gratis. Aparca en B2 de AK& Giheung (AK&기흥), zonas A–E."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-giheung-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Yongin Giheung | 3 h gratis en B2"
 coverCaption: "Parking de Lotte Cinema Yongin Giheung | 3 h gratis en B2"
@@ -69,7 +69,7 @@ Las compras elevan la gratuidad diaria a 5 h 30 min. Salir y volver a entrar o v
 Si entras en el garaje de AK& a las 13:00, solo la entrada al cine cubre hasta las 16:00. Para quedarte más tiempo, consulta el descuento en el comercio donde compres. El aparcamiento de enlace de la estación es distinto.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="Desde 기흥역, salida 3 · 4, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit-en.webp" width="1280" height="720" alt="Desde 기흥역, salida 3 · 4, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 기흥역, salida 3 · 4, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Si entras en el garaje de AK& a las 13:00, solo la entrada al cine cubre hasta l
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EA%B8%B0%ED%9D%A5">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

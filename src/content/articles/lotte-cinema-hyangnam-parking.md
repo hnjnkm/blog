@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 향남 주차｜3시간 무료, 7층 매점 등록과 30분 내 재입차"
-description: "롯데시네마 향남은 7층 스위트샵에서 당일 영화표를 제시하고 차량을 등록하면 3시간 무료입니다. 출차 후 30분 이내 재입차는 무료 등록이 불가합니다."
-cardSummary: "롯데시네마 향남은 7층 스위트샵에서 당일 영화표를 제시하고 차량을 등록하면 3시간 무료입니다. 출차 후 30분 이내 재입차는 무료 등록이 불가합니다."
+description: "관람 당일 차량 등록 · 3시간 무료입니다. 스위트샵에 당일 관람 티켓을 제시하고 주차 등록을 요청합니다."
+cardSummary: "관람 당일 차량 등록 · 3시간 무료입니다. 스위트샵에 당일 관람 티켓을 제시하고 주차 등록을 요청합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hyangnam-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-hyangnam-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hyangnam-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 향남 주차"
 coverCaption: "롯데시네마 향남은 7층 스위트샵에서 당일 영화표를 제시하고 차량을 등록하면 3시간 무료입니다. 출차 후 30분 이내 재입차는 무료 등록이 불가합니다."
@@ -81,11 +81,11 @@ coverCaption: "롯데시네마 향남은 7층 스위트샵에서 당일 영화�
 지점은 주차가 혼잡할 때 대중교통을 권합니다. 같은 건물의 다른 매장 할인을 합산할 때는 각 매장의 적용 조건을 확인합니다.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3036">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-hyangnam-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%96%A5%EB%82%A8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-hyangnam-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

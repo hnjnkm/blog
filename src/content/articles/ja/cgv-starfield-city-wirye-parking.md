@@ -1,13 +1,13 @@
 ---
 title: "CGVスターフィールドシティ慰礼の駐車場｜無料・夜間のエレベーター"
-description: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
-cardSummary: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
+description: "駐車料金は無料で、車両登録は不要です。 出庫時に映画券を読み取る必要はありません。"
+cardSummary: "駐車料金は無料で、車両登録は不要です。 出庫時に映画券を読み取る必要はありません。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
-shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+cover: "/images/covers/cgv-starfield-city-wirye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGVスターフィールドシティ慰礼の駐車場"
 coverCaption: "駐車料金は無料で、車両登録は不要です。22時以降に地下4〜6階へ行く場合は3番ホールの6・7号機を利用します。"
@@ -69,7 +69,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
 正面入口と駐車場の自動ドアは通常8時30分に開きます。それより早い上映がある日は開始30分前に開きます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="28532停留所で降ります。案内のバスは31 · 38 · 3217です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit-en.webp" width="1280" height="720" alt="28532停留所で降ります。案内のバスは31 · 38 · 3217です。" loading="lazy" decoding="async">
   <figcaption>28532停留所で降ります。案内のバスは31 · 38 · 3217です。</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ translationKey: "cgv-starfield-city-wirye-parking"
 バス停28532から徒歩約1分、28604から約2分です。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

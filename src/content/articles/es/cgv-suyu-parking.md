@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Suyu – ₩2.000 por 3 h y pago en planta 1"
-description: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h. Después son ₩500 por 10 min. La tarifa ordinaria da 20 min gratis y cobra ₩500 por cada 10 min adicionales."
+description: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h. Usa el cajero del vestíbulo de la planta 1 con tarjeta de crédito o Samsung Pay."
 cardSummary: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-single.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
+cover: "/images/covers/cgv-suyu-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Suyu"
 coverCaption: "Escanea el código de la entrada o del recibo para pagar ₩2.000 por hasta 3 h."
@@ -67,7 +67,7 @@ Con la tarifa del cine, las primeras tres horas cuestan 2.000 wones. Prepara un 
 Con la tarifa del cine, 3 h 20 min cuestan ₩3.000: ₩2.000 más ₩1.000 de exceso.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="Desde 수유역, salida 8, a unos 10 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-suyu-parking-transit-en.webp" width="1280" height="720" alt="Desde 수유역, salida 8, a unos 10 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 수유역, salida 8, a unos 10 min a pie.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ En la línea 4, hay unos diez minutos a pie desde la salida 8 de Suyu (수유역
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

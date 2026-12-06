@@ -1,13 +1,13 @@
 ---
 title: "CGV Starfield City 慰礼停车｜免费停车与夜间电梯"
-description: "停车免费，无须登记车辆。22点后前往地下4至6层，请乘3号厅的6号或7号电梯。"
-cardSummary: "停车免费，无须登记车辆。22点后前往地下4至6层，请乘3号厅的6号或7号电梯。"
+description: "停车免费，无须登记车辆。 出场时无须扫描电影票。"
+cardSummary: "停车免费，无须登记车辆。 出场时无须扫描电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
-shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+cover: "/images/covers/cgv-starfield-city-wirye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Starfield City 慰礼停车"
 coverCaption: "停车免费，无须登记车辆。22点后前往地下4至6层，请乘3号厅的6号或7号电梯。"
@@ -69,7 +69,7 @@ translationKey: "cgv-starfield-city-wirye-parking"
 商场正门与停车场自动门通常在8点30分开放。如果有更早的场次，提前30分钟开门。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="可乘31 · 38 · 3217路，在28532站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit-en.webp" width="1280" height="720" alt="可乘31 · 38 · 3217路，在28532站下车。" loading="lazy" decoding="async">
   <figcaption>可乘31 · 38 · 3217路，在28532站下车。</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ translationKey: "cgv-starfield-city-wirye-parking"
 从28532号公交站步行约1分钟，从28604号站约2分钟。
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

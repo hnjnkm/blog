@@ -1,13 +1,13 @@
 ---
 title: "乐天影院板桥停车｜免费4小时与C1、C2缴费机"
-description: "离场前扫描当天电影票，可从入场起免费4小时，含最初15分钟。超时每30分钟2,500韩元。"
-cardSummary: "离场前扫描当天电影票，可从入场起免费4小时，含最初15分钟。超时每30分钟2,500韩元。"
+description: "离场前扫描当天电影票，可从入场起免费4小时，含最初15分钟。 在地下预缴费机扫描电影票底部的条码。"
+cardSummary: "离场前扫描当天电影票，可从入场起免费4小时，含最初15分钟。 在地下预缴费机扫描电影票底部的条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-pangyo-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-pangyo-parking.jpg"
+cover: "/images/covers/lotte-cinema-pangyo-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-pangyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院板桥停车"
 coverCaption: "离场前扫描当天电影票，可从入场起免费4小时，含最初15分钟。超时每30分钟2,500韩元。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-pangyo-parking"
 只用影院优惠停4小时30分钟需付2,500韩元。叠加其他店铺优惠最多6小时，连续观影仍最多4小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-single.webp" width="1280" height="720" alt="从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-pangyo-parking-transit-en.webp" width="1280" height="720" alt="从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。" loading="lazy" decoding="async">
   <figcaption>从판교역 동편换乘55 · 310 · 누리2路公交，到I_SQUARE.창업주택下车。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-pangyo-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3047">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%90%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-pangyo-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

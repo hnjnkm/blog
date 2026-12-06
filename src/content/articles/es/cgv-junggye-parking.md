@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Junggye | Gratis en Homeplus, plantas 2 a 4"
-description: "Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace falta validar."
-cardSummary: "Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace falta validar."
+description: "Aparca en las plantas 2 a 4 de Homeplus Junggye. No tienes que registrar la matrícula en la app ni escanear la entrada al salir."
+cardSummary: "Aparca en las plantas 2 a 4 de Homeplus Junggye. Usa las plantas 2–4 de Homeplus Junggye (홈플러스 중계점)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-junggye-parking.webp"
-shareImage: "/images/og/covers/cgv-junggye-parking.jpg"
+cover: "/images/covers/cgv-junggye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-junggye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Junggye | Gratis en Homeplus, plantas 2 a 4"
 coverCaption: "Aparca en las plantas 2 a 4 de Homeplus Junggye. La salida es gratuita y no hace falta validar."
@@ -67,7 +67,7 @@ No tienes que registrar la matrícula en la app ni escanear la entrada al salir.
 El aviso no indica un límite de estancia ni los horarios nocturnos del garaje. Si vas muy temprano o tarde, consulta cuándo abre.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-junggye-parking-transit.webp" width="1280" height="720" alt="Desde 하계역, salida 1, a unos 5 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-junggye-parking-transit-en.webp" width="1280" height="720" alt="Desde 하계역, salida 1, a unos 5 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 하계역, salida 1, a unos 5 min a pie.</figcaption>
 </figure>
 
@@ -84,11 +84,11 @@ El aviso no indica un límite de estancia ni los horarios nocturnos del garaje. 
 En la línea 7, son unos cinco minutos a pie desde la salida 1 de Hagye (하계역), u ocho desde la salida 3 de Junggye (중계역).
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0131001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%A4%91%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-junggye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

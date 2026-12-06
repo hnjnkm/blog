@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ新大方の駐車場｜3時間無料・地下3・4階のC区画"
-description: "鑑賞当日に車両番号を登録すると入庫から3時間無料です。 超過は30分ごとに1,000ウォンです。"
-cardSummary: "鑑賞当日に車両番号を登録すると入庫から3時間無料です。"
+description: "鑑賞当日に車両番号を登録すると入庫から3時間無料です。 地下2階の上映室入口にある駐車精算用タブレットで車両番号を登録します。"
+cardSummary: "鑑賞当日に車両番号を登録すると入庫から3時間無料です。 地下2階の上映室入口にある駐車精算用タブレットで車両番号を登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sindaebang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking.jpg"
+cover: "/images/covers/lotte-cinema-sindaebang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sindaebang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ新大方の駐車場"
 coverCaption: "鑑賞当日に車両番号を登録すると入庫から3時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-sindaebang-parking"
 駐車階と区画を一緒に覚えておけば、帰りに探す範囲を絞れます。満車時の提携駐車場は公表されていません。鉄道なら九老デジタル団地駅6番出口から向かいます。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" width="1280" height="720" alt="구로디지털단지역6番出口からシグネチャースクエアへ進みます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sindaebang-parking-transit-en.webp" width="1280" height="720" alt="구로디지털단지역6番出口からシグネチャースクエアへ進みます。" loading="lazy" decoding="async">
   <figcaption>구로디지털단지역6番出口からシグネチャースクエアへ進みます。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ translationKey: "lotte-cinema-sindaebang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%A0%EB%8C%80%EB%B0%A9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sindaebang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "メガボックス光明AKプラザの駐車場｜4時間無料・地下の柱番号"
-description: "地下1階の上映室入口で映画券を提示して登録すると入庫から4時間無料です。 4時間超は有料です。一般料金は20分2,000ウォンですが、映画割引後の適用方法は明記されていません。"
-cardSummary: "地下1階の上映室入口で映画券を提示して登録すると入庫から4時間無料です。"
+description: "地下1階の上映室入口で映画券を提示して登録すると入庫から4時間無料です。 地下1階の上映室入口で映画券を提示し、車両番号を登録します。"
+cardSummary: "地下1階の上映室入口で映画券を提示して登録すると入庫から4時間無料です。 地下1階の上映室入口で映画券を提示し、車両番号を登録します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-ak-plaza-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス光明AKプラザの駐車場"
 coverCaption: "地下1階の上映室入口で映画券を提示して登録すると入庫から4時間無料です。"
@@ -46,6 +46,8 @@ translationKey: "megabox-gwangmyeong-ak-plaza-parking"
 
 AKプラザ地下駐車場を利用します。エレベーターは地下4階UB21・25、5階UB19・22、6階UB17・20、7階UB21・25、8階UB18・21付近です。 駐車した階とUBの柱番号を控え、エレベーターで映画館の地下1階に移動します。
 
+UB21とUB25は地下4階・7階の両方にあります。帰りに間違えないよう、柱番号を撮るなら階の表示も一緒に写します。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/gwangmyeongak-validation.webp" width="1280" height="720" alt="地下1階の上映室入口で映画券を提示し、車両番号を登録します。" loading="lazy" decoding="async">
   <figcaption>地下1階の上映室入口で映画券を提示し、車両番号を登録します。</figcaption>
@@ -65,7 +67,7 @@ AKプラザ地下駐車場を利用します。エレベーターは地下4階UB
 通常料金が適用される場合は40分で4,000ウォンです。駐車管理室は02-3397-8469です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="광명역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit-en.webp" width="1280" height="720" alt="광명역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>광명역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -89,6 +91,6 @@ AKプラザ地下駐車場を利用します。エレベーターは地下4階UB
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gwangmyeong-ak-plaza-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

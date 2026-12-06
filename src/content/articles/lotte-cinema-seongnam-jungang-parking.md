@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 성남중앙 주차｜신흥역 3시간 무료, 할인 순서와 정산 후 10분"
-description: "당일 영화 관람 후 영화표를 인증하면 입차부터 3시간 무료입니다. 초과 10분당 700원입니다. 사전정산 후 10분 안에 출차하지 않으면 추가 요금이 발생합니다."
-cardSummary: "당일 영화 관람 후 영화표를 인증하면 입차부터 3시간 무료입니다."
+description: "당일 영화 관람 후 영화표를 인증하면 입차부터 3시간 무료입니다. 영화 관람 뒤 8층 홀 사전정산기에서 종이표 또는 모바일 바로티켓 하단의 주차 바코드를 읽힙니다."
+cardSummary: "당일 영화 관람 후 영화표를 인증하면 입차부터 3시간 무료입니다. 영화 관람 뒤 8층 홀 사전정산기에서 종이표 또는 모바일 바로티켓 하단의 주차 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-seongnam-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-seongnam-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 성남중앙 주차"
 coverCaption: "당일 영화 관람 후 영화표를 인증하면 입차부터 3시간 무료입니다."
@@ -93,6 +93,6 @@ coverCaption: "당일 영화 관람 후 영화표를 인증하면 입차부터 3
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%B1%EB%82%A8%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

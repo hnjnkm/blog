@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema West Suwon parking｜3 hours free, level 10 tablet and overflow garage"
-description: "Lotte Cinema West Suwon gives 3 hours free when you register four plate digits on the level 10 Sweet Shop tablet."
-cardSummary: "Lotte Cinema West Suwon gives 3 hours free when you register four plate digits on the level 10 Sweet Shop tablet."
+description: "Three hours free. Use the level 10 Sweet Shop tablet to enter the car’s four plate digits."
+cardSummary: "Three hours free. Use the level 10 Sweet Shop tablet to enter the car’s four plate digits."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema West Suwon parking"
 coverCaption: "Lotte Cinema West Suwon gives 3 hours free when you register four plate digits on the level 10 Sweet Shop tablet."
@@ -66,8 +66,10 @@ Register when you arrive for the film. The branch lists the tablet on level 10, 
 
 Look for 딜라이트2 주차타워, the building with Nonghyup and Lotteria. The branch lists it for overflow but does not specify its rates or discount terms. Check the posted conditions there.
 
+If you use the overflow garage, tell the level 10 staff which building you parked in. Ask which allowance applies before returning to your car so you can check the amount before reaching the exit.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="Get off at 홈플러스 서수원점." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit-en.webp" width="1280" height="720" alt="Get off at 홈플러스 서수원점." loading="lazy" decoding="async">
   <figcaption>Get off at 홈플러스 서수원점.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Look for 딜라이트2 주차타워, the building with Nonghyup and Lotteria. Th
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

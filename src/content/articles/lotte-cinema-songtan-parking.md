@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 송탄 주차｜3시간 무료, 6·8층 등록과 공차 옆 진입로"
-description: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태블릿에서 차량을 등록하면 3시간 무료입니다. 지하 주차장 입구는 1층 공차 매장 쪽입니다."
-cardSummary: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태블릿에서 차량을 등록하면 3시간 무료입니다. 지하 주차장 입구는 1층 공차 매장 쪽입니다."
+description: "3시간 무료입니다. 차량번호 4자리를 입력하고 3시간 무료를 선택합니다."
+cardSummary: "3시간 무료입니다. 차량번호 4자리를 입력하고 3시간 무료를 선택합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-songtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-songtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-songtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-songtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 송탄 주차"
 coverCaption: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태블릿에서 차량을 등록하면 3시간 무료입니다. 지하 주차장 입구는 1층 공차 매장 쪽입니다."
@@ -79,11 +79,11 @@ coverCaption: "롯데시네마 송탄은 당일 관람 후 6층 또는 8층 태�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3029">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%86%A1%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-songtan-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

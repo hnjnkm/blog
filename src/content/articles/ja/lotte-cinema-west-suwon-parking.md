@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ西水原の駐車場｜3時間無料・10階の端末・満車時の別棟"
-description: "ロッテシネマ西水原は鑑賞当日に10階売店の端末で車両番号4桁を登録すると3時間無料です。"
-cardSummary: "ロッテシネマ西水原は鑑賞当日に10階売店の端末で車両番号4桁を登録すると3時間無料です。"
+description: "3時間無料です。 10階売店のタブレットに4桁を入力します。"
+cardSummary: "3時間無料です。 10階売店のタブレットに4桁を入力します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-west-suwon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-west-suwon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-west-suwon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ西水原の駐車場"
 coverCaption: "ロッテシネマ西水原は鑑賞当日に10階売店の端末で車両番号4桁を登録すると3時間無料です。"
@@ -66,8 +66,10 @@ translationKey: "lotte-cinema-west-suwon-parking"
 
 農協とロッテリアが入る「딜라이트2 주차타워」です。別棟での割引条件や料金は公式案内に書かれていないため、現地で確認します。
 
+代替駐車場に止めた場合は、10階で登録するときに駐車した建物も伝えます。車へ戻る前にリーダーズビルと同じ割引が適用されるか確認できます。
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit.webp" width="1280" height="720" alt="홈플러스 서수원점停留所で降ります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-west-suwon-parking-transit-en.webp" width="1280" height="720" alt="홈플러스 서수원점停留所で降ります。" loading="lazy" decoding="async">
   <figcaption>홈플러스 서수원점停留所で降ります。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ translationKey: "lotte-cinema-west-suwon-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3043">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%9C%EC%88%98%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-west-suwon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

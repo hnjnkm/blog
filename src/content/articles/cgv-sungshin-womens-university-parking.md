@@ -1,13 +1,13 @@
 ---
 title: "CGV 성신여대입구 주차｜3시간 3,000원, 유타몰 지하 3·4층 정산"
-description: "당일 영화표 바코드를 인증하면 3시간에 3,000원입니다. 초과 10분당 1,000원입니다. 영화 할인과 별도로 입차 후 20분 이내 회차는 무료입니다."
-cardSummary: "당일 영화표 바코드를 인증하면 3시간에 3,000원입니다."
+description: "당일 영화표 바코드를 인증하면 3시간에 3,000원입니다. 관람 후 지하 3·4층 무인정산기에서 종이 또는 모바일 티켓 바코드를 스캔합니다."
+cardSummary: "당일 영화표 바코드를 인증하면 3시간에 3,000원입니다. 관람 후 지하 3·4층 무인정산기에서 종이 또는 모바일 티켓 바코드를 스캔합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sungshin-womens-university-parking.webp"
-shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking.jpg"
+cover: "/images/covers/cgv-sungshin-womens-university-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 성신여대입구 주차"
 coverCaption: "당일 영화표 바코드를 인증하면 3시간에 3,000원입니다."
@@ -91,6 +91,6 @@ CGV 성신여대입구 주차는 영화표를 인증하면 3시간 3,000원입�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%9E%85%EA%B5%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-sungshin-womens-university-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

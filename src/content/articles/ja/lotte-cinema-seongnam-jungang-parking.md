@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ城南中央の駐車場｜3時間無料・割引の順番と出庫10分"
-description: "当日の映画券を認証すると入庫から3時間無料です。 超過は10分ごとに700ウォンです。事前精算から10分以内に出庫しない場合は追加料金がかかります。"
-cardSummary: "当日の映画券を認証すると入庫から3時間無料です。"
+description: "当日の映画券を認証すると入庫から3時間無料です。 鑑賞後に8階ホールで、紙券またはモバイル券下部の駐車バーコードを読み取らせます。"
+cardSummary: "当日の映画券を認証すると入庫から3時間無料です。 鑑賞後に8階ホールで、紙券またはモバイル券下部の駐車バーコードを読み取らせます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-seongnam-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-seongnam-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ城南中央の駐車場"
 coverCaption: "当日の映画券を認証すると入庫から3時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-seongnam-jungang-parking"
 館内で食事や買い物をした場合は、先に利用店舗で割引を確認・登録し、その後で映画券を読み取ります。週末と祝日は駐車場が混みやすく、映画館は公共交通を案内しています。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" width="1280" height="720" alt="신흥역3番出口から約60m直進すると右側にシネマタワーがあります。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-parking-transit-en.webp" width="1280" height="720" alt="신흥역3番出口から約60m直進すると右側にシネマタワーがあります。" loading="lazy" decoding="async">
   <figcaption>신흥역3番出口から約60m直進すると右側にシネマタワーがあります。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ translationKey: "lotte-cinema-seongnam-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%B1%EB%82%A8%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

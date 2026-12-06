@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 안산중앙 주차｜입차부터 4시간 무료, 대동조이월드 지하"
-description: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다. 초과 30분당 1,000원입니다."
-cardSummary: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다."
+description: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다. 지하 1–2층 엘리베이터 홀 무인정산기에서 앱 바로티켓 상단 주차권이나 종이표 하단 바코드를 읽힙니다."
+cardSummary: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다. 지하 1–2층 엘리베이터 홀 무인정산기에서 앱 바로티켓 상단 주차권이나 종이표 하단 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 안산중앙 주차"
 coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시간 무료입니다."
@@ -85,6 +85,6 @@ coverCaption: "당일 영화표의 주차권을 인증하면 입차부터 4시�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

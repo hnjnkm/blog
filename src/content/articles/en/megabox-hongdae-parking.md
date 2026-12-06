@@ -1,13 +1,13 @@
 ---
 title: "Megabox Hongdae Parking: 1 Hour Free and Overage Fees"
-description: "At Megabox Hongdae (Anime), validate at the level 7 PC for one hour free from entry. Overage costs ₩3,000 per 30 minutes. Find the Ilex garage and Exit 1."
-cardSummary: "Megabox Hongdae gives one hour free after validation on level 7, then charges ₩3,000 per 30 minutes."
+description: "One hour free from entry after coupon registration. Use the level 7 parking PC (주차인증 PC); settle the balance on exit."
+cardSummary: "One hour free from entry after coupon registration. Ilex B2–B4, 147 Yanghwa-ro (양화로 147), Mapo-gu, Seoul."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/megabox-hongdae-parking-popcorn-single.webp"
-shareImage: "/images/og/covers/megabox-hongdae-parking-popcorn-single.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-hongdae-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hongdae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Illustration for parking at Megabox Hongdae"
 coverCaption: "Megabox Hongdae gives one hour free after validation on level 7, then charges ₩3,000 per 30 minutes."
@@ -60,7 +60,7 @@ Search for 아일렉스 주차장 or 양화로 147. Park on **B2–B4**, then ta
 Have your licence plate number and same-day booking ready. Register the free parking coupon on the level 7 PC and check that it went through before returning to your car. Pay any balance on exit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-hongdae-parking-transit.webp" alt="From 홍대입구역, exit 1, follow the signs to the cinema." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-hongdae-parking-transit-en.webp" alt="From 홍대입구역, exit 1, follow the signs to the cinema." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>From 홍대입구역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -92,7 +92,7 @@ The cinema does not list a designated overflow garage. If you park elsewhere, ch
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%8D%EB%8C%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/hongdae-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Directions and parking information ↗</strong>
     <span>Check the location and parking details.</span>

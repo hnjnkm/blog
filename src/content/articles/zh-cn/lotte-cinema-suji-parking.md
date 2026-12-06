@@ -1,13 +1,13 @@
 ---
 title: "乐天影院水枝停车｜免费3小时30分钟，乘HALL5电梯"
-description: "当天观影可免费停车3小时30分钟。离场前扫描停车条码，超时每10分钟500韩元。"
-cardSummary: "当天观影可免费停车3小时30分钟。离场前扫描停车条码，超时每10分钟500韩元。"
+description: "当天观影免费3小时30分钟。 在自助缴费机扫描纸质票或手机票上的停车条码，确认优惠已生效再开车离场。"
+cardSummary: "当天观影免费3小时30分钟。 在自助缴费机扫描纸质票或手机票上的停车条码，确认优惠已生效再开车离场。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-suji-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+cover: "/images/covers/lotte-cinema-suji-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院水枝停车"
 coverCaption: "当天观影可免费停车3小时30分钟。离场前扫描停车条码，超时每10分钟500韩元。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-suji-parking"
 14:00入场、只用影院优惠时，免费停车到17:30。如果散场后还要吃饭或购物，结账时问清商家优惠和登记方式，最后到缴费机确认合并后的金额。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="从성복역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit-en.webp" width="1280" height="720" alt="从성복역1号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从성복역1号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ translationKey: "lotte-cinema-suji-parking"
 周末和节假日可改乘新盆唐线。在商场营业时间内，可从星福站（성복역）1号口走连通道。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

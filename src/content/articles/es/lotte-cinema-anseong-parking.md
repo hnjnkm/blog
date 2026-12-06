@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento de Lotte Cinema Anseong｜Sin pago al salir y planta 1 para sesiones nocturnas"
-description: "Lotte Cinema Anseong (롯데시네마 안성) indica que se puede salir sin pagar. Para sesiones después de las 21:00, recomienda la planta 1."
-cardSummary: "Para las sesiones nocturnas, aparca en la planta 1 de Lotte Mart Anseong."
+description: "La ficha no indica un periodo de descuento específico para espectadores. La ficha indica que no hay que pasar por caja."
+cardSummary: "La ficha no indica un periodo de descuento específico para espectadores. 1 y 2 de Lotte Mart."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-anseong-parking-ira-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-anseong-parking-ira-single.jpg"
+cover: "/images/covers/lotte-cinema-anseong-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-anseong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento de Lotte Cinema Anseong"
 coverCaption: "Para las sesiones nocturnas, aparca en la planta 1 de Lotte Mart Anseong."
@@ -67,7 +67,7 @@ Si la película comienza después de las 21:00, puede terminar una vez cerrado L
 La ficha no indica otro garaje concertado. Si aparcas en la planta 2 para una sesión nocturna, consulta antes por dónde podrás regresar al coche.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit-single.webp" width="1280" height="720" alt="Desde 평택역, toma el autobús 70 · 50 · 380 hasta 롯데마트 안성점." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-anseong-parking-transit-en.webp" width="1280" height="720" alt="Desde 평택역, toma el autobús 70 · 50 · 380 hasta 롯데마트 안성점." loading="lazy" decoding="async">
   <figcaption>Desde 평택역, toma el autobús 70 · 50 · 380 hasta 롯데마트 안성점.</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ La ficha no indica otro garaje concertado. Si aparcas en la planta 2 para una se
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9106">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%84%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-anseong-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 동백 주차｜최대 3시간 무료, 관람 후 정산과 20분 출차"
-description: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
-cardSummary: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
+description: "최대 3시간 무료입니다. 영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다."
+cardSummary: "최대 3시간 무료입니다. 영화를 본 뒤 무인정산기에서 당일 티켓을 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongbaek-parking-single.webp"
-shareImage: "/images/og/covers/cgv-dongbaek-parking-single.jpg"
+cover: "/images/covers/cgv-dongbaek-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-dongbaek-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 동백 주차"
 coverCaption: "CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하면 최대 3시간 무료이며, 정산 후 20분 안에 출차해야 합니다."
@@ -81,11 +81,11 @@ CGV 동백은 영화 관람 후 무인정산기에서 당일 티켓을 스캔하
 용인경전철 어정역에서 내려 죽전·성남 방향으로 약 10분 걷습니다. 지점은 어정삼거리 앞 호수공원 근처 쥬네브썬월드빌딩을 도착지로 안내합니다.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0124001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%B0%B1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-dongbaek-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

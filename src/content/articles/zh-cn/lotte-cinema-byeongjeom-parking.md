@@ -1,13 +1,13 @@
 ---
 title: "乐天影院饼店停车｜免费3小时30分钟，8层登记与泰安广场收费"
-description: "乐天影院饼店当天观影并在8层登记可免费停车3小时30分钟。泰安广场停车合作已结束。"
-cardSummary: "乐天影院饼店当天观影并在8层登记可免费停车3小时30分钟。泰安广场停车合作已结束。"
+description: "当天观影并登记 · 免费3小时30分钟。 平板在A栋8层大厅。"
+cardSummary: "当天观影并登记 · 免费3小时30分钟。 平板在A栋8层大厅。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院饼店停车"
 coverCaption: "乐天影院饼店当天观影并在8层登记可免费停车3小时30分钟。泰安广场停车合作已结束。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 官方列出的再次进场费率为每10分钟700韩元。若再次停30分钟，则为2,100韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-single.webp" width="1280" height="720" alt="从병점역换乘7 · 8 · 27路公交，到롯데시네마下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeongjeom-parking-transit-en.webp" width="1280" height="720" alt="从병점역换乘7 · 8 · 27路公交，到롯데시네마下车。" loading="lazy" decoding="async">
   <figcaption>从병점역换乘7 · 8 · 27路公交，到롯데시네마下车。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-byeongjeom-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

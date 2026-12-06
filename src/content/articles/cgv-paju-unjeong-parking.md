@@ -1,13 +1,13 @@
 ---
 title: "CGV 파주운정 주차｜최대 6시간 무료, 스타필드빌리지 C HALL과 조조 입구"
-description: "CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최대 6시간 무료입니다. 영화관은 메인동 C HALL에서 4층으로 올라갑니다."
-cardSummary: "CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최대 6시간 무료입니다. 영화관은 메인동 C HALL에서 4층으로 올라갑니다."
+description: "스타필드빌리지 기본 · 4시간 무료입니다. 영화 관람 후 지하 주차장 무인정산기를 이용합니다."
+cardSummary: "스타필드빌리지 기본 · 4시간 무료입니다. 영화 관람 후 지하 주차장 무인정산기를 이용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 파주운정 주차"
 coverCaption: "CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최대 6시간 무료입니다. 영화관은 메인동 C HALL에서 4층으로 올라갑니다."
@@ -79,13 +79,13 @@ CGV 파주운정은 지하 무인정산기에서 영화표를 인증하면 최�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://m.starfield.co.kr/unjeong/store/direction?move=subway">

@@ -1,27 +1,27 @@
 ---
-title: "CGV Dongdaemun parking – 3 hours free and the 10:30 p.m. exit rule"
-description: "The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours. Eligible Hyundai City Outlet use can bring total free time to four hours. Extra time costs ₩800 per 10 minutes."
-cardSummary: "CGV Dongdaemun parking – 3 hours free and the 10:30 p.m. exit rule"
+title: "CGV Dongdaemun parking – Validation, free parking and late-night exit"
+description: "CGV and the outlet list different allowances. Check your free parking time after validating on level 10."
+cardSummary: "CGV and the outlet list different allowances. Check your free parking time after validating on level 10."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-dongdaemun-parking-single.webp"
-shareImage: "/images/og/covers/cgv-dongdaemun-parking-single.jpg"
+cover: "/images/covers/cgv-dongdaemun-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-dongdaemun-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Dongdaemun parking"
-coverCaption: "The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours. Eligible Hyundai City Outlet use can bring total free time to four hours."
+coverCaption: "CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet separately lists a two-hour cinema allowance."
 locale: "en"
 translationKey: "cgv-dongdaemun-parking"
 ---
 
-The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours. Eligible Hyundai City Outlet use can bring total free time to four hours. After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts.
+CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet separately lists a two-hour cinema allowance. After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts, then check the time credited to your car.
 
 <aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours." loading="lazy" decoding="async">
-  <figcaption>The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours.</figcaption>
+  <img src="../../../images/cinema/dongdaemun-rates-en.webp" width="1280" height="720" alt="CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet separately lists a two-hour cinema allowance." loading="lazy" decoding="async">
+  <figcaption>CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet separately lists a two-hour cinema allowance.</figcaption>
 </figure>
 
 ## ① Parking rates and allowance
@@ -29,7 +29,7 @@ The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a
 <table class="cinema-parking-summary">
   <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Cinema discount</th><td>The first 30 minutes are free, and film validation adds 2 hours 30 minutes for a total of three hours. Eligible Hyundai City Outlet use can bring total free time to four hours.</td></tr>
+    <tr><th scope="row">Cinema discount</th><td>CGV lists three hours free including the initial 30 minutes. Hyundai City Outlet separately lists a two-hour cinema allowance.</td></tr>
     <tr><th scope="row">Overage</th><td>Extra time costs ₩800 per 10 minutes.</td></tr>
     <tr><th scope="row">Car park</th><td>Use B3–B6 at Hyundai City Outlet. If leaving after 10:30 p.m., park on B3 or B4.</td></tr>
     <tr><th scope="row">Validation and payment</th><td>After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts.</td></tr>
@@ -56,16 +56,16 @@ Use B3–B6 at Hyundai City Outlet. If leaving after 10:30 p.m., park on B3 or B
 After the film, validate at a ticket machine or at the parking kiosk by the level 10 lifts.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="A 3-hour-20-minute stay costs ₩1,600 with the cinema allowance alone." loading="lazy" decoding="async">
-  <figcaption>A 3-hour-20-minute stay costs ₩1,600 with the cinema allowance alone.</figcaption>
+  <img src="../../../images/cinema/dongdaemun-overflow.webp" width="1280" height="720" alt="With three hours credited, a stay of 3 hours and 20 minutes incurs ₩1,600 in extra charges." loading="lazy" decoding="async">
+  <figcaption>With three hours credited, a stay of 3 hours and 20 minutes incurs ₩1,600 in extra charges.</figcaption>
 </figure>
 
 ## ④ Conditions to check before visiting
 
-A 3-hour-20-minute stay costs ₩1,600 with the cinema allowance alone. Two screenings do not extend the combined three-hour allowance.
+With three hours credited, a stay of 3 hours and 20 minutes incurs ₩1,600 in extra charges. CGV says that watching a second film does not extend the cinema discount. If you plan to add a dining or shopping discount, call the car park office at 02-2283-2083 before leaving to confirm the combined limit.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 동대문역, exit 8." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-dongdaemun-parking-transit-en.webp" width="1280" height="720" alt="It is 5 min on foot from 동대문역, exit 8." loading="lazy" decoding="async">
   <figcaption>It is 5 min on foot from 동대문역, exit 8.</figcaption>
 </figure>
 
@@ -86,7 +86,12 @@ The cinema is about five minutes from Dongdaemun exit 8 or six minutes from Dong
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
+<a class="product-link-preview" href="https://www.e-hyundai.com/newPortal/outlet/DP/WC/WC000000_V.do?NEW=&amp;branchCd=B00173000">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/dongdaemun-entry-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Hyundai City Outlet Dongdaemun parking information ↗</strong><span class="product-link-domain">e-hyundai.com</span></span>
+</a>
+
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8F%99%EB%8C%80%EB%AC%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-dongdaemun-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 梧里停车｜免费4小时与5号电梯"
-description: "验证电影票后，基础1小时加观影3小时，合计免费4小时。 超出4小时后每10分钟500韩元。"
-cardSummary: "验证电影票后，基础1小时加观影3小时，合计免费4小时。"
+description: "验证电影票后，基础1小时加观影3小时，合计免费4小时。 离场前在4层影院大厅的自助机验证电影票。"
+cardSummary: "验证电影票后，基础1小时加观影3小时，合计免费4小时。 离场前在4层影院大厅的自助机验证电影票。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ori-parking.webp"
-shareImage: "/images/og/covers/cgv-ori-parking.jpg"
+cover: "/images/covers/cgv-ori-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ori-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 梧里停车"
 coverCaption: "验证电影票后，基础1小时加观影3小时，合计免费4小时。"
@@ -67,7 +67,7 @@ translationKey: "cgv-ori-parking"
 验证后停车4小时20分钟需付1,000韩元。未经验证离场则无法享受3小时观影优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" width="1280" height="720" alt="从오리역6号口直走约80米后过人行横道。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-ori-parking-transit-en.webp" width="1280" height="720" alt="从오리역6号口直走约80米后过人行横道。" loading="lazy" decoding="async">
   <figcaption>从오리역6号口直走约80米后过人行横道。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-ori-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%98%A4%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-ori-parking-transit-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Megabox Gunja parking | ₩4,000 for 3 hours and vehicle limits"
-description: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
-cardSummary: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
+description: "With a same-day ticket, up to 3 hours from entry costs ₩4,000. Show the same-day ticket when paying at the garage."
+cardSummary: "With a same-day ticket, up to 3 hours from entry costs ₩4,000. Set navigation to 능동로 289."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gunja-parking.webp"
-shareImage: "/images/og/covers/megabox-gunja-parking.jpg"
+cover: "/images/covers/megabox-gunja-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gunja-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Gunja parking | ₩4,000 for 3 hours and vehicle limits"
 coverCaption: "Show today’s ticket to pay ₩4,000 for 3 hours from entry, then ₩1,000 per 15 min. Tall SUVs and RVs cannot park."
@@ -69,7 +69,7 @@ The garage may stop accepting cars when busy, and moving your car in or out can 
 If you drive a tall vehicle, check with the parking operator before setting off so you do not lose time at the machine. Lines 5 and 7 both stop at 군자역, and exit 7 is a short walk from the cinema.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gunja-parking-transit.webp" width="1280" height="720" alt="It is 3 min on foot from 군자역, exit 7." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gunja-parking-transit-en.webp" width="1280" height="720" alt="It is 3 min on foot from 군자역, exit 7." loading="lazy" decoding="async">
   <figcaption>It is 3 min on foot from 군자역, exit 7.</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ If you drive a tall vehicle, check with the parking operator before setting off 
 Gunja Station (군자역) exit 7 is about a three-minute walk toward Sejong University.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=1431">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B5%B0%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gunja-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

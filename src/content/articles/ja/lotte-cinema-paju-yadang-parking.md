@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ坡州野塘の駐車場｜3時間30分無料・7階で登録"
-description: "7階の入場時に車両番号を登録すると3時間30分無料です。 超過料金は30分1,500ウォンです。"
-cardSummary: "7階の入場時に車両番号を登録すると3時間30分無料です。"
+description: "7階の入場時に車両番号を登録すると3時間30分無料です。 7階の上映室へ入る際に、駐車登録端末で車両番号を入力します。"
+cardSummary: "7階の入場時に車両番号を登録すると3時間30分無料です。 7階の上映室へ入る際に、駐車登録端末で車両番号を入力します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-yadang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-yadang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-yadang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ坡州野塘の駐車場"
 coverCaption: "7階の入場時に車両番号を登録すると3時間30分無料です。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 無料時間を30分超えると1,500ウォンです。別の提携駐車場は案内されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" width="1280" height="720" alt="야당역の1 · 2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit-en.webp" width="1280" height="720" alt="야당역の1 · 2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>야당역の1 · 2番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-paju-yadang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EC%95%BC%EB%8B%B9">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-paju-yadang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

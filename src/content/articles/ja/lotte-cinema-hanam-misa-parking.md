@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ河南美沙の駐車場｜4時間無料・C棟地下1階"
-description: "公式案内では建物の地下駐車場を4時間無料で利用できます。 超過は30分1,500ウォンです。"
-cardSummary: "公式案内では建物の地下駐車場を4時間無料で利用できます。"
+description: "公式案内では建物の地下駐車場を4時間無料で利用できます。 公式案内には認証端末や車両登録場所の記載がありません。"
+cardSummary: "公式案内では建物の地下駐車場を4時間無料で利用できます。 公式案内には認証端末や車両登録場所の記載がありません。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hanam-misa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking.jpg"
+cover: "/images/covers/lotte-cinema-hanam-misa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ河南美沙の駐車場"
 coverCaption: "公式案内では建物の地下駐車場を4時間無料で利用できます。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 無料時間を30分超えると1,500ウォンです。提携先の別駐車場は案内されていないため、ほかに停める場合は掲示料金を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="하남풍산역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit-en.webp" width="1280" height="720" alt="하남풍산역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>하남풍산역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-hanam-misa-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

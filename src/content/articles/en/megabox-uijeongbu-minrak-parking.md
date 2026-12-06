@@ -1,13 +1,13 @@
 ---
 title: "Megabox Uijeongbu Minrak parking｜3 hours free, validate on level 5"
-description: "Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket validation. Then ₩1,500 per 30 minutes."
-cardSummary: "Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket validation. Then ₩1,500 per 30 minutes."
+description: "Three hours free from entry. Use the combined ticket and concessions counter on level 5."
+cardSummary: "Three hours free from entry. Use the combined ticket and concessions counter on level 5."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-uijeongbu-minrak-parking-single.webp"
-shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-single.jpg"
+cover: "/images/covers/megabox-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Uijeongbu Minrak parking"
 coverCaption: "Megabox Uijeongbu Minrak gives 3 hours free from entry after level 5 ticket validation. Then ₩1,500 per 30 minutes."
@@ -48,6 +48,8 @@ After validation, entering at 2 p.m. and leaving at 5:30 p.m. costs ₩1,500. Pa
 
 Navigate to 55 Omok-ro 205beon-gil (오목로205번길 55). Follow the Megatower (메가타워) basement parking signs.
 
+Lotte Cinema’s Minrak branch is in Haedong Tower at 천보로 44. Before setting off, match the brand on your ticket to the address: Megabox validation is on level 5 and Lotte Cinema’s is on level 8.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/minrak-validation.webp" width="1280" height="720" alt="Use the combined ticket and concessions counter on level 5." loading="lazy" decoding="async">
   <figcaption>Use the combined ticket and concessions counter on level 5.</figcaption>
@@ -67,7 +69,7 @@ Present your same-day ticket. Screens are entered from level 6 or 8, so stop on 
 Check the posted rates for any other lot. The cinema recommends transit or walking because spaces are limited. Eoryong Station (어룡역), exit 2, is about 1.4 km away on foot.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit.webp" width="1280" height="720" alt="It is 1400 m on foot from 어룡역, exit 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="It is 1400 m on foot from 어룡역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 1400 m on foot from 어룡역, exit 2.</figcaption>
 </figure>
 
@@ -82,11 +84,11 @@ Check the posted rates for any other lot. The cinema recommends transit or walki
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0070">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-uijeongbu-minrak-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

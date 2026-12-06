@@ -1,13 +1,13 @@
 ---
 title: "메가박스 평내호평역 주차｜3시간 무료, 종이 티켓 필수"
-description: "출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다. 3시간 이후 10분당 500원입니다."
-cardSummary: "출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다."
+description: "출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다. 키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다."
+cardSummary: "출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다. 키오스크 또는 매표소에서 종이 티켓을 발권하고 출차 정산기에 하단 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongnae-hopyeong-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking.jpg"
+cover: "/images/covers/megabox-pyeongnae-hopyeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 평내호평역 주차"
 coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 무료입니다."
@@ -86,6 +86,6 @@ coverCaption: "출차 때 종이 영화표를 인증하면 입차부터 3시간 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "メガボックス松坡パークハビオの駐車場｜4時間無料・ゲート6・7"
-description: "当日鑑賞の車両は入庫から1台につき4時間無料です。 超過は10分ごとに500ウォンです。"
-cardSummary: "当日鑑賞の車両は入庫から1台につき4時間無料です。"
+description: "当日鑑賞の車両は入庫から1台につき4時間無料です。 窓口または上映室入口で当日券を提示後、出庫前に無人精算機で「무료 정산」を選びます。"
+cardSummary: "当日鑑賞の車両は入庫から1台につき4時間無料です。 窓口または上映室入口で当日券を提示後、出庫前に無人精算機で「무료 정산」を選びます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-songpa-park-habio-parking.webp"
-shareImage: "/images/og/covers/megabox-songpa-park-habio-parking.jpg"
+cover: "/images/covers/megabox-songpa-park-habio-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-songpa-park-habio-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス松坡パークハビオの駐車場"
 coverCaption: "当日鑑賞の車両は入庫から1台につき4時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "megabox-songpa-park-habio-parking"
 週末や祝日は駐車場が混みやすくなります。待ち合わせや食事もするなら、その時間を含めて計算します。長旨駅4番出口から歩いて行く方法もあります。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" width="1280" height="720" alt="장지역4番出口からパークハビオ204棟地下1階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-songpa-park-habio-parking-transit-en.webp" width="1280" height="720" alt="장지역4番出口からパークハビオ204棟地下1階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>장지역4番出口からパークハビオ204棟地下1階へ向かいます。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ translationKey: "megabox-songpa-park-habio-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%86%A1%ED%8C%8C%ED%8C%8C%ED%81%AC%ED%95%98%EB%B9%84%EC%98%A4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

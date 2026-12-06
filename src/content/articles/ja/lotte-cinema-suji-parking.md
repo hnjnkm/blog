@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ水枝の駐車場｜3時間30分無料・HALL5"
-description: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
-cardSummary: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
+description: "当日の鑑賞で3時間30分無料です。 紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。"
+cardSummary: "当日の鑑賞で3時間30分無料です。 紙またはモバイルチケットの駐車用バーコードを無人精算機で読み取り、割引の適用を確認します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-suji-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+cover: "/images/covers/lotte-cinema-suji-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ水枝の駐車場"
 coverCaption: "当日の映画鑑賞で3時間30分無料です。出庫前に駐車バーコードを読み取ります。超過は10分500ウォンです。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-suji-parking"
 14時に入庫した場合、映画の割引だけなら17時30分までです。食事や買い物もするなら、会計時に各店舗の割引と登録方法を聞き、精算機で合算後の金額を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="성복역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit-en.webp" width="1280" height="720" alt="성복역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>성복역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ translationKey: "lotte-cinema-suji-parking"
 週末や祝日は、新盆唐線のソンボク駅（성복역）1番出口からモール営業時間内の連絡通路を利用できます。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

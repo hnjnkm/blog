@@ -1,13 +1,13 @@
 ---
 title: "CGV 上凤停车｜3小时2,000韩元，Duotris地下停车"
-description: "验证当天电影票，停车3小时收费2,000韩元。 超时每10分钟700韩元。不能叠加其他商家停车优惠。"
-cardSummary: "验证当天电影票，停车3小时收费2,000韩元。"
+description: "验证当天电影票，停车3小时收费2,000韩元。 在地下2层CGV大厅或地下3层下行扶梯一侧出口附近验证电影票，驶出时刷卡。"
+cardSummary: "验证当天电影票，停车3小时收费2,000韩元。 在地下2层CGV大厅或地下3层下行扶梯一侧出口附近验证电影票，驶出时刷卡。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sangbong-parking.webp"
-shareImage: "/images/og/covers/cgv-sangbong-parking.jpg"
+cover: "/images/covers/cgv-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 上凤停车"
 coverCaption: "验证当天电影票，停车3小时收费2,000韩元。"
@@ -67,7 +67,7 @@ CGV 上凤用当天电影票验证后，停车3小时收费2,000韩元。可在D
 影院与其他商家的停车优惠不能相加。想避开周末车流，可以从忘忧站1号口步行约3分钟。影院没有列出其他合作车库。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sangbong-transit.webp" width="1280" height="720" alt="从망우역1号口到影院步行约3分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sangbong-parking-transit-en.webp" width="1280" height="720" alt="从망우역1号口到影院步行约3分钟。" loading="lazy" decoding="async">
   <figcaption>从망우역1号口到影院步行约3分钟。</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ CGV 上凤用当天电影票验证后，停车3小时收费2,000韩元。可在D
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sangbong-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

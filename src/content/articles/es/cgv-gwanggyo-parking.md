@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Gwanggyo – 3 h gratis y entrada fuera de horario"
-description: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía. El cine indica ₩1.000 por cada 10 min y un máximo diario de ₩50.000. Salir en 30 min es gratis."
-cardSummary: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía."
+description: "Valida tras la sesión del día para tener 3 h gratis. Tras la película, valida en la app CGV o en un quiosco de la planta 10."
+cardSummary: "Valida tras la sesión del día para tener 3 h gratis. Usa el garaje de Galleria Gwanggyo."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+cover: "/images/covers/cgv-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Gwanggyo"
 coverCaption: "Valida tras la sesión del día para tener 3 h gratis. Ver otra película no las amplía."
@@ -67,7 +67,7 @@ A la tarifa publicada, 20 min extra cuestan ₩2.000. Las compras válidas puede
 Dos películas seguidas siguen dando tres horas de descuento del cine. Si vas a quedarte cinco horas contando la comida, consulta en el local de los grandes almacenes si su descuento se puede sumar. Los recibos del mostrador del cine no cuentan.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="Desde 광교중앙역, salida 4, a unos 740 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit-en.webp" width="1280" height="720" alt="Desde 광교중앙역, salida 4, a unos 740 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 광교중앙역, salida 4, a unos 740 m a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ En fin de semana, puedes caminar unos 740 m desde la salida 4 de Gwanggyo Jungan
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

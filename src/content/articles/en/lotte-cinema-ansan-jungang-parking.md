@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Ansan Jungang parking – 4 hours free, enter behind the building"
-description: "Validate a same-day cinema ticket for four hours free from arrival. Extra time costs ₩1,000 per 30 minutes."
+description: "Validate a same-day cinema ticket for four hours free from arrival. Enter behind Daedong Joy World (대동조이월드) and use B1 or B2."
 cardSummary: "Validate a same-day cinema ticket for four hours free from arrival."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-jungang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Ansan Jungang parking"
 coverCaption: "Validate a same-day cinema ticket for four hours free from arrival."
@@ -67,7 +67,7 @@ Check that a printed ticket has a parking barcode before returning to the car. I
 A validated stay of 4 hours 30 minutes costs ₩1,000. If a paper ticket lacks a parking barcode, ask at the Sweet Shop (스위트샵).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" width="1280" height="720" alt="It is 370 m on foot from 중앙역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="It is 370 m on foot from 중앙역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 370 m on foot from 중앙역, exit 1.</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ A validated stay of 4 hours 30 minutes costs ₩1,000. If a paper ticket lacks a
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-jungang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

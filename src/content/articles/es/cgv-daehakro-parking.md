@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Daehakro – 3 horas por ₩5.000 y límites de la torre"
-description: "Presenta el resguardo y la entrada en la planta baja. Tres horas por 5.000 wones y cada 30 minutos extra por 2.000."
+description: "Tres horas por 5.000 wones con la entrada y el resguardo en la planta baja. El encargado de la planta baja comprueba ambos documentos y cobra allí."
 cardSummary: "Tres horas por 5.000 wones con la entrada y el resguardo en la planta baja."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-daehakro-parking.webp"
-shareImage: "/images/og/covers/cgv-daehakro-parking.jpg"
+cover: "/images/covers/cgv-daehakro-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-daehakro-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Daehakro"
 coverCaption: "Muestra el resguardo de aparcamiento y la entrada del día al encargado de la planta baja para pagar 5.000 wones por tres horas."
@@ -67,7 +67,7 @@ Cuando termine la película, baja con el resguardo y la entrada del día y paga 
 Entre ellos pueden estar los coches grandes, los SUV, los vehículos modificados y algunos eléctricos. Las plazas exteriores son limitadas y la ficha no da una dirección separada. Si tienes dudas sobre tu vehículo, considera el paseo desde Hyehwa.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-daehakro-transit.webp" width="1280" height="720" alt="La salida 4 de 혜화역 queda a un minuto a pie aproximadamente." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-daehakro-parking-transit-en.webp" width="1280" height="720" alt="La salida 4 de 혜화역 queda a un minuto a pie aproximadamente." loading="lazy" decoding="async">
   <figcaption>La salida 4 de 혜화역 queda a un minuto a pie aproximadamente.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Entre ellos pueden estar los coches grandes, los SUV, los vehículos modificados
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8C%80%ED%95%99%EB%A1%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-daehakro-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "乐天影院龙仁器兴停车｜地下2层免费3小时"
-description: "当天观影，在影厅入口平板登记可免费3小时，超时每10分钟1,000韩元。地下1层换乘停车场不参加优惠。"
-cardSummary: "当天观影，在影厅入口平板登记可免费3小时，超时每10分钟1,000韩元。地下1层换乘停车场不参加优惠。"
+description: "当天观影并登记车辆可免费3小时。 在影厅入口平板输入车牌后四位并使用优惠码。"
+cardSummary: "当天观影并登记车辆可免费3小时。 在影厅入口平板输入车牌后四位并使用优惠码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-giheung-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-giheung-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院龙仁器兴停车"
 coverCaption: "当天观影，在影厅入口平板登记可免费3小时，超时每10分钟1,000韩元。地下1层换乘停车场不参加优惠。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 13:00驶入AK&器兴停车场，只凭电影票优惠可停到16:00。还要在商场停留时，向实际消费的商户确认优惠。器兴站换乘停车场是另一处停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit.webp" width="1280" height="720" alt="从기흥역3 · 4号出口前往影院所在楼层。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-giheung-parking-transit-en.webp" width="1280" height="720" alt="从기흥역3 · 4号出口前往影院所在楼层。" loading="lazy" decoding="async">
   <figcaption>从기흥역3 · 4号出口前往影院所在楼层。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-yongin-giheung-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3039">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EA%B8%B0%ED%9D%A5">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-giheung-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

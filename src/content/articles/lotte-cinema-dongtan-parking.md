@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 동탄 주차｜3시간 무료, 7층에는 정산기 없음"
-description: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다. 무료 시간 초과는 10분당 1,000원입니다."
-cardSummary: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다."
+description: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 앱 주차권의 ‘무료주차권/사전할인’에서 등록하거나 지하 4–6층 엘리베이터·에스컬레이터 홀 정산기에서 바코드를 읽힙니다."
+cardSummary: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 앱 주차권의 ‘무료주차권/사전할인’에서 등록하거나 지하 4–6층 엘리베이터·에스컬레이터 홀 정산기에서 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 동탄 주차"
 coverCaption: "당일 영화표의 주차권을 인증하면 3시간 무료입니다. 백화점 구매 혜택과 합산해 최대 7시간입니다."
@@ -86,6 +86,6 @@ coverCaption: "당일 영화표의 주차권을 인증하면 3시간 무료입�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

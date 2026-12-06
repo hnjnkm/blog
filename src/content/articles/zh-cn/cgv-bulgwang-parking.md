@@ -1,13 +1,13 @@
 ---
 title: "CGV 佛光停车｜3小时1,000韩元，11层购停车券"
-description: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。 超出3小时后每30分钟1,000韩元。未验证时每30分钟1,000韩元，30分钟内离场免费。"
-cardSummary: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。"
+description: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。 在11层影院验证电影票并购买停车券，离场时再验证停车券。"
+cardSummary: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。 在11层影院验证电影票并购买停车券，离场时再验证停车券。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-bulgwang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-bulgwang-parking-single.jpg"
+cover: "/images/covers/cgv-bulgwang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-bulgwang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 佛光停车"
 coverCaption: "在11层影院验证电影票后，可花1,000韩元购买3小时停车券。"
@@ -67,7 +67,7 @@ translationKey: "cgv-bulgwang-parking"
 买券后停3小时30分钟共2,000韩元。叠加其他店铺优惠也不能超过每日3小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" width="1280" height="720" alt="从불광역6号出口步行约50米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-bulgwang-parking-transit-en.webp" width="1280" height="720" alt="从불광역6号出口步行约50米可到达。" loading="lazy" decoding="async">
   <figcaption>从불광역6号出口步行约50米可到达。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-bulgwang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%B6%88%EA%B4%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-bulgwang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

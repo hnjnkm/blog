@@ -1,13 +1,13 @@
 ---
 title: "Megabox Gwangmyeong Soha parking｜4 hours free, D14 lift and lobby tablet"
-description: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
-cardSummary: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
+description: "Four hours free. Register on the lobby tablet before going into the auditorium."
+cardSummary: "Four hours free. Register on the lobby tablet before going into the auditorium."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Gwangmyeong Soha parking"
 coverCaption: "Megabox Gwangmyeong Soha offers four hours free with lobby tablet registration. Extra time costs ₩1,000 per 30 minutes."
@@ -66,8 +66,10 @@ Look for 셀프 주차 등록 on the B1 lobby tablet. Keep your plate number han
 
 Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked on before heading to your vehicle. The branch lists no designated overflow lot with the same offer.
 
+The screens let out on B2, which can look like the floor where you parked. If you used the D14 area, continue to your actual level on B3 or B4. The cinema lobby you entered from is on B1.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="Transfer at 석수역중앙 for 광명테크노파크 on bus 101." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-en.webp" width="1280" height="720" alt="Transfer at 석수역중앙 for 광명테크노파크 on bus 101." loading="lazy" decoding="async">
   <figcaption>Transfer at 석수역중앙 for 광명테크노파크 on bus 101.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Screens 1–6 are entered from B1 and exit onto B2. Check which level you parked
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

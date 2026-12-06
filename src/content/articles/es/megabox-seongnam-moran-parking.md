@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Seongnam Moran – 3 h gratis, valida en planta 9"
-description: "Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde el acceso. La ficha menciona ₩500 por 10 min en la misma línea que la tarifa sin validar. Consulta en taquilla cómo se cobra el exceso con descuento."
+description: "Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde el acceso. Presenta en la planta 9 la entrada del día para validar."
 cardSummary: "Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde el acceso."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-seongnam-moran-parking-single.webp"
-shareImage: "/images/og/covers/megabox-seongnam-moran-parking-single.jpg"
+cover: "/images/covers/megabox-seongnam-moran-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-seongnam-moran-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Seongnam Moran"
 coverCaption: "Muestra la entrada del día en taquilla, planta 9, para tener 3 h gratis desde el acceso."
@@ -67,7 +67,7 @@ Si entras a las 14:00, la gratuidad dura hasta las 17:00. Si prevés salir más 
 El tiempo que pases comiendo antes de la película también cuenta. Si vas a superar las tres horas, lleva la entrada del día a la planta 9 y pregunta por el recargo al validar el descuento. El cine indica pago con tarjeta.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" width="1280" height="720" alt="Desde 모란역, salida 4, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-seongnam-moran-parking-transit-en.webp" width="1280" height="720" alt="Desde 모란역, salida 4, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 모란역, salida 4, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Usa la salida 4 de Moran (모란역), línea 8 o Suin–Bundang. En fines de sem
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%84%B1%EB%82%A8%EB%AA%A8%EB%9E%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-seongnam-moran-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

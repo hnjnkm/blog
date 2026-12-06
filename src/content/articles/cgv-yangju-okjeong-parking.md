@@ -1,13 +1,13 @@
 ---
 title: "CGV 양주옥정 주차｜3시간 무료, 상영 15분 전부터 인증"
-description: "CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상영 15분 전부터 모바일 티켓이나 7층 판매기에서 인증할 수 있습니다."
-cardSummary: "CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상영 15분 전부터 모바일 티켓이나 7층 판매기에서 인증할 수 있습니다."
+description: "3시간 무료입니다. 상영 시작 15분 전부터 인증할 수 있습니다. 7층 티켓판매기에서 당일 티켓 바코드를 읽히거나, CGV 모바일 티켓 하단 ‘주차인증’ 메뉴를 선택합니다. 15시 상영이라면 14시 45분부터 인증이 가능합니다."
+cardSummary: "3시간 무료입니다. 씨네마엠디프라자 지하 1–3층을 이용합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-yangju-okjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-single.jpg"
+cover: "/images/covers/cgv-yangju-okjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-yangju-okjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 양주옥정 주차"
 coverCaption: "CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상영 15분 전부터 모바일 티켓이나 7층 판매기에서 인증할 수 있습니다."
@@ -81,13 +81,13 @@ CGV 양주옥정은 당일 관람 시 등록하면 3시간 무료입니다. 상�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0262001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%96%91%EC%A3%BC%EC%98%A5%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-yangju-okjeong-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4163000000&amp;cmd=searchMetroCenter">

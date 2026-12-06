@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Ansan Jungang – Hasta 3 horas gratis en Sinyang Plaza"
-description: "Valida la entrada en el mostrador o cafetería de la planta 9. Hasta tres horas gratis desde la entrada y 1.000 wones por cada 10 minutos extra."
+description: "Hasta tres horas gratis tras validar la entrada en la planta 9. Presenta la entrada del día en el mostrador o cafetería de la planta 9 y abona el exceso al salir."
 cardSummary: "Hasta tres horas gratis tras validar la entrada en la planta 9."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/megabox-ansan-jungang-parking.jpg"
+cover: "/images/covers/megabox-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Ansan Jungang"
 coverCaption: "Muestra la entrada del día en el mostrador o en la cafetería para tener hasta tres horas gratuitas desde que entra el coche."
@@ -67,7 +67,7 @@ Pasa por allí antes de volver al coche. La validación se hace arriba y el exce
 Si sales y vuelves más tarde, no cuentes con otras tres horas gratuitas. Según el cine, el garaje tiene pocas plazas y no anuncia otro aparcamiento asociado. Otra opción es caminar desde Jungang.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" width="1280" height="720" alt="Desde la salida 1 de 중앙역 son unos 500 m a pie, unos cinco minutos." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-ansan-jungang-parking-transit-en.webp" width="1280" height="720" alt="Desde la salida 1 de 중앙역 son unos 500 m a pie, unos cinco minutos." loading="lazy" decoding="async">
   <figcaption>Desde la salida 1 de 중앙역 son unos 500 m a pie, unos cinco minutos.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Si sales y vuelves más tarde, no cuentes con otras tres horas gratuitas. Según
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-ansan-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

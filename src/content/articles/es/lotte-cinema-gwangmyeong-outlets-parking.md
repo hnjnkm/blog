@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Gwangmyeong Outlets – 3 h gratis"
-description: "Con la entrada tienes 3 h desde el acceso. Una compra de ₩10.000 o más en Lotte Mall puede aumentar el total a 5 h. El exceso cuesta ₩500 por cada 10 minutos."
-cardSummary: "Con la entrada tienes 3 h desde el acceso. Una compra de ₩10.000 o más en Lotte Mall puede aumentar el total a 5 h."
+description: "Con la entrada tienes 3 h desde el acceso. Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda en 바로티켓."
+cardSummary: "Con la entrada tienes 3 h desde el acceso."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gwangmyeong Outlets"
 coverCaption: "Con la entrada tienes 3 h desde el acceso. Una compra de ₩10.000 o más en Lotte Mall puede aumentar el total a 5 h."
@@ -65,7 +65,7 @@ Escanea el código de la entrada impresa o abre 주차권 arriba a la izquierda 
 Con solo el descuento del cine, 3 h 20 min cuestan ₩1.000. Fuera de 10:30 a 21:00 se usa el ascensor exclusivo.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="Desde 광명역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit-en.webp" width="1280" height="720" alt="Desde 광명역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 광명역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ Desde la salida 1 de Gwangmyeong (광명역), ve al centro frente a Costco. Si e
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

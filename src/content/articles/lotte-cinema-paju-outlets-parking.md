@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 파주롯데아울렛 주차｜3시간 무료, 패션빌 B동 위치"
-description: "롯데시네마 파주롯데아울렛은 당일 관람 시 3시간 무료입니다. 패션빌 B동 지하 1–2층에 주차합니다."
-cardSummary: "롯데시네마 파주롯데아울렛은 당일 관람 시 3시간 무료입니다. 패션빌 B동 지하 1–2층에 주차합니다."
+description: "당일 영화 관람 시 3시간 무료입니다. 당일 예매 내역을 준비하면 인증 방법을 확인하기 쉽습니다."
+cardSummary: "당일 영화 관람 시 3시간 무료입니다. 당일 예매 내역을 준비하면 인증 방법을 확인하기 쉽습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-paju-outlets-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-paju-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-paju-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 파주롯데아울렛 주차"
 coverCaption: "롯데시네마 파주롯데아울렛은 당일 관람 시 3시간 무료입니다. 패션빌 B동 지하 1–2층에 주차합니다."
@@ -48,6 +48,11 @@ coverCaption: "롯데시네마 파주롯데아울렛은 당일 관람 시 3시�
 
 내비에 ‘롯데시네마 파주롯데아울렛’ 또는 ‘경기 파주시 문발로 284’를 입력합니다. 아울렛에 도착하면 ‘패션빌 B동’ 안내를 보고 지하 1–2층으로 들어갑니다.
 
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/lotte-cinema-paju-outlets.webp" width="940" height="627" alt="롯데시네마가 입점한 롯데프리미엄아울렛 파주점의 도로 쪽 외관입니다." loading="lazy" decoding="async">
+  <figcaption>롯데시네마가 입점한 롯데프리미엄아울렛 파주점의 도로 쪽 외관입니다. <span class="cinema-photo-credit"><a href="https://www.nculture.org/cul/localCultureDetail.do?contentType=G&amp;targetId=1562538">한국관광공사</a> · <a href="https://www.kogl.or.kr/info/license.do">공공누리 제1유형</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../images/cinema/outlets-validation.webp" width="1280" height="720" alt="당일 예매 내역을 준비하면 인증 방법을 확인하기 쉽습니다." loading="lazy" decoding="async">
   <figcaption>당일 예매 내역을 준비하면 인증 방법을 확인하기 쉽습니다.</figcaption>
@@ -81,11 +86,11 @@ coverCaption: "롯데시네마 파주롯데아울렛은 당일 관람 시 3시�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9113">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-outlets-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%8C%8C%EC%A3%BC%EB%A1%AF%EB%8D%B0%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-paju-outlets-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

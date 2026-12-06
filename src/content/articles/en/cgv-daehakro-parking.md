@@ -1,13 +1,13 @@
 ---
 title: "CGV Daehakro parking – ₩5,000 for 3 hours and tower restrictions"
-description: "Show your same-day cinema ticket and parking stub to the level 1 attendant for three hours at ₩5,000. Extra time costs ₩2,000 per 30 minutes."
+description: "Show your same-day cinema ticket and parking stub to the level 1 attendant for three hours at ₩5,000. The main facility is the parking tower at Fantagium (판타지움빌딩)."
 cardSummary: "Show your same-day cinema ticket and parking stub to the level 1 attendant for three hours at ₩5,000."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-daehakro-parking.webp"
-shareImage: "/images/og/covers/cgv-daehakro-parking.jpg"
+cover: "/images/covers/cgv-daehakro-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-daehakro-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Daehakro parking"
 coverCaption: "Show your same-day cinema ticket and parking stub to the level 1 attendant for three hours at ₩5,000."
@@ -67,7 +67,7 @@ After the film, head down to level 1 with the parking stub and the day’s movie
 The cinema gives large cars, SUVs, modified vehicles and some EVs as examples. The outside spaces are limited, and the guide gives no separate address or capacity. If your car is likely to be excluded, consider the short walk from Hyehwa Station.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-daehakro-transit.webp" width="1280" height="720" alt="From 혜화역 exit 4, the cinema is about one minute on foot." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-daehakro-parking-transit-en.webp" width="1280" height="720" alt="From 혜화역 exit 4, the cinema is about one minute on foot." loading="lazy" decoding="async">
   <figcaption>From 혜화역 exit 4, the cinema is about one minute on foot.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ The cinema gives large cars, SUVs, modified vehicles and some EVs as examples. T
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%8C%80%ED%95%99%EB%A1%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-daehakro-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Megabox 金浦汉江新城停车｜免费3小时，10层自助登记"
-description: "观影从入场起免费3小时。通过应用购票也要在10层的停车电脑登记。 超出3小时后，前30分钟2,000韩元，此后每10分钟1,000韩元。"
-cardSummary: "观影从入场起免费3小时。通过应用购票也要在10层的停车电脑登记。"
+description: "观影从入场起免费3小时。 进入10层影厅前，在停车电脑自助登记车辆。"
+cardSummary: "观影从入场起免费3小时。 进入10层影厅前，在停车电脑自助登记车辆。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 金浦汉江新城停车"
 coverCaption: "观影从入场起免费3小时。通过应用购票也要在10层的停车电脑登记。"
@@ -67,7 +67,7 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 停车3小时40分钟需付3,000韩元，含前30分钟2,000韩元和之后10分钟1,000韩元。立即重新进场不恢复免费额度。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" width="1280" height="720" alt="可乘81 · 21路，在구래동주민센터입구·계림M스퀘어站下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit-en.webp" width="1280" height="720" alt="可乘81 · 21路，在구래동주민센터입구·계림M스퀘어站下车。" loading="lazy" decoding="async">
   <figcaption>可乘81 · 21路，在구래동주민센터입구·계림M스퀘어站下车。</figcaption>
 </figure>
 
@@ -87,6 +87,6 @@ translationKey: "megabox-gimpo-hangang-new-town-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

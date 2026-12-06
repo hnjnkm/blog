@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Suwon Ingye – 4 horas gratis con validación en la planta 6"
-description: "La entrada de cine da cuatro horas gratis con autovalidación en el vestíbulo de la planta 6 antes de entrar en la sala. El exceso son 1.000 wones por cada 10 minutos. Si ves dos películas distintas seguidas, el máximo es de seis horas."
+description: "La entrada de cine da cuatro horas gratis con autovalidación en el vestíbulo de la planta 6 antes de entrar en la sala. El exceso son 1.000 wones por cada 10 minutos."
 cardSummary: "La entrada de cine da cuatro horas gratis con autovalidación en el vestíbulo de la planta 6 antes de entrar en la sala."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-ingye-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-ingye-parking.jpg"
+cover: "/images/covers/megabox-suwon-ingye-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-ingye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Suwon Ingye"
 coverCaption: "La entrada de cine da cuatro horas gratis con autovalidación en el vestíbulo de la planta 6 antes de entrar en la sala."
@@ -67,7 +67,7 @@ Si recoges las entradas o compras algo en la planta 4, deja tiempo para subir a 
 Cuenta la espera entre sesiones al estimar cuánto tiempo estará aparcado el coche. El cine no indica otro garaje con el mismo descuento si se llena el del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" width="1280" height="720" alt="Usa la salida 1 o 2 de 수원시청역, en la línea Suin–Bundang." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-suwon-ingye-parking-transit-en.webp" width="1280" height="720" alt="Usa la salida 1 o 2 de 수원시청역, en la línea Suin–Bundang." loading="lazy" decoding="async">
   <figcaption>Usa la salida 1 o 2 de 수원시청역, en la línea Suin–Bundang.</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ Cuenta la espera entre sesiones al estimar cuánto tiempo estará aparcado el co
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%9D%B8%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-suwon-ingye-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

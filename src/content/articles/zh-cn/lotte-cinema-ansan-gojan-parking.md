@@ -1,13 +1,13 @@
 ---
 title: "乐天影院安山古栈停车｜免费4小时，MK停车塔登记位置"
-description: "当天观影，从车辆入场起停车4小时免费。 超时首30分钟2,000韩元，之后每10分钟500韩元。"
-cardSummary: "当天观影，从车辆入场起停车4小时免费。"
+description: "当天观影，从车辆入场起停车4小时免费。 停在MK停车塔的车辆须在影院7楼BOX OFFICE自助机登记。"
+cardSummary: "当天观影，从车辆入场起停车4小时免费。 停在MK停车塔的车辆须在影院7楼BOX OFFICE自助机登记。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-gojan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-gojan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院安山古栈停车"
 coverCaption: "当天观影，从车辆入场起停车4小时免费。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-ansan-gojan-parking"
 楼内车库满位时，将导航目的地改为“MK주차타워”。如果改停别的收费车库，要分别核对计费和优惠。位于Daedong Joy World的乐天影院安山中央是另一家店。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" width="1280" height="720" alt="在안산문화의숲광장下车，朝赛百味方向步行约200米。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-parking-transit-en.webp" width="1280" height="720" alt="在안산문화의숲광장下车，朝赛百味方向步行约200米。" loading="lazy" decoding="async">
   <figcaption>在안산문화의숲광장下车，朝赛百味方向步行约200米。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ translationKey: "lotte-cinema-ansan-gojan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EA%B3%A0%EC%9E%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

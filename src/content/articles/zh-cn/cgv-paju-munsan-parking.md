@@ -1,13 +1,13 @@
 ---
 title: "CGV 坡州文山停车｜进场起免费3小时，App与售票机验证"
-description: "CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费停车3小时。超时每30分钟1,000韩元。"
-cardSummary: "CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费停车3小时。超时每30分钟1,000韩元。"
+description: "进场起免费3小时。 观影后用影院App或售票机验证。"
+cardSummary: "进场起免费3小时。 观影后用影院App或售票机验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 坡州文山停车"
 coverCaption: "CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费停车3小时。超时每30分钟1,000韩元。"
@@ -69,7 +69,7 @@ CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费�
 若14:00入场、接着看17:00的第二场，第二场开场时3小时免费时限已经用完。要停一整个下午，也可以考虑下文从文山站步行的路线。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit.webp" width="1280" height="720" alt="从문산역1号出口步行约1–3分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-munsan-parking-transit-en.webp" width="1280" height="720" alt="从문산역1号出口步行约1–3分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从문산역1号出口步行约1–3分钟可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV 坡州文山当天观影后可用App或售票机验证，从进场起免费�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

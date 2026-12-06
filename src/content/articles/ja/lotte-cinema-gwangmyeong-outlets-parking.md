@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ光明アウトレットの駐車場｜3時間無料・精算機の場所"
-description: "映画鑑賞で入庫から3時間無料です。ロッテモールで10,000ウォン以上購入すると最長5時間です。 超過は10分500ウォンです。"
-cardSummary: "映画鑑賞で入庫から3時間無料です。ロッテモールで10,000ウォン以上購入すると最長5時間です。"
+description: "映画鑑賞で入庫から3時間無料です。 地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。"
+cardSummary: "映画鑑賞で入庫から3時間無料です。 地下1階〜地上2階のエレベーター横で、紙の券の下部、またはアプリ바로티켓左上の주차권のバーコードを読み取ります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ光明アウトレットの駐車場"
 coverCaption: "映画鑑賞で入庫から3時間無料です。ロッテモールで10,000ウォン以上購入すると最長5時間です。"
@@ -65,7 +65,7 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 映画割引のみで3時間20分なら1,000ウォンです。10時30分〜21時以外は映画館専用のエレベーターを使います。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" width="1280" height="720" alt="광명역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit-en.webp" width="1280" height="720" alt="광명역の1番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>광명역の1番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -86,6 +86,6 @@ translationKey: "lotte-cinema-gwangmyeong-outlets-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

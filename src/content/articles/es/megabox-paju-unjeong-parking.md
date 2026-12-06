@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Megabox Paju Unjeong｜3 horas gratis y garaje detrás del cine"
-description: "Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícula en la taquilla de la planta 3."
-cardSummary: "Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícula en la taquilla de la planta 3."
+description: "Tres horas gratis desde la entrada. La taquilla está en la tercera planta."
+cardSummary: "Tres horas gratis desde la entrada. La taquilla está en la tercera planta."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/megabox-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/megabox-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Paju Unjeong"
 coverCaption: "Megabox Paju Unjeong da 3 horas gratis desde la entrada al registrar la matrícula en la taquilla de la planta 3."
@@ -48,6 +48,8 @@ Si entras a las 14:00, el tiempo gratuito termina a las 17:00. Si sales a las 17
 
 Introduce 경의로 989, Paju. La ficha oficial indica 320 plazas.
 
+Al buscar Paju Unjeong también aparecen el CGV de Starfield Village y el Lotte Cinema de Cheongam-ro. Comprueba que el destino indique 경의로 989 y busca el garaje detrás del cine.
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/mbunjeong-validation.webp" width="1280" height="720" alt="La taquilla está en la tercera planta." loading="lazy" decoding="async">
   <figcaption>La taquilla está en la tercera planta.</figcaption>
@@ -67,7 +69,7 @@ Da al personal la matrícula para que pueda localizarla y aplicar el descuento. 
 Si sales tarde o vas a tardar más de tres horas, consulta los carteles de salida y las tarifas del garaje. La sucursal indica autobuses desde la estación Yadang (야당역).
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-single.webp" width="1280" height="720" alt="Haz transbordo al autobús en 야당역." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="Haz transbordo al autobús en 야당역." loading="lazy" decoding="async">
   <figcaption>Haz transbordo al autobús en 야당역.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Si sales tarde o vas a tardar más de tres horas, consulta los carteles de salid
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0100">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

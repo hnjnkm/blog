@@ -1,13 +1,13 @@
 ---
 title: "Megabox 麻谷停车｜免费3小时，4层售票处验证"
-description: "在4层售票处验证后，从入场起免费停车3小时。 超时每10分钟500韩元，离场时结算。"
-cardSummary: "在4层售票处验证后，从入场起免费停车3小时。"
+description: "在4层售票处验证后，从入场起免费停车3小时。 先在4层售票处办理停车验证，离场时在自助机支付超时费用。"
+cardSummary: "在4层售票处验证后，从入场起免费停车3小时。 先在4层售票处办理停车验证，离场时在自助机支付超时费用。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
+cover: "/images/covers/megabox-magok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 麻谷停车"
 coverCaption: "在4层售票处验证后，从入场起免费停车3小时。"
@@ -67,7 +67,7 @@ translationKey: "megabox-magok-parking"
 从入场起停车3小时20分钟，验证后需付1,000韩元。影院未列出其他合作停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-magok-parking-transit.webp" width="1280" height="720" alt="从발산역9号出口步行约300米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-magok-parking-transit-en.webp" width="1280" height="720" alt="从발산역9号出口步行约300米可到达。" loading="lazy" decoding="async">
   <figcaption>从발산역9号出口步行约300米可到达。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "megabox-magok-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

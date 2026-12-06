@@ -1,13 +1,13 @@
 ---
 title: "Megabox 金井 AK Plaza 停车｜免费6小时与入口"
-description: "在预缴费机扫描电影票停车条码，入场起免费6小时，超时每10分钟500韩元。"
-cardSummary: "在预缴费机扫描电影票停车条码，入场起免费6小时，超时每10分钟500韩元。"
+description: "观影优惠从入场起免费6小时。 离场前在自助机扫描纸质票或手机票的停车条码。"
+cardSummary: "观影优惠从入场起免费6小时。 离场前在自助机扫描纸质票或手机票的停车条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-geumjeong-ak-plaza-parking.webp"
-shareImage: "/images/og/covers/megabox-geumjeong-ak-plaza-parking.jpg"
+cover: "/images/covers/megabox-geumjeong-ak-plaza-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-geumjeong-ak-plaza-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 金井 AK Plaza 停车"
 coverCaption: "在预缴费机扫描电影票停车条码，入场起免费6小时，超时每10分钟500韩元。"
@@ -67,7 +67,7 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 公共停车场是辨认路口的地标。要使用观影优惠，请停影院指引的楼内地下停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit.webp" width="1280" height="720" alt="从금정역2号出口步行约50米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-geumjeong-ak-plaza-parking-transit-en.webp" width="1280" height="720" alt="从금정역2号出口步行约50米可到达。" loading="lazy" decoding="async">
   <figcaption>从금정역2号出口步行约50米可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-geumjeong-ak-plaza-parking"
 从地铁1、4号线金井站（금정역）2号口过马路，可进AK Plaza一层。
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0035">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B8%88%EC%A0%95AK%ED%94%8C%EB%9D%BC%EC%9E%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-geumjeong-ak-plaza-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

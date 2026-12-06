@@ -1,13 +1,13 @@
 ---
 title: "메가박스 동탄역 주차｜4시간 할인, 지하 2층 상가 주차장"
-description: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
-cardSummary: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
+description: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 상영관으로 들어간 뒤 입장로 노트북으로 셀프 등록합니다."
+cardSummary: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 상영관으로 들어간 뒤 입장로 노트북으로 셀프 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-dongtan-station-parking.webp"
-shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+cover: "/images/covers/megabox-dongtan-station-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 동탄역 주차"
 coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등록하면 입차 기준 4시간 할인이 적용됩니다. 이후 10분당 1,000원입니다."
@@ -81,11 +81,11 @@ coverCaption: "상영관 입장 후 관람 전에 노트북으로 차량을 등�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

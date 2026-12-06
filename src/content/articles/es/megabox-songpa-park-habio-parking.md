@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Songpa Park Habio – 4 horas gratis, accesos 6 y 7"
-description: "Cada vehículo con entrada del día dispone de cuatro horas gratis desde la entrada. El exceso cuesta 500 wones por cada 10 minutos."
+description: "Cada vehículo con entrada del día dispone de cuatro horas gratis desde la entrada. Usa los sótanos 1 y 2 de Park Habio Prugio (파크하비오푸르지오)."
 cardSummary: "Cada vehículo con entrada del día dispone de cuatro horas gratis desde la entrada."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-songpa-park-habio-parking.webp"
-shareImage: "/images/og/covers/megabox-songpa-park-habio-parking.jpg"
+cover: "/images/covers/megabox-songpa-park-habio-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-songpa-park-habio-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Songpa Park Habio"
 coverCaption: "Cada vehículo con entrada del día dispone de cuatro horas gratis desde la entrada."
@@ -67,7 +67,7 @@ Aunque el personal haya comprobado la entrada, aún debes confirmar el vehículo
 El garaje puede estar concurrido los fines de semana y festivos. Si comes antes o esperas a alguien, incluye ese tiempo. Otra opción es caminar desde la salida 4 de Jangji.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" width="1280" height="720" alt="Desde la salida 4 de 장지역, dirígete al sótano 1 del edificio 204." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-songpa-park-habio-parking-transit-en.webp" width="1280" height="720" alt="Desde la salida 4 de 장지역, dirígete al sótano 1 del edificio 204." loading="lazy" decoding="async">
   <figcaption>Desde la salida 4 de 장지역, dirígete al sótano 1 del edificio 204.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ El garaje puede estar concurrido los fines de semana y festivos. Si comes antes 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%86%A1%ED%8C%8C%ED%8C%8C%ED%81%AC%ED%95%98%EB%B9%84%EC%98%A4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-songpa-park-habio-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

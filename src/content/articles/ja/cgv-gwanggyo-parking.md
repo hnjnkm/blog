@@ -1,13 +1,13 @@
 ---
 title: "CGV光教の駐車場｜3時間無料・夜間入口"
-description: "当日鑑賞後の認証で3時間無料です。2本観ても延長されません。 10分1,000ウォン、1日上限50,000ウォンです。30分以内の退出は無料です。"
-cardSummary: "当日鑑賞後の認証で3時間無料です。2本観ても延長されません。"
+description: "当日鑑賞後の認証で3時間無料です。 鑑賞後、10階の券売機かCGVアプリで認証します。"
+cardSummary: "当日鑑賞後の認証で3時間無料です。 鑑賞後、10階の券売機かCGVアプリで認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gwanggyo-parking.webp"
-shareImage: "/images/og/covers/cgv-gwanggyo-parking.jpg"
+cover: "/images/covers/cgv-gwanggyo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gwanggyo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV光教の駐車場"
 coverCaption: "当日鑑賞後の認証で3時間無料です。2本観ても延長されません。"
@@ -67,7 +67,7 @@ translationKey: "cgv-gwanggyo-parking"
 続けて2本見ても映画割引は3時間です。食事も含めて5時間滞在するなら、映画館の売店ではなく百貨店の利用店舗で、駐車割引の時間と併用条件を確認します。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" width="1280" height="720" alt="광교중앙역の4番出口から徒歩約740mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gwanggyo-parking-transit-en.webp" width="1280" height="720" alt="광교중앙역の4番出口から徒歩約740mです。" loading="lazy" decoding="async">
   <figcaption>광교중앙역の4番出口から徒歩約740mです。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "cgv-gwanggyo-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B4%91%EA%B5%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-gwanggyo-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

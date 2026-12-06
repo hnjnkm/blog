@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Suji | 3 h 30 min gratis y ascensor HALL5"
-description: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
-cardSummary: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
+description: "La entrada del día da 3 h 30 min gratis. Escanea el código de parking de la entrada física o móvil en el cajero."
+cardSummary: "La entrada del día da 3 h 30 min gratis. Escanea el código de parking de la entrada física o móvil en el cajero."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-suji-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+cover: "/images/covers/lotte-cinema-suji-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Suji | 3 h 30 min gratis y ascensor HALL5"
 coverCaption: "Con entrada del día tienes 3 h 30 min gratis. Escanea el código antes de salir. El exceso cuesta ₩500 por 10 min."
@@ -69,7 +69,7 @@ Al combinarlo con compras del centro comercial o del supermercado, el máximo es
 Si entras a las 14:00, solo con la entrada del cine tienes hasta las 17:30. Si vas a comer o comprar después, pregunta en cada comercio cómo se aplica su descuento y comprueba el importe final en el terminal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="Desde 성복역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit-en.webp" width="1280" height="720" alt="Desde 성복역, salida 1, sigue la señalización del cine." loading="lazy" decoding="async">
   <figcaption>Desde 성복역, salida 1, sigue la señalización del cine.</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ Si entras a las 14:00, solo con la entrada del cine tienes hasta las 17:30. Si v
 En fines de semana o festivos puedes ir por la salida 1 de Seongbok (성복역), conectada con el centro durante el horario comercial.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

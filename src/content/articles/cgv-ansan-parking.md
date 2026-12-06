@@ -1,13 +1,13 @@
 ---
 title: "CGV 안산 주차｜3시간 무료, 각 층 정산기와 A관 후문"
-description: "영화 티켓을 인증하면 3시간 무료입니다. 3시간 이후 10분당 1,100원입니다."
-cardSummary: "영화 티켓을 인증하면 3시간 무료입니다."
+description: "영화 티켓을 인증하면 3시간 무료입니다. 출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다."
+cardSummary: "영화 티켓을 인증하면 3시간 무료입니다. 출차 전에 주차한 층 정산기에서 종이표 하단 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-ansan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-ansan-parking-single.jpg"
+cover: "/images/covers/cgv-ansan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-ansan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 안산 주차"
 coverCaption: "영화 티켓을 인증하면 3시간 무료입니다."
@@ -86,6 +86,6 @@ NC백화점 지하 2–5층을 이용하며 영화관은 A관 6층입니다. 내
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%95%88%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-ansan-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

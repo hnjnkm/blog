@@ -1,13 +1,13 @@
 ---
 title: "メガボックス麻谷の駐車場｜3時間無料・4階窓口で認証"
-description: "4階の窓口で認証すると入庫から3時間無料です。 超過は10分500ウォンで、出庫時に支払います。"
-cardSummary: "4階の窓口で認証すると入庫から3時間無料です。"
+description: "4階の窓口で認証すると入庫から3時間無料です。 4階の窓口で認証します。"
+cardSummary: "4階の窓口で認証すると入庫から3時間無料です。 4階の窓口で認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-magok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-magok-parking-single.jpg"
+cover: "/images/covers/megabox-magok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-magok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス麻谷の駐車場"
 coverCaption: "4階の窓口で認証すると入庫から3時間無料です。"
@@ -67,7 +67,7 @@ translationKey: "megabox-magok-parking"
 入庫から3時間20分の駐車は、認証後1,000ウォンです。別の提携駐車場は案内されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-magok-parking-transit.webp" width="1280" height="720" alt="발산역の9番出口から徒歩約300mです。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-magok-parking-transit-en.webp" width="1280" height="720" alt="발산역の9番出口から徒歩約300mです。" loading="lazy" decoding="async">
   <figcaption>발산역の9番出口から徒歩約300mです。</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ translationKey: "megabox-magok-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%A7%88%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-magok-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

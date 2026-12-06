@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 광명아울렛 주차｜3시간 무료와 정산기 위치"
-description: "영화 관람 시 입차부터 3시간 무료입니다. 롯데몰 1만원 이상 구매 시 최대 5시간까지 가능합니다. 초과 10분당 500원입니다."
-cardSummary: "영화 관람 시 입차부터 3시간 무료입니다. 롯데몰 1만원 이상 구매 시 최대 5시간까지 가능합니다."
+description: "영화 관람 시 입차부터 3시간 무료입니다. 앱 바로티켓 왼쪽 위 ‘주차권’ 또는 종이 티켓 하단 바코드를 지하 1층–지상 2층 엘리베이터 옆 사전정산기에서 읽힙니다."
+cardSummary: "영화 관람 시 입차부터 3시간 무료입니다. 앱 바로티켓 왼쪽 위 ‘주차권’ 또는 종이 티켓 하단 바코드를 지하 1층–지상 2층 엘리베이터 옆 사전정산기에서 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광명아울렛 주차"
 coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 롯데몰 1만원 이상 구매 시 최대 5시간까지 가능합니다."
@@ -84,6 +84,6 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 롯데몰
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-gwangmyeong-outlets-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

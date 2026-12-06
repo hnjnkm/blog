@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Megabox Hwagok｜3 horas gratis y validación en la caseta de salida"
-description: "Megabox Hwagok da 3 horas gratis desde la entrada si validas en la caseta de la planta 1. Después, ₩2.000 cada 30 min."
-cardSummary: "Megabox Hwagok da 3 horas gratis desde la entrada si validas en la caseta de la planta 1. Después, ₩2.000 cada 30 min."
+description: "Tres horas gratis desde el acceso. Preséntala en la caseta de aparcamiento de la primera planta al salir con el coche."
+cardSummary: "Tres horas gratis desde el acceso. Usa el garaje subterráneo de Mega Square."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-hwagok-parking-single.webp"
-shareImage: "/images/og/covers/megabox-hwagok-parking-single.jpg"
+cover: "/images/covers/megabox-hwagok-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-hwagok-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Hwagok"
 coverCaption: "Megabox Hwagok da 3 horas gratis desde la entrada si validas en la caseta de la planta 1. Después, ₩2.000 cada 30 min."
@@ -67,7 +67,7 @@ El vestíbulo del cine está en la cuarta planta. Ten a mano la entrada antes de
 Ver dos películas sin mover el coche no amplía el tiempo gratis. Tampoco se combina con las ofertas de otros comercios del edificio.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-hwagok-parking-transit.webp" width="1280" height="720" alt="Desde 화곡역, salida 6, a unos 3 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-hwagok-parking-transit-en.webp" width="1280" height="720" alt="Desde 화곡역, salida 6, a unos 3 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 화곡역, salida 6, a unos 3 min a pie.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Ver dos películas sin mover el coche no amplía el tiempo gratis. Tampoco se co
 El cine recomienda el transporte público por el tamaño del garaje. La salida 6 de Hwagok (화곡역), línea 5, queda a unos tres minutos a pie.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0083">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%99%94%EA%B3%A1">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-hwagok-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

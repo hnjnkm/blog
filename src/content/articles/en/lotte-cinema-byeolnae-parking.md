@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Byeolnae parking｜3 hours free, Gate 2 and above-ground parking"
-description: "Lotte Cinema Byeolnae gives 3 hours free from entry with plate registration. Use Gate 2 on level 1."
-cardSummary: "Lotte Cinema Byeolnae gives 3 hours free from entry with plate registration. Use Gate 2 on level 1."
+description: "Up to three hours free from entry. Ask a staff member at the Sweet Shop."
+cardSummary: "Up to three hours free from entry. Ask a staff member at the Sweet Shop."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeolnae-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeolnae-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeolnae-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Byeolnae parking"
 coverCaption: "Lotte Cinema Byeolnae gives 3 hours free from entry with plate registration. Use Gate 2 on level 1."
@@ -69,7 +69,7 @@ The cinema itself provides up to three hours. Ask each shop what it offers befor
 Set your destination to 10 Byeollaejungang-ro and enter I Place through Gate 2 at ground level. At the B2 concessions counter, complete the vehicle registration before you head back to the exit lane.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit.webp" width="1280" height="720" alt="It is 5 min on foot from 별내역, exit 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-byeolnae-parking-transit-en.webp" width="1280" height="720" alt="It is 5 min on foot from 별내역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 5 min on foot from 별내역, exit 2.</figcaption>
 </figure>
 
@@ -83,16 +83,16 @@ Set your destination to 10 Byeollaejungang-ro and enter I Place through Gate 2 a
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3046">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%84%EB%82%B4">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-byeolnae-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 
 <a class="product-link-preview" href="../megabox-byeolnae-parking/">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-byeolnae-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Parking at the other Byeolnae cinema ↗</strong><span class="product-link-domain">juderoom.com</span></span>
 </a>

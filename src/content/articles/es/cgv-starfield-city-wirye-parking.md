@@ -1,13 +1,13 @@
 ---
 title: "Parking de CGV Starfield City Wirye | Gratis y ascensores nocturnos"
-description: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
-cardSummary: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
+description: "El parking es gratuito y no requiere validación. Para salir no hace falta escanear la entrada."
+cardSummary: "El parking es gratuito y no requiere validación. Para salir no hace falta escanear la entrada."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-starfield-city-wirye-parking.webp"
-shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking.jpg"
+cover: "/images/covers/cgv-starfield-city-wirye-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-starfield-city-wirye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de CGV Starfield City Wirye | Gratis y ascensores nocturnos"
 coverCaption: "El parking es gratuito y no requiere validación. Desde las 22:00, usa los ascensores 6 y 7 del vestíbulo 3 para B4–B6."
@@ -69,7 +69,7 @@ Para salir no hace falta escanear la entrada. Desde las 22:00, usa los ascensore
 La entrada principal y las puertas automáticas del parking abren a las 8:30, o 30 minutos antes si hay una sesión más temprana.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit.webp" width="1280" height="720" alt="Baja en 28532 si tomas el autobús 31 · 38 · 3217." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-starfield-city-wirye-parking-transit-en.webp" width="1280" height="720" alt="Baja en 28532 si tomas el autobús 31 · 38 · 3217." loading="lazy" decoding="async">
   <figcaption>Baja en 28532 si tomas el autobús 31 · 38 · 3217.</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ La entrada principal y las puertas automáticas del parking abren a las 8:30, o 
 Desde la parada 28532 hay alrededor de un minuto a pie, y desde la 28604, dos.
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0274001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0%EC%9C%84%EB%A1%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-starfield-city-wirye-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

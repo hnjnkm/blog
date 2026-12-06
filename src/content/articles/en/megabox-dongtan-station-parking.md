@@ -1,13 +1,13 @@
 ---
 title: "Megabox Dongtan Station parking | 4-hour discount in B2"
-description: "Register at the cinema before the film for a four-hour parking discount from entry. Overage costs ₩1,000 per 10 min."
-cardSummary: "Register at the cinema before the film for a four-hour parking discount from entry. Overage costs ₩1,000 per 10 min."
+description: "Register at the cinema before the film for a four-hour parking discount from entry. Search for 동탄역 메가박스 in navigation and use the B2 retail garage (상가 주차장)."
+cardSummary: "Register at the cinema before the film for a four-hour parking discount from entry."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-dongtan-station-parking.webp"
-shareImage: "/images/og/covers/megabox-dongtan-station-parking.jpg"
+cover: "/images/covers/megabox-dongtan-station-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-dongtan-station-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox Dongtan Station parking | 4-hour discount in B2"
 coverCaption: "Register at the cinema before the film for a four-hour parking discount from entry. Overage costs ₩1,000 per 10 min."
@@ -69,7 +69,7 @@ For parking refunds and operating enquiries, call the garage operator at 1899-72
 Follow the signs for the retail car park on B2 rather than relying on the station name. If you take the train on a busy weekend, the cinema lists Dongtan Station exit 4. If you plan to drive out and return, keep the one-hour re-entry rule in mind.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit.webp" width="1280" height="720" alt="Use GTX-A 동탄역, exit 4 for the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-dongtan-station-parking-transit-en.webp" width="1280" height="720" alt="Use GTX-A 동탄역, exit 4 for the cinema." loading="lazy" decoding="async">
   <figcaption>Use GTX-A 동탄역, exit 4 for the cinema.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ Follow the signs for the retail car park on B2 rather than relying on the statio
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0089">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%8F%99%ED%83%84%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-dongtan-station-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

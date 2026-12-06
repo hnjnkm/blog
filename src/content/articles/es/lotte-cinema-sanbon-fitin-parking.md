@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Sanbon FITIN – 3 h gratis y cajeros"
-description: "La entrada de cine da 3 h gratis desde el acceso. Las compras válidas en FITIN pueden ampliar el tiempo. El cine no publica la tarifa de exceso. Comprueba el saldo en el cajero antes de salir."
-cardSummary: "La entrada de cine da 3 h gratis desde el acceso. Las compras válidas en FITIN pueden ampliar el tiempo."
+description: "La entrada de cine da 3 h gratis desde el acceso. Paga antes de salir en el cajero junto a Angel-in-us (엔제리너스), en la planta 9, o junto a los ascensores de B1–B4."
+cardSummary: "La entrada de cine da 3 h gratis desde el acceso. Usa el aparcamiento de FITIN Sanbon."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Sanbon FITIN"
 coverCaption: "La entrada de cine da 3 h gratis desde el acceso. Las compras válidas en FITIN pueden ampliar el tiempo."
@@ -67,7 +67,7 @@ Puedes liquidar el aparcamiento junto a Angel-in-us en la planta 9 antes de volv
 Si entras a las 14:00, solo el descuento del cine cubre hasta las 17:00. Si vas a comer, consulta al local si se pueden combinar descuentos.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="Desde 산본역, salida 2, a unos 70 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit-en.webp" width="1280" height="720" alt="Desde 산본역, salida 2, a unos 70 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 산본역, salida 2, a unos 70 m a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Desde la salida 2 de Sanbon (산본역), camina unos 70 m hacia el cruce oeste. 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

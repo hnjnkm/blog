@@ -1,13 +1,13 @@
 ---
 title: "Megabox 美沙江边停车｜进场起免费3小时，4层登记车牌"
-description: "Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时。超时每10分钟500韩元。"
-cardSummary: "Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时。超时每10分钟500韩元。"
+description: "进场起免费3小时。 影厅在5层，登记在4层售票处。"
+cardSummary: "进场起免费3小时。 影厅在5层，登记在4层售票处。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-misa-riverside-parking-single.webp"
-shareImage: "/images/og/covers/megabox-misa-riverside-parking-single.jpg"
+cover: "/images/covers/megabox-misa-riverside-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-misa-riverside-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 美沙江边停车"
 coverCaption: "Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时。超时每10分钟500韩元。"
@@ -57,6 +57,8 @@ Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时�
 
 上楼观影前可以先向售票处提供车牌号码，并确认登记成功。未登记车辆不能享受影院停车优惠。
 
+如果已经到5楼影厅，回车库前先到4楼售票处确认登记。把车牌记在手机里，经过柜台时就能办理。
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/misa-overflow.webp" width="1280" height="720" alt="地铁5号线美沙站距影院步行约300米。" loading="lazy" decoding="async">
   <figcaption>地铁5号线美沙站距影院步行约300米。</figcaption>
@@ -67,7 +69,7 @@ Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时�
 分店提示车位有限，建议乘公共交通。官方未列出可享受观影优惠的备用停车场，停到其他车场时请查现场收费。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit.webp" width="1280" height="720" alt="从미사역步行约3分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-misa-riverside-parking-transit-en.webp" width="1280" height="720" alt="从미사역步行约3分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从미사역步行约3分钟可到达。</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Megabox 美沙江边在4层售票处登记车牌后，从进场起免费3小时�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0084">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-misa-riverside-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

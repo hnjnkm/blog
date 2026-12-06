@@ -1,13 +1,13 @@
 ---
 title: "메가박스 백석벨라시타 주차｜입차부터 4시간 무료, B503과 2층 태블릿"
-description: "메가박스 백석벨라시타는 2층 로비 태블릿에서 입장 전에 차량을 등록하면 입차부터 4시간 무료입니다. 이후 10분당 500원입니다."
-cardSummary: "메가박스 백석벨라시타는 2층 로비 태블릿에서 입장 전에 차량을 등록하면 입차부터 4시간 무료입니다. 이후 10분당 500원입니다."
+description: "입장 전 차량 등록 · 입차부터 4시간 무료입니다. 2층 로비 태블릿에서 셀프 주차 등록을 합니다."
+cardSummary: "입장 전 차량 등록 · 입차부터 4시간 무료입니다. 2층 로비 태블릿에서 셀프 주차 등록을 합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-baekseok-bellacitta-parking-single.webp"
-shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-single.jpg"
+cover: "/images/covers/megabox-baekseok-bellacitta-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-baekseok-bellacitta-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 백석벨라시타 주차"
 coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 입장 전에 차량을 등록하면 입차부터 4시간 무료입니다. 이후 10분당 500원입니다."
@@ -81,11 +81,11 @@ coverCaption: "메가박스 백석벨라시타는 2층 로비 태블릿에서 �
 지도에서 ‘강송로 33’을 확인합니다. 지하철로는 3호선 백석역 8번 출구가 공식 안내에 나와 있습니다.
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4104">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B0%B1%EC%84%9D%EB%B2%A8%EB%9D%BC%EC%8B%9C%ED%83%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-baekseok-bellacitta-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

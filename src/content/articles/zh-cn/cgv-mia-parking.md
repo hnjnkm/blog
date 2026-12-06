@@ -1,13 +1,13 @@
 ---
 title: "CGV 弥阿停车｜3小时3,000韩元，Trezio缴费位置"
-description: "在自助缴费机验证当天电影票后，停车3小时收费3,000韩元。 超时每10分钟1,500韩元。只来预订电影票的车辆须在9楼柜台验证，才可享受30分钟免费。"
-cardSummary: "在自助缴费机验证当天电影票后，停车3小时收费3,000韩元。"
+description: "在自助缴费机验证当天电影票后，停车3小时收费3,000韩元。 到9楼大厅上行扶梯旁或地下2层出口前的自助机验证当天电影票，用信用卡付款。"
+cardSummary: "在自助缴费机验证当天电影票后，停车3小时收费3,000韩元。 到9楼大厅上行扶梯旁或地下2层出口前的自助机验证当天电影票，用信用卡付款。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-mia-parking.webp"
-shareImage: "/images/og/covers/cgv-mia-parking.jpg"
+cover: "/images/covers/cgv-mia-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-mia-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 弥阿停车"
 coverCaption: "在自助缴费机验证当天电影票后，停车3小时收费3,000韩元。"
@@ -67,7 +67,7 @@ CGV 弥阿验证当天电影票后，停车3小时3,000韩元，超时每10分�
 一次入场不能叠加两场电影的停车优惠，也不能和商场其他商户的优惠同时使用。只来买票时，先到9楼柜台验证短时免费优惠。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-mia-transit.webp" width="1280" height="720" alt="4号线미아사거리역的3号口距Trezio商场步行不到1分钟。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-mia-parking-transit-en.webp" width="1280" height="720" alt="4号线미아사거리역的3号口距Trezio商场步行不到1分钟。" loading="lazy" decoding="async">
   <figcaption>4号线미아사거리역的3号口距Trezio商场步行不到1分钟。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGV 弥阿验证当天电影票后，停车3小时3,000韩元，超时每10分�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EB%AF%B8%EC%95%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-mia-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

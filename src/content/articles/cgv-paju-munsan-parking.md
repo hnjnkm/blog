@@ -1,13 +1,13 @@
 ---
 title: "CGV 파주문산 주차｜입차부터 3시간 무료, 앱·티켓판매기 인증"
-description: "CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 입차부터 3시간 무료입니다. 이후 30분당 1,000원입니다."
-cardSummary: "CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 입차부터 3시간 무료입니다. 이후 30분당 1,000원입니다."
+description: "입차부터 3시간 무료입니다. 당일 관람 후 티켓판매기나 CGV 앱에서 인증합니다."
+cardSummary: "입차부터 3시간 무료입니다. 당일 관람 후 티켓판매기나 CGV 앱에서 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-munsan-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-munsan-parking-single.jpg"
+cover: "/images/covers/cgv-paju-munsan-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-munsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 파주문산 주차"
 coverCaption: "CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 입차부터 3시간 무료입니다. 이후 30분당 1,000원입니다."
@@ -81,11 +81,11 @@ CGV 파주문산은 관람 당일 앱이나 티켓판매기에서 인증하면 �
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0148001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EB%AC%B8%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-paju-munsan-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

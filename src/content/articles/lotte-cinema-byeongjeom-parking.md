@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 병점 주차｜3시간 30분 무료, 8층 태블릿과 태안프라자 유료"
-description: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 당일 관람 시 3시간 30분 무료입니다. 태안프라자 제휴 주차는 종료됐습니다."
-cardSummary: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 당일 관람 시 3시간 30분 무료입니다. 태안프라자 제휴 주차는 종료됐습니다."
+description: "당일 관람·등록 · 3시간 30분 무료입니다. 씨네샤르망 A동 8층 홀에서 셀프 정산합니다."
+cardSummary: "당일 관람·등록 · 3시간 30분 무료입니다. 씨네샤르망 A동 8층 홀에서 셀프 정산합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-byeongjeom-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-byeongjeom-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-byeongjeom-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 병점 주차"
 coverCaption: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 당일 관람 시 3시간 30분 무료입니다. 태안프라자 제휴 주차는 종료됐습니다."
@@ -81,11 +81,11 @@ coverCaption: "롯데시네마 병점은 8층 홀에서 차량을 등록하면 �
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3017">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%B3%91%EC%A0%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-byeongjeom-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

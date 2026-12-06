@@ -1,13 +1,13 @@
 ---
 title: "CGV Paju Unjeong parking｜Up to 6 hours free and after-hours access via Hall C"
-description: "CGV Paju Unjeong offers up to 6 hours free after ticket validation. Use Hall C in Starfield Village’s main building."
-cardSummary: "CGV Paju Unjeong offers up to 6 hours free after ticket validation. Use Hall C in Starfield Village’s main building."
+description: "Mall allowance · Four hours free. Use the self-service machines in the basement after the film."
+cardSummary: "Mall allowance · Four hours free. Use the self-service machines in the basement after the film."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Paju Unjeong parking"
 coverCaption: "CGV Paju Unjeong offers up to 6 hours free after ticket validation. Use Hall C in Starfield Village’s main building."
@@ -67,7 +67,7 @@ Use the mobile or paper movie ticket to claim the extra two hours. Check that th
 Drivers can enter towards Village Central Hall C from one hour before the first screening. There is no exit time restriction. Pedestrians use the dedicated level 1 door between Gates 2 and 3. It opens one hour before the first film and closes 30 minutes after the last film ends.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="It is 7 min on foot from 운정역, exit 1." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="It is 7 min on foot from 운정역, exit 1." loading="lazy" decoding="async">
   <figcaption>It is 7 min on foot from 운정역, exit 1.</figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ Drivers can enter towards Village Central Hall C from one hour before the first 
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

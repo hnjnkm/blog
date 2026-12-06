@@ -1,13 +1,13 @@
 ---
 title: "메가박스 안성스타필드 주차｜무료, 조조·심야는 본관 지상 1층"
-description: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다. 운영사 주차 안내 기준 무료이며 별도 초과요금은 명시돼 있지 않습니다."
-cardSummary: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다."
+description: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다. 무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다."
+cardSummary: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다. 무료 주차장으로 영화표 인증이나 할인권 구매 안내는 없습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 안성스타필드 주차"
 coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이 무료입니다."
@@ -91,6 +91,6 @@ coverCaption: "스타필드 안성 주차장은 관람객 여부와 관계없이
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Sanbon FITIN parking – 3 hours free and pay station locations"
-description: "Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time. The cinema does not publish its overage rate. Check the balance at a pay station before leaving."
-cardSummary: "Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time."
+description: "Moviegoers get three hours free from arrival. Prepay beside Angel-in-us (엔제리너스) on level 9 or beside the lifts on B1–B4."
+cardSummary: "Moviegoers get three hours free from arrival. Use the FITIN Sanbon garage."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sanbon FITIN parking"
 coverCaption: "Moviegoers get three hours free from arrival. Eligible FITIN purchases can add time."
@@ -67,7 +67,7 @@ You can settle parking beside Angel-in-us on level 9 before returning to the car
 If you arrive at 2 p.m., the cinema allowance alone lasts until 5 p.m. Ask the shop about combining discounts if you plan to stay for a meal.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" width="1280" height="720" alt="It is 70 m on foot from 산본역, exit 2." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit-en.webp" width="1280" height="720" alt="It is 70 m on foot from 산본역, exit 2." loading="lazy" decoding="async">
   <figcaption>It is 70 m on foot from 산본역, exit 2.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Walk about 70 m from Sanbon Station (산본역) exit 2 toward the west junction.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

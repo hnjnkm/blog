@@ -1,13 +1,13 @@
 ---
 title: "CGV 坡州云井停车｜最多免费6小时，C HALL与非营业时间入口"
-description: "CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。影院入口在星空村主楼的 C HALL。"
-cardSummary: "CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。影院入口在星空村主楼的 C HALL。"
+description: "商场基础 · 免费4小时。 散场后到地下停车场自助缴费机验证。"
+cardSummary: "商场基础 · 免费4小时。 散场后到地下停车场自助缴费机验证。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-paju-unjeong-parking-single.webp"
-shareImage: "/images/og/covers/cgv-paju-unjeong-parking-single.jpg"
+cover: "/images/covers/cgv-paju-unjeong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-paju-unjeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 坡州云井停车"
 coverCaption: "CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。影院入口在星空村主楼的 C HALL。"
@@ -67,7 +67,7 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 车辆可在首场前一小时从主楼 C HALL 方向进车库，出场时间不受限。步行请走一层 GATE 2 和 3 之间的专用门，首场前一小时开放，末场结束半小时后关闭。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit.webp" width="1280" height="720" alt="从운정역1号出口步行约7分钟可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-paju-unjeong-parking-transit-en.webp" width="1280" height="720" alt="从운정역1号出口步行约7分钟可到达。" loading="lazy" decoding="async">
   <figcaption>从운정역1号出口步行约7分钟可到达。</figcaption>
 </figure>
 
@@ -81,12 +81,12 @@ CGV 坡州云井在地下缴费机验证电影票后最多免费停车6小时。
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0371001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8C%8C%EC%A3%BC%EC%9A%B4%EC%A0%95">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-paju-unjeong-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
 

@@ -1,13 +1,13 @@
 ---
 title: "CGV金浦の駐車場｜入庫から3時間無料、プンムの駐車階とアプリ認証"
-description: "CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料です。来館者は地下1〜2階に駐車します。"
-cardSummary: "CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料です。来館者は地下1〜2階に駐車します。"
+description: "入庫から3時間無料です。 5階の券売機かCGVモバイルチケットで認証します。"
+cardSummary: "入庫から3時間無料です。 5階の券売機かCGVモバイルチケットで認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV金浦の駐車場"
 coverCaption: "CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料です。来館者は地下1〜2階に駐車します。"
@@ -67,7 +67,7 @@ CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料
 再入庫した場合はもう一度認証ができます。館内の対象店舗で駐車割引を受けると、映画の3時間に店舗分の2時間を足して最大5時間です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-parking-transit.webp" width="1280" height="720" alt="풍무역の2番出口から徒歩約20分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-parking-transit-en.webp" width="1280" height="720" alt="풍무역の2番出口から徒歩約20分です。" loading="lazy" decoding="async">
   <figcaption>풍무역の2番出口から徒歩約20分です。</figcaption>
 </figure>
 
@@ -81,11 +81,11 @@ CGV金浦は5階券売機かアプリで認証すると入庫から3時間無料
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

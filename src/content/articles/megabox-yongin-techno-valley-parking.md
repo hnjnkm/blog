@@ -1,13 +1,13 @@
 ---
 title: "메가박스 용인테크노밸리 주차｜3시간 무료 등록, 평일 18시 이후·주말 조건"
-description: "메가박스 용인테크노밸리는 관람객이 매표소에서 주차 등록 시 3시간 무료입니다. 평일 18시 이후 입차와 주말·공휴일도 무료로 안내합니다."
-cardSummary: "메가박스 용인테크노밸리는 관람객이 매표소에서 주차 등록 시 3시간 무료입니다. 평일 18시 이후 입차와 주말·공휴일도 무료로 안내합니다."
+description: "영화 관람객 · 매표소에 등록하면 3시간 무료입니다. A동 지하 1층 영화관 매표소에서 주차 확인을 받습니다."
+cardSummary: "영화 관람객 · 매표소에 등록하면 3시간 무료입니다. A동 지하 1층 영화관 매표소에서 주차 확인을 받습니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-yongin-techno-valley-parking-single.webp"
-shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking-single.jpg"
+cover: "/images/covers/megabox-yongin-techno-valley-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-yongin-techno-valley-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 용인테크노밸리 주차"
 coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에서 주차 등록 시 3시간 무료입니다. 평일 18시 이후 입차와 주말·공휴일도 무료로 안내합니다."
@@ -80,11 +80,11 @@ coverCaption: "메가박스 용인테크노밸리는 관람객이 매표소에�
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4462">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%9A%A9%EC%9D%B8%ED%85%8C%ED%81%AC%EB%85%B8%EB%B0%B8%EB%A6%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/megabox-yongin-techno-valley-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

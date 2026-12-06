@@ -1,13 +1,13 @@
 ---
 title: "메가박스 수원인계 주차｜4시간 무료, 6층 인증과 연속 관람 6시간"
-description: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 영화 관람 차량은 4시간 무료입니다. 4시간 이후에는 10분당 1,000원입니다. 서로 다른 영화 두 편을 연속 관람하면 최대 6시간까지입니다."
-cardSummary: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 영화 관람 차량은 4시간 무료입니다."
+description: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 영화 관람 차량은 4시간 무료입니다. 6층 상영관에 들어가기 전 로비에서 셀프 인증합니다."
+cardSummary: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 영화 관람 차량은 4시간 무료입니다. 6층 상영관에 들어가기 전 로비에서 셀프 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-suwon-ingye-parking.webp"
-shareImage: "/images/og/covers/megabox-suwon-ingye-parking.jpg"
+cover: "/images/covers/megabox-suwon-ingye-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-suwon-ingye-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 수원인계 주차"
 coverCaption: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 영화 관람 차량은 4시간 무료입니다."
@@ -93,6 +93,6 @@ coverCaption: "6층 로비에서 상영관 입장 전에 셀프로 인증하면 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%88%98%EC%9B%90%EC%9D%B8%EA%B3%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-suwon-ingye-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

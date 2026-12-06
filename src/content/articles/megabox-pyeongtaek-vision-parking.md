@@ -1,13 +1,13 @@
 ---
 title: "메가박스 평택비전 주차｜4시간 무료, 10시 30분 전 애슐리 주차장"
-description: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 뉴코아와 애슐리 건물 주차장에 적용됩니다. 4시간 이후 10분당 1,000원입니다. 다른 할인과 합산해 하루 최대 5시간까지 가능합니다."
-cardSummary: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 뉴코아와 애슐리 건물 주차장에 적용됩니다."
+description: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 10층 영화관 매표소 태블릿에서 할인 등록합니다."
+cardSummary: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 10층 영화관 매표소 태블릿에서 할인 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongtaek-vision-parking-single.webp"
-shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-single.jpg"
+cover: "/images/covers/megabox-pyeongtaek-vision-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongtaek-vision-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 평택비전 주차"
 coverCaption: "매표소 태블릿에서 등록하면 입차부터 4시간 무료입니다. 뉴코아와 애슐리 건물 주차장에 적용됩니다."
@@ -84,6 +84,6 @@ coverCaption: "매표소 태블릿에서 등록하면 입차부터 4시간 무�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-pyeongtaek-vision-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

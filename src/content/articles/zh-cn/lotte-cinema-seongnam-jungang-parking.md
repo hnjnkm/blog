@@ -1,13 +1,13 @@
 ---
 title: "乐天影院城南中央停车｜新兴站免费3小时，结算后10分钟内离场"
-description: "验证当天电影票后，从车辆入场起免费3小时。 超时每10分钟700韩元。预缴费后超过10分钟才离场会产生附加费用。"
-cardSummary: "验证当天电影票后，从车辆入场起免费3小时。"
+description: "验证当天电影票后，从车辆入场起免费3小时。 散场后在8楼大厅，用预缴费机扫描纸质或电子电影票底部的停车条码。"
+cardSummary: "验证当天电影票后，从车辆入场起免费3小时。 散场后在8楼大厅，用预缴费机扫描纸质或电子电影票底部的停车条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-seongnam-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-seongnam-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院城南中央停车"
 coverCaption: "验证当天电影票后，从车辆入场起免费3小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-seongnam-jungang-parking"
 在楼内用餐或购物时，先向实际消费的商家确认并登记停车优惠，再扫描电影票。周末和公休日车位较紧，影院建议乘坐公共交通。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" width="1280" height="720" alt="从신흥역3号口直走约60米，右边就是Cinema Tower。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-parking-transit-en.webp" width="1280" height="720" alt="从신흥역3号口直走约60米，右边就是Cinema Tower。" loading="lazy" decoding="async">
   <figcaption>从신흥역3号口直走约60米，右边就是Cinema Tower。</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ translationKey: "lotte-cinema-seongnam-jungang-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%B1%EB%82%A8%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 산본피트인 주차｜3시간 무료, 9층과 지하 정산기"
-description: "영화 관람 시 입차부터 3시간 무료입니다. 피트인 매장 구매 혜택을 조건에 따라 합산할 수 있습니다. 영화 할인 이후의 초과 요율은 공식 극장 안내에 표시돼 있지 않습니다. 출차 전 정산기에서 금액을 확인합니다."
-cardSummary: "영화 관람 시 입차부터 3시간 무료입니다. 피트인 매장 구매 혜택을 조건에 따라 합산할 수 있습니다."
+description: "영화 관람 시 입차부터 3시간 무료입니다. 9층 엔제리너스 옆이나 지하 1–4층 엘리베이터 옆 무인정산기에서 사전 정산합니다."
+cardSummary: "영화 관람 시 입차부터 3시간 무료입니다. 9층 엔제리너스 옆이나 지하 1–4층 엘리베이터 옆 무인정산기에서 사전 정산합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-sanbon-fitin-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sanbon-fitin-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 산본피트인 주차"
 coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인 매장 구매 혜택을 조건에 따라 합산할 수 있습니다."
@@ -86,6 +86,6 @@ coverCaption: "영화 관람 시 입차부터 3시간 무료입니다. 피트인
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%82%B0%EB%B3%B8%ED%94%BC%ED%8A%B8%EC%9D%B8">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-sanbon-fitin-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

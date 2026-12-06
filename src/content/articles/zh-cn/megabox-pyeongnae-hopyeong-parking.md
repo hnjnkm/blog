@@ -1,13 +1,13 @@
 ---
 title: "Megabox 坪内好坪站停车｜凭纸质电影票免费3小时"
-description: "离场时验证纸质电影票，可从入场起免费停车3小时。 超过3小时后，每10分钟500韩元。"
-cardSummary: "离场时验证纸质电影票，可从入场起免费停车3小时。"
+description: "离场时验证纸质电影票，可从入场起免费停车3小时。 在售票机或售票处打印纸质票，再在出口缴费机扫描票底条码。"
+cardSummary: "离场时验证纸质电影票，可从入场起免费停车3小时。 在售票机或售票处打印纸质票，再在出口缴费机扫描票底条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-pyeongnae-hopyeong-parking.webp"
-shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking.jpg"
+cover: "/images/covers/megabox-pyeongnae-hopyeong-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-pyeongnae-hopyeong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 坪内好坪站停车"
 coverCaption: "离场时验证纸质电影票，可从入场起免费停车3小时。"
@@ -67,7 +67,7 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 用手机订票后先在影院取纸质票，再下楼缴费。还要在同一栋楼用餐时，可先比较两种优惠的时长，因为影院和商户优惠不能叠加。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" width="1280" height="720" alt="从평내호평역1号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit-en.webp" width="1280" height="720" alt="从평내호평역1号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从평내호평역1号出口前往影院。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "megabox-pyeongnae-hopyeong-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%ED%8F%89%EB%82%B4%ED%98%B8%ED%8F%89%EC%97%AD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-pyeongnae-hopyeong-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

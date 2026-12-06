@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Ansan Gojan parking – 4 hours free and MK Parking Tower"
-description: "Same-day moviegoers get four hours free from the time they enter. The first 30 minutes beyond the allowance cost ₩2,000, followed by ₩500 per 10 minutes."
+description: "Same-day moviegoers get four hours free from the time they enter. If you use MK Parking Tower, register at the BOX OFFICE kiosk on level 7 of the cinema building."
 cardSummary: "Same-day moviegoers get four hours free from the time they enter."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-ansan-gojan-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking.jpg"
+cover: "/images/covers/lotte-cinema-ansan-gojan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-ansan-gojan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Ansan Gojan parking"
 coverCaption: "Same-day moviegoers get four hours free from the time they enter."
@@ -67,7 +67,7 @@ If your screening was on level 4 and you parked at the tower, go up to level 7 b
 Set your destination to MK주차타워 if you cannot find a space beneath the cinema. If choosing another paid garage, check that operator’s own terms. Lotte Cinema Ansan Jungang is a different location, in Daedong Joy World.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" width="1280" height="720" alt="Walk about 200 m towards Subway from 안산문화의숲광장." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-ansan-gojan-parking-transit-en.webp" width="1280" height="720" alt="Walk about 200 m towards Subway from 안산문화의숲광장." loading="lazy" decoding="async">
   <figcaption>Walk about 200 m towards Subway from 안산문화의숲광장.</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ Set your destination to MK주차타워 if you cannot find a space beneath the ci
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%95%88%EC%82%B0%EA%B3%A0%EC%9E%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-ansan-gojan-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

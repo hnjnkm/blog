@@ -1,13 +1,13 @@
 ---
 title: "CGV 평택 주차｜4시간 평일 1,000원·주말 2,000원, 영업시간 외 요금"
-description: "AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000원, 주말 2,000원입니다. 영업시간 외는 조건이 다릅니다. 모든 시간대에서 4시간 초과분은 10분당 500원입니다."
-cardSummary: "AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000원, 주말 2,000원입니다. 영업시간 외는 조건이 다릅니다."
+description: "AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000원, 주말 2,000원입니다. 출차 전에 무인정산기에서 영화 티켓을 인증합니다."
+cardSummary: "AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000원, 주말 2,000원입니다. 출차 전에 무인정산기에서 영화 티켓을 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pyeongtaek-parking-single.webp"
-shareImage: "/images/og/covers/cgv-pyeongtaek-parking-single.jpg"
+cover: "/images/covers/cgv-pyeongtaek-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pyeongtaek-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 평택 주차"
 coverCaption: "AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000원, 주말 2,000원입니다. 영업시간 외는 조건이 다릅니다."
@@ -43,6 +43,11 @@ AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000�
 ## ② 주차장과 영화관 동선
 
 영업시간에는 지상 3–5층을 이용합니다. 영업시간 밖에는 4층에 대고 올라온 방향의 동쪽 출입구로 들어갑니다. 영화관은 8층입니다. 영업시간 외 차량 방문은 4층 동쪽 출입구와 내부 엘리베이터를 이용합니다.
+
+<figure class="cinema-venue-photo">
+  <img src="../../images/cinema/photos/cgv-pyeongtaek.webp" width="640" height="480" alt="CGV 평택이 입점한 평택역·AK플라자 건물의 외관입니다. 2010년 촬영 사진입니다." loading="lazy" decoding="async">
+  <figcaption>CGV 평택이 입점한 평택역·AK플라자 건물의 외관입니다. 2010년 촬영 사진입니다. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Korail_Gyeongbu_Line_Pyeongtaek_Station1.jpg">안철수영 / Wikimedia Commons</a> · Public domain</span></figcaption>
+</figure>
 
 <figure class="section-illustration">
   <img src="../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="출차 전에 무인정산기에서 영화 티켓을 인증합니다." loading="lazy" decoding="async">
@@ -84,6 +89,6 @@ AK플라자 영업시간 안에 티켓을 인증하면 4시간에 평일 1,000�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8F%89%ED%83%9D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-pyeongtaek-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

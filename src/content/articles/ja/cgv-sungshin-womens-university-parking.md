@@ -1,13 +1,13 @@
 ---
 title: "CGV誠信女子大入口の駐車場｜3時間3,000ウォン・地下3・4階で精算"
-description: "当日の映画チケットのバーコードを認証すると3時間3,000ウォンです。 超過は10分ごとに1,000ウォンです。入庫から20分以内に出庫する場合は別の無料枠があります。"
-cardSummary: "当日の映画チケットのバーコードを認証すると3時間3,000ウォンです。"
+description: "当日の映画チケットのバーコードを認証すると3時間3,000ウォンです。 鑑賞後に地下3・4階の無人精算機で紙またはモバイルのチケットを読み取らせます。"
+cardSummary: "当日の映画チケットのバーコードを認証すると3時間3,000ウォンです。 鑑賞後に地下3・4階の無人精算機で紙またはモバイルのチケットを読み取らせます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sungshin-womens-university-parking.webp"
-shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking.jpg"
+cover: "/images/covers/cgv-sungshin-womens-university-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sungshin-womens-university-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV誠信女子大入口の駐車場"
 coverCaption: "当日の映画チケットのバーコードを認証すると3時間3,000ウォンです。"
@@ -67,7 +67,7 @@ CGV誠信女子大入口では、映画チケットの認証で3時間3,000ウ�
 すでに一緒に予約した場合は、駐車場へ戻る前に映画館で2台の認証方法を確認します。両方の車両番号を用意しておくとスムーズです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" width="1280" height="720" alt="성신여대입구역の1番または2番出口を利用します。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sungshin-womens-university-parking-transit-en.webp" width="1280" height="720" alt="성신여대입구역の1番または2番出口を利用します。" loading="lazy" decoding="async">
   <figcaption>성신여대입구역の1番または2番出口を利用します。</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ CGV誠信女子大入口では、映画チケットの認証で3時間3,000ウ�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%EC%9E%85%EA%B5%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sungshin-womens-university-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

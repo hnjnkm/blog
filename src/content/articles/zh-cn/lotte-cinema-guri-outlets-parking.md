@@ -1,13 +1,13 @@
 ---
 title: "乐天影院九里奥特莱斯停车｜地下2至5层免费3小时"
-description: "当天观影可在地下2至5层免费停车3小时。用票上的条码结算，超时每10分钟500韩元。"
-cardSummary: "当天观影可在地下2至5层免费停车3小时。用票上的条码结算，超时每10分钟500韩元。"
+description: "当天观影可在地下2至5层免费停车3小时。 使用手机바로티켓或纸质电影票底部的停车条码。"
+cardSummary: "当天观影可在地下2至5层免费停车3小时。 使用手机바로티켓或纸质电影票底部的停车条码。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-guri-outlets-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking.jpg"
+cover: "/images/covers/lotte-cinema-guri-outlets-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-guri-outlets-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院九里奥特莱斯停车"
 coverCaption: "当天观影可在地下2至5层免费停车3小时。用票上的条码结算，超时每10分钟500韩元。"
@@ -71,7 +71,7 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 室外、停车塔、市场及超市停车场均不参加优惠。与奥特莱斯消费优惠叠加，最多免费6小时。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit.webp" width="1280" height="720" alt="从동구릉역4号出口前往影院。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-guri-outlets-parking-transit-en.webp" width="1280" height="720" alt="从동구릉역4号出口前往影院。" loading="lazy" decoding="async">
   <figcaption>从동구릉역4号出口前往影院。</figcaption>
 </figure>
 
@@ -86,11 +86,11 @@ translationKey: "lotte-cinema-guri-outlets-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3026">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B5%AC%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-guri-outlets-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV書峴の駐車場｜3時間無料・1日1回"
-description: "当日の映画鑑賞後に認証すると3時間無料です。1日1回までです。 超過は15分2,000ウォンです。"
-cardSummary: "当日の映画鑑賞後に認証すると3時間無料です。1日1回までです。"
+description: "当日の映画鑑賞後に認証すると3時間無料です。 CGVアプリのモバイル券または券売機でセルフ認証します。"
+cardSummary: "当日の映画鑑賞後に認証すると3時間無料です。 CGVアプリのモバイル券または券売機でセルフ認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-seohyeon-parking.webp"
-shareImage: "/images/og/covers/cgv-seohyeon-parking.jpg"
+cover: "/images/covers/cgv-seohyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-seohyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV書峴の駐車場"
 coverCaption: "当日の映画鑑賞後に認証すると3時間無料です。1日1回までです。"
@@ -67,7 +67,7 @@ CGVアプリのモバイル券または券売機でセルフ認証します。
 認証後に3時間30分停めると4,000ウォンです。建物全体で認められる割引も最長3時間です。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" width="1280" height="720" alt="서현역の5番出口から徒歩約5分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-seohyeon-parking-transit-en.webp" width="1280" height="720" alt="서현역の5番出口から徒歩約5分です。" loading="lazy" decoding="async">
   <figcaption>서현역の5番出口から徒歩約5分です。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ CGVアプリのモバイル券または券売機でセルフ認証します。
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-seohyeon-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

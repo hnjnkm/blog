@@ -1,13 +1,13 @@
 ---
 title: "Aparcamiento en Megabox Gwangmyeong Soha｜4 horas gratis y ascensor D14"
-description: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
-cardSummary: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
+description: "Cuatro horas gratis. Haz el registro en B1 antes de entrar en la sala."
+cardSummary: "Cuatro horas gratis. Haz el registro en B1 antes de entrar en la sala."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gwangmyeong-soha-parking.webp"
-shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking.jpg"
+cover: "/images/covers/megabox-gwangmyeong-soha-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gwangmyeong-soha-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Aparcamiento en Megabox Gwangmyeong Soha"
 coverCaption: "Megabox Gwangmyeong Soha ofrece 4 horas gratis al registrarte en el vestíbulo. El exceso cuesta ₩1.000 por cada 30 min."
@@ -66,8 +66,10 @@ Usa la opción 셀프 주차 등록 en la tableta del vestíbulo. Ten a mano la 
 
 Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejaste el coche. El cine no indica un aparcamiento alternativo con el mismo descuento.
 
+La salida de las salas te deja en el sótano 2. Si aparcaste cerca de D14, baja al sótano 3 o 4. El vestíbulo por el que entraste está en el sótano 1.
+
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-single.webp" width="1280" height="720" alt="Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-gwangmyeong-soha-parking-transit-en.webp" width="1280" height="720" alt="Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크." loading="lazy" decoding="async">
   <figcaption>Desde 석수역중앙, toma el autobús 101 hasta 광명테크노파크.</figcaption>
 </figure>
 
@@ -81,11 +83,11 @@ Se entra a las salas desde B1 y se sale por B2. Comprueba la planta donde dejast
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0053">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B4%91%EB%AA%85%EC%86%8C%ED%95%98">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-gwangmyeong-soha-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

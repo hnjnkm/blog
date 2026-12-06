@@ -1,13 +1,13 @@
 ---
 title: "CGV Pyeongtaek parking – 4 hours for ₩1,000 on weekdays or ₩2,000 on weekends"
-description: "During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation. After-hours rates differ. In all cases, time beyond four hours is ₩500 per 10 minutes."
-cardSummary: "CGV Pyeongtaek parking – 4 hours for ₩1,000 on weekdays or ₩2,000 on weekends"
+description: "During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation. Validate the ticket at a self-service pay station."
+cardSummary: "During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-pyeongtaek-parking-single.webp"
-shareImage: "/images/og/covers/cgv-pyeongtaek-parking-single.jpg"
+cover: "/images/covers/cgv-pyeongtaek-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-pyeongtaek-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Pyeongtaek parking"
 coverCaption: "During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weekends with validation. After-hours rates differ."
@@ -46,6 +46,11 @@ During AK Plaza hours, four hours cost ₩1,000 on weekdays or ₩2,000 on weeke
 
 Use levels 3–5 during retail hours. Outside them, park on level 4 and use the east entrance near the ramp you came up. The cinema is on level 8. When driving in after hours, use the east entrance on level 4 and the indoor lift.
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/cgv-pyeongtaek.webp" width="640" height="480" alt="The joint Pyeongtaek Station and AK Plaza building, which houses CGV Pyeongtaek, photographed in 2010." loading="lazy" decoding="async">
+  <figcaption>The joint Pyeongtaek Station and AK Plaza building, which houses CGV Pyeongtaek, photographed in 2010. <span class="cinema-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Korail_Gyeongbu_Line_Pyeongtaek_Station1.jpg">안철수영 / Wikimedia Commons</a> · Public domain</span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="Validate the ticket at a self-service pay station." loading="lazy" decoding="async">
   <figcaption>Validate the ticket at a self-service pay station.</figcaption>
@@ -65,7 +70,7 @@ Validate the ticket at a self-service pay station. If the level 3 or 5 exit is c
 For exit before 10:30 a.m. or entry after the specified evening cutoff, four hours are free Mon–Fri or ₩1,000 Sat–Sun and holidays. Evening cutoffs are 8 p.m. Mon–Thu and Sun, 9 p.m. Fri–Sat and holidays. A 4-hour-20-minute weekday stay at the retail-hours rate costs ₩2,000.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" width="1280" height="720" alt="From 평택역, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-pyeongtaek-parking-transit-en.webp" width="1280" height="720" alt="From 평택역, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 평택역, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -86,6 +91,6 @@ Pyeongtaek Station (평택역) on Line 1 connects to the building. On foot after
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8F%89%ED%83%9D">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-pyeongtaek-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

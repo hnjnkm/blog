@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
-description: "Valida la entrada del día para tener 3 h gratis desde el acceso y pagar ₩1.000 por 10 min extra. El acceso temprano depende del día."
-cardSummary: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
+description: "Valida la entrada del día para tener 3 h gratis desde el acceso. Tras la película, valida la entrada del día en el cajero antes de salir."
+cardSummary: "Valida la entrada del día para tener 3 h gratis desde el acceso."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-namyangju-space-one-parking.webp"
-shareImage: "/images/og/covers/megabox-namyangju-space-one-parking.jpg"
+cover: "/images/covers/megabox-namyangju-space-one-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-namyangju-space-one-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
 coverCaption: "Parking de Megabox Namyangju SPACE ONE | 3 h gratis y acceso matinal"
@@ -69,7 +69,7 @@ Pon 다산순환로 50 en el navegador. Entre las 10:30 y las 21:00, sigue la se
 La zona recomendada cambia entre una sesión matinal de fin de semana y una visita después de las 21:00. Para la primera, calcula el paseo hasta la puerta 4 de SPACE A. Para la segunda, toma como referencia el vestíbulo 1 de la zona M del sótano.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="Desde 다산역, salida 2, a unos 13 min a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit-en.webp" width="1280" height="720" alt="Desde 다산역, salida 2, a unos 13 min a pie." loading="lazy" decoding="async">
   <figcaption>Desde 다산역, salida 2, a unos 13 min a pie.</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ La zona recomendada cambia entre una sesión matinal de fin de semana y una visi
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%82%A8%EC%96%91%EC%A3%BC%ED%98%84%EB%8C%80%EC%95%84%EC%9A%B8%EB%A0%9B%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

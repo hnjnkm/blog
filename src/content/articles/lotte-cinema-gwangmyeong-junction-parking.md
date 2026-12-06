@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 광명사거리 주차｜3시간 무료, 크로앙스 주차권 지참"
-description: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다. 3시간 이후 30분당 2,000원입니다."
-cardSummary: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다."
+description: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다. 주차권을 챙겨 당일 영화표와 함께 제시합니다."
+cardSummary: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다. 주차권을 챙겨 당일 영화표와 함께 제시합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gwangmyeong-junction-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 광명사거리 주차"
 coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 무료입니다."
@@ -84,6 +84,6 @@ coverCaption: "당일 관람 티켓과 주차권을 함께 제시하면 3시간 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B4%91%EB%AA%85%28%EA%B4%91%EB%AA%85%EC%82%AC%EA%B1%B0%EB%A6%AC%29">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-gwangmyeong-junction-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

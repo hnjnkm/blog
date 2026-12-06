@@ -1,13 +1,13 @@
 ---
 title: "CGV 상봉 주차｜3시간 2,000원, 듀오트리스 지하 주차와 카드 결제"
-description: "당일 영화표를 사전정산기에 인증하면 3시간에 2,000원입니다. 초과 10분당 700원입니다. 다른 매장 할인과 합산되지 않습니다."
-cardSummary: "당일 영화표를 사전정산기에 인증하면 3시간에 2,000원입니다."
+description: "당일 영화표를 사전정산기에 인증하면 3시간에 2,000원입니다. 지하 2층 CGV 로비 또는 지하 3층 하행 에스컬레이터 쪽 출구에서 티켓을 인증하고, 출차할 때 카드로 결제합니다."
+cardSummary: "당일 영화표를 사전정산기에 인증하면 3시간에 2,000원입니다. 지하 2층 CGV 로비 또는 지하 3층 하행 에스컬레이터 쪽 출구에서 티켓을 인증하고, 출차할 때 카드로 결제합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sangbong-parking.webp"
-shareImage: "/images/og/covers/cgv-sangbong-parking.jpg"
+cover: "/images/covers/cgv-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 상봉 주차"
 coverCaption: "당일 영화표를 사전정산기에 인증하면 3시간에 2,000원입니다."
@@ -92,6 +92,6 @@ CGV 상봉 주차는 당일 영화표를 인증하면 3시간에 2,000원입니�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/cgv-sangbong-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 시흥장현 주차｜3시간 무료, 플랑드르 A게이트와 사전 등록"
-description: "롯데시네마 시흥장현은 영화 보기 전에 주차 등록을 하면 3시간 무료입니다. 플랑드르 지하 진입 후 오른쪽 A게이트 쪽에 주차하면 편합니다."
-cardSummary: "롯데시네마 시흥장현은 영화 보기 전에 주차 등록을 하면 3시간 무료입니다. 플랑드르 지하 진입 후 오른쪽 A게이트 쪽에 주차하면 편합니다."
+description: "3시간 무료입니다. 영화 보기 전에 사전 등록을 끝냅니다. 6층 영화관에 도착하면 입장 전에 주차 등록 위치를 확인합니다."
+cardSummary: "3시간 무료입니다. 영화 보기 전에 사전 등록을 끝냅니다. 6층 영화관에 도착하면 입장 전에 주차 등록 위치를 확인합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-siheung-janghyeon-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-siheung-janghyeon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 시흥장현 주차"
 coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등록을 하면 3시간 무료입니다. 플랑드르 지하 진입 후 오른쪽 A게이트 쪽에 주차하면 편합니다."
@@ -79,11 +79,11 @@ coverCaption: "롯데시네마 시흥장현은 영화 보기 전에 주차 등�
 </table>
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3049">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%9D%A5%EC%9E%A5%ED%98%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/lotte-cinema-siheung-janghyeon-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

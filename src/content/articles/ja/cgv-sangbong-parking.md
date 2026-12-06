@@ -1,13 +1,13 @@
 ---
 title: "CGV上鳳の駐車場｜3時間2,000ウォン・デュオトリス地下"
-description: "当日の映画チケットを認証すると3時間2,000ウォンです。 超過は10分ごとに700ウォンです。ほかの店舗割引とは併用できません。"
-cardSummary: "当日の映画チケットを認証すると3時間2,000ウォンです。"
+description: "当日の映画チケットを認証すると3時間2,000ウォンです。 地下2階の映画館ロビー、または地下3階の下りエスカレーター側出口で認証し、出庫時にカードで支払います。"
+cardSummary: "当日の映画チケットを認証すると3時間2,000ウォンです。 地下2階の映画館ロビー、または地下3階の下りエスカレーター側出口で認証し、出庫時にカードで支払います。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-sangbong-parking.webp"
-shareImage: "/images/og/covers/cgv-sangbong-parking.jpg"
+cover: "/images/covers/cgv-sangbong-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-sangbong-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV上鳳の駐車場"
 coverCaption: "当日の映画チケットを認証すると3時間2,000ウォンです。"
@@ -67,7 +67,7 @@ CGV上鳳では当日券の認証で3時間2,000ウォンです。デュオト�
 近隣店舗と映画館の割引は合算できません。混雑を避けるなら、忘憂駅1番出口から徒歩約3分です。満車時の提携駐車場は公式案内に記載されていません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-sangbong-transit.webp" width="1280" height="720" alt="망우역1番出口から映画館まで徒歩約3分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-sangbong-parking-transit-en.webp" width="1280" height="720" alt="망우역1番出口から映画館まで徒歩約3分です。" loading="lazy" decoding="async">
   <figcaption>망우역1番出口から映画館まで徒歩約3分です。</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ CGV上鳳では当日券の認証で3時間2,000ウォンです。デュオト�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%83%81%EB%B4%89">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-sangbong-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVERマップで場所を確認 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

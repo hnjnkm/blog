@@ -1,13 +1,13 @@
 ---
 title: "CGV金浦ウンヤンの駐車場｜3時間無料・7階で認証・再入庫の条件"
-description: "CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3時間無料です。超過は30分ごとに1,500ウォンです。"
-cardSummary: "CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3時間無料です。超過は30分ごとに1,500ウォンです。"
+description: "3時間無料です。 7階のエレベーターを降りて左側にあります。"
+cardSummary: "3時間無料です。 7階のエレベーターを降りて左側にあります。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-unyang-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-unyang-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-unyang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV金浦ウンヤンの駐車場"
 coverCaption: "CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3時間無料です。超過は30分ごとに1,500ウォンです。"
@@ -69,7 +69,7 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
 途中で車を出すと2回目の無料認証は受けられません。館内の他店との駐車割引の合算もできません。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit.webp" width="1280" height="720" alt="운양역の1 · 2番出口から徒歩約3分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-gimpo-unyang-parking-transit-en.webp" width="1280" height="720" alt="운양역の1 · 2番出口から徒歩約3分です。" loading="lazy" decoding="async">
   <figcaption>운양역の1 · 2番出口から徒歩約3分です。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ CGV金浦ウンヤンは7階ロビーで当日のチケットを認証すると3
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0188001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC%EC%9A%B4%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/cgv-gimpo-unyang-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

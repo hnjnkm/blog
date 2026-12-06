@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Hanam Misa parking – 4 hours free and Building C"
-description: "The branch lists four free hours in the building’s underground garage. Extra time costs ₩1,500 per 30 minutes."
+description: "The branch lists four free hours in the building’s underground garage. The cinema does not publish a validation machine or registration location."
 cardSummary: "The branch lists four free hours in the building’s underground garage."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-hanam-misa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking.jpg"
+cover: "/images/covers/lotte-cinema-hanam-misa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-hanam-misa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Hanam Misa parking"
 coverCaption: "The branch lists four free hours in the building’s underground garage."
@@ -67,7 +67,7 @@ The cinema does not publish a validation machine or registration location. Ask t
 Thirty minutes beyond the free allowance costs ₩1,500. The cinema does not list another eligible garage; check posted rates when parking elsewhere.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" width="1280" height="720" alt="From 하남풍산역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit-en.webp" width="1280" height="720" alt="From 하남풍산역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 하남풍산역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ For the subway, use exit 1 of Hanam Pungsan Station (하남풍산역) on Line 5.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-hanam-misa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

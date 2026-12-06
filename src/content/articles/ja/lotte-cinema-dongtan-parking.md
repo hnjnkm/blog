@@ -1,13 +1,13 @@
 ---
 title: "ロッテシネマ東灘の駐車場｜3時間無料・精算は地下4〜6階"
-description: "当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。 超過は10分1,000ウォンです。"
-cardSummary: "当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。"
+description: "当日の映画券を認証すると3時間無料です。 アプリの駐車券で무료주차권/사전할인を選びます。"
+cardSummary: "当日の映画券を認証すると3時間無料です。 アプリの駐車券で무료주차권/사전할인を選びます。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-dongtan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-dongtan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-dongtan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "ロッテシネマ東灘の駐車場"
 coverCaption: "当日の映画券を認証すると3時間無料です。百貨店の買い物割引を合算すると最長7時間です。"
@@ -69,7 +69,7 @@ translationKey: "lotte-cinema-dongtan-parking"
 映画館のある7階に精算機はありません。映画割引のみで3時間20分なら2,000ウォンです。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" width="1280" height="720" alt="SRT 동탄역の1 · 2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit-en.webp" width="1280" height="720" alt="SRT 동탄역の1 · 2番出口から映画館のある階へ向かいます。" loading="lazy" decoding="async">
   <figcaption>SRT 동탄역の1 · 2番出口から映画館のある階へ向かいます。</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ translationKey: "lotte-cinema-dongtan-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EB%8F%99%ED%83%84">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-dongtan-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

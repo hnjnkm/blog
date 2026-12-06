@@ -1,13 +1,13 @@
 ---
 title: "CGV 김포 주차｜입차부터 3시간 무료, 풍무점 상가 주차층과 앱 인증"
-description: "CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시간 무료입니다. 상가 차량은 지하 1–2층을 이용합니다."
-cardSummary: "CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시간 무료입니다. 상가 차량은 지하 1–2층을 이용합니다."
+description: "입차부터 3시간 무료입니다. 5층 티켓판매기나 CGV 모바일 티켓에서 인증합니다."
+cardSummary: "입차부터 3시간 무료입니다. 5층 티켓판매기나 CGV 모바일 티켓에서 인증합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-gimpo-parking-single.webp"
-shareImage: "/images/og/covers/cgv-gimpo-parking-single.jpg"
+cover: "/images/covers/cgv-gimpo-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-gimpo-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 김포 주차"
 coverCaption: "CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시간 무료입니다. 상가 차량은 지하 1–2층을 이용합니다."
@@ -79,11 +79,11 @@ CGV 김포는 5층 티켓판매기나 앱에서 인증하면 입차부터 3시�
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0278001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>공식 지점 안내 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EA%B9%80%ED%8F%AC">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-gimpo-parking-single.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

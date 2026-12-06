@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Sihwa Parking: 3 Hours Free and Where to Validate"
-description: "Parking at Lotte Cinema Sihwa (Jeongwang Station) is free for up to three hours after validation. Find the garage entrance, level 3 desk and overflow lot."
-cardSummary: "Get up to three hours of free parking at Lotte Cinema Sihwa after validating on level 3."
+description: "Up to 3 hours free from entry after validation. Level 3 ticket or concessions counter (매표소·매점)."
+cardSummary: "Up to 3 hours free from entry after validation. Level 3 ticket or concessions counter (매표소·매점)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
-publishedAt: "2026-12-05"
-cover: "/images/covers/lotte-cinema-sihwa-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-sihwa-parking.jpg"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-sihwa-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-sihwa-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Sihwa (Jeongwang Station)"
 coverCaption: "Get up to three hours of free parking at Lotte Cinema Sihwa after validating on level 3."
@@ -62,7 +62,7 @@ The outdoor lot is on the opposite side of the building from Jeongwang Station, 
 Have your ticket and licence plate number ready. Ask the level 3 counter to validate before leaving and check when the free period ends.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="It is 50 m on foot from 정왕역, exit 1." width="1280" height="720" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit-en.webp" alt="It is 50 m on foot from 정왕역, exit 1." width="1280" height="720" loading="lazy" decoding="async">
   <figcaption>It is 50 m on foot from 정왕역, exit 1.</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ Cross in front of 정왕역 exit 1, then walk about 50 metres to the right. Ente
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%8B%9C%ED%99%94">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-sihwa-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy">
     <strong>Directions and parking information ↗</strong>
     <span>Check the location and parking details.</span>

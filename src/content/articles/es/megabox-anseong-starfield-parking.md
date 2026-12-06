@@ -1,13 +1,13 @@
 ---
 title: "Parking de Megabox Anseong Starfield – Gratis, planta 1 fuera de horario"
-description: "Aparcar en Starfield Anseong es gratis, vayas o no a ver una película. El operador indica que es gratuito y no publica un recargo."
+description: "Aparcar en Starfield Anseong es gratis, vayas o no a ver una película. La ficha anuncia parking gratuito y no indica que haya que validar entradas ni comprar un pase."
 cardSummary: "Aparcar en Starfield Anseong es gratis, vayas o no a ver una película."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-anseong-starfield-parking-single.webp"
-shareImage: "/images/og/covers/megabox-anseong-starfield-parking-single.jpg"
+cover: "/images/covers/megabox-anseong-starfield-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-anseong-starfield-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Megabox Anseong Starfield"
 coverCaption: "Aparcar en Starfield Anseong es gratis, vayas o no a ver una película."
@@ -69,7 +69,7 @@ Para sesiones tempranas o nocturnas, elige el acceso según el horario comercial
 Si la primera sesión del fin de semana empieza antes de las 10:00, entra por el vestíbulo 1 de la planta baja. Si la película termina después de las 22:00, apunta el ascensor junto a Casamia y la zona F o G para localizar el coche cuando cierre el centro.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" width="1280" height="720" alt="Baja en 스타필드 si tomas el autobús 17 · 50 · 70." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-anseong-starfield-parking-transit-en.webp" width="1280" height="720" alt="Baja en 스타필드 si tomas el autobús 17 · 50 · 70." loading="lazy" decoding="async">
   <figcaption>Baja en 스타필드 si tomas el autobús 17 · 50 · 70.</figcaption>
 </figure>
 
@@ -93,6 +93,6 @@ Si la primera sesión del fin de semana empieza antes de las 10:00, entra por el
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%84%B1%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-anseong-starfield-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

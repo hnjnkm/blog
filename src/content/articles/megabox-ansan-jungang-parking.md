@@ -1,13 +1,13 @@
 ---
 title: "메가박스 안산중앙 주차｜3시간 무료, 신양프라자 지하와 매점 인증"
-description: "당일 영화표를 매점이나 카페에 제시하면 입차부터 하루 최대 3시간 무료입니다. 초과 10분당 1,000원입니다. 차량 1대당 영화 할인은 하루에 한 번 적용됩니다."
-cardSummary: "당일 영화표를 매점이나 카페에 제시하면 입차부터 하루 최대 3시간 무료입니다."
+description: "당일 영화표를 매점이나 카페에 제시하면 입차부터 하루 최대 3시간 무료입니다. 9층 매점이나 카페에 당일 영화표를 보여주고, 초과요금은 출차 때 정산합니다."
+cardSummary: "당일 영화표를 매점이나 카페에 제시하면 입차부터 하루 최대 3시간 무료입니다. 9층 매점이나 카페에 당일 영화표를 보여주고, 초과요금은 출차 때 정산합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-ansan-jungang-parking.webp"
-shareImage: "/images/og/covers/megabox-ansan-jungang-parking.jpg"
+cover: "/images/covers/megabox-ansan-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-ansan-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 안산중앙 주차"
 coverCaption: "당일 영화표를 매점이나 카페에 제시하면 입차부터 하루 최대 3시간 무료입니다."
@@ -91,6 +91,6 @@ coverCaption: "당일 영화표를 매점이나 카페에 제시하면 입차부
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EC%95%88%EC%82%B0%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-ansan-jungang-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

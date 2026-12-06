@@ -1,13 +1,13 @@
 ---
 title: "乐天影院议政府民乐停车｜最多免费3小时，8楼登记"
-description: "持当天电影票到8楼登记车牌，最多可免费停车3小时。 超时首30分钟2,000韩元，之后每10分钟700韩元。"
-cardSummary: "持当天电影票到8楼登记车牌，最多可免费停车3小时。"
+description: "持当天电影票到8楼登记车牌，最多可免费停车3小时。 先在8楼BOX OFFICE登记，离场前到地下2或3层预缴费机确认优惠。"
+cardSummary: "持当天电影票到8楼登记车牌，最多可免费停车3小时。 先在8楼BOX OFFICE登记，离场前到地下2或3层预缴费机确认优惠。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking.jpg"
+cover: "/images/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-uijeongbu-minrak-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院议政府民乐停车"
 coverCaption: "持当天电影票到8楼登记车牌，最多可免费停车3小时。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-uijeongbu-minrak-parking"
 影院时长不能与楼内其他商家优惠叠加。若安排了用餐或中途开车外出，先计划停留时长和出行方式。影院表示车位较少，建议乘公共交通。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" width="1280" height="720" alt="乘公交在산들마을 2단지下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-parking-transit-en.webp" width="1280" height="720" alt="乘公交在산들마을 2단지下车。" loading="lazy" decoding="async">
   <figcaption>乘公交在산들마을 2단지下车。</figcaption>
 </figure>
 
@@ -94,6 +94,6 @@ translationKey: "lotte-cinema-uijeongbu-minrak-parking"
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9D%98%EC%A0%95%EB%B6%80%EB%AF%BC%EB%9D%BD">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-uijeongbu-minrak-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

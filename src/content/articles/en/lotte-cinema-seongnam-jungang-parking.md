@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Seongnam Jungang parking – 3 hours free and discount order"
-description: "Validate a same-day ticket for three hours free from entry. Extra time costs ₩700 per 10 minutes. An extra charge applies if you do not exit within 10 minutes of settlement."
-cardSummary: "Validate a same-day ticket for three hours free from entry."
+description: "Validate a same-day ticket for three hours free from entry. Use B2–B6 at Cinema Tower (시네마타워)."
+cardSummary: "Validate a same-day ticket for three hours free from entry. Use B2–B6 at Cinema Tower (시네마타워)."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-seongnam-jungang-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking.jpg"
+cover: "/images/covers/lotte-cinema-seongnam-jungang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-seongnam-jungang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Seongnam Jungang parking"
 coverCaption: "Validate a same-day ticket for three hours free from entry."
@@ -67,7 +67,7 @@ Scan the parking barcode after the screening. If a printed ticket does not show 
 If you also eat or shop in the building, ask that venue to register its allowance first. Then scan the cinema ticket upstairs. The branch recommends public transport on weekends and holidays because spaces are limited.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" width="1280" height="720" alt="From 신흥역 exit 3, walk about 60 m. Cinema Tower is on the right." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-seongnam-jungang-parking-transit-en.webp" width="1280" height="720" alt="From 신흥역 exit 3, walk about 60 m. Cinema Tower is on the right." loading="lazy" decoding="async">
   <figcaption>From 신흥역 exit 3, walk about 60 m. Cinema Tower is on the right.</figcaption>
 </figure>
 
@@ -95,6 +95,6 @@ If you also eat or shop in the building, ask that venue to register its allowanc
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%84%B1%EB%82%A8%EC%A4%91%EC%95%99">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-seongnam-jungang-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Location on Naver Maps ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

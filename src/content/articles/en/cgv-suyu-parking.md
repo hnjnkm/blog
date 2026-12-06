@@ -1,13 +1,13 @@
 ---
 title: "CGV Suyu parking – ₩2,000 for 3 hours and level 1 payment"
-description: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours. After three hours, it is ₩500 per 10 minutes. Standard parking is free for the first 20 minutes and then costs ₩500 per 10 minutes."
+description: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours. Use the level 1 lobby pay station with a credit card or Samsung Pay."
 cardSummary: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-suyu-parking-single.webp"
-shareImage: "/images/og/covers/cgv-suyu-parking-single.jpg"
+cover: "/images/covers/cgv-suyu-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-suyu-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV Suyu parking"
 coverCaption: "Scan your movie ticket or receipt barcode to pay ₩2,000 for up to three hours."
@@ -67,7 +67,7 @@ The first three hours cost ₩2,000 with the cinema rate. Have a supported payme
 With the cinema rate, 3 hours 20 minutes costs ₩3,000: ₩2,000 for the first three hours and ₩1,000 for the excess.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/cgv-suyu-parking-transit.webp" width="1280" height="720" alt="It is 10 min on foot from 수유역, exit 8." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/cgv-suyu-parking-transit-en.webp" width="1280" height="720" alt="It is 10 min on foot from 수유역, exit 8." loading="lazy" decoding="async">
   <figcaption>It is 10 min on foot from 수유역, exit 8.</figcaption>
 </figure>
 
@@ -89,6 +89,6 @@ On Line 4, walk about 10 minutes from Suyu exit 8 toward Uigyo or from Ssangmun 
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%88%98%EC%9C%A0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgv-suyu-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

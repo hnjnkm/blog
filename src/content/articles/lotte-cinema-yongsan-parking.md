@@ -1,13 +1,13 @@
 ---
 title: "롯데시네마 용산 주차｜3시간 무료, 전자랜드 옥상 진입로"
-description: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다. 미등록 시 주차요금이 부과됩니다. 영화 할인 초과 요율은 지점 안내에 없어 현장 요금을 확인합니다."
-cardSummary: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다."
+description: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다."
+cardSummary: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 영화 관람 후 4층 주차등록 PC에서 차량을 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongsan-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-yongsan-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongsan-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "롯데시네마 용산 주차"
 coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다. 두 편 이상을 봐도 동일합니다."
@@ -87,6 +87,6 @@ coverCaption: "당일 관람 후 차량을 등록하면 3시간 무료입니다.
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%82%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/lotte-cinema-yongsan-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

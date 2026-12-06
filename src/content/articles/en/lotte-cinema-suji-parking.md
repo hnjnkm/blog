@@ -1,13 +1,13 @@
 ---
 title: "Lotte Cinema Suji parking | 3½ hours free and the HALL5 lift"
-description: "Same-day movie tickets give you 3½ hours free. Scan the parking barcode before leaving. Extra time is ₩500 per 10 min."
-cardSummary: "Same-day movie tickets give you 3½ hours free. Scan the parking barcode before leaving. Extra time is ₩500 per 10 min."
+description: "Same-day viewers get 3 hours 30 minutes free. At the self-service machine, scan the parking barcode on your paper or mobile ticket."
+cardSummary: "Same-day viewers get 3 hours 30 minutes free."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-suji-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-suji-parking.jpg"
+cover: "/images/covers/lotte-cinema-suji-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-suji-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Lotte Cinema Suji parking | 3½ hours free and the HALL5 lift"
 coverCaption: "Same-day movie tickets give you 3½ hours free. Scan the parking barcode before leaving. Extra time is ₩500 per 10 min."
@@ -69,7 +69,7 @@ Mall or supermarket purchases can extend free parking to six hours total. If the
 A 2 p.m. entry gives you until 5:30 p.m. on the cinema allowance alone. If you plan to eat or shop after the film, ask each store how its parking discount is applied and check the combined result at the payment machine.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit.webp" width="1280" height="720" alt="From 성복역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-suji-parking-transit-en.webp" width="1280" height="720" alt="From 성복역, exit 1, follow the signs to the cinema." loading="lazy" decoding="async">
   <figcaption>From 성복역, exit 1, follow the signs to the cinema.</figcaption>
 </figure>
 
@@ -85,11 +85,11 @@ A 2 p.m. entry gives you until 5:30 p.m. on the cinema allowance alone. If you p
 On busy weekends or holidays, use Seongbok Station (성복역) exit 1 and its connection during mall hours.
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3044">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%88%98%EC%A7%80">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-suji-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

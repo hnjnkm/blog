@@ -1,13 +1,13 @@
 ---
 title: "메가박스 김포한강신도시 주차｜3시간 무료, 10층 셀프 등록"
-description: "관람객은 입차부터 3시간 무료입니다. 앱으로 예매했더라도 10층 주차 PC 등록이 필요합니다. 3시간 초과 후 첫 30분은 2,000원, 이후 10분당 1,000원입니다."
-cardSummary: "관람객은 입차부터 3시간 무료입니다. 앱으로 예매했더라도 10층 주차 PC 등록이 필요합니다."
+description: "관람객은 입차부터 3시간 무료입니다. 10층 상영관 입장 전에 주차 PC에서 차량 할인을 직접 등록합니다."
+cardSummary: "관람객은 입차부터 3시간 무료입니다. 10층 상영관 입장 전에 주차 PC에서 차량 할인을 직접 등록합니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-single.webp"
-shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-single.jpg"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "메가박스 김포한강신도시 주차"
 coverCaption: "관람객은 입차부터 3시간 무료입니다. 앱으로 예매했더라도 10층 주차 PC 등록이 필요합니다."
@@ -85,6 +85,6 @@ coverCaption: "관람객은 입차부터 3시간 무료입니다. 앱으로 예�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/megabox-gimpo-hangang-new-town-parking-transit.webp" alt="" loading="lazy"></span>
-  <span class="product-link-copy"><strong>네이버지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>네이버 지도에서 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

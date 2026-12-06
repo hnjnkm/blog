@@ -1,13 +1,13 @@
 ---
 title: "Megabox 富川 Starfield City 停车｜免费，商场关闭时走5楼"
-description: "Starfield City 富川楼内停车免费。 影院官方指引未列出免费时间上限或超时费用。"
-cardSummary: "Starfield City 富川楼内停车免费。"
+description: "Starfield City 富川楼内停车免费。 影院停车指引未要求扫描电影票或登记车牌。"
+cardSummary: "Starfield City 富川楼内停车免费。 影院停车指引未要求扫描电影票或登记车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-bucheon-starfield-city-parking.webp"
-shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking.jpg"
+cover: "/images/covers/megabox-bucheon-starfield-city-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-bucheon-starfield-city-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Megabox 富川 Starfield City 停车"
 coverCaption: "Starfield City 富川楼内停车免费。"
@@ -48,6 +48,11 @@ Megabox 富川 Starfield City 停车免费。商场营业期间可从北侧进�
 
 导航输入“스타필드 시티 부천”或“옥길로 1”。停车后找1号厅（1번 홀）的电梯。售票处和大厅在4楼，影厅在5楼。
 
+<figure class="cinema-venue-photo">
+  <img src="../../../images/cinema/photos/megabox-bucheon-starfield-city.webp" width="940" height="705" alt="设有Megabox影院的富川Starfield City购物中心内部。" loading="lazy" decoding="async">
+  <figcaption>设有Megabox影院的富川Starfield City购物中心内部。 <span class="cinema-photo-credit"><a href="https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2dcbfb5f-f559-4669-a7e2-063a1870f8fd">Korea Tourism Organization</a> · <a href="https://www.kogl.or.kr/info/license.do">KOGL Type 1</a></span></figcaption>
+</figure>
+
 <figure class="section-illustration">
   <img src="../../../images/cinema/megabox-bucheon-starfield-city-validation.webp" width="1280" height="720" alt="记住1号厅电梯的位置，散场后更容易回车库。" loading="lazy" decoding="async">
   <figcaption>记住1号厅电梯的位置，散场后更容易回车库。</figcaption>
@@ -67,7 +72,7 @@ Megabox 富川 Starfield City 停车免费。商场营业期间可从北侧进�
 例如9:30到达，即使已有电影场次，也应先找开往5楼的地上车道。运营方地图分开标注了地上及地下车道。影院未公布满位时的合作停车场。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" width="1280" height="720" alt="10、60、66、56-1路公交可在스타필드시티 부천下车。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-bucheon-starfield-city-parking-transit-en.webp" width="1280" height="720" alt="10、60、66、56-1路公交可在스타필드시티 부천下车。" loading="lazy" decoding="async">
   <figcaption>10、60、66、56-1路公交可在스타필드시티 부천下车。</figcaption>
 </figure>
 
@@ -99,6 +104,6 @@ Megabox 富川 Starfield City 停车免费。商场营业期间可从北侧进�
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%B6%80%EC%B2%9C%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%EC%8B%9C%ED%8B%B0">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/megabox-bucheon-starfield-city-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在 NAVER 地图查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

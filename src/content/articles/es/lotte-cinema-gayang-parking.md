@@ -1,13 +1,13 @@
 ---
 title: "Parking de Lotte Cinema Gayang – 3 h gratis y registro en planta 4"
-description: "Registra la matrícula en el bar de la planta 4 para tener 3 h gratis desde el acceso. Con descuentos de tiendas, el máximo es de 5 h. El exceso cuesta ₩1.000 por cada 10 minutos."
-cardSummary: "Parking de Lotte Cinema Gayang – 3 h gratis y registro en planta 4"
+description: "Registra la matrícula en el bar de la planta 4 para tener 3 h gratis desde el acceso. Registra la matrícula en la planta 4."
+cardSummary: "Registra la matrícula en el bar de la planta 4 para tener 3 h gratis desde el acceso."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-gayang-parking-single.webp"
-shareImage: "/images/og/covers/lotte-cinema-gayang-parking-single.jpg"
+cover: "/images/covers/lotte-cinema-gayang-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "Parking de Lotte Cinema Gayang"
 coverCaption: "Registra la matrícula en el bar de la planta 4 para tener 3 h gratis desde el acceso. Con descuentos de tiendas, el máximo es de 5 h."
@@ -67,7 +67,7 @@ Antes de bajar a la salida de la planta 1, confirma el registro en el mostrador 
 Con solo el descuento del cine, 3 h 20 min cuestan ₩2.000. El importe pagado sin registrar el coche no se reembolsa.
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" width="1280" height="720" alt="Desde 가양역, salida 9, a unos 50 m a pie." loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-gayang-parking-transit-en.webp" width="1280" height="720" alt="Desde 가양역, salida 9, a unos 50 m a pie." loading="lazy" decoding="async">
   <figcaption>Desde 가양역, salida 9, a unos 50 m a pie.</figcaption>
 </figure>
 
@@ -88,6 +88,6 @@ Desde la salida 9 de Gayang (가양역), línea 9, camina unos 50 m y entra en e
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/lotte-cinema-gayang-parking-transit.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "乐天影院龙仁驿北停车｜免费4小时与影厅入口登记"
-description: "当天观影，在影厅入口登记车辆可免费停车4小时。超时每10分钟500韩元。"
-cardSummary: "当天观影，在影厅入口登记车辆可免费停车4小时。超时每10分钟500韩元。"
+description: "当天观影，在影厅入口登记车辆可免费停车4小时。 在影厅入口左侧停车登记平板输入车牌。"
+cardSummary: "当天观影，在影厅入口登记车辆可免费停车4小时。 在影厅入口左侧停车登记平板输入车牌。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking.webp"
-shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking.jpg"
+cover: "/images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp"
+shareImage: "/images/og/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "乐天影院龙仁驿北停车"
 coverCaption: "当天观影，在影厅入口登记车辆可免费停车4小时。超时每10分钟500韩元。"
@@ -67,7 +67,7 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 未登记按原价收费，且不退款。整栋楼的免费时长上限为4小时，超出20分钟需付1,000韩元。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit.webp" width="1280" height="720" alt="从명지대역1号出口步行约150米可到达。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/lotte-cinema-yongin-yeokbuk-parking-transit-en.webp" width="1280" height="720" alt="从명지대역1号出口步行约150米可到达。" loading="lazy" decoding="async">
   <figcaption>从명지대역1号出口步行约150米可到达。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "lotte-cinema-yongin-yeokbuk-parking"
 从明知大学站（명지대역）1号口向大学方向走150米，从路口一侧的1层入口进入。
 
 <a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=3040">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>影院官方信息 ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EC%9A%A9%EC%9D%B8%EC%97%AD%EB%B6%81">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/lotte-cinema-yongin-yeokbuk-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>在NAVER地图上查看位置 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

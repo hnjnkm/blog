@@ -1,13 +1,13 @@
 ---
 title: "メガボックス南楊州SPACE ONEの駐車場｜3時間無料・朝の入口"
-description: "当日の映画券で精算すると入庫から3時間無料で、超過は10分1,000ウォンです。朝の駐車場所は曜日によって異なります。"
-cardSummary: "当日の映画券で精算すると入庫から3時間無料で、超過は10分1,000ウォンです。朝の駐車場所は曜日によって異なります。"
+description: "当日の映画券で入庫から3時間無料です。 鑑賞後、出庫前に精算機で当日の映画券を認証します。"
+cardSummary: "当日の映画券で入庫から3時間無料です。 鑑賞後、出庫前に精算機で当日の映画券を認証します。"
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/megabox-namyangju-space-one-parking.webp"
-shareImage: "/images/og/covers/megabox-namyangju-space-one-parking.jpg"
+cover: "/images/covers/megabox-namyangju-space-one-parking-balanced.webp"
+shareImage: "/images/og/covers/megabox-namyangju-space-one-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "メガボックス南楊州SPACE ONEの駐車場"
 coverCaption: "当日の映画券で精算すると入庫から3時間無料で、超過は10分1,000ウォンです。朝の駐車場所は曜日によって異なります。"
@@ -69,7 +69,7 @@ translationKey: "megabox-namyangju-space-one-parking"
 週末の朝と21時以降では案内される駐車区画が異なります。朝はSPACE Aの4番ゲートまで歩く時間を見込み、遅い回では地下M区画の1番ホールを帰りの目印にします。
 
 <figure class="section-illustration">
-  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit.webp" width="1280" height="720" alt="다산역の2番出口から徒歩約13分です。" loading="lazy" decoding="async">
+  <img src="../../../images/cinema/megabox-namyangju-space-one-parking-transit-en.webp" width="1280" height="720" alt="다산역の2番出口から徒歩約13分です。" loading="lazy" decoding="async">
   <figcaption>다산역の2番出口から徒歩約13分です。</figcaption>
 </figure>
 
@@ -83,11 +83,11 @@ translationKey: "megabox-namyangju-space-one-parking"
 </table>
 
 <a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=0019">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>映画館の公式案内 ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EB%82%A8%EC%96%91%EC%A3%BC%ED%98%84%EB%8C%80%EC%95%84%EC%9A%B8%EB%A0%9B%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%9B%90">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/covers/megabox-namyangju-space-one-parking.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>NAVER地図で場所を見る ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>

@@ -1,13 +1,13 @@
 ---
 title: "CGV 이천 주차｜종이 티켓으로 3시간 무료·차량 두 대 인증"
-description: "CGV 이천은 당일 종이 티켓 바코드를 인증하면 입차부터 최대 3시간 무료입니다."
-cardSummary: "CGV 이천은 당일 종이 티켓 바코드를 인증하면 입차부터 최대 3시간 무료입니다."
+description: "인증하면 입차부터 최대 3시간 무료입니다. 당일 종이 티켓 하단의 바코드를 읽힙니다."
+cardSummary: "인증하면 입차부터 최대 3시간 무료입니다. 당일 종이 티켓 하단의 바코드를 읽힙니다."
 category: "living"
 topic: "cinema-parking"
 type: "guide"
 publishedAt: "2026-12-06"
-cover: "/images/covers/cgv-icheon-parking-ira-single.webp"
-shareImage: "/images/og/covers/cgv-icheon-parking-ira-single.jpg"
+cover: "/images/covers/cgv-icheon-parking-balanced.webp"
+shareImage: "/images/og/covers/cgv-icheon-parking-balanced.jpg"
 coverStyle: "photo"
 coverAlt: "CGV 이천 주차"
 coverCaption: "CGV 이천은 당일 종이 티켓 바코드를 인증하면 입차부터 최대 3시간 무료입니다."
@@ -72,11 +72,11 @@ CGV 이천은 **당일 종이 영화 티켓의 바코드**를 무인정산기에
 </table>
 
 <a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0205001">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-icheon-parking-balanced.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>CGV 이천 공식 주차·상영시간표 ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
 </a>
 
 <a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%9D%B4%EC%B2%9C">
-  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/covers/cgv-icheon-parking-ira-single.webp" alt="" loading="lazy"></span>
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../images/cinema/naver-location-card.webp" alt="" loading="lazy"></span>
   <span class="product-link-copy"><strong>네이버지도에서 CGV 이천 위치 보기 ↗</strong><span class="product-link-domain">map.naver.com</span></span>
 </a>
