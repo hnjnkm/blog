@@ -3,16 +3,19 @@ import type { Section } from './sections';
 import { language, localePath, type Locale } from './locales';
 import type { CollectionEntry } from 'astro:content';
 
+export function matchesSection(data: CollectionEntry<'articles'>['data'], section: Section) {
+  switch (section) {
+    case 'latest': return true;
+    case 'guides': return data.type === 'guide' || data.type === 'how-to';
+    case 'deals': return data.type === 'deal';
+    default: return data.category === section;
+  }
+}
+
 export async function getArticles(section: Section = 'latest', locale?: Locale) {
-  const articles = await getCollection('articles', ({ data }) => {
-    if (data.draft || (locale && data.locale !== locale)) return false;
-    switch (section) {
-      case 'latest': return true;
-      case 'guides': return data.type === 'guide' || data.type === 'how-to';
-      case 'deals': return data.type === 'deal';
-      default: return data.category === section;
-    }
-  });
+  const articles = await getCollection('articles', ({ data }) =>
+    !data.draft && (!locale || data.locale === locale) && matchesSection(data, section)
+  );
   return articles.sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
 }
 

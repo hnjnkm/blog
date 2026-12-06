@@ -1,7 +1,7 @@
 ---
 import Shell from '../../layouts/Shell.astro';
 import { siteName } from '../../lib/locales';
-import { infoPageKeys, infoPages } from '../../lib/info-pages';
+import { infoPageKeys, infoPages, type InfoSection } from '../../lib/info-pages';
 
 export function getStaticPaths() {
   return infoPageKeys.map((page) => ({
@@ -11,16 +11,20 @@ export function getStaticPaths() {
 }
 
 const { page } = Astro.props;
+const sections: readonly InfoSection[] = page.sections;
 const paths = { ko: `/info/${Astro.params.page}/` };
 ---
 <Shell title={`${page.title} / ${siteName()}`} description={page.description} locale="ko" paths={paths}>
   <article class="story info-page">
     <h1>{page.title}</h1>
-    {page.sections.map(([heading, text, email]) => heading ? (
+    {sections.map(([heading, text, email, links]) => heading ? (
       <section>
         <h2>{heading}</h2>
         {text && <p>{text}</p>}
         {email && <p><a class="contact-email" href={`mailto:${email}`}>{email}</a></p>}
+        {links && <ul class="info-links">
+          {links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+        </ul>}
       </section>
     ) : <p>{text}</p>)}
   </article>
@@ -38,5 +42,14 @@ const paths = { ko: `/info/${Astro.params.page}/` };
 
   .info-page section + section {
     margin-block-start: 2rem;
+  }
+
+  .info-links {
+    padding-inline-start: 1.25rem;
+  }
+
+  .info-links a {
+    text-decoration: underline;
+    text-underline-offset: .14em;
   }
 </style>

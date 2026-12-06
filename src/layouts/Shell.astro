@@ -4,19 +4,23 @@ import gulimUrl from '../assets/gulim-regular.woff2?url';
 import LanguagePicker from '../components/LanguagePicker.astro';
 import ArchiveSearch from '../components/ArchiveSearch.astro';
 import PartnershipInquiry from '../components/PartnershipInquiry.astro';
+import { getArticles, matchesSection } from '../lib/articles';
 import { sitePath } from '../lib/site-path';
 import { siteName, copy, language, localePath, type Locale } from '../lib/locales';
-import { sections, type Section } from '../lib/sections';
+import { sections } from '../lib/sections';
 import { infoPageKeys, infoPages } from '../lib/info-pages';
 import '../styles/global.css';
 
-const { title, description, active, article = false, shareImage = "/images/og/site.png", locale, paths } = Astro.props;
+const { title, description, active, article = false, shareImage = "/images/og/site.png", locale, paths, noindex = false } = Astro.props;
 const lang = locale as Locale;
 const t = copy[lang];
 const alternatives = Object.entries(paths) as [Locale, string][];
 const absolute = (path: string) => new URL(sitePath(path), Astro.site ?? Astro.url.origin);
 const canonical = absolute(paths[lang]);
-const menuSections = ['tech', 'living'] as const satisfies readonly Section[];
+const articles = await getArticles('latest', lang);
+const menuSections = (['tech', 'living'] as const).filter((section) =>
+  articles.some(({ data }) => matchesSection(data, section))
+);
 const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', es: 'Menú' }[lang];
 ---
 <!doctype html>
@@ -82,9 +86,11 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
     <meta property="og:image" content={absolute(shareImage)} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={absolute(shareImage)} />
-    <link rel="canonical" href={canonical} />
-    {alternatives.map(([key, path]) => <link rel="alternate" hreflang={language[key].tag} href={absolute(path)} />)}
-    {paths.ko && <link rel="alternate" hreflang="x-default" href={absolute(paths.ko)} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <>
+      <link rel="canonical" href={canonical} />
+      {alternatives.map(([key, path]) => <link rel="alternate" hreflang={language[key].tag} href={absolute(path)} />)}
+      {paths.ko && <link rel="alternate" hreflang="x-default" href={absolute(paths.ko)} />}
+    </>}
     {paths.ko === "/" && lang === "ko" && (
       <script type="application/ld+json" set:html={JSON.stringify({
         "@context": "https://schema.org",
@@ -112,7 +118,7 @@ const menu = { ko: '메뉴', en: 'Menu', 'zh-cn': '菜单', ja: 'メニュー', 
         <a class="brand" href={sitePath(localePath(lang, "/"))} aria-label={siteName()}><JuderoomLogo width="28.8" height="15.37" aria-hidden="true" focusable="false" /></a>
         <div class="header-actions">
           <LanguagePicker locale={lang} paths={paths} />
-          <ArchiveSearch locale={lang} />
+          <ArchiveSearch locale={lang} articles={articles} />
           <details class="site-menu">
             <summary class="header-button header-icon-button smoothed" aria-label={menu}><span class="header-menu-icon" aria-hidden="true"></span></summary>
             <div class="menu-panel smoothed">

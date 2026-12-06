@@ -1,4 +1,4 @@
-import { articleKey, articlePath, getArticles } from './articles';
+import { articleKey, articlePath, getArticles, matchesSection } from './articles';
 import { localePath, locales } from './locales';
 import { sections, type Section } from './sections';
 import { topicPath, type Topic } from './topics';
@@ -6,13 +6,17 @@ import { topicPath, type Topic } from './topics';
 export async function archiveRoutes() {
   const articles = await getArticles();
   const headings = Object.keys(sections) as Section[];
-  const listing = locales.flatMap((locale) => [null, ...headings].map((section) => {
+  const listing = [null, ...headings].flatMap((section) => {
     const path = section ? `/${section}/` : '/';
-    return {
-      path: localePath(locale, path),
-      props: { kind: 'listing' as const, locale, section, paths: Object.fromEntries(locales.map((key) => [key, localePath(key, path)])) },
-    };
-  }));
+    const available = locales.filter((locale) =>
+      !section || articles.some(({ data }) => data.locale === locale && matchesSection(data, section))
+    );
+    const paths = Object.fromEntries(available.map((locale) => [locale, localePath(locale, path)]));
+    return available.map((locale) => ({
+      path: paths[locale],
+      props: { kind: 'listing' as const, locale, section, paths },
+    }));
+  });
 
   const translations = new Map<string, Record<string, string>>();
   for (const article of articles) {

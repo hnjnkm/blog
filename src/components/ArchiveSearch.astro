@@ -1,9 +1,10 @@
 ---
-import { articlePath, getArticles } from '../lib/articles';
+import type { CollectionEntry } from 'astro:content';
+import { articlePath } from '../lib/articles';
 import { sitePath } from '../lib/site-path';
 import type { Locale } from '../lib/locales';
 
-const { locale } = Astro.props as { locale: Locale };
+const { locale, articles } = Astro.props as { locale: Locale; articles: CollectionEntry<'articles'>[] };
 const [title, placeholder, close, empty] = {
   ko: ['검색', '제목이나 주제로 검색', '닫기', '검색 결과가 없습니다.'],
   en: ['Search', 'Search by title or topic', 'Close', 'No results found.'],
@@ -11,7 +12,6 @@ const [title, placeholder, close, empty] = {
   ja: ['検索', 'タイトルやテーマで検索', '閉じる', '該当する記事がありません。'],
   es: ['Buscar', 'Buscar por título o tema', 'Cerrar', 'No se encontraron artículos.'],
 }[locale];
-const articles = await getArticles('latest', locale);
 ---
 <button class="header-button header-icon-button smoothed" type="button" data-search-open aria-label={title} aria-haspopup="dialog" aria-controls="archive-search" hidden><span class="header-search-icon" aria-hidden="true"></span></button>
 <dialog closedby="any" id="archive-search" class="archive-search smoothed" aria-labelledby="search-title">

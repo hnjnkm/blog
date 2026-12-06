@@ -441,6 +441,7 @@ main {
 @media (max-width: 600px) {
   .archive-grid { --archive-column-gap: 6px; row-gap: 20px; }
   .card-copy { padding: 10px; }
+  .prose :is(th, td) { overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) {
   .card img { transition: none; }
