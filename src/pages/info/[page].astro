@@ -1,6 +1,7 @@
 ---
 import Shell from '../../layouts/Shell.astro';
 import { siteName } from '../../lib/locales';
+import { sitePath } from '../../lib/site-path';
 import { infoPageKeys, infoPages, type InfoSection } from '../../lib/info-pages';
 
 export function getStaticPaths() {
@@ -12,11 +13,18 @@ export function getStaticPaths() {
 
 const { page } = Astro.props;
 const sections: readonly InfoSection[] = page.sections;
+const illustration = 'illustration' in page ? page.illustration : undefined;
 const paths = { ko: `/info/${Astro.params.page}/` };
 ---
 <Shell title={`${page.title} / ${siteName()}`} description={page.description} locale="ko" paths={paths} reading>
   <article class="story info-page">
     <h1>{page.title}</h1>
+    {illustration && (
+      <figure class="info-illustration">
+        <img src={sitePath(illustration.src)} alt={illustration.alt} width="1280" height="720" />
+        <figcaption>{illustration.caption}</figcaption>
+      </figure>
+    )}
     {sections.map(([heading, text, email, links]) => heading ? (
       <section>
         <h2>{heading}</h2>
@@ -31,6 +39,10 @@ const paths = { ko: `/info/${Astro.params.page}/` };
 </Shell>
 
 <style>
+  .info-illustration {
+    margin-block: 18px 28px;
+  }
+
   .info-page h2 {
     font-size: 1.125rem;
   }
