@@ -1,0 +1,84 @@
+---
+title: "CGV Seohyeon parking – 3 hours free, one discount per day"
+description: "Validate a same-day cinema ticket for three hours free. The offer applies once per day. Extra time is ₩2,000 per 15 minutes."
+cardSummary: "Validate a same-day cinema ticket for three hours free. The offer applies once per day."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-seohyeon-parking.webp"
+shareImage: "/images/og/covers/cgv-seohyeon-parking.jpg"
+coverStyle: "photo"
+coverAlt: "CGV Seohyeon parking"
+coverCaption: "Validate a same-day cinema ticket for three hours free. The offer applies once per day."
+locale: "en"
+translationKey: "cgv-seohyeon-parking"
+---
+
+Validate a same-day cinema ticket for three hours free. The offer applies once per day. Use self-service parking validation on your CGV mobile ticket or at a ticket machine.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/seohyeon-rates-en.webp" width="1280" height="720" alt="Validate a same-day cinema ticket for three hours free. The offer applies once per day." loading="lazy" decoding="async">
+  <figcaption>Check the parking allowance for your screening.</figcaption>
+</figure>
+
+## ① Parking rates and allowance
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Validate a same-day cinema ticket for three hours free. The offer applies once per day.</td></tr>
+    <tr><th scope="row">Overage</th><td>Extra time is ₩2,000 per 15 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Set your destination to Vision World Building (비전월드빌딩). The cinema does not list specific parking floors.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Use self-service parking validation on your CGV mobile ticket or at a ticket machine.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 성남시 분당구 서현로180번길 19, 비전월드빌딩</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/seohyeon-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
+  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+</figure>
+
+## ② From the garage to the cinema
+
+Set your destination to Vision World Building (비전월드빌딩). The cinema does not list specific parking floors. Use 서현로180번길 19 rather than the station name alone to locate the cinema building.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/seohyeon-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
+  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Use self-service parking validation on your CGV mobile ticket or at a ticket machine.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/seohyeon-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
+  <figcaption>Some visits require extra planning.</figcaption>
+</figure>
+
+## ④ Conditions to check before visiting
+
+A validated stay of 3 hours 30 minutes costs ₩4,000. The building caps parking discounts at three hours.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/seohyeon-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
+  <figcaption>Use the map to find the right cinema building.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+Seohyeon Station exit 5 is about five minutes away. The cinema warns that weekends and holidays can be busy.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0196001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/seohyeon-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%EC%84%9C%ED%98%84">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/seohyeon-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
