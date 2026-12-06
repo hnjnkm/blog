@@ -203,23 +203,27 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .site-menu > summary::-webkit-details-marker { display: none; }
 .menu-panel {
   --corner-radius: 16px;
+  --menu-padding-inline: 12px;
   margin-top: 4px;
   max-height: 75dvh;
   overflow: auto;
-  padding: 6px 12px;
+  padding: 6px var(--menu-padding-inline);
   background: var(--card-surface);
 }
 .menu-panel > nav { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
 .menu-panel > nav a { padding: 6px 4px; text-align: center; color: var(--muted); font-size: 14px; }
 .menu-panel > nav a:hover { color: var(--highlight); }
 .menu-panel > nav a[aria-current] { color: var(--highlight); font-weight: 650; }
+.menu-divider {
+  margin: 0 calc(-1 * var(--menu-padding-inline));
+  border: 0;
+  border-top: 1px solid var(--line);
+}
 .menu-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
-  margin-top: 6px;
-  padding-top: 5px;
-  border-top: 1px solid var(--line);
+  margin-top: 12px;
 }
 .menu-actions > button { width: 100%; white-space: normal; }
 .menu-actions > button, .card-chip { font-weight: 560; }

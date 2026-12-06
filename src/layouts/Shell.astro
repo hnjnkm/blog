@@ -124,10 +124,11 @@ const aboutLabel = { ko: infoPages.about.title, en: 'About', 'zh-cn': '关于', 
             <summary class="header-button header-icon-button smoothed" aria-label={t.nav}><span class="header-menu-icon" aria-hidden="true"></span></summary>
             <div class="menu-panel smoothed">
               <nav aria-label={t.nav}>
+                <a href={sitePath(aboutPath)} hreflang="ko" aria-current={paths[lang] === aboutPath ? 'page' : undefined}>{aboutLabel}</a>
+                <hr class="menu-divider" aria-hidden="true" />
                 {menuSections.map((key) => (
                   <a href={sitePath(localePath(lang, `/${key}/`))} aria-current={active === key ? 'page' : undefined}>{t.sections[Object.keys(sections).indexOf(key)]}</a>
                 ))}
-                <a href={sitePath(aboutPath)} hreflang="ko" aria-current={paths[lang] === aboutPath ? 'page' : undefined}>{aboutLabel}</a>
               </nav>
               <div class="menu-actions">
                 <PartnershipInquiry locale={lang} />
