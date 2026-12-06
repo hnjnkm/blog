@@ -202,7 +202,7 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
 .site-menu > summary { list-style: none; }
 .site-menu > summary::-webkit-details-marker { display: none; }
 .menu-panel {
-  --corner-radius: 16px;
+  --corner-radius: var(--card-radius);
   margin-top: 4px;
   max-height: 75dvh;
   overflow: auto;
@@ -219,7 +219,11 @@ img, .card::before, .smoothed { border-radius: var(--corner-radius); }
   gap: var(--card-inset);
   margin-top: var(--card-inset);
 }
-.menu-actions > button { width: 100%; white-space: normal; }
+.menu-actions > button {
+  --corner-radius: var(--thumbnail-radius);
+  width: 100%;
+  white-space: normal;
+}
 .menu-actions > button, .card-chip { font-weight: 560; }
 .language-flag { --corner-radius: 2px; width: 24px; height: 16px; object-fit: contain; }
 main {
