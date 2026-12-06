@@ -1,0 +1,84 @@
+---
+title: "Lotte Cinema Gayang parking – 3 hours free, validate on level 4"
+description: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five. Extra time is ₩1,000 per 10 minutes."
+cardSummary: "Lotte Cinema Gayang parking – 3 hours free, validate on level 4"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/lotte-cinema-gayang-parking.webp"
+shareImage: "/images/og/covers/lotte-cinema-gayang-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Lotte Cinema Gayang parking"
+coverCaption: "Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five."
+locale: "en"
+translationKey: "lotte-cinema-gayang-parking"
+---
+
+Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five. Register on level 4. Pay any balance with a credit card at the level 1 exit.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gayang-rates-en.webp" width="1280" height="720" alt="Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five." loading="lazy" decoding="async">
+  <figcaption>Check the parking allowance for your screening.</figcaption>
+</figure>
+
+## ① Parking rates and allowance
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Register your plate at the level 4 concessions counter for three hours free from entry. Eligible in-building shop credits can extend this to five.</td></tr>
+    <tr><th scope="row">Overage</th><td>Extra time is ₩1,000 per 10 minutes.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use Geumbu Tower parking. From Sangam, the official route turns into the lane right of Gayang Station exit 8 and loops back to the garage.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Register on level 4. Pay any balance with a credit card at the level 1 exit.</td></tr>
+    <tr><th scope="row">Address</th><td>서울 강서구 양천로 476, 금부타워 4층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gayang-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
+  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+</figure>
+
+## ② From the garage to the cinema
+
+Use Geumbu Tower parking. From Sangam, the official route turns into the lane right of Gayang Station exit 8 and loops back to the garage. Navigate to 양천로 476 and confirm 금부타워. From Magok, the garage is on the right about 1 km after Yangcheon Hyanggyo Station.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gayang-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
+  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Register on level 4. Pay any balance with a credit card at the level 1 exit.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gayang-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
+  <figcaption>Some visits require extra planning.</figcaption>
+</figure>
+
+## ④ Conditions to check before visiting
+
+A 3-hour-20-minute stay costs ₩2,000 with the cinema credit alone. The cinema does not refund parking paid without validation.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gayang-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
+  <figcaption>Use the map to find the right cinema building.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+From Gayang Station (가양역) exit 9 on Line 9, walk about 50 m and enter the building on the left.
+
+<a class="product-link-preview" href="https://www.lottecinema.co.kr/NLCHS/Cinema/Detail?divisionCode=1&amp;detailDivisionCode=2&amp;cinemaID=9094">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.lottecinema.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88%20%EA%B0%80%EC%96%91">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gayang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

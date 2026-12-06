@@ -1,0 +1,84 @@
+---
+title: "Megabox Gimpo Hangang New Town parking – 3 hours free, register on level 10"
+description: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app. After three hours, the first extra 30 minutes cost ₩2,000, then each 10 minutes costs ₩1,000."
+cardSummary: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/megabox-gimpo-hangang-new-town-parking.webp"
+shareImage: "/images/og/covers/megabox-gimpo-hangang-new-town-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Megabox Gimpo Hangang New Town parking"
+coverCaption: "Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app."
+locale: "en"
+translationKey: "megabox-gimpo-hangang-new-town-parking"
+---
+
+Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app. Self-register your vehicle at the parking PC before entering the screens on level 10. Kiosk bookings still require this step.
+
+<aside class="review-note smoothed"><p>We checked the official parking guidance on <time datetime="2026-12-06">December 6, 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gimpohangang-rates-en.webp" width="1280" height="720" alt="Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app." loading="lazy" decoding="async">
+  <figcaption>Check the parking allowance for your screening.</figcaption>
+</figure>
+
+## ① Parking rates and allowance
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Item</th><th scope="col">Branch details</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Cinema discount</th><td>Viewers get three hours free from arrival. Use the level 10 parking PC even when you booked in the app.</td></tr>
+    <tr><th scope="row">Overage</th><td>After three hours, the first extra 30 minutes cost ₩2,000, then each 10 minutes costs ₩1,000.</td></tr>
+    <tr><th scope="row">Car park</th><td>Use Doowon Tower (두원타워) parking on B1–B3.</td></tr>
+    <tr><th scope="row">Validation and payment</th><td>Self-register your vehicle at the parking PC before entering the screens on level 10. Kiosk bookings still require this step.</td></tr>
+    <tr><th scope="row">Address</th><td>경기 김포시 김포한강9로75번길 180, 두원타워 8층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gimpohangang-entry.webp" width="1280" height="720" alt="Locate the route from the garage to the cinema." loading="lazy" decoding="async">
+  <figcaption>Locate the route from the garage to the cinema.</figcaption>
+</figure>
+
+## ② From the garage to the cinema
+
+Use Doowon Tower (두원타워) parking on B1–B3. Use 김포한강9로75번길 180. The cinema lists level 8 as its address, but parking validation is on level 10.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gimpohangang-validation.webp" width="1280" height="720" alt="Check the branch’s validation procedure before driving out." loading="lazy" decoding="async">
+  <figcaption>Check the branch’s validation procedure before driving out.</figcaption>
+</figure>
+
+## ③ Validation and exit
+
+Self-register your vehicle at the parking PC before entering the screens on level 10. Kiosk bookings still require this step.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gimpohangang-overflow.webp" width="1280" height="720" alt="Some visits require extra planning." loading="lazy" decoding="async">
+  <figcaption>Some visits require extra planning.</figcaption>
+</figure>
+
+## ④ Conditions to check before visiting
+
+A 3-hour-40-minute stay costs ₩3,000: ₩2,000 for the first 30 extra minutes and ₩1,000 for the next 10. Immediate re-entry does not renew the allowance.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/gimpohangang-directions.webp" width="1280" height="720" alt="Use the map to find the right cinema building." loading="lazy" decoding="async">
+  <figcaption>Use the map to find the right cinema building.</figcaption>
+</figure>
+
+## ⑤ Official information and directions
+
+Check that the branch name includes 김포한강신도시. The cinema recommends public transport because the garage is small.
+
+<a class="product-link-preview" href="https://www.megabox.co.kr/theater?brchNo=4152">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Official cinema information ↗</strong><span class="product-link-domain">www.megabox.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/%EB%A9%94%EA%B0%80%EB%B0%95%EC%8A%A4%20%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%95%EC%8B%A0%EB%8F%84%EC%8B%9C">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/gimpohangang-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Find the cinema on Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>

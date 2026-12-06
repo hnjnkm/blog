@@ -1,0 +1,84 @@
+---
+title: "Parking de CGV Pyeongtaek – 4 h por ₩1.000 entre semana o ₩2.000 el fin de semana"
+description: "En horario comercial de AK Plaza, 4 h cuestan ₩1.000 entre semana y ₩2.000 el fin de semana con validación. Fuera de horario cambian las condiciones. En todos los casos, el exceso cuesta ₩500 por cada 10 minutos."
+cardSummary: "Parking de CGV Pyeongtaek – 4 h por ₩1.000 entre semana o ₩2.000 el fin de semana"
+category: "living"
+topic: "cinema-parking"
+type: "guide"
+publishedAt: "2026-12-06"
+cover: "/images/covers/cgv-pyeongtaek-parking.webp"
+shareImage: "/images/og/covers/cgv-pyeongtaek-parking.jpg"
+coverStyle: "photo"
+coverAlt: "Parking de CGV Pyeongtaek"
+coverCaption: "En horario comercial de AK Plaza, 4 h cuestan ₩1.000 entre semana y ₩2.000 el fin de semana con validación. Fuera de horario cambian las condiciones."
+locale: "es"
+translationKey: "cgv-pyeongtaek-parking"
+---
+
+En horario comercial de AK Plaza, 4 h cuestan ₩1.000 entre semana y ₩2.000 el fin de semana con validación. Fuera de horario cambian las condiciones. Valida la entrada en el cajero. Si las salidas de las plantas 3 o 5 están cerradas, vuelve por la planta 4 y usa la escalera exterior del garaje.
+
+<aside class="review-note smoothed"><p>Consultamos la información oficial el <time datetime="2026-12-06">6 de diciembre de 2026</time>.</p></aside>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvpyeongtaek-rates-en.webp" width="1280" height="720" alt="En horario comercial de AK Plaza, 4 h cuestan ₩1.000 entre semana y ₩2.000 el fin de semana con validación. Fuera de horario cambian las condiciones." loading="lazy" decoding="async">
+  <figcaption>Comprueba el tiempo de parking incluido con la entrada.</figcaption>
+</figure>
+
+## ① Tarifa y tiempo gratuito
+
+<table class="cinema-parking-summary">
+  <thead><tr><th scope="col">Concepto</th><th scope="col">Datos del cine</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Descuento del cine</th><td>En horario comercial de AK Plaza, 4 h cuestan ₩1.000 entre semana y ₩2.000 el fin de semana con validación. Fuera de horario cambian las condiciones.</td></tr>
+    <tr><th scope="row">Recargo</th><td>En todos los casos, el exceso cuesta ₩500 por cada 10 minutos.</td></tr>
+    <tr><th scope="row">Aparcamiento</th><td>Usa las plantas 3 a 5 durante el horario comercial. Fuera de este, aparca en la 4 y entra por el acceso este junto a la rampa de subida.</td></tr>
+    <tr><th scope="row">Validación y pago</th><td>Valida la entrada en el cajero. Si las salidas de las plantas 3 o 5 están cerradas, vuelve por la planta 4 y usa la escalera exterior del garaje.</td></tr>
+    <tr><th scope="row">Dirección</th><td>경기 평택시 평택로 51, AK플라자 8층</td></tr>
+  </tbody>
+</table>
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvpyeongtaek-entry.webp" width="1280" height="720" alt="Localiza el recorrido entre el garaje y el cine." loading="lazy" decoding="async">
+  <figcaption>Localiza el recorrido entre el garaje y el cine.</figcaption>
+</figure>
+
+## ② Del garaje al cine
+
+Usa las plantas 3 a 5 durante el horario comercial. Fuera de este, aparca en la 4 y entra por el acceso este junto a la rampa de subida. El cine está en la planta 8. Si llegas en coche fuera de horario, entra por el acceso este de la planta 4 y toma el ascensor interior.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvpyeongtaek-validation.webp" width="1280" height="720" alt="Consulta cómo validar antes de salir." loading="lazy" decoding="async">
+  <figcaption>Consulta cómo validar antes de salir.</figcaption>
+</figure>
+
+## ③ Validación y salida
+
+Valida la entrada en el cajero. Si las salidas de las plantas 3 o 5 están cerradas, vuelve por la planta 4 y usa la escalera exterior del garaje.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvpyeongtaek-overflow.webp" width="1280" height="720" alt="Algunas visitas requieren prever condiciones adicionales." loading="lazy" decoding="async">
+  <figcaption>Algunas visitas requieren prever condiciones adicionales.</figcaption>
+</figure>
+
+## ④ Qué conviene comprobar
+
+Si sales antes de las 10:30 o entras después de la hora indicada, 4 h son gratis de lunes a viernes y cuestan ₩1.000 sábados, domingos y festivos. El corte de tarde es 20:00 de lunes a jueves y domingo, 21:00 viernes, sábado y festivos. Con tarifa laborable comercial, 4 h 20 min cuestan ₩2.000.
+
+<figure class="section-illustration">
+  <img src="../../../images/cinema/cgvpyeongtaek-directions.webp" width="1280" height="720" alt="El mapa ayuda a encontrar el edificio correcto." loading="lazy" decoding="async">
+  <figcaption>El mapa ayuda a encontrar el edificio correcto.</figcaption>
+</figure>
+
+## ⑤ Información oficial y cómo llegar
+
+La línea 1 conecta con la estación Pyeongtaek (평택역). A pie y fuera de horario, usa el ascensor a la derecha de Artbox en la planta 3 de la estación.
+
+<a class="product-link-preview" href="https://cgv.co.kr/cnm/bzplcCgv/0052001">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvpyeongtaek-validation.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Información oficial del cine ↗</strong><span class="product-link-domain">cgv.co.kr</span></span>
+</a>
+
+<a class="product-link-preview" href="https://map.naver.com/p/search/CGV%20%ED%8F%89%ED%83%9D">
+  <span class="product-link-thumbnail product-link-thumbnail--illustration"><img src="../../../images/cinema/cgvpyeongtaek-directions.webp" alt="" loading="lazy"></span>
+  <span class="product-link-copy"><strong>Ver la ubicación en Naver Map ↗</strong><span class="product-link-domain">map.naver.com</span></span>
+</a>
